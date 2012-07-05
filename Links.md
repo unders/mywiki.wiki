@@ -10,6 +10,16 @@
 ### Ruby
 * [Ruby Styleguide](https://github.com/styleguide/ruby)
 
+### Rails
+* [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
+* [Vendor everything still applies](http://ryan.mcgeary.org/2011/02/09/vendor-everything-still-applies/)
+
+### Threadsafe
+* [removing config threadsafe in Rails](http://tenderlovemaking.com/2012/06/18/removing-config-threadsafe.html)
+
+### Testing
+* [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
+
 ### PostgreSQL
 * [Postgresguide](http://postgresguide.com/)
 * [Postgresql most useful extensions](http://railsware.com/blog/2012/04/23/postgresql-most-useful-extensions/)
