@@ -10,6 +10,9 @@
 ### Ruby
 * [Ruby Styleguide](https://github.com/styleguide/ruby)
 
+### Gems
+* [active_attr](https://github.com/cgriego/active_attr)
+
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
 * [Vendor everything still applies](http://ryan.mcgeary.org/2011/02/09/vendor-everything-still-applies/)
