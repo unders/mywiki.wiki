@@ -22,6 +22,8 @@
 
 ### Threadsafe
 * [removing config threadsafe in Rails](http://tenderlovemaking.com/2012/06/18/removing-config-threadsafe.html)
+* [qa-what-thread-safe-rails-means](http://blog.headius.com/2008/08/qa-what-thread-safe-rails-means.html)
+* [thread-safety-for-your-rails](http://m.onkey.org/thread-safety-for-your-rails)
 
 ### Testing
 * [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
