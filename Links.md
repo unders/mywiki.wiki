@@ -9,6 +9,9 @@
 
 ### Ruby
 * [Ruby Styleguide](https://github.com/styleguide/ruby)
+* [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-1](http://www.philaquilina.com/2012/04/04/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-1/)
+* [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-2](http://www.philaquilina.com/2012/04/12/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-2/)
+* [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-3](http://www.philaquilina.com/2012/04/26/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-3/)
 
 ### Gems
 * [active_attr](https://github.com/cgriego/active_attr)
