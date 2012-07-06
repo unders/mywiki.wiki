@@ -18,7 +18,7 @@
 * [Highcharts](http://www.highcharts.com/)
 
 ### JavaScript
-* [JavaScript-Garden: JavaScript Garden is a growing collection of documentation about the most quirky parts of the JavaScript programming language](http://bonsaiden.github.com/JavaScript-Garden/)
+* [JavaScript-Garden: Documentation about the most quirky parts of the JavaScript programming language](http://bonsaiden.github.com/JavaScript-Garden/)
 
 ### jQuery
 * [Online book: jQuery Fundamentals](http://jqfundamentals.com/book/index.html)
