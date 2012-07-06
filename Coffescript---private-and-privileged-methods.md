@@ -1,6 +1,9 @@
 
+### References
 * http://javascript.crockford.com/private.html
 * http://coffeescript.org/
+
+### Code example
 
 ```ruby
 container = (param) ->
