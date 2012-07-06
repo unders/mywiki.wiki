@@ -27,7 +27,7 @@
 * [Douglas Crockford](http://www.crockford.com/)
 * [Javascript by Crockford](http://javascript.crockford.com/)
 * [Private Members in JavaScript](http://javascript.crockford.com/private.html)
-* [Coffescript - Private and Privileged methods]
+* [[Coffescript - Private and Privileged methods]]
 * [Online book: Learning JavaScript Design Patterns](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 ### CoffeeScript
