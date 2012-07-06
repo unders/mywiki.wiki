@@ -34,6 +34,8 @@
 * [jQuery-File-Upload/wiki/Rails-setup-for-V6](https://github.com/blueimp/jQuery-File-Upload/wiki/Rails-setup-for-V6)
 * [rspec-fire - More resilient test doubles for RSpec](https://github.com/xaviershay/rspec-fire)
 * [Reek - Code smell detector for Ruby ](https://github.com/troessner/reek)
+* [texticle](https://github.com/texticle/texticle)
+* [Active model serializers](https://github.com/josevalim/active_model_serializers)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
@@ -86,3 +88,7 @@
 * [heroku sql console](https://github.com/ddollar/heroku-sql-console)
 * [heroku accounts](https://github.com/ddollar/heroku-accounts)
 * [applying_the_unix_process_model_to_web_apps](http://adam.heroku.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/)
+
+
+### Amazon
+* [amazon-cloudfront-support-for-custom-origins](http://aws.typepad.com/aws/2010/11/amazon-cloudfront-support-for-custom-origins.html)
