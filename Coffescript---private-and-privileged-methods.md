@@ -1,0 +1,30 @@
+
+# http://javascript.crockford.com/private.html
+
+```coffescript
+container = (param) ->
+  @member = param
+  secret = 3
+  that = this
+
+  # private method 
+  dec = ->
+    if secret > 0
+      secret -= 1
+      true
+    else
+      false 
+
+  # privileged method
+  @service = ->
+    if dec() then that.member else null  
+
+  that
+
+c = container("abc")
+alert c.service() # => "abc"
+alert c.service() # => "abc"
+alert c.service() # => "abc"
+alert c.service() # => null
+alert c.dec()     # => exception, TYpeError: No method dec()
+```
