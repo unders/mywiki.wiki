@@ -1,4 +1,5 @@
 # http://javascript.crockford.com/private.html
+# http://coffeescript.org/
 
 ```ruby
 container = (param) ->
