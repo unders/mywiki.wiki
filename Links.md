@@ -41,6 +41,7 @@
 * [Use concerns to keep your models manageable](https://gist.github.com/1427613)
 * [ActiveSupport/Concern](http://api.rubyonrails.org/classes/ActiveSupport/Concern.html)
 * [how-to-add-api-throttle-to-your-rails-app](http://martinciu.com/2011/08/how-to-add-api-throttle-to-your-rails-app.html)
+* [rails_best_practices](https://github.com/railsbp/rails_best_practices)
 
 ### Filters
 * [Use Filter objects for advanced SQL queries](http://iain.nl/building-blocks-of-ddd-services)
@@ -71,12 +72,16 @@
 * [hstore](http://www.postgresql.org/docs/9.1/static/hstore.html)
 * [Postgresapp](http://postgresapp.com/)
 * [Heroku postgres development plan](https://postgres.heroku.com/blog/past/2012/4/26/heroku_postgres_development_plan/)
+* [psql --  PostgreSQL interactive terminal](http://www.postgresql.org/docs/current/interactive/app-psql.html)
+* [[PostgreSQL]]
 
 ### HTTP
 * [Advanced http caching](http://railslab.newrelic.com/2009/02/26/episode-11-advanced-http-caching)
 
 ### Heroku
+* [rails-heroku-tutorial](http://railsapps.github.com/rails-heroku-tutorial.html)
 * [Transfers the production Postgres database to staging](http://robots.thoughtbot.com/post/9082446672/the-most-underrated-heroku-feature)
 * [multiple environments](https://devcenter.heroku.com/articles/multiple-environments)
 * [heroku sql console](https://github.com/ddollar/heroku-sql-console)
 * [heroku accounts](https://github.com/ddollar/heroku-accounts)
+* [applying_the_unix_process_model_to_web_apps](http://adam.heroku.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/)
