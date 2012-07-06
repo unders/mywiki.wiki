@@ -67,6 +67,7 @@
 * [custom-rspec-2-matchers](http://solnic.eu/2011/01/14/custom-rspec-2-matchers.html)
 
 ### PostgreSQL
+* [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
 * [Postgresguide](http://postgresguide.com/)
 * [Postgresql most useful extensions](http://railsware.com/blog/2012/04/23/postgresql-most-useful-extensions/)
 * [hstore](http://www.postgresql.org/docs/9.1/static/hstore.html)
