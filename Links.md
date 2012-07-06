@@ -3,9 +3,17 @@
 
 ### Javascript
 * [Rails Pjax](https://github.com/rails/pjax_rails)
+* [Highcharts](http://www.highcharts.com/)
+* [async-analytics-snippet](http://mathiasbynens.be/notes/async-analytics-snippet)
+* [rails-ajax-and-exceptions-bring-it-on](http://daneharrigan.github.com/blog/2010/08/rails-ajax-and-exceptions-bring-it-on/)
+* [Client side validations](https://github.com/bcardarella/client_side_validations)
+* [XDate - A Modern JavaScript Date Library](http://arshaw.com/xdate/)
+* [Sugar - It's a Javascript library that extends native objects with helpful methods](http://sugarjs.com/)
+* [Sugar compared with Ruby](http://sugarjs.com/libs/Ruby)
 
 ### HTML
 * [html5 boilerplate](https://github.com/h5bp/html5-boilerplate)
+* [Inline validation in web forms](http://www.alistapart.com/articles/inline-validation-in-web-forms/)
 
 ### Ruby
 * [Ruby Styleguide](https://github.com/styleguide/ruby)
@@ -35,6 +43,9 @@
 
 ### Presenters
 * [Railscasts 287 - presenters from scratch](http://railscasts.com/episodes/287-presenters-from-scratch)
+
+### REST
+* [vary-header-for-restful-applications](http://www.subbu.org/blog/2007/12/vary-header-for-restful-applications)
 
 ### Mustache
 * [Mustache(5)](http://mustache.github.com/mustache.5.html)
