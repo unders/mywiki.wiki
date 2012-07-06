@@ -14,7 +14,9 @@
 * [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-3](http://www.philaquilina.com/2012/04/26/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-3/)
 
 ### Gems
-* [active_attr](https://github.com/cgriego/active_attr)
+* [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
+* [Foreigner - Adds foreign key helpers](https://github.com/matthuhiggins/foreigner)
+* [Roadie - Making HTML emails comfortable](https://github.com/Mange/roadie)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
