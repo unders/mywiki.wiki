@@ -55,6 +55,7 @@
 * [ActiveSupport/Concern](http://api.rubyonrails.org/classes/ActiveSupport/Concern.html)
 * [how-to-add-api-throttle-to-your-rails-app](http://martinciu.com/2011/08/how-to-add-api-throttle-to-your-rails-app.html)
 * [rails_best_practices](https://github.com/railsbp/rails_best_practices)
+* [Rails 269: template-inheritance](http://railscasts.com/episodes/269-template-inheritance)
 
 ### Filters
 * [Use Filter objects for advanced SQL queries](http://iain.nl/building-blocks-of-ddd-services)
