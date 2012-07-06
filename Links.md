@@ -28,6 +28,9 @@
 * [Use concerns to keep your models manageable](https://gist.github.com/1427613)
 * [ActiveSupport/Concern](http://api.rubyonrails.org/classes/ActiveSupport/Concern.html)
 
+### Filters
+* [Use Filter objects for advanced SQL queries](http://iain.nl/building-blocks-of-ddd-services)
+
 ### Presenters
 * [Railscasts 287 - presenters from scratch](http://railscasts.com/episodes/287-presenters-from-scratch)
 
