@@ -3,6 +3,7 @@
 
 ### Javascript
 * [Rails Pjax](https://github.com/rails/pjax_rails)
+* [rails-behaviors](https://github.com/josh/rails-behaviors)
 * [Highcharts](http://www.highcharts.com/)
 * [async-analytics-snippet](http://mathiasbynens.be/notes/async-analytics-snippet)
 * [rails-ajax-and-exceptions-bring-it-on](http://daneharrigan.github.com/blog/2010/08/rails-ajax-and-exceptions-bring-it-on/)
@@ -10,6 +11,7 @@
 * [XDate - A Modern JavaScript Date Library](http://arshaw.com/xdate/)
 * [Sugar - It's a Javascript library that extends native objects with helpful methods](http://sugarjs.com/)
 * [Sugar compared with Ruby](http://sugarjs.com/libs/Ruby)
+* [microjs - a list of JavaScripts libs](http://microjs.com/#)
 
 ### HTML
 * [html5 boilerplate](https://github.com/h5bp/html5-boilerplate)
@@ -49,6 +51,7 @@
 
 ### Mustache
 * [Mustache(5)](http://mustache.github.com/mustache.5.html)
+* [Rails form helper for mustache](https://gist.github.com/3059027)
 
 ### Threadsafe
 * [removing config threadsafe in Rails](http://tenderlovemaking.com/2012/06/18/removing-config-threadsafe.html)
@@ -57,6 +60,8 @@
 
 ### Testing
 * [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
+* [Capybara with Rack::Test](https://gist.github.com/1220869)
+* [custom-rspec-2-matchers](http://solnic.eu/2011/01/14/custom-rspec-2-matchers.html)
 
 ### PostgreSQL
 * [Postgresguide](http://postgresguide.com/)
