@@ -3,6 +3,7 @@
 
 ### Javascript
 * [Rails Pjax](https://github.com/rails/pjax_rails)
+* [Railscasts 294: playing-with-pjax](http://railscasts.com/episodes/294-playing-with-pjax)
 * [rails-behaviors](https://github.com/josh/rails-behaviors)
 * [Highcharts](http://www.highcharts.com/)
 * [async-analytics-snippet](http://mathiasbynens.be/notes/async-analytics-snippet)
@@ -57,6 +58,14 @@
 * [how-to-add-api-throttle-to-your-rails-app](http://martinciu.com/2011/08/how-to-add-api-throttle-to-your-rails-app.html)
 * [rails_best_practices](https://github.com/railsbp/rails_best_practices)
 * [Rails 269: template-inheritance](http://railscasts.com/episodes/269-template-inheritance)
+* [Railscasts 48: console-tricks-revised](http://railscasts.com/episodes/48-console-tricks-revised?view=asciicast)
+* [Railscasts 61: sending-email-revised](http://railscasts.com/episodes/61-sending-email-revised?view=asciicast)
+* [Railscasts 182: cropping-images-revised](http://railscasts.com/episodes/182-cropping-images-revised)
+* [Railscasts 283: authentication-with-sorcery](http://railscasts.com/episodes/283-authentication-with-sorcery)
+
+### Pry
+* [Railscasts 280: pry-with-rails](http://railscasts.com/episodes/280-pry-with-rails?view=asciicast)
+* [Pry Screencast](http://vimeo.com/26391171)
 
 ### Filters
 * [Use Filter objects for advanced SQL queries](http://iain.nl/building-blocks-of-ddd-services)
@@ -91,6 +100,8 @@
 ### PostgreSQL
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
 * [Postgresguide](http://postgresguide.com/)
+* [Railscasts 342: migrating-to-postgresql](http://railscasts.com/episodes/342-migrating-to-postgresql?view=asciicast)
+* [Railscasts 343: full-text-search-in-postgresql](http://railscasts.com/episodes/343-full-text-search-in-postgresql?view=asciicast)
 * [Postgresql most useful extensions](http://railsware.com/blog/2012/04/23/postgresql-most-useful-extensions/)
 * [hstore](http://www.postgresql.org/docs/9.1/static/hstore.html)
 * [Postgresapp](http://postgresapp.com/)
@@ -100,6 +111,7 @@
 
 ### HTTP
 * [Advanced http caching](http://railslab.newrelic.com/2009/02/26/episode-11-advanced-http-caching)
+* [Railscasts 321: http-caching](http://railscasts.com/episodes/321-http-caching?view=asciicast)
 
 ### Heroku
 * [rails-heroku-tutorial](http://railsapps.github.com/rails-heroku-tutorial.html)
