@@ -25,6 +25,9 @@
 * [JavaScript-Garden: Documentation about the most quirky parts of the JavaScript programming language](http://bonsaiden.github.com/JavaScript-Garden/)
 * [javascriptweblog](http://javascriptweblog.wordpress.com/)
 * [Douglas Crockford](http://www.crockford.com/)
+* [Javascript by Crockford](http://javascript.crockford.com/)
+* [Private Members in JavaScript](http://javascript.crockford.com/private.html)
+* [Coffescript - Private and Privileged methods](http://coffeescript.org/#try:%23%20http%3A%2F%2Fjavascript.crockford.com%2Fprivate.html%0A%0Acontainer%20%3D%20(param)%20-%3E%0A%20%20%40member%20%3D%20param%0A%20%20secret%20%3D%203%0A%20%20that%20%3D%20this%0A%0A%20%20%23%20private%20method%20%0A%20%20dec%20%3D%20-%3E%0A%20%20%20%20if%20secret%20%3E%200%0A%20%20%20%20%20%20secret%20-%3D%201%0A%20%20%20%20%20%20true%0A%20%20%20%20else%0A%20%20%20%20%20%20false%20%0A%0A%20%20%23%20privileged%20method%0A%20%20%40service%20%3D%20-%3E%0A%20%20%20%20if%20dec()%20then%20that.member%20else%20null%20%20%0A%0A%20%20that%0A%0Ac%20%3D%20container(%22abc%22)%0Aalert%20c.service()%20%23%20%3D%3E%20%22abc%22%0Aalert%20c.service()%20%23%20%3D%3E%20%22abc%22%0Aalert%20c.service()%20%23%20%3D%3E%20%22abc%22%0Aalert%20c.service()%20%23%20%3D%3E%20null%0Aalert%20c.dec()%20%20%20%20%20%23%20%3D%3E%20exception%2C%20TYpeError%3A%20No%20method%20dec()%0A%0A)
 * [Online book: Learning JavaScript Design Patterns](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 ### CoffeeScript
