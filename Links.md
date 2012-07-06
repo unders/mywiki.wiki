@@ -19,10 +19,20 @@
 * [Roadie - Making HTML emails comfortable](https://github.com/Mange/roadie)
 * [Sidekiq - Simple, efficient message processing](https://github.com/mperham/sidekiq)
 * [carrierwave_direct - upload files directly to S3](https://github.com/dwilkie/carrierwave_direct)
+* [jQuery File Upload](https://github.com/blueimp/jQuery-File-Upload)
+* [rspec-fire - More resilient test doubles for RSpec](https://github.com/xaviershay/rspec-fire)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
 * [Vendor everything still applies](http://ryan.mcgeary.org/2011/02/09/vendor-everything-still-applies/)
+* [Use concerns to keep your models manageable](https://gist.github.com/1427613)
+* [ActiveSupport/Concern](http://api.rubyonrails.org/classes/ActiveSupport/Concern.html)
+
+### Presenters
+* [Railscasts 287 - presenters from scratch](http://railscasts.com/episodes/287-presenters-from-scratch)
+
+### Mustache
+* [Mustache(5)](http://mustache.github.com/mustache.5.html)
 
 ### Threadsafe
 * [removing config threadsafe in Rails](http://tenderlovemaking.com/2012/06/18/removing-config-threadsafe.html)
@@ -41,3 +51,9 @@
 
 ### HTTP
 * [Advanced http caching](http://railslab.newrelic.com/2009/02/26/episode-11-advanced-http-caching)
+
+### Heroku
+* [Transfers the production Postgres database to staging](http://robots.thoughtbot.com/post/9082446672/the-most-underrated-heroku-feature)
+* [multiple environments](https://devcenter.heroku.com/articles/multiple-environments)
+* [heroku sql console](https://github.com/ddollar/heroku-sql-console)
+* [heroku accounts](https://github.com/ddollar/heroku-accounts)
