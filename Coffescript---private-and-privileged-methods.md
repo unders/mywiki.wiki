@@ -1,7 +1,6 @@
-
 # http://javascript.crockford.com/private.html
 
-```coffescript
+```ruby
 container = (param) ->
   @member = param
   secret = 3
