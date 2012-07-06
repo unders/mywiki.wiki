@@ -17,6 +17,8 @@
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
 * [Foreigner - Adds foreign key helpers](https://github.com/matthuhiggins/foreigner)
 * [Roadie - Making HTML emails comfortable](https://github.com/Mange/roadie)
+* [Sidekiq - Simple, efficient message processing](https://github.com/mperham/sidekiq)
+* [carrierwave_direct - upload files directly to S3](https://github.com/dwilkie/carrierwave_direct)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
