@@ -17,6 +17,15 @@
 * [html5 boilerplate](https://github.com/h5bp/html5-boilerplate)
 * [Inline validation in web forms](http://www.alistapart.com/articles/inline-validation-in-web-forms/)
 
+### Twitter Bootstrap
+* [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
+* [twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails)
+* [Railscast 328: twitter-bootstrap-basics](http://railscasts.com/episodes/328-twitter-bootstrap-basics)
+* [Railscast 329: more-on-twitter-bootstrap](http://railscasts.com/episodes/329-more-on-twitter-bootstrap)
+* [less/variables.less](https://github.com/twitter/bootstrap/blob/master/less/variables.less)
+* [simpleform-2-0-bootstrap-for-you-with-love](http://blog.plataformatec.com.br/2012/02/simpleform-2-0-bootstrap-for-you-with-love/)
+* [twitter-bootstrap-less-and-sass-understanding-your-options-for-rails-3-1](http://rubysource.com/twitter-bootstrap-less-and-sass-understanding-your-options-for-rails-3-1/)
+
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
 * [bbatsov/ruby-style-guide](https://github.com/bbatsov/ruby-style-guide)
@@ -65,10 +74,16 @@
 * [qa-what-thread-safe-rails-means](http://blog.headius.com/2008/08/qa-what-thread-safe-rails-means.html)
 * [thread-safety-for-your-rails](http://m.onkey.org/thread-safety-for-your-rails)
 
-### Testing
+### Testing Ruby
 * [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
 * [Capybara with Rack::Test](https://gist.github.com/1220869)
 * [custom-rspec-2-matchers](http://solnic.eu/2011/01/14/custom-rspec-2-matchers.html)
+
+### Testing JavaScript
+* [konacha-tutorial-javascript-testing-with-rails](http://www.solitr.com/blog/2012/04/konacha-tutorial-javascript-testing-with-rails/)
+* [Konacha](https://github.com/jfirebaugh/konacha)
+* [Chai Assertion Library](http://chaijs.com/api/bdd/)
+* [Mocha](http://visionmedia.github.com/mocha/)
 
 ### PostgreSQL
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
