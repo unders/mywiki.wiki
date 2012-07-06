@@ -1,5 +1,6 @@
 ### Documentation
 * [Dochub - CSS, HTML, Javascript, DOM, jQuery ](http://dochub.io/)
+* [Mozilla Javascript](https://developer.mozilla.org/en/JavaScript)
 
 ### Javascript libs
 * [Rails Pjax](https://github.com/rails/pjax_rails)
@@ -12,16 +13,31 @@
 * [Sugar - It's a Javascript library that extends native objects with helpful methods](http://sugarjs.com/)
 * [Sugar compared with Ruby](http://sugarjs.com/libs/Ruby)
 * [microjs - a list of JavaScripts libs](http://microjs.com/#)
+* [cachedcommons - a list of JavaScript libs](http://cachedcommons.org/)
 * [Railscasts 263: client-side-validations](http://railscasts.com/episodes/263-client-side-validations)
 * [supporting-cross-domain-ajax-in-rails-using-jsonp-and-cors](http://blog.carbonfive.com/2012/02/27/supporting-cross-domain-ajax-in-rails-using-jsonp-and-cors/)
 * [URI.js is a javascript library for working with URLs](http://medialize.github.com/URI.js/)
 * [Highcharts](http://www.highcharts.com/)
 
 ### JavaScript
+* [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
+* [idiomatic.js -JavaScript style guide](https://github.com/rwldrn/idiomatic.js)
 * [JavaScript-Garden: Documentation about the most quirky parts of the JavaScript programming language](http://bonsaiden.github.com/JavaScript-Garden/)
+* [javascriptweblog](http://javascriptweblog.wordpress.com/)
+* [Douglas Crockford](http://www.crockford.com/)
+* [Online book: Learning JavaScript Design Patterns](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
+
+### CoffeeScript
+* [CoffeeScript](http://jashkenas.github.com/coffee-script/)
+* [coffeescriptcookbook](http://coffeescriptcookbook.com/)
+* [The Little Book on CoffeeScript](http://arcturo.github.com/library/coffeescript/)
 
 ### jQuery
 * [Online book: jQuery Fundamentals](http://jqfundamentals.com/book/index.html)
+
+### Node
+* [Node js](http://nodejs.org/)
+* [setting-up-nodejs-and-npm-on-mac-osx](http://shapeshed.com/setting-up-nodejs-and-npm-on-mac-osx/)
 
 ### HTML
 * [html5 boilerplate](https://github.com/h5bp/html5-boilerplate)
