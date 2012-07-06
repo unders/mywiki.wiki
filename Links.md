@@ -21,12 +21,14 @@
 * [carrierwave_direct - upload files directly to S3](https://github.com/dwilkie/carrierwave_direct)
 * [jQuery File Upload](https://github.com/blueimp/jQuery-File-Upload)
 * [rspec-fire - More resilient test doubles for RSpec](https://github.com/xaviershay/rspec-fire)
+* [Reek - Code smell detector for Ruby ](https://github.com/troessner/reek)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
 * [Vendor everything still applies](http://ryan.mcgeary.org/2011/02/09/vendor-everything-still-applies/)
 * [Use concerns to keep your models manageable](https://gist.github.com/1427613)
 * [ActiveSupport/Concern](http://api.rubyonrails.org/classes/ActiveSupport/Concern.html)
+* [how-to-add-api-throttle-to-your-rails-app](http://martinciu.com/2011/08/how-to-add-api-throttle-to-your-rails-app.html)
 
 ### Filters
 * [Use Filter objects for advanced SQL queries](http://iain.nl/building-blocks-of-ddd-services)
