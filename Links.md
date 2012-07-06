@@ -13,6 +13,7 @@
 * [Sugar - It's a Javascript library that extends native objects with helpful methods](http://sugarjs.com/)
 * [Sugar compared with Ruby](http://sugarjs.com/libs/Ruby)
 * [microjs - a list of JavaScripts libs](http://microjs.com/#)
+* [Railscasts 263: client-side-validations](http://railscasts.com/episodes/263-client-side-validations)
 
 ### HTML
 * [html5 boilerplate](https://github.com/h5bp/html5-boilerplate)
@@ -49,6 +50,7 @@
 * [Active model serializers](https://github.com/josevalim/active_model_serializers)
 * [mustache-rails](https://github.com/josh/mustache-rails)
 * [Brakeman: Static analysis security scanner for Ruby on Rails](http://brakemanscanner.org/docs/)
+* [kaminari - customizable and sophisticated paginator for Rails 3](https://github.com/amatsuda/kaminari)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
@@ -62,6 +64,8 @@
 * [Railscasts 61: sending-email-revised](http://railscasts.com/episodes/61-sending-email-revised?view=asciicast)
 * [Railscasts 182: cropping-images-revised](http://railscasts.com/episodes/182-cropping-images-revised)
 * [Railscasts 283: authentication-with-sorcery](http://railscasts.com/episodes/283-authentication-with-sorcery)
+* [Railscasts 266: http-streaming](http://railscasts.com/episodes/266-http-streaming)
+* [Railscasts 252: metrics-metrics-metrics](http://railscasts.com/episodes/252-metrics-metrics-metrics)
 
 ### Pry
 * [Railscasts 280: pry-with-rails](http://railscasts.com/episodes/280-pry-with-rails?view=asciicast)
