@@ -1,14 +1,14 @@
 #### Commands
 
-psql -l -U root # list all databases
-psql -U root dbname_test # log into database dbname_test
-\help
-\h
-\l - list all databases
-\dt - list all tables in the database
-\q 
-createdb -Oroot -Eutf8 dbname_development
-createdb -Oroot -Eutf8 dbname_test
-ps auxwww | grep postgres
-lunchy stop postgres
-lunchy start postgres
+    psql -l -U root # list all databases
+    psql -U root dbname_test # log into database dbname_test
+    \help
+    \h
+    \l - list all databases
+    \dt - list all tables in the database
+    \q 
+    createdb -Oroot -Eutf8 dbname_development
+    createdb -Oroot -Eutf8 dbname_test
+    ps auxwww | grep postgres
+    lunchy stop postgres
+    lunchy start postgres
