@@ -1,4 +1,3 @@
-
 ### References
 * http://javascript.crockford.com/private.html
 * http://coffeescript.org/
@@ -31,4 +30,11 @@ alert c.service() # => "abc"
 alert c.service() # => "abc"
 alert c.service() # => null
 alert c.dec()     # => exception, TYpeError: No method dec()
+
+# public method
+c.adam = ->
+  @member
+
+alert c.adam() # => "abc"
+
 ```
