@@ -30,6 +30,8 @@
 * [Sidekiq - Simple, efficient message processing](https://github.com/mperham/sidekiq)
 * [carrierwave_direct - upload files directly to S3](https://github.com/dwilkie/carrierwave_direct)
 * [jQuery File Upload](https://github.com/blueimp/jQuery-File-Upload)
+* [jQuery-File-Upload/wiki/Upload-directly-to-S3](https://github.com/blueimp/jQuery-File-Upload/wiki/Upload-directly-to-S3)
+* [jQuery-File-Upload/wiki/Rails-setup-for-V6](https://github.com/blueimp/jQuery-File-Upload/wiki/Rails-setup-for-V6)
 * [rspec-fire - More resilient test doubles for RSpec](https://github.com/xaviershay/rspec-fire)
 * [Reek - Code smell detector for Ruby ](https://github.com/troessner/reek)
 
