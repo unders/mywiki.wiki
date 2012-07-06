@@ -84,6 +84,7 @@
 * [Konacha](https://github.com/jfirebaugh/konacha)
 * [Chai Assertion Library](http://chaijs.com/api/bdd/)
 * [Mocha](http://visionmedia.github.com/mocha/)
+* [Poltergeist - A PhantomJS driver for Capybara](https://github.com/jonleighton/poltergeist)
 
 ### PostgreSQL
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
