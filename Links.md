@@ -36,6 +36,7 @@
 * [Reek - Code smell detector for Ruby ](https://github.com/troessner/reek)
 * [texticle](https://github.com/texticle/texticle)
 * [Active model serializers](https://github.com/josevalim/active_model_serializers)
+* [mustache-rails](https://github.com/josh/mustache-rails)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
