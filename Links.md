@@ -1,11 +1,10 @@
 ### Documentation
 * [Dochub - CSS, HTML, Javascript, DOM, jQuery ](http://dochub.io/)
 
-### Javascript
+### Javascript libs
 * [Rails Pjax](https://github.com/rails/pjax_rails)
 * [Railscasts 294: playing-with-pjax](http://railscasts.com/episodes/294-playing-with-pjax)
 * [rails-behaviors](https://github.com/josh/rails-behaviors)
-* [Highcharts](http://www.highcharts.com/)
 * [async-analytics-snippet](http://mathiasbynens.be/notes/async-analytics-snippet)
 * [rails-ajax-and-exceptions-bring-it-on](http://daneharrigan.github.com/blog/2010/08/rails-ajax-and-exceptions-bring-it-on/)
 * [Client side validations](https://github.com/bcardarella/client_side_validations)
@@ -14,6 +13,15 @@
 * [Sugar compared with Ruby](http://sugarjs.com/libs/Ruby)
 * [microjs - a list of JavaScripts libs](http://microjs.com/#)
 * [Railscasts 263: client-side-validations](http://railscasts.com/episodes/263-client-side-validations)
+* [supporting-cross-domain-ajax-in-rails-using-jsonp-and-cors](http://blog.carbonfive.com/2012/02/27/supporting-cross-domain-ajax-in-rails-using-jsonp-and-cors/)
+* [URI.js is a javascript library for working with URLs](http://medialize.github.com/URI.js/)
+* [Highcharts](http://www.highcharts.com/)
+
+### JavaScript
+* [JavaScript-Garden: JavaScript Garden is a growing collection of documentation about the most quirky parts of the JavaScript programming language](http://bonsaiden.github.com/JavaScript-Garden/)
+
+### jQuery
+* [Online book: jQuery Fundamentals](http://jqfundamentals.com/book/index.html)
 
 ### HTML
 * [html5 boilerplate](https://github.com/h5bp/html5-boilerplate)
@@ -34,6 +42,7 @@
 * [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-1](http://www.philaquilina.com/2012/04/04/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-1/)
 * [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-2](http://www.philaquilina.com/2012/04/12/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-2/)
 * [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-3](http://www.philaquilina.com/2012/04/26/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-3/)
+* [writing-ruby-scripts-that-respect-pipelines](http://jstorimer.com/2011/12/12/writing-ruby-scripts-that-respect-pipelines.html)
 
 ### Gems
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
@@ -51,6 +60,8 @@
 * [mustache-rails](https://github.com/josh/mustache-rails)
 * [Brakeman: Static analysis security scanner for Ruby on Rails](http://brakemanscanner.org/docs/)
 * [kaminari - customizable and sophisticated paginator for Rails 3](https://github.com/amatsuda/kaminari)
+* [pry-stack_explorer](https://github.com/pry/pry-stack_explorer)
+* [gibberish - Making Ruby encryption easier](https://github.com/mdp/gibberish)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
@@ -70,6 +81,7 @@
 ### Pry
 * [Railscasts 280: pry-with-rails](http://railscasts.com/episodes/280-pry-with-rails?view=asciicast)
 * [Pry Screencast](http://vimeo.com/26391171)
+* [debugging-with-pry](http://yorickpeterse.com/articles/debugging-with-pry/)
 
 ### Filters
 * [Use Filter objects for advanced SQL queries](http://iain.nl/building-blocks-of-ddd-services)
@@ -116,6 +128,12 @@
 ### HTTP
 * [Advanced http caching](http://railslab.newrelic.com/2009/02/26/episode-11-advanced-http-caching)
 * [Railscasts 321: http-caching](http://railscasts.com/episodes/321-http-caching?view=asciicast)
+* [Google - Optimize caching](https://developers.google.com/speed/docs/best-practices/caching?hl=sv)
+
+### Page performance
+* [Pingdom: Test the Load Time of a Web Page](http://tools.pingdom.com/fpt/)
+* [Webpagetest](http://www.webpagetest.org/)
+* [Redbot](http://redbot.org/)
 
 ### Heroku
 * [rails-heroku-tutorial](http://railsapps.github.com/rails-heroku-tutorial.html)
@@ -124,7 +142,6 @@
 * [heroku sql console](https://github.com/ddollar/heroku-sql-console)
 * [heroku accounts](https://github.com/ddollar/heroku-accounts)
 * [applying_the_unix_process_model_to_web_apps](http://adam.heroku.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/)
-
 
 ### Amazon
 * [amazon-cloudfront-support-for-custom-origins](http://aws.typepad.com/aws/2010/11/amazon-cloudfront-support-for-custom-origins.html)
