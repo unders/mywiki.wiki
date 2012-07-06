@@ -47,6 +47,7 @@
 * [texticle](https://github.com/texticle/texticle)
 * [Active model serializers](https://github.com/josevalim/active_model_serializers)
 * [mustache-rails](https://github.com/josh/mustache-rails)
+* [Brakeman: Static analysis security scanner for Ruby on Rails](http://brakemanscanner.org/docs/)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
@@ -111,3 +112,4 @@
 
 ### Amazon
 * [amazon-cloudfront-support-for-custom-origins](http://aws.typepad.com/aws/2010/11/amazon-cloudfront-support-for-custom-origins.html)
+* [A capistrano/rails plugin that makes it easy to deploy/manage/scale to EC2 ](https://github.com/wr0ngway/rubber)
