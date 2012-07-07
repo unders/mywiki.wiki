@@ -81,6 +81,8 @@
 * [kaminari - customizable and sophisticated paginator for Rails 3](https://github.com/amatsuda/kaminari)
 * [pry-stack_explorer](https://github.com/pry/pry-stack_explorer)
 * [gibberish - Making Ruby encryption easier](https://github.com/mdp/gibberish)
+* [Haster: Hamster - Efficient, Immutable, Thread-Safe Collection classes for Ruby](https://github.com/harukizaemon/hamster/)
+* [Image Sorcery: A ruby ImageMagick library that doesn't suck.](https://github.com/EricR/image_sorcery)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
