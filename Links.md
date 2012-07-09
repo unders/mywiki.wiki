@@ -98,11 +98,13 @@
 * [Railscasts 283: authentication-with-sorcery](http://railscasts.com/episodes/283-authentication-with-sorcery)
 * [Railscasts 266: http-streaming](http://railscasts.com/episodes/266-http-streaming)
 * [Railscasts 252: metrics-metrics-metrics](http://railscasts.com/episodes/252-metrics-metrics-metrics)
+* [single-responsibility-principle-and-rails](http://www.naildrivin5.com/blog/2012/06/10/single-responsibility-principle-and-rails.html)
 
 ### Pry
 * [Railscasts 280: pry-with-rails](http://railscasts.com/episodes/280-pry-with-rails?view=asciicast)
 * [Pry Screencast](http://vimeo.com/26391171)
 * [debugging-with-pry](http://yorickpeterse.com/articles/debugging-with-pry/)
+* [pry-debugger](https://github.com/nixme/pry-debugger)
 
 ### Filters
 * [Use Filter objects for advanced SQL queries](http://iain.nl/building-blocks-of-ddd-services)
