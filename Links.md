@@ -62,6 +62,8 @@
 * [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-2](http://www.philaquilina.com/2012/04/12/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-2/)
 * [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-3](http://www.philaquilina.com/2012/04/26/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-3/)
 * [writing-ruby-scripts-that-respect-pipelines](http://jstorimer.com/2011/12/12/writing-ruby-scripts-that-respect-pipelines.html)
+* [Ruby SOLID Links](https://gist.github.com/524462)
+* [stubbing-is-not-enough](http://gmoeck.github.com/2011/10/26/stubbing-is-not-enough.html)
 
 ### Gems
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
@@ -83,6 +85,7 @@
 * [gibberish - Making Ruby encryption easier](https://github.com/mdp/gibberish)
 * [Haster: Hamster - Efficient, Immutable, Thread-Safe Collection classes for Ruby](https://github.com/harukizaemon/hamster/)
 * [Image Sorcery: A ruby ImageMagick library that doesn't suck.](https://github.com/EricR/image_sorcery)
+* [FailFast is a collection of assertion methods intended for lightweight contract checking.](http://fail-fast.rubyforge.org/)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
@@ -99,6 +102,8 @@
 * [Railscasts 266: http-streaming](http://railscasts.com/episodes/266-http-streaming)
 * [Railscasts 252: metrics-metrics-metrics](http://railscasts.com/episodes/252-metrics-metrics-metrics)
 * [single-responsibility-principle-and-rails](http://www.naildrivin5.com/blog/2012/06/10/single-responsibility-principle-and-rails.html)
+* [forgotten-rails-features-http-streaming](http://robotmay.com/post/24054884390/forgotten-rails-features-http-streaming)
+* [omnicontacts - A generalized Rack middleware for importing contacts from major email providers](https://github.com/Diego81/omnicontacts)
 
 ### Pry
 * [Railscasts 280: pry-with-rails](http://railscasts.com/episodes/280-pry-with-rails?view=asciicast)
