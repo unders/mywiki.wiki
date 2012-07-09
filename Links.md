@@ -66,6 +66,7 @@
 * [Ruby SOLID Links](https://gist.github.com/524462)
 * [stubbing-is-not-enough](http://gmoeck.github.com/2011/10/26/stubbing-is-not-enough.html)
 * [ruby-http-performance-shootout-redux](http://bibwild.wordpress.com/2012/04/30/ruby-http-performance-shootout-redux/)
+* [ruby-openssl-cheat-sheet](https://github.com/augustl/ruby-openssl-cheat-sheet)
 
 ### Gems
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
