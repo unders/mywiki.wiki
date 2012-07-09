@@ -54,6 +54,7 @@
 * [less/variables.less](https://github.com/twitter/bootstrap/blob/master/less/variables.less)
 * [simpleform-2-0-bootstrap-for-you-with-love](http://blog.plataformatec.com.br/2012/02/simpleform-2-0-bootstrap-for-you-with-love/)
 * [twitter-bootstrap-less-and-sass-understanding-your-options-for-rails-3-1](http://rubysource.com/twitter-bootstrap-less-and-sass-understanding-your-options-for-rails-3-1/)
+* [please-stop-embedding-bootstrap-classes-in-your-html](http://ruby.bvision.com/blog/please-stop-embedding-bootstrap-classes-in-your-html)
 
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
@@ -106,6 +107,8 @@
 * [forgotten-rails-features-http-streaming](http://robotmay.com/post/24054884390/forgotten-rails-features-http-streaming)
 * [omnicontacts - A generalized Rack middleware for importing contacts from major email providers](https://github.com/Diego81/omnicontacts)
 * [Assets-Sprites-CDN -Cloudfront](http://blog.railsonfire.com/2012/05/18/Assets-Sprites-CDN.html)
+* [10-most-underused-activerecord-relation-methods](http://blog.mitchcrowe.com/blog/2012/04/14/10-most-underused-activerecord-relation-methods/)
+* [barebone-models-to-use-with-actionpack-in-rails-4-0](http://blog.plataformatec.com.br/2012/03/barebone-models-to-use-with-actionpack-in-rails-4-0/)
 
 ### Pry
 * [Railscasts 280: pry-with-rails](http://railscasts.com/episodes/280-pry-with-rails?view=asciicast)
@@ -145,6 +148,10 @@
 
 ### Vim
 * [Vim: revisited](http://mislav.uniqpath.com/2011/12/vim-revisited/)
+* [understanding-the-improved-in-vim](http://blog.superuser.com/2012/03/06/understanding-the-improved-in-vim/)
+
+### Tmux
+* [vimux-simple-vim-and-tmux-integration](https://www.braintreepayments.com/braintrust/vimux-simple-vim-and-tmux-integration)
 
 ### PostgreSQL
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
