@@ -189,6 +189,7 @@
 
 ### Nginx
 * [Nginx chapter from - The Architecture of Open Source Applications](http://www.aosabook.org/en/nginx.html)
+* [handling-redirects-with-varnish-and-nginx](http://danielmiessler.com/blog/handling-redirects-with-varnish-and-nginx)
 
 ### Unicorn
 * [Unicorn: Rack HTTP server for fast clients and Unix](http://unicorn.bogomips.org/)
