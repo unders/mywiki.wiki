@@ -187,6 +187,20 @@
 * [heroku accounts](https://github.com/ddollar/heroku-accounts)
 * [applying_the_unix_process_model_to_web_apps](http://adam.heroku.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/)
 
+### Nginx
+* [Nginx chapter from - The Architecture of Open Source Applications](http://www.aosabook.org/en/nginx.html)
+
+### Unicorn
+* [Unicorn: Rack HTTP server for fast clients and Unix](http://unicorn.bogomips.org/)
+* [Signal handling](http://unicorn.bogomips.org/SIGNALS.html)
+* [Railscasts 293: nginx-unicorn](http://railscasts.com/episodes/293-nginx-unicorn)
+* [Github about Unicorn](https://github.com/blog/517-unicorn)
+* [I like Unicorn because it's Unix](http://tomayko.com/writings/unicorn-is-unix)
+* [everything-you-need-to-know-about-unicorn](http://www.engineyard.com/blog/2010/everything-you-need-to-know-about-unicorn/)
+
+### Process monitoring tools
+* [Bluepill](https://github.com/arya/bluepill)
+
 ### Amazon
 * [amazon-cloudfront-support-for-custom-origins](http://aws.typepad.com/aws/2010/11/amazon-cloudfront-support-for-custom-origins.html)
 * [A capistrano/rails plugin that makes it easy to deploy/manage/scale to EC2 ](https://github.com/wr0ngway/rubber)
