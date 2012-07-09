@@ -64,6 +64,7 @@
 * [writing-ruby-scripts-that-respect-pipelines](http://jstorimer.com/2011/12/12/writing-ruby-scripts-that-respect-pipelines.html)
 * [Ruby SOLID Links](https://gist.github.com/524462)
 * [stubbing-is-not-enough](http://gmoeck.github.com/2011/10/26/stubbing-is-not-enough.html)
+* [ruby-http-performance-shootout-redux](http://bibwild.wordpress.com/2012/04/30/ruby-http-performance-shootout-redux/)
 
 ### Gems
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
@@ -104,6 +105,7 @@
 * [single-responsibility-principle-and-rails](http://www.naildrivin5.com/blog/2012/06/10/single-responsibility-principle-and-rails.html)
 * [forgotten-rails-features-http-streaming](http://robotmay.com/post/24054884390/forgotten-rails-features-http-streaming)
 * [omnicontacts - A generalized Rack middleware for importing contacts from major email providers](https://github.com/Diego81/omnicontacts)
+* [Assets-Sprites-CDN -Cloudfront](http://blog.railsonfire.com/2012/05/18/Assets-Sprites-CDN.html)
 
 ### Pry
 * [Railscasts 280: pry-with-rails](http://railscasts.com/episodes/280-pry-with-rails?view=asciicast)
