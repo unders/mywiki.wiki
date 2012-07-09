@@ -29,6 +29,7 @@
 * [Private Members in JavaScript](http://javascript.crockford.com/private.html)
 * [[Coffescript - Private and Privileged methods]]
 * [Online book: Learning JavaScript Design Patterns](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
+* [Socialitejs: asynchronously load social sharing buttons ](http://socialitejs.com/)
 
 ### CoffeeScript
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
@@ -134,11 +135,13 @@
 * [removing config threadsafe in Rails](http://tenderlovemaking.com/2012/06/18/removing-config-threadsafe.html)
 * [qa-what-thread-safe-rails-means](http://blog.headius.com/2008/08/qa-what-thread-safe-rails-means.html)
 * [thread-safety-for-your-rails](http://m.onkey.org/thread-safety-for-your-rails)
+* [Issue: Enable threadsafe! by default](https://github.com/rails/rails/pull/6685)
 
 ### Testing Ruby
 * [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
 * [Capybara with Rack::Test](https://gist.github.com/1220869)
 * [custom-rspec-2-matchers](http://solnic.eu/2011/01/14/custom-rspec-2-matchers.html)
+* [rspecs-new-expectation-syntax](http://myronmars.to/n/dev-blog/2012/06/rspecs-new-expectation-syntax)
 
 ### Testing JavaScript
 * [konacha-tutorial-javascript-testing-with-rails](http://www.solitr.com/blog/2012/04/konacha-tutorial-javascript-testing-with-rails/)
