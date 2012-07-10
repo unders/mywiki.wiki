@@ -18,6 +18,9 @@
 * [supporting-cross-domain-ajax-in-rails-using-jsonp-and-cors](http://blog.carbonfive.com/2012/02/27/supporting-cross-domain-ajax-in-rails-using-jsonp-and-cors/)
 * [URI.js is a javascript library for working with URLs](http://medialize.github.com/URI.js/)
 * [Highcharts](http://www.highcharts.com/)
+* [minispade-rails](https://github.com/keithpitt/minispade-rails)
+* [Grunt: a task-based command line build tool for JavaScript projects](https://github.com/cowboy/grunt)
+* [errorception: Painless JavaScript Error Tracking](http://errorception.com/)
 
 ### JavaScript
 * [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
@@ -72,6 +75,7 @@
 * [stubbing-is-not-enough](http://gmoeck.github.com/2011/10/26/stubbing-is-not-enough.html)
 * [ruby-http-performance-shootout-redux](http://bibwild.wordpress.com/2012/04/30/ruby-http-performance-shootout-redux/)
 * [ruby-openssl-cheat-sheet](https://github.com/augustl/ruby-openssl-cheat-sheet)
+* [Online book: Read Ruby 1.9](http://ruby.runpaint.org/)
 
 ### Gems
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
@@ -153,6 +157,7 @@
 * [Chai Assertion Library](http://chaijs.com/api/bdd/)
 * [Mocha](http://visionmedia.github.com/mocha/)
 * [Poltergeist - A PhantomJS driver for Capybara](https://github.com/jonleighton/poltergeist)
+* [Bunyip: Automate client-side unit testing in real browsers using the CLI](https://github.com/ryanseddon/bunyip)
 
 ### Vim
 * [Vim: revisited](http://mislav.uniqpath.com/2011/12/vim-revisited/)
