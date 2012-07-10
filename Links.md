@@ -30,6 +30,8 @@
 * [[Coffescript - Private and Privileged methods]]
 * [Online book: Learning JavaScript Design Patterns](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
 * [Socialitejs: asynchronously load social sharing buttons ](http://socialitejs.com/)
+* [ECMAScript 5 compatibility table](http://kangax.github.com/es5-compat-table/)
+* [es5-shim](https://github.com/kriskowal/es5-shim)
 
 ### CoffeeScript
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
