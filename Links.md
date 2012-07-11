@@ -160,6 +160,9 @@
 * [Poltergeist - A PhantomJS driver for Capybara](https://github.com/jonleighton/poltergeist)
 * [Bunyip: Automate client-side unit testing in real browsers using the CLI](https://github.com/ryanseddon/bunyip)
 
+### Git
+* [An off-the-shelf git log](http://www.theint.ro/blogs/outro/4649682-git-for-busy-people-see-what-youre-doing)
+
 ### Vim
 * [Vim: revisited](http://mislav.uniqpath.com/2011/12/vim-revisited/)
 * [understanding-the-improved-in-vim](http://blog.superuser.com/2012/03/06/understanding-the-improved-in-vim/)
