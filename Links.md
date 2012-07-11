@@ -151,6 +151,7 @@
 * [Capybara with Rack::Test](https://gist.github.com/1220869)
 * [custom-rspec-2-matchers](http://solnic.eu/2011/01/14/custom-rspec-2-matchers.html)
 * [rspecs-new-expectation-syntax](http://myronmars.to/n/dev-blog/2012/06/rspecs-new-expectation-syntax)
+* [testing-file-downloads-with-capybara-and-chromedriver](http://collectiveidea.com/blog/archives/2012/01/27/testing-file-downloads-with-capybara-and-chromedriver/)
 
 ### Testing JavaScript
 * [konacha-tutorial-javascript-testing-with-rails](http://www.solitr.com/blog/2012/04/konacha-tutorial-javascript-testing-with-rails/)
@@ -166,6 +167,7 @@
 ### Vim
 * [Vim: revisited](http://mislav.uniqpath.com/2011/12/vim-revisited/)
 * [understanding-the-improved-in-vim](http://blog.superuser.com/2012/03/06/understanding-the-improved-in-vim/)
+* [Vundle, the plug-in manager for Vim](https://github.com/gmarik/vundle)
 
 ### Tmux
 * [vimux-simple-vim-and-tmux-integration](https://www.braintreepayments.com/braintrust/vimux-simple-vim-and-tmux-integration)
