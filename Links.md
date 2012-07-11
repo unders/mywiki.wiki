@@ -49,6 +49,7 @@
 * [setting-up-nodejs-and-npm-on-mac-osx](http://shapeshed.com/setting-up-nodejs-and-npm-on-mac-osx/)
 
 ### HTML
+* [Learn HTML & CSS in one easy to use guide](http://learn.shayhowe.com/html-css/)
 * [html5 boilerplate](https://github.com/h5bp/html5-boilerplate)
 * [Inline validation in web forms](http://www.alistapart.com/articles/inline-validation-in-web-forms/)
 * [HTML5 Please](http://html5please.com/)
