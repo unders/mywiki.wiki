@@ -139,6 +139,7 @@
 ### Mustache
 * [Mustache(5)](http://mustache.github.com/mustache.5.html)
 * [Rails form helper for mustache](https://gist.github.com/3059027)
+* [mustache specs](https://github.com/mustache/spec/tree/master/specs)
 
 ### Threadsafe
 * [removing config threadsafe in Rails](http://tenderlovemaking.com/2012/06/18/removing-config-threadsafe.html)
