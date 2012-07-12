@@ -80,6 +80,7 @@
 
 ### Gems
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
+* [Railscasts 326-activeattr](http://railscasts.com/episodes/326-activeattr)
 * [Foreigner - Adds foreign key helpers](https://github.com/matthuhiggins/foreigner)
 * [Roadie - Making HTML emails comfortable](https://github.com/Mange/roadie)
 * [Sidekiq - Simple, efficient message processing](https://github.com/mperham/sidekiq)
@@ -99,6 +100,7 @@
 * [Haster: Hamster - Efficient, Immutable, Thread-Safe Collection classes for Ruby](https://github.com/harukizaemon/hamster/)
 * [Image Sorcery: A ruby ImageMagick library that doesn't suck.](https://github.com/EricR/image_sorcery)
 * [FailFast is a collection of assertion methods intended for lightweight contract checking.](http://fail-fast.rubyforge.org/)
+* [Railscasts 283-authentication-with-sorcery](http://railscasts.com/episodes/283-authentication-with-sorcery)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
@@ -122,6 +124,7 @@
 * [barebone-models-to-use-with-actionpack-in-rails-4-0](http://blog.plataformatec.com.br/2012/03/barebone-models-to-use-with-actionpack-in-rails-4-0/)
 
 ### Pry
+* [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
 * [Railscasts 280: pry-with-rails](http://railscasts.com/episodes/280-pry-with-rails?view=asciicast)
 * [Pry Screencast](http://vimeo.com/26391171)
 * [debugging-with-pry](http://yorickpeterse.com/articles/debugging-with-pry/)
@@ -146,6 +149,7 @@
 * [qa-what-thread-safe-rails-means](http://blog.headius.com/2008/08/qa-what-thread-safe-rails-means.html)
 * [thread-safety-for-your-rails](http://m.onkey.org/thread-safety-for-your-rails)
 * [Issue: Enable threadsafe! by default](https://github.com/rails/rails/pull/6685)
+* [Railscasts 365-thread-safety](http://railscasts.com/episodes/365-thread-safety)
 
 ### Testing Ruby
 * [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
