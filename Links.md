@@ -21,6 +21,7 @@
 * [minispade-rails](https://github.com/keithpitt/minispade-rails)
 * [Grunt: a task-based command line build tool for JavaScript projects](https://github.com/cowboy/grunt)
 * [errorception: Painless JavaScript Error Tracking](http://errorception.com/)
+* [Select2 is a jQuery based replacement for select boxes](http://ivaynberg.github.com/select2/)
 
 ### JavaScript
 * [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
