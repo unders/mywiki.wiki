@@ -52,6 +52,7 @@
 * [Learn HTML & CSS in one easy to use guide](http://learn.shayhowe.com/html-css/)
 * [html5 boilerplate](https://github.com/h5bp/html5-boilerplate)
 * [rails-html5-boilerplate.html](http://railsapps.github.com/rails-html5-boilerplate.html)
+* [rails-default-application-layout.html](http://railsapps.github.com/rails-default-application-layout.html)
 * [Inline validation in web forms](http://www.alistapart.com/articles/inline-validation-in-web-forms/)
 * [HTML5 Please](http://html5please.com/)
 * [CSS3 Please](http://css3please.com/)
