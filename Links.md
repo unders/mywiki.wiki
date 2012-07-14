@@ -44,6 +44,7 @@
 
 ### jQuery
 * [Online book: jQuery Fundamentals](http://jqfundamentals.com/book/index.html)
+* [jquery-is-not-an-architecture](http://jimmycuadra.com/posts/jquery-is-not-an-architecture)
 
 ### Node
 * [Node js](http://nodejs.org/)
