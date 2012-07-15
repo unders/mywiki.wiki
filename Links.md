@@ -224,6 +224,10 @@
 * [I like Unicorn because it's Unix](http://tomayko.com/writings/unicorn-is-unix)
 * [everything-you-need-to-know-about-unicorn](http://www.engineyard.com/blog/2010/everything-you-need-to-know-about-unicorn/)
 
+### Deployment
+* [Mina: Really fast deployer and server automation tool](http://nadarei.co/mina/)
+* [Railscasts 347-rubber-and-amazon-ec2](http://railscasts.com/episodes/347-rubber-and-amazon-ec2)
+
 ### Process monitoring tools
 * [Bluepill](https://github.com/arya/bluepill)
 
