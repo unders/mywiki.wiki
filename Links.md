@@ -69,6 +69,7 @@
 * [simpleform-2-0-bootstrap-for-you-with-love](http://blog.plataformatec.com.br/2012/02/simpleform-2-0-bootstrap-for-you-with-love/)
 * [twitter-bootstrap-less-and-sass-understanding-your-options-for-rails-3-1](http://rubysource.com/twitter-bootstrap-less-and-sass-understanding-your-options-for-rails-3-1/)
 * [please-stop-embedding-bootstrap-classes-in-your-html](http://ruby.bvision.com/blog/please-stop-embedding-bootstrap-classes-in-your-html)
+* [bootstrap-datepicker](http://www.eyecon.ro/bootstrap-datepicker/)
 
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
@@ -127,6 +128,7 @@
 * [Assets-Sprites-CDN -Cloudfront](http://blog.railsonfire.com/2012/05/18/Assets-Sprites-CDN.html)
 * [10-most-underused-activerecord-relation-methods](http://blog.mitchcrowe.com/blog/2012/04/14/10-most-underused-activerecord-relation-methods/)
 * [barebone-models-to-use-with-actionpack-in-rails-4-0](http://blog.plataformatec.com.br/2012/03/barebone-models-to-use-with-actionpack-in-rails-4-0/)
+* [active-record-loves-blocks](http://blog.plataformatec.com.br/2012/07/active-record-loves-blocks/)
 
 ### Pry
 * [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
@@ -181,6 +183,8 @@
 
 ### Tmux
 * [vimux-simple-vim-and-tmux-integration](https://www.braintreepayments.com/braintrust/vimux-simple-vim-and-tmux-integration)
+* [Pivotallabs: 2199-how-we-use-tmux-for-remote-pair-programming](http://pivotallabs.com/users/joe/blog/articles/2199-how-we-use-tmux-for-remote-pair-programming-)
+* [project-wide-search-and-replace-in-vim-with-qdo](http://henrik.nyh.se/octopress/2012/07/project-wide-search-and-replace-in-vim-with-qdo/)
 
 ### PostgreSQL
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
