@@ -245,6 +245,9 @@
 ### Process monitoring tools
 * [Bluepill](https://github.com/arya/bluepill)
 
+### DNS
+* [prevent-domain-name-front-running](http://www.domainsherpa.com/prevent-domain-name-front-running/)
+
 ### Amazon
 * [amazon-cloudfront-support-for-custom-origins](http://aws.typepad.com/aws/2010/11/amazon-cloudfront-support-for-custom-origins.html)
 * [A capistrano/rails plugin that makes it easy to deploy/manage/scale to EC2 ](https://github.com/wr0ngway/rubber)
