@@ -1,0 +1,1 @@
+[10 TED TALKS FOR ENTREPRENEURS](http://theeducatedentrepreneur.wordpress.com/2010/04/28/10-ted-talks-for-entrepreneurs/)
