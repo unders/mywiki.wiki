@@ -212,6 +212,10 @@
 
 ### CDN
 * [how-to-test-benchmark-cdns](http://blog.catchpoint.com/2012/07/11/how-to-test-benchmark-cdns/)
+* [cloudfront-cdn-on-rails](http://ryantownsend.co.uk/post/13126016608/cloudfront-cdn-on-rails)
+* [AmazonCloudFront/latest/DeveloperGuide/Expiration.html](http://docs.amazonwebservices.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html)
+* [AmazonCloudFront/latest/DeveloperGuide/Introduction.html](http://docs.amazonwebservices.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html?r=9406)
+* [maxcdn-versus-amazon-cloudfront](http://blog.mattheworiordan.com/post/18070022782/maxcdn-versus-amazon-cloudfront)
 
 ### Heroku
 * [rails-heroku-tutorial](http://railsapps.github.com/rails-heroku-tutorial.html)
