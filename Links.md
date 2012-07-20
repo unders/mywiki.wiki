@@ -193,6 +193,7 @@
 * [Heroku postgres development plan](https://postgres.heroku.com/blog/past/2012/4/26/heroku_postgres_development_plan/)
 * [psql --  PostgreSQL interactive terminal](http://www.postgresql.org/docs/current/interactive/app-psql.html)
 * [[PostgreSQL]]
+* [Inductionapp -  A polyglot Database Client for Mac OS X ](http://inductionapp.com/)
 
 ### HTTP
 * [Advanced http caching](http://railslab.newrelic.com/2009/02/26/episode-11-advanced-http-caching)
