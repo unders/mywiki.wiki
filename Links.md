@@ -254,3 +254,4 @@
 
 ### Web Design
 * [Fireworks: 50_reasons_not_to_use_photoshop_for_webdesign](http://www.reinegger.net/50_reasons_not_to_use_photoshop_for_webdesign.html)
+* [why-i-prefer-adobe-fireworks-over-photoshop-for-designing-websites](http://www.mlwebco.com/2011/04/why-i-prefer-adobe-fireworks-over-photoshop-for-designing-websites/)
