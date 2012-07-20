@@ -204,6 +204,10 @@
 * [Pingdom: Test the Load Time of a Web Page](http://tools.pingdom.com/fpt/)
 * [Webpagetest](http://www.webpagetest.org/)
 * [Redbot](http://redbot.org/)
+* [chrome-benchmarking-extension](http://www.chromium.org/developers/design-documents/extensions/how-the-extension-system-works/chrome-benchmarking-extension)
+
+### CDN
+* [how-to-test-benchmark-cdns](http://blog.catchpoint.com/2012/07/11/how-to-test-benchmark-cdns/)
 
 ### Heroku
 * [rails-heroku-tutorial](http://railsapps.github.com/rails-heroku-tutorial.html)
@@ -212,6 +216,7 @@
 * [heroku sql console](https://github.com/ddollar/heroku-sql-console)
 * [heroku accounts](https://github.com/ddollar/heroku-accounts)
 * [applying_the_unix_process_model_to_web_apps](http://adam.heroku.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/)
+* [Maximizing the Uptime of your Heroku App](https://devcenter.heroku.com/articles/maximizing-availability)
 
 ### Nginx
 * [Nginx chapter from - The Architecture of Open Source Applications](http://www.aosabook.org/en/nginx.html)
