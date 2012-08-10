@@ -190,6 +190,7 @@
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
 * [Postgresguide](http://postgresguide.com/)
 * [Railscasts 342: migrating-to-postgresql](http://railscasts.com/episodes/342-migrating-to-postgresql?view=asciicast)
+* [Railscasts 345-hstore](http://railscasts.com/episodes/345-hstore)
 * [Railscasts 343: full-text-search-in-postgresql](http://railscasts.com/episodes/343-full-text-search-in-postgresql?view=asciicast)
 * [Postgresql most useful extensions](http://railsware.com/blog/2012/04/23/postgresql-most-useful-extensions/)
 * [hstore](http://www.postgresql.org/docs/9.1/static/hstore.html)
