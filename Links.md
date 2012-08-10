@@ -257,4 +257,4 @@
 * [why-i-prefer-adobe-fireworks-over-photoshop-for-designing-websites](http://www.mlwebco.com/2011/04/why-i-prefer-adobe-fireworks-over-photoshop-for-designing-websites/)
 * [website-design-training](http://mlwebco.com/website-design-training/)
 * [Adobe Fireworks](http://www.adobe.com/products/fireworks.html)
-* * [40-extremely-useful-adobe-fireworks-tutorials-for-designers](http://www.smashingapps.com/2011/09/14/40-extremely-useful-adobe-fireworks-tutorials-for-designers.html)
+* [40-extremely-useful-adobe-fireworks-tutorials-for-designers](http://www.smashingapps.com/2011/09/14/40-extremely-useful-adobe-fireworks-tutorials-for-designers.html)
