@@ -13,9 +13,9 @@
     lunchy stop postgres
     lunchy start postgres
 
-   \d - List tables in the database
-   \d employees - describe a table
-   createuser -P username
+    \d - List tables in the database
+    \d employees - describe a table
+    createuser -P username
    
 
    ALTER USER username WITH PASSWORD password
