@@ -2,7 +2,8 @@
 * [Affarsvarlden Börsen index](http://bors.affarsvarlden.se/afvbors.sv/site/overview/overview.page)
 * [Blomberg OMX Stockholm 30 Index](http://www.bloomberg.com/quote/OMX:IND)
 
-## Länkar 
+## Länkar
+* [Investerarna - Länksamling](http://www.investeraren.se/lankar.shtm)
 * [Placera.nu](http://Placera.nu)
 * [Morningstar](http://morningstar.se/)
 
