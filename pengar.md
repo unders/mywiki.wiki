@@ -1,4 +1,5 @@
 * [Börsen Index](https://www.avanza.se/aza/aktieroptioner/indikatorer/indikator.jsp?orderbookId=18988&timeframe=3year)
+* [Börsen index](http://bors.affarsvarlden.se/afvbors.sv/site/index/index_detail.page?magic=(cc%20(tsid%2015055)))
 
 ## Länkar 
 * [Placera.nu](http://Placera.nu)
