@@ -1,5 +1,6 @@
 * [Börsen Index](https://www.avanza.se/aza/aktieroptioner/indikatorer/indikator.jsp?orderbookId=18988&timeframe=3year)
 * [Börsen index](http://bors.affarsvarlden.se/afvbors.sv/site/index/index_detail.page?magic=(cc%20(tsid%2015055)))
+* [Blomberg OMX Stockholm 30 Index](http://www.bloomberg.com/quote/OMX:IND)
 
 ## Länkar 
 * [Placera.nu](http://Placera.nu)
