@@ -1,5 +1,6 @@
 [Börsen](https://www.avanza.se/aza/aktieroptioner/indikatorer/indikator.jsp?orderbookId=18988&timeframe=3year)
 
+## Länkar 
 * [Placera.nu](http://Placera.nu)
 * [Morningstar](http://morningstar.se/)
 
