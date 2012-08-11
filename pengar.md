@@ -1,5 +1,5 @@
-* [Börsen Index](https://www.avanza.se/aza/aktieroptioner/indikatorer/indikator.jsp?orderbookId=18988&timeframe=3year)
-* [Börsen index](http://bors.affarsvarlden.se/afvbors.sv/site/overview/overview.page)
+* [Avanza Börsen Index](https://www.avanza.se/aza/aktieroptioner/indikatorer/indikator.jsp?orderbookId=18988&timeframe=3year)
+* [Affarsvarlden Börsen index](http://bors.affarsvarlden.se/afvbors.sv/site/overview/overview.page)
 * [Blomberg OMX Stockholm 30 Index](http://www.bloomberg.com/quote/OMX:IND)
 
 ## Länkar 
