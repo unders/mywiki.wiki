@@ -1,8 +1,12 @@
 * [Placera.nu](http://Placera.nu)
 * [Morningstar](http://morningstar.se/)
 
+## Indexfonder
+* [Avanza Zero](https://www.avanza.se/aza/fonder/fondguiden.jsp?orderbookId=41567)
+
 ## Räntefond
 * [Spiltan Räntefond](http://morningstar.se/Funds/Quicktake/AdvancedCharts.aspx?perfid=0P00009NT9&programid=0000000000)
+* [AMF Räntefond Lång](http://morningstar.se/Funds/Quicktake/History.aspx?perfid=0P00000K19&programid=)
 
 ## Pension
 * [Pensionsmyndigheten](http://pensionsmyndigheten.se/)
