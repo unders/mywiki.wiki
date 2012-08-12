@@ -14,6 +14,7 @@
 * [XACT OMXSB (index) (4star) - 2678](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P000017RD&programid=0000000000)
 * [SpotR OMXS30 -1791:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000SP9R&programid=0000000000)
 * X [Spiltan Aktiefond Investmentbolag (aktiv) - 2881:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000ULAP&programid=0000000000)
+* X [SPP Aktiefond USA (5star)  S&P 500-index - 1809:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P00000FYR&programid=0000000000)
 
 ## Räntefond
 * [Ekvator Likviditetsstrategi - 551:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000NXFA&programid=0000000000)
