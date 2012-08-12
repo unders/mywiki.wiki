@@ -10,3 +10,4 @@
 * [mjadarra_fran_libanon](http://www.recept.nu/ghemwa_nahim/varmratter/artor__bonor_och_linser/mjadarra_fran_libanon/)
 * [curry_pa_gula_linser](http://www.recept.nu/recept_nu/huvudratt/artor/curry_pa_gula_linser/)
 * [rod_linscurry_med_spiskummin](http://www.recept.nu/recept_nu/smaratter_och_tillbehor/artor__bonor_och_linser/rod_linscurry_med_spiskummin/)
+* [kikartscurry_med_potatis](http://www.recept.nu/recept_nu/huvudratt/gronsaker/kikartscurry_med_potatis/)
