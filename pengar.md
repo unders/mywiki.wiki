@@ -10,6 +10,10 @@
 ## Indexfonder
 * [Avanza Zero (5star)- följer OMXS30-index - 0:-](https://www.avanza.se/aza/fonder/fondguiden.jsp?orderbookId=41567)
 * [SPP Aktiefond Sverige (4star) - 1809:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P00000FYQ&programid=0000000000)
+* [XACT OMXS30 (index) (4star) - 2678:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P00000FYY&programid=0000000000)
+* [XACT OMXSB (index) (4star) - 2678](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P000017RD&programid=0000000000)
+* [SpotR OMXS30 -1791:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000SP9R&programid=0000000000)
+* [Spiltan Aktiefond Investmentbolag (aktiv) - 2881:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000ULAP&programid=0000000000)
 
 ## Räntefond
 * [Ekvator Likviditetsstrategi - 551:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000NXFA&programid=0000000000)
