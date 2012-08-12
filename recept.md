@@ -1,8 +1,8 @@
-### Frukost
+## Frukost
 * [ernst harliga frukostmusli](http://www.recept.nu/ernst_kirchsteiger/frukost_och_brunch/frukt_och_bar/ernst_harliga_frukostmusli/)
 
 
-### Huvudrätt
+## Huvudrätt
 * [Ernst - tre sorters pizza](http://www.recept.nu/ernst-kirchsteiger/paj-och-pizza/mjol/tre-sorters-pizza/)
 * [vegogryta_med_keso_och_gremolata](http://www.recept.nu/pelle_johansson/huvudratter/gronsaker__potatis_och_andra_rotfrukter/vegogryta_med_keso_och_gremolata/)
 * [marockansk gryta](http://www.recept.nu/recept_nu/huvudratt/artor/marockansk_gryta/)
@@ -20,6 +20,9 @@
 
 ## Soppa
 * [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
+
+## Sallad
+* [sallad_pa_roda_bonor_och_avokado](http://www.recept.nu/recept_nu/sallader/artor/sallad_pa_roda_bonor_och_avokado/)
 
 ## Dryck
 * [Kall kaffedrink: daniels vinnardrink 2008: cafferinha](http://www.recept.nu/daniel_remheden/drycker/_/daniels_vinnardrink_2008___cafferinha/)
