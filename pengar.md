@@ -12,6 +12,7 @@
 * [SPP Aktiefond Sverige](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P00000FYQ&programid=0000000000)
 
 ## Räntefond
+* [Ekvator Likviditetsstrategi - 551:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000NXFA&programid=0000000000)
 * [Spiltan Räntefond](http://morningstar.se/Funds/Quicktake/AdvancedCharts.aspx?perfid=0P00009NT9&programid=0000000000)
 * [AMF Räntefond Lång](http://morningstar.se/Funds/Quicktake/History.aspx?perfid=0P00000K19&programid=)
 
