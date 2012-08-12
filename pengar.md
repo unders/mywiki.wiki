@@ -19,3 +19,5 @@
 
 ## Artiklar
 * [Välj billigaste indexfonden](https://www.avanza.se/aza/press/press_article.jsp?article=220847)
+* [Storbanker startar priskrig på fonder](https://www.avanza.se/aza/press/press_article.jsp?article=220284)
+* [Så höjer du pensionen](https://www.avanza.se/aza/press/press_article.jsp?article=225470)
