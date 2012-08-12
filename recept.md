@@ -11,3 +11,8 @@
 * [curry_pa_gula_linser](http://www.recept.nu/recept_nu/huvudratt/artor/curry_pa_gula_linser/)
 * [rod_linscurry_med_spiskummin](http://www.recept.nu/recept_nu/smaratter_och_tillbehor/artor__bonor_och_linser/rod_linscurry_med_spiskummin/)
 * [kikartscurry_med_potatis](http://www.recept.nu/recept_nu/huvudratt/gronsaker/kikartscurry_med_potatis/)
+* [kikarter_med_kokta_agg](http://www.recept.nu/recept_nu/huvudratt/artor__bonor_och_linser/kikarter_med_kokta_agg/)
+* [linscurry_med_spenat](http://www.recept.nu/recept_nu/huvudratt/artor/linscurry_med_spenat/)
+* [curry_pa_bonor_och_linser](http://www.recept.nu/recept_nu/huvudratt/artor/curry_pa_bonor_och_linser/)
+* [black_eye_bonor_pa_indiskt_vis](http://www.recept.nu/recept_nu/huvudratt/artor/black_eye_bonor_pa_indiskt_vis/)
+* [kidney_beans_curry](http://www.recept.nu/recept_nu/huvudratt/artor/kidney_beans_curry/)
