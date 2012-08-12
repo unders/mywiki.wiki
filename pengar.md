@@ -17,10 +17,10 @@
 
 ## Räntefond
 * [Ekvator Likviditetsstrategi - 551:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000NXFA&programid=0000000000)
-* [Ethos Räntefond - 552:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000PY6I&programid=0000000000)
+* X [Ethos Räntefond - 552:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000PY6I&programid=0000000000)
 * [AP7 Räntefond - 620:-](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P0000O4CY&programid=0000000000)
 * [Spiltan Räntefond Sverige - 826:-](http://morningstar.se/Funds/Quicktake/AdvancedCharts.aspx?perfid=0P00009NT9&programid=0000000000)
-* [AMF Räntefond Lång - 1032:-](http://morningstar.se/Funds/Quicktake/History.aspx?perfid=0P00000K19&programid=)
+* X [AMF Räntefond Lång - 1032:-](http://morningstar.se/Funds/Quicktake/History.aspx?perfid=0P00000K19&programid=)
 
 ## Pension
 * [Pensionsmyndigheten](http://pensionsmyndigheten.se/)
