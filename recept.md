@@ -5,3 +5,8 @@
 ### Huvudrätt
 * [Ernst - tre sorters pizza](http://www.recept.nu/ernst-kirchsteiger/paj-och-pizza/mjol/tre-sorters-pizza/)
 * [vegogryta_med_keso_och_gremolata](http://www.recept.nu/pelle_johansson/huvudratter/gronsaker__potatis_och_andra_rotfrukter/vegogryta_med_keso_och_gremolata/)
+* [marockansk gryta](http://www.recept.nu/recept_nu/huvudratt/artor/marockansk_gryta/)
+* [bonor i tomatsas](http://www.recept.nu/recept_nu/huvudratter/gronsaker__potatis_och_andra_rotfrukter/bonor_i_tomatsas/)
+* [mjadarra_fran_libanon](http://www.recept.nu/ghemwa_nahim/varmratter/artor__bonor_och_linser/mjadarra_fran_libanon/)
+* [curry_pa_gula_linser](http://www.recept.nu/recept_nu/huvudratt/artor/curry_pa_gula_linser/)
+* [rod_linscurry_med_spiskummin](http://www.recept.nu/recept_nu/smaratter_och_tillbehor/artor__bonor_och_linser/rod_linscurry_med_spiskummin/)
