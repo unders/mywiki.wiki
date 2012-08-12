@@ -16,3 +16,10 @@
 * [curry_pa_bonor_och_linser](http://www.recept.nu/recept_nu/huvudratt/artor/curry_pa_bonor_och_linser/)
 * [black_eye_bonor_pa_indiskt_vis](http://www.recept.nu/recept_nu/huvudratt/artor/black_eye_bonor_pa_indiskt_vis/)
 * [kidney_beans_curry](http://www.recept.nu/recept_nu/huvudratt/artor/kidney_beans_curry/)
+* [black_beans_quesadillas](http://www.recept.nu/recept_nu/smaratter_ochamp__tillbehor/artor/black_beans_quesadillas/)
+
+## Soppa
+* [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
+
+## Dryck
+* [Kall kaffedrink: daniels vinnardrink 2008: cafferinha](http://www.recept.nu/daniel_remheden/drycker/_/daniels_vinnardrink_2008___cafferinha/)
