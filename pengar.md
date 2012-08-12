@@ -30,3 +30,4 @@
 * [Storbanker startar priskrig på fonder](https://www.avanza.se/aza/press/press_article.jsp?article=220284)
 * [Så höjer du pensionen](https://www.avanza.se/aza/press/press_article.jsp?article=225470)
 * [Så mycket kostar din fond - förklarar norman-belopp och jämför pris för fonder](https://www.avanza.se/aza/press/press_article.jsp?article=220548)
+* [Amortera är det bästa räntesparandet](http://morningstar.se/Articles/Tips.aspx?title=amortera-basta-rantesparande-tips)
