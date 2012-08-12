@@ -17,6 +17,7 @@
 * [black_eye_bonor_pa_indiskt_vis](http://www.recept.nu/recept_nu/huvudratt/artor/black_eye_bonor_pa_indiskt_vis/)
 * [kidney_beans_curry](http://www.recept.nu/recept_nu/huvudratt/artor/kidney_beans_curry/)
 * [black_beans_quesadillas](http://www.recept.nu/recept_nu/smaratter_ochamp__tillbehor/artor/black_beans_quesadillas/)
+* [chili_sin_carne](http://www.recept.nu/gert_klotzke/soppor_och_grytor/artor__bonor_och_linser/chili_sin_carne/)
 
 ## Soppa
 * [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
