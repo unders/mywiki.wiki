@@ -8,7 +8,7 @@
 * [Morningstar](http://morningstar.se/)
 
 ## Indexfonder
-* [Avanza Zero - följer OMXS30-index](https://www.avanza.se/aza/fonder/fondguiden.jsp?orderbookId=41567)
+* [Avanza Zero - följer OMXS30-index - 0:-](https://www.avanza.se/aza/fonder/fondguiden.jsp?orderbookId=41567)
 * [SPP Aktiefond Sverige](http://morningstar.se/Funds/Quicktake/Overview.aspx?perfid=0P00000FYQ&programid=0000000000)
 
 ## Räntefond
