@@ -8,7 +8,7 @@
 * [Morningstar](http://morningstar.se/)
 
 ## Indexfonder
-* [Avanza Zero](https://www.avanza.se/aza/fonder/fondguiden.jsp?orderbookId=41567)
+* [Avanza Zero - följer OMXS30-index](https://www.avanza.se/aza/fonder/fondguiden.jsp?orderbookId=41567)
 
 ## Räntefond
 * [Spiltan Räntefond](http://morningstar.se/Funds/Quicktake/AdvancedCharts.aspx?perfid=0P00009NT9&programid=0000000000)
@@ -16,3 +16,6 @@
 
 ## Pension
 * [Pensionsmyndigheten](http://pensionsmyndigheten.se/)
+
+## Artiklar
+* [Välj billigaste indexfonden](https://www.avanza.se/aza/press/press_article.jsp?article=220847)
