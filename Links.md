@@ -191,6 +191,7 @@
 * [Postgresguide](http://postgresguide.com/)
 * [Railscasts 342: migrating-to-postgresql](http://railscasts.com/episodes/342-migrating-to-postgresql?view=asciicast)
 * [Railscasts 345-hstore](http://railscasts.com/episodes/345-hstore)
+* [You got NoSQL in my Postgres! Using Hstore in Rails](http://schneems.com/post/19298469372/you-got-nosql-in-my-postgres-using-hstore-in-rails)
 * [Railscasts 343: full-text-search-in-postgresql](http://railscasts.com/episodes/343-full-text-search-in-postgresql?view=asciicast)
 * [Postgresql most useful extensions](http://railsware.com/blog/2012/04/23/postgresql-most-useful-extensions/)
 * [hstore](http://www.postgresql.org/docs/9.1/static/hstore.html)
