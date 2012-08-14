@@ -132,6 +132,7 @@
 * [10-most-underused-activerecord-relation-methods](http://blog.mitchcrowe.com/blog/2012/04/14/10-most-underused-activerecord-relation-methods/)
 * [barebone-models-to-use-with-actionpack-in-rails-4-0](http://blog.plataformatec.com.br/2012/03/barebone-models-to-use-with-actionpack-in-rails-4-0/)
 * [active-record-loves-blocks](http://blog.plataformatec.com.br/2012/07/active-record-loves-blocks/)
+* [filepicker - filuppladdning](https://www.filepicker.io/pricing/)
 
 ### Pry
 * [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
