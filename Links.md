@@ -71,6 +71,9 @@
 * [please-stop-embedding-bootstrap-classes-in-your-html](http://ruby.bvision.com/blog/please-stop-embedding-bootstrap-classes-in-your-html)
 * [bootstrap-datepicker](http://www.eyecon.ro/bootstrap-datepicker/)
 
+### Compass
+* [Font-icons](http://krisbulman.github.com/font-icons/)
+
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
 * [bbatsov/ruby-style-guide](https://github.com/bbatsov/ruby-style-guide)
