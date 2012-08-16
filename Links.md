@@ -36,6 +36,7 @@
 * [Socialitejs: asynchronously load social sharing buttons ](http://socialitejs.com/)
 * [ECMAScript 5 compatibility table](http://kangax.github.com/es5-compat-table/)
 * [es5-shim](https://github.com/kriskowal/es5-shim)
+* [A Brief Lesson on Scope](http://dailyjs.com/2012/07/23/js101-scope/)
 
 ### CoffeeScript
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
