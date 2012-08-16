@@ -61,6 +61,12 @@
 * [HTML5 Please](http://html5please.com/)
 * [CSS3 Please](http://css3please.com/)
 
+### Vertical Rhythm
+* [compose-to-a-vertical-rhythm](http://24ways.org/2006/compose-to-a-vertical-rhythm)
+* [Setting Type on the Web to a Baseline Grid](http://www.alistapart.com/articles/settingtypeontheweb/)
+* [Add and delete vertical space in measured intervals](http://webtypography.net/Rhythm_and_Proportion/Vertical_Motion/2.2.2/)
+* [Tool: CSS with vertical rhythm](http://drewish.com/tools/vertical-rhythm/)
+
 ### Twitter Bootstrap
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
 * [twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails)
