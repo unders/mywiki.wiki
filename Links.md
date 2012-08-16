@@ -67,6 +67,7 @@
 * [Add and delete vertical space in measured intervals](http://webtypography.net/Rhythm_and_Proportion/Vertical_Motion/2.2.2/)
 * [Tool: CSS with vertical rhythm](http://drewish.com/tools/vertical-rhythm/)
 * [Compass - Vertical Rhythm](http://compass-style.org/reference/compass/typography/vertical_rhythm/)
+* [Compass Tutorials #10 - Vertical Rhythm](http://www.youtube.com/watch?v=ls3Clk-kz3s)
 
 ### Twitter Bootstrap
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
