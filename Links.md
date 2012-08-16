@@ -66,6 +66,7 @@
 * [Setting Type on the Web to a Baseline Grid](http://www.alistapart.com/articles/settingtypeontheweb/)
 * [Add and delete vertical space in measured intervals](http://webtypography.net/Rhythm_and_Proportion/Vertical_Motion/2.2.2/)
 * [Tool: CSS with vertical rhythm](http://drewish.com/tools/vertical-rhythm/)
+* [Compass - Vertical Rhythm](http://compass-style.org/reference/compass/typography/vertical_rhythm/)
 
 ### Twitter Bootstrap
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
