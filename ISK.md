@@ -6,11 +6,11 @@
 * Aktier: 100 000:-
 * Aktieutdelning: 6 000:-
 
-Vanligt Aktiekonto:
+### Vanligt Aktiekonto:
 * Skatt (30%): 1800:-
 
 
-ISK-depå
+### ISK-depå
 * Statslåneräntan: 2% 
 * Schablonintäkt (100 000 * 0.02): 2000:-
 * Skatt (30%): 600:-
