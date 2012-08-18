@@ -24,3 +24,4 @@
 * Ingen skatt på vinsten
 * Investeringssparkontot ger dig också rösträtt vid bolagsstämmor, då du själv äger de tillgångar du investerar i.
 * Man kan ha följande på kontot: Aktier, fonder, andra värdepapper och likvida medel
+* Kvittningsrätt av kapitalförluster? Ja, den skattepliktiga schablonintäkten kan kvittas mot kapitalförluster i inkomstslaget kapital.
