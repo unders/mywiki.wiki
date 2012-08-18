@@ -1,1 +1,1 @@
-[[_pages]]
+[[Pages | _pages]]
