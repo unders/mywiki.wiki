@@ -22,4 +22,5 @@
 * Ingen deklaration av affärerna
 * Ingen kontoavgift
 * Ingen skatt på vinsten
+* Investeringssparkontot ger dig också rösträtt vid bolagsstämmor, då du själv äger de tillgångar du investerar i.
 * Man kan ha följande på kontot: Aktier, fonder, andra värdepapper och likvida medel
