@@ -1,1 +1,1 @@
-Welcome to the mywiki wiki!
+[Pages]
