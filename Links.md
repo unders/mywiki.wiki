@@ -241,6 +241,10 @@
 * [applying_the_unix_process_model_to_web_apps](http://adam.heroku.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/)
 * [Maximizing the Uptime of your Heroku App](https://devcenter.heroku.com/articles/maximizing-availability)
 
+### Heroku JRuby
+* [heroku-buildpack-jruby](https://github.com/jruby/heroku-buildpack-jruby)
+* [jruby-trinidad-heroku](https://github.com/jkutner/jruby-trinidad-heroku)
+
 ### Nginx
 * [Nginx chapter from - The Architecture of Open Source Applications](http://www.aosabook.org/en/nginx.html)
 * [handling-redirects-with-varnish-and-nginx](http://danielmiessler.com/blog/handling-redirects-with-varnish-and-nginx)
