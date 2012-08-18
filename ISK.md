@@ -1,30 +1,8 @@
 # Investeringssparkonto (ISK)
-- Investera i investmentbolag som ger utdelning
-- eller stora bolag.
 
-## Exempel 1.
-* Aktier: 100 000:-
-* Aktieutdelning: 6 000:-
-
-### Vanligt Aktiekonto:
-* Skatt (30%): 1800:-
-
-### Beräkning 
-
-#### År 2011
-Statslåneräntan (per 30 nov 2011): 1,65% 
-Månadsspar: 1000:- den 25 varje månad:
-1 Januari: 0 * 0.25    = 0:-
-1 April:   3100 * 0.25 = 775:-
-1 Juli:    6300 * 0.25 = 1575
-1 Oktober: 9120 * 0.25 = 2280
-Summa: 4630:-
-
-### ISK-depå
-* Statslåneräntan: 2% 
-* Schablonintäkt (100 000 * 0.02): 2000:-
-* Skatt (30%): 600:-
-* Om aktierna säljs med vinst: 0:- skatt
+När är ISK bra.
+- När Statslåneräntan är låg.
+- Avkastning > Statslåneräntan 
 
 ### Avanza ISK
 * [Avanza Investeringssparkonto (ISK)](https://www.avanza.se/aza/events/kampanj.jsp?gclid=CJaY3pnJ8bECFUMumAod0CAA4A&id=17579)
