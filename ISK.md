@@ -2,7 +2,7 @@
 - Investera i investmentbolag som ger utdelning
 - eller stora bolag.
 
-Exempel 1.
+## Exempel 1.
 * Aktier: 100 000:-
 * Aktieutdelning: 6 000:-
 
