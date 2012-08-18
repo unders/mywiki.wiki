@@ -15,3 +15,10 @@
 * Schablonintäkt (100 000 * 0.02): 2000:-
 * Skatt (30%): 600:-
 * Om aktierna säljs med vinst: 0:- skatt
+
+### Avanza ISK
+* [Avanza Investeringssparkonto (ISK)](https://www.avanza.se/aza/events/kampanj.jsp?gclid=CJaY3pnJ8bECFUMumAod0CAA4A&id=17579)
+* Ingen deklaration av affärerna
+* Ingen kontoavgift
+* Ingen skatt på vinsten
+* Man kan ha följande på kontot: Aktier, fonder, andra värdepapper och likvida medel
