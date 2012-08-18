@@ -11,7 +11,7 @@ Vanligt Aktiekonto:
 
 
 ISK-depå
-Statslåneräntan: 2% 
-Schablonintäkt (100 000 * 0.02): 2000:-
-Skatt (30%): 600:-
-Om aktierna säljs med vinst: 0:- skatt
+* Statslåneräntan: 2% 
+* Schablonintäkt (100 000 * 0.02): 2000:-
+* Skatt (30%): 600:-
+* Om aktierna säljs med vinst: 0:- skatt
