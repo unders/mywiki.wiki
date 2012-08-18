@@ -233,6 +233,7 @@
 * [maxcdn-versus-amazon-cloudfront](http://blog.mattheworiordan.com/post/18070022782/maxcdn-versus-amazon-cloudfront)
 
 ### Heroku
+* [Heroku Buildpacks](http://gh-buildpacks.herokuapp.com/)
 * [rails-heroku-tutorial](http://railsapps.github.com/rails-heroku-tutorial.html)
 * [Transfers the production Postgres database to staging](http://robots.thoughtbot.com/post/9082446672/the-most-underrated-heroku-feature)
 * [multiple environments](https://devcenter.heroku.com/articles/multiple-environments)
@@ -246,10 +247,17 @@
 * [jruby-trinidad-heroku](https://github.com/jkutner/jruby-trinidad-heroku)
 
 ### Nginx
+* [nginx-heroku](https://github.com/jasonwmiller/nginx-heroku)
+* [nginx-as-heroku-app (adamwiggins)](https://github.com/adamwiggins/nginx-as-heroku-app)
+* [heroku-buildpack-nginx (essh)](https://github.com/essh/heroku-buildpack-nginx)
+* [heroku-buildpack-nginx (mchung)](https://github.com/mchung/heroku-buildpack-nginx)
 * [Nginx chapter from - The Architecture of Open Source Applications](http://www.aosabook.org/en/nginx.html)
 * [handling-redirects-with-varnish-and-nginx](http://danielmiessler.com/blog/handling-redirects-with-varnish-and-nginx)
 
 ### Unicorn
+* [unicorn-heroku server](https://github.com/michaelfairley/unicorn-heroku)
+* [Unicorn-on-Heroku](http://blog.railsonfire.com/2012/05/06/Unicorn-on-Heroku.html)
+* [how-can-i-tell-unicorn-to-understand-herokus-signals](http://stackoverflow.com/questions/9605703/how-can-i-tell-unicorn-to-understand-herokus-signals)
 * [Unicorn: Rack HTTP server for fast clients and Unix](http://unicorn.bogomips.org/)
 * [Signal handling](http://unicorn.bogomips.org/SIGNALS.html)
 * [Railscasts 293: nginx-unicorn](http://railscasts.com/episodes/293-nginx-unicorn)
