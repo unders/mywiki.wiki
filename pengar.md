@@ -36,4 +36,4 @@
 * [investeringssparkonto-isk-eller-inte](http://minpengamaskin.se/2012/05/18/investeringssparkonto-isk-eller-inte/)
 
 ## Pages
-[[Investeringssparkonto (ISK) | ISK]
+[[Investeringssparkonto (ISK) | ISK]]
