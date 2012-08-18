@@ -18,6 +18,7 @@
 
 ### Avanza ISK
 * [Avanza Investeringssparkonto (ISK)](https://www.avanza.se/aza/events/kampanj.jsp?gclid=CJaY3pnJ8bECFUMumAod0CAA4A&id=17579)
+* [Avanza ISK frågor och svar](https://www.avanza.se/aza/kundcenter/kundsupport/vanligafragor.jsp?category=597)
 * Ingen deklaration av affärerna
 * Ingen kontoavgift
 * Ingen skatt på vinsten
