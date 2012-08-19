@@ -20,6 +20,14 @@
 * [Spiltan Räntefond Sverige - 826:-](http://morningstar.se/Funds/Quicktake/AdvancedCharts.aspx?perfid=0P00009NT9&programid=0000000000)
 * X [AMF Räntefond Lång - 1032:-](http://morningstar.se/Funds/Quicktake/History.aspx?perfid=0P00000K19&programid=)
 
+## Investmentbolag
+* Industrivärden (obefintlig förvaltningsavgift)
+* Investor (har en målsättning att avkasta 15 procent.)
+* Ratos
+
+## Aktier
+* H&M
+
 ## Pension
 * [Pensionsmyndigheten](http://pensionsmyndigheten.se/)
 
@@ -38,6 +46,7 @@
 * [Amortera är det bästa räntesparandet](http://morningstar.se/Articles/Tips.aspx?title=amortera-basta-rantesparande-tips)
 * [investeringssparkonto-isk-eller-inte](http://minpengamaskin.se/2012/05/18/investeringssparkonto-isk-eller-inte/)
 * [kapitalforlust-aktier](http://avdragslexikon.se/avdrag/kapitalforlust-aktier)
+* [Är Avanza Zero oslagbar, eller finns det en hållhake någonstans? ](http://www.redeye.se/aktiebloggen/investor/avanza-zero-oslagbar)
 
 ## Kreditkort
 * [remember-flex](http://www.remembercard.se/vara-kort/remember-flex/)
