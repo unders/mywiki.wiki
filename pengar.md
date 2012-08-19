@@ -47,6 +47,7 @@
 * [investeringssparkonto-isk-eller-inte](http://minpengamaskin.se/2012/05/18/investeringssparkonto-isk-eller-inte/)
 * [kapitalforlust-aktier](http://avdragslexikon.se/avdrag/kapitalforlust-aktier)
 * [Är Avanza Zero oslagbar, eller finns det en hållhake någonstans? ](http://www.redeye.se/aktiebloggen/investor/avanza-zero-oslagbar)
+* [Varför har Avanza Zero slopat utdelningen? -  Sedan 2012 återinvesteras utdelningspengarna](https://www.avanza.se/aza/press/press_article.jsp?article=224666)
 
 ## Kreditkort
 * [remember-flex](http://www.remembercard.se/vara-kort/remember-flex/)
