@@ -37,6 +37,8 @@
 * [Morningstar](http://morningstar.se/)
 * [Avdragslexikon](http://avdragslexikon.se/)
 * [Compricer - jämför allt som har med pengar att göra](http://www.compricer.se/)
+* [Finanskvinnan](http://finanskvinnan.blogspot.se/)
+* [Christoffers investeringsblogg](http://christoffer-motmiljonen.blogspot.se/)
 
 ## Artiklar
 * [Välj billigaste indexfonden](https://www.avanza.se/aza/press/press_article.jsp?article=220847)
@@ -48,6 +50,8 @@
 * [kapitalforlust-aktier](http://avdragslexikon.se/avdrag/kapitalforlust-aktier)
 * [Är Avanza Zero oslagbar, eller finns det en hållhake någonstans? ](http://www.redeye.se/aktiebloggen/investor/avanza-zero-oslagbar)
 * [Varför har Avanza Zero slopat utdelningen? -  Sedan 2012 återinvesteras utdelningspengarna](https://www.avanza.se/aza/press/press_article.jsp?article=224666)
+* [Borg sänker fondskatten](https://www.avanza.se/aza/press/press_article.jsp?article=200458)
+* [Morningstar: Högst och lägst svenska Norman-belopp](http://www.morningstar.se/Articles/Analysis.aspx?title=hogst-lagst-svenska-norman-belopp)
 
 ## Kreditkort
 * [remember-flex](http://www.remembercard.se/vara-kort/remember-flex/)
