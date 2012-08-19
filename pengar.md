@@ -27,6 +27,7 @@
 * [Investerarna - Länksamling](http://www.investeraren.se/lankar.shtm)
 * [Placera.nu](http://Placera.nu)
 * [Morningstar](http://morningstar.se/)
+* [Avdragslexikon](http://avdragslexikon.se/)
 
 ## Artiklar
 * [Välj billigaste indexfonden](https://www.avanza.se/aza/press/press_article.jsp?article=220847)
