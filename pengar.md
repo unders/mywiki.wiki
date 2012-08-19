@@ -35,6 +35,7 @@
 * [Så mycket kostar din fond - förklarar norman-belopp och jämför pris för fonder](https://www.avanza.se/aza/press/press_article.jsp?article=220548)
 * [Amortera är det bästa räntesparandet](http://morningstar.se/Articles/Tips.aspx?title=amortera-basta-rantesparande-tips)
 * [investeringssparkonto-isk-eller-inte](http://minpengamaskin.se/2012/05/18/investeringssparkonto-isk-eller-inte/)
+* [kapitalforlust-aktier](http://avdragslexikon.se/avdrag/kapitalforlust-aktier)
 
 ## Pages
 [[Investeringssparkonto (ISK) | ISK]]
