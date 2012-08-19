@@ -31,7 +31,7 @@
 ## Pension
 * [Pensionsmyndigheten](http://pensionsmyndigheten.se/)
 
-## Länkar
+## Sajter
 * [Investerarna - Länksamling](http://www.investeraren.se/lankar.shtm)
 * [Placera.nu](http://Placera.nu)
 * [Morningstar](http://morningstar.se/)
