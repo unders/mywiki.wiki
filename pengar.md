@@ -39,5 +39,8 @@
 * [investeringssparkonto-isk-eller-inte](http://minpengamaskin.se/2012/05/18/investeringssparkonto-isk-eller-inte/)
 * [kapitalforlust-aktier](http://avdragslexikon.se/avdrag/kapitalforlust-aktier)
 
+## Kreditkort
+* [remember-flex](http://www.remembercard.se/vara-kort/remember-flex/)
+
 ## Pages
 [[Investeringssparkonto (ISK) | ISK]]
