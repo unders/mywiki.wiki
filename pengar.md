@@ -21,12 +21,20 @@
 * X [AMF Räntefond Lång - 1032:-](http://morningstar.se/Funds/Quicktake/History.aspx?perfid=0P00000K19&programid=)
 
 ## Investmentbolag
-* Industrivärden (obefintlig förvaltningsavgift)
-* Investor (har en målsättning att avkasta 15 procent.)
+* [Industrivärden C](http://bors-nliv.svd.se/index.php/detail/index/3275) (obefintlig förvaltningsavgift)
+* [Investor](http://bors-nliv.svd.se/index.php/detail/index/354) (har en målsättning att avkasta 15 procent.)
+* [Kinnevik B](http://bors-nliv.svd.se/index.php/detail/index/924)
 * Ratos
 
 ## Aktier
-* H&M
+* [H&M B](http://bors-nliv.svd.se/index.php/detail/index/2926)
+* [Atlas Copco B](http://bors-nliv.svd.se/index.php/detail/index/1279)
+* [SEB ??](http://bors-nliv.svd.se/index.php/detail/index/342)
+* [Handelsbanken B](http://bors-nliv.svd.se/index.php/detail/index/4966)
+* [Skanska](http://bors-nliv.svd.se/index.php/detail/index/360)
+* [Sandvik](http://bors-nliv.svd.se/index.php/detail/index/2956)
+* [Ericsson B](http://bors-nliv.svd.se/index.php/detail/index/3721)
+* [Tele2 B](http://bors-nliv.svd.se/index.php/detail/index/1862)
 
 ## Pension
 * [Pensionsmyndigheten](http://pensionsmyndigheten.se/)
