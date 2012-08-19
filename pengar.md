@@ -28,6 +28,7 @@
 * [Placera.nu](http://Placera.nu)
 * [Morningstar](http://morningstar.se/)
 * [Avdragslexikon](http://avdragslexikon.se/)
+* [Compricer - jämför allt som har med pengar att göra](http://www.compricer.se/)
 
 ## Artiklar
 * [Välj billigaste indexfonden](https://www.avanza.se/aza/press/press_article.jsp?article=220847)
