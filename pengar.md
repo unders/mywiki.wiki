@@ -52,6 +52,7 @@
 * [Varför har Avanza Zero slopat utdelningen? -  Sedan 2012 återinvesteras utdelningspengarna](https://www.avanza.se/aza/press/press_article.jsp?article=224666)
 * [Borg sänker fondskatten](https://www.avanza.se/aza/press/press_article.jsp?article=200458)
 * [Morningstar: Högst och lägst svenska Norman-belopp](http://www.morningstar.se/Articles/Analysis.aspx?title=hogst-lagst-svenska-norman-belopp)
+* [Nytt miljardregn väntar börsfamiljerna - investmentbolag och utdelning](http://www.svd.se/naringsliv/nyheter/klirr-i-kassan-for-borsfamiljerna_7215909.svd)
 
 ## Kreditkort
 * [remember-flex](http://www.remembercard.se/vara-kort/remember-flex/)
