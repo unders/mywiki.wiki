@@ -62,6 +62,8 @@
 * [Morningstar: Högst och lägst svenska Norman-belopp](http://www.morningstar.se/Articles/Analysis.aspx?title=hogst-lagst-svenska-norman-belopp)
 * [Nytt miljardregn väntar börsfamiljerna - investmentbolag och utdelning](http://www.svd.se/naringsliv/nyheter/klirr-i-kassan-for-borsfamiljerna_7215909.svd)
 * [Afrika framtidsmarknad för Kinnevik](http://www.svd.se/naringsliv/branscher/teknik-och-telekom/kinnevik-satsar-pa-afrika_7357972.svd)
+* [Långsiktighet: H&M och utdelningar](http://finanstankar.blogspot.se/2012/05/langsiktighet-h-och-utdelningar.html)
+* [Långsiktig avkastning - men utdelningarna då? - H&Ms Intrinsic Value](http://40procent20ar.blogspot.se/2012/04/langsiktig-avkastning-men-utdelningarna.html)
 
 ## Kreditkort
 * [remember-flex](http://www.remembercard.se/vara-kort/remember-flex/)
