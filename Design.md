@@ -1,2 +1,5 @@
 ### Adobe Fireworks
 * [40-extremely-useful-adobe-fireworks-tutorials-for-designers](http://www.smashingapps.com/2011/09/14/40-extremely-useful-adobe-fireworks-tutorials-for-designers.html)
+
+### Blog inspiration
+* [Ian Stormtaylor](http://ianstormtaylor.com/)
