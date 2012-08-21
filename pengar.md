@@ -69,6 +69,7 @@
 * [Långsiktig avkastning - men utdelningarna då? - H&Ms Intrinsic Value](http://40procent20ar.blogspot.se/2012/04/langsiktig-avkastning-men-utdelningarna.html)
 * [Att välja mellan kapitalförsäkring och Investeringssparkonto (ISK)](http://cristofferstockman.blogspot.se/2011/09/att-valja-mellan-kapitalforsakring-och.html)
 * [Investeringssparkonto och H&M](http://finanstankar.blogspot.se/2011/09/investeringssparkonto.html)
+* [Likviditetsfonden med hög oktan: Spiltan Räntefond Sverige, som förvaltas av Erik Brändström](https://www.avanza.se/aza/press/press_article.jsp?article=178323)
 
 ## Kreditkort
 * [remember-flex](http://www.remembercard.se/vara-kort/remember-flex/)
