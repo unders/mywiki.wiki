@@ -214,6 +214,8 @@
 * [ActiveRecord QueryMethods](http://api.rubyonrails.org/classes/ActiveRecord/QueryMethods.html)
 * [rails-3-arel-left-outer-join-with-table-aliasing (includes is a left outer join)](http://codespore.com/post/11211447266/rails-3-arel-left-outer-join-with-table-aliasing)
 * [Squeel](https://github.com/ernie/squeel)
+* [active_record_querying.html#conditions](http://guides.rubyonrails.org/active_record_querying.html#conditions)
+* [rails3-and-arel-to-select-using-in-and-subselect](http://stackoverflow.com/questions/3471477/rails3-and-arel-to-select-using-in-and-subselect)
 * [Join_(SQL)](http://en.wikipedia.org/wiki/Join_(SQL))
 
 ### PostgreSQL
