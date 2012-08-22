@@ -200,8 +200,21 @@
 * [project-wide-search-and-replace-in-vim-with-qdo](http://henrik.nyh.se/octopress/2012/07/project-wide-search-and-replace-in-vim-with-qdo/)
 
 ### SQL & Arel
+* [Arel](https://github.com/rails/arel)
+* [Railscasts 355-hacking-with-arel](http://railscasts.com/episodes/355-hacking-with-arel)
+* [Railscasts 239-activerecord-relation-walkthrough](http://railscasts.com/episodes/239-activerecord-relation-walkthrough?view=asciicast)
+* [Railscasts 215-advanced-queries-in-rails-3](http://railscasts.com/episodes/215-advanced-queries-in-rails-3?view=asciicast)
+* [using-arel-for-sql-functions](http://mrpunkin.com/post/18919379925/using-arel-for-sql-functions)
+* [how-do-i-use-functions-like-concat-etc-in-arel](http://stackoverflow.com/questions/9304724/how-do-i-use-functions-like-concat-etc-in-arel)
+* [test/test_select_manager.rb](https://github.com/rails/arel/blob/master/test/test_select_manager.rb)
+* [arel/predications.rb](https://github.com/rails/arel/blob/master/lib/arel/predications.rb)
 * [Advanced SQL query with Arel](https://gist.github.com/408291148b196baae8bf)
 * [Advanced SQL query with Arel (likes == matches)](https://gist.github.com/4bdcc9dd682f9b64a19e)
+* [constructing-a-less-than-simple-query-with-rails-and-arel](http://blog.donwilson.net/2011/11/constructing-a-less-than-simple-query-with-rails-and-arel/)
+* [ActiveRecord QueryMethods](http://api.rubyonrails.org/classes/ActiveRecord/QueryMethods.html)
+* [rails-3-arel-left-outer-join-with-table-aliasing (includes is a left outer join)](http://codespore.com/post/11211447266/rails-3-arel-left-outer-join-with-table-aliasing)
+* [Squeel](https://github.com/ernie/squeel)
+* [Join_(SQL)](http://en.wikipedia.org/wiki/Join_(SQL))
 
 ### PostgreSQL
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
