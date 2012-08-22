@@ -199,6 +199,10 @@
 * [Pivotallabs: 2199-how-we-use-tmux-for-remote-pair-programming](http://pivotallabs.com/users/joe/blog/articles/2199-how-we-use-tmux-for-remote-pair-programming-)
 * [project-wide-search-and-replace-in-vim-with-qdo](http://henrik.nyh.se/octopress/2012/07/project-wide-search-and-replace-in-vim-with-qdo/)
 
+### SQL & Arel
+* [Advanced SQL query with Arel](https://gist.github.com/408291148b196baae8bf)
+* [Advanced SQL query with Arel (likes == matches)](https://gist.github.com/4bdcc9dd682f9b64a19e)
+
 ### PostgreSQL
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
 * [Postgresguide](http://postgresguide.com/)
