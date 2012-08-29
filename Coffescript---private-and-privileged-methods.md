@@ -10,7 +10,9 @@ container = (param) ->
 
   # Private members
   secret = 3
-  that = this
+  that = this 
+  # By convention, we make a private that variable. 
+  # This is used to make the object available to the private methods.
 
   # private method 
   dec = ->
