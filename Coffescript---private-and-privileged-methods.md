@@ -20,7 +20,7 @@ container = (param) ->
 
   # privileged method
   @service = ->
-    if dec() then that.member else null  
+    if dec() then that.member else secret  
 
   that
 
@@ -28,7 +28,7 @@ c = container("abc")
 alert c.service() # => "abc"
 alert c.service() # => "abc"
 alert c.service() # => "abc"
-alert c.service() # => null
+alert c.service() # => 0
 alert c.dec()     # => exception, TYpeError: No method dec()
 
 # public method
