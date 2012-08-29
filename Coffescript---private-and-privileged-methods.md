@@ -7,6 +7,8 @@
 ```ruby
 container = (param) ->
   @member = param
+
+  # Private members
   secret = 3
   that = this
 
