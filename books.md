@@ -5,3 +5,6 @@
 
 ### Ekonomi
 * [Klarspråk om skatter (Häftad) av Eva-Lena Ahlqvist](http://www.adlibris.com/se/product.aspx?isbn=9186203630)
+
+### Kamera
+* [The-Camera-Ansel-Adams-Photography-Book](http://www.amazon.com/Camera-Ansel-Adams-Photography-Book/dp/0821221841)
