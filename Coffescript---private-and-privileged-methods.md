@@ -49,12 +49,18 @@ alert c.adam() # => "abc"
 ```
 
 
-### Code example 2
+### Code example 2 (Functional - JavasScript the Good parts) 
 
 ```ruby
+
+# spec - The contents of the spec could be copied into private variables
+#        or transformed by other functions.
+# my - The my object is a container of secrets that are shared by the 
+#      constructors in the inheritance chain.
 cat = (spec, my) ->
-  that = {};
+  that = {}
   secret = 1
+  my = my || {}
 
   # private methods 
   dec = ->
