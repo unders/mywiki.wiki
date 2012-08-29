@@ -24,7 +24,7 @@ container = (param) ->
 
   # privileged method
   @service = ->
-    if dec() then that.member else secret  
+    if dec() then @member else secret  
 
   that
 
