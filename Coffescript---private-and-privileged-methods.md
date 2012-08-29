@@ -38,7 +38,6 @@ c.adam = ->
   @member
 
 alert c.adam() # => "abc"
-
 alert c.adam() # => "abc"
 
 ```
