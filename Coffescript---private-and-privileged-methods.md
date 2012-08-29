@@ -34,6 +34,7 @@ alert c.dec()     # => exception, TYpeError: No method dec()
 # public method
 c.adam = ->
   #dec() # => ReferenceError: dec is not defined
+  #secret # => ReferenceError: secret is not defined
   @member
 
 alert c.adam() # => "abc"
