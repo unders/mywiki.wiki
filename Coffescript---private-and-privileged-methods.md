@@ -2,7 +2,7 @@
 * http://javascript.crockford.com/private.html
 * http://coffeescript.org/
 
-### Code example
+### Code example 1
 
 ```ruby
 container = (param) ->
@@ -45,5 +45,36 @@ c.adam = ->
 
 alert c.adam() # => "abc"
 alert c.adam() # => "abc"
+
+```
+
+
+### Code example 2
+
+```ruby
+cat = (spec, my) ->
+  that = {};
+  secret = 1
+
+  # private methods 
+  dec = ->
+    if secret > 0
+      secret -= 1
+      true
+    else
+      false
+
+  s = ->
+   if dec() then spec.name else secret
+
+  # Privileged method (public)
+  that.service = s  
+
+  return that
+
+c = cat({ name: "abc"})
+alert c.service() # => "abc"
+alert c.service() # => 0
+#alert c.dec()     # => exception, TYpeError: No method dec()
 
 ```
