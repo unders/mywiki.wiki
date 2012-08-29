@@ -143,6 +143,7 @@
 * [active-record-loves-blocks](http://blog.plataformatec.com.br/2012/07/active-record-loves-blocks/)
 * [filepicker - filuppladdning](https://www.filepicker.io/pricing/)
 * [direct_image_uploads_from_the_browser_to_the_cloud_with_jquery](http://cloudinary.com/blog/direct_image_uploads_from_the_browser_to_the_cloud_with_jquery)
+* [modular-front-end-code-in-rails](http://arjanvandergaag.nl/blog/modular-front-end-code-in-rails.html)
 
 ### Pry
 * [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
