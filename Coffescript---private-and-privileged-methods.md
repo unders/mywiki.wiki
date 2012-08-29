@@ -64,11 +64,11 @@ cat = (spec, my) ->
     else
       false
 
-  s = ->
+  service = ->
    if dec() then spec.name else secret
 
   # Privileged method (public)
-  that.service = s  
+  that.service = service  
 
   return that
 
