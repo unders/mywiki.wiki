@@ -3,7 +3,8 @@
 * [Mozilla Javascript](https://developer.mozilla.org/en/JavaScript)
 
 ### Online books
- * [Eloquent JavaScript A Modern Introduction to Programming](http://eloquentjavascript.net/)
+* [Eloquent JavaScript A Modern Introduction to Programming](http://eloquentjavascript.net/)
+* [CoffeeScript Cookbook](http://coffeescriptcookbook.com/) 
 
 ### Javascript libs
 * [Rails Pjax](https://github.com/rails/pjax_rails)
