@@ -83,6 +83,8 @@
 ### Node
 * [Node js](http://nodejs.org/)
 * [setting-up-nodejs-and-npm-on-mac-osx](http://shapeshed.com/setting-up-nodejs-and-npm-on-mac-osx/)
+* [Express - web application framework for node](http://expressjs.com/)
+* [Getting Started with Node.js on Heroku](https://devcenter.heroku.com/articles/nodejs)
 
 ### HTML
 * [Learn HTML & CSS in one easy to use guide](http://learn.shayhowe.com/html-css/)
