@@ -88,6 +88,7 @@
 * [Getting Started with Node.js on Heroku](https://devcenter.heroku.com/articles/nodejs)
 * [npm - Node packeges Module](https://npmjs.org/)
 * [Book - Node js in action](http://www.manning.com/cantelon/)
+* [creating-a-basic-site-with-node-and-express](http://shapeshed.com/creating-a-basic-site-with-node-and-express/)
 
 ### HTML
 * [Learn HTML & CSS in one easy to use guide](http://learn.shayhowe.com/html-css/)
