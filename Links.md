@@ -22,6 +22,9 @@
 * [Grunt: a task-based command line build tool for JavaScript projects](https://github.com/cowboy/grunt)
 * [errorception: Painless JavaScript Error Tracking](http://errorception.com/)
 * [Select2 is a jQuery based replacement for select boxes](http://ivaynberg.github.com/select2/)
+* [Rickshaw is a JavaScript toolkit for creating interactive time series graphs](http://code.shutterstock.com/rickshaw/)
+* [Gridster - This is it, the mythical drag-and-drop multi-column grid has arrived. ](http://gridster.net/)
+
 
 ### JavaScript
 * [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
@@ -37,6 +40,8 @@
 * [ECMAScript 5 compatibility table](http://kangax.github.com/es5-compat-table/)
 * [es5-shim](https://github.com/kriskowal/es5-shim)
 * [A Brief Lesson on Scope](http://dailyjs.com/2012/07/23/js101-scope/)
+* [JS Bin - Collaborative JavaScript Debugging](http://jsbin.com/)
+* [A JavaScript Security Flaw (in Rails)](http://blog.alexmaccaw.com/a-javascript-security-flaw)
 
 ### CoffeeScript
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
