@@ -30,7 +30,7 @@
 * [zoomooz - Make any web page zoom.](http://janne.aukia.com/zoomooz/)
 * [AAC decoder in JavaScrip](https://github.com/ofmlabs/aac.js)
 * [Timeline JS](http://timeline.verite.co/)
-
+* [EpicEditor - An Embeddable JavaScript Markdown Editor](http://oscargodson.github.com/EpicEditor/)
 
 ### JavaScript
 * [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
@@ -55,8 +55,10 @@
 * [fixingthesejquery - info about debugging](http://fixingthesejquery.com/)
 
 
-## JAvascript tools
+## Javascript tools
 * [jsfiddle](http://jsfiddle.net/)
+* 
+
 
 ### Javascript blogs
 * [Javascriptplayground](http://javascriptplayground.com/blog)
