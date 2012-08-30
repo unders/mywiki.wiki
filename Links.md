@@ -25,6 +25,7 @@
 * [Rickshaw is a JavaScript toolkit for creating interactive time series graphs](http://code.shutterstock.com/rickshaw/)
 * [Gridster - This is it, the mythical drag-and-drop multi-column grid has arrived. ](http://gridster.net/)
 * [zoomooz - Make any web page zoom.](http://janne.aukia.com/zoomooz/)
+* [AAC decoder in JavaScrip](https://github.com/ofmlabs/aac.js)
 
 
 ### JavaScript
@@ -56,6 +57,8 @@
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
 * [coffeescriptcookbook](http://coffeescriptcookbook.com/)
 * [The Little Book on CoffeeScript](http://arcturo.github.com/library/coffeescript/)
+* [Ten-Features-I-Like-About-CoffeeScript](http://openmymind.net/2012/5/16/Ten-Features-I-Like-About-CoffeeScript/)
+* [Understanding-CoffeeScript-Comprehensions](http://openmymind.net/2012/1/15/Understanding-CoffeeScript-Comprehensions/)
 
 ### jQuery
 * [Online book: jQuery Fundamentals](http://jqfundamentals.com/book/index.html)
