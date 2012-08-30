@@ -24,6 +24,7 @@
 * [Select2 is a jQuery based replacement for select boxes](http://ivaynberg.github.com/select2/)
 * [Rickshaw is a JavaScript toolkit for creating interactive time series graphs](http://code.shutterstock.com/rickshaw/)
 * [Gridster - This is it, the mythical drag-and-drop multi-column grid has arrived. ](http://gridster.net/)
+* [zoomooz - Make any web page zoom.](http://janne.aukia.com/zoomooz/)
 
 
 ### JavaScript
@@ -45,6 +46,7 @@
 * [javascript-module-pattern](http://javascriptplayground.com/blog/2012/04/javascript-module-pattern)
 * [using-objects-in-jquerys-css](http://javascriptplayground.com/blog/2012/04/using-objects-in-jquerys-css)
 * [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
+* [understanding-javascript-function-invocation-and-this](http://yehudakatz.com/2011/08/11/understanding-javascript-function-invocation-and-this/)
 
 
 ### Javascript blogs
@@ -60,7 +62,7 @@
 * [jquery-is-not-an-architecture](http://jimmycuadra.com/posts/jquery-is-not-an-architecture)
 * [jQuery source viewer](http://james.padolsey.com/jquery/#v=git&fn=jQuery.fn.on)
 * [jQuery 1.7 Event Binding: .on() & .off()](http://javascriptplayground.com/blog/2012/04/jquery-1-7-event-binding-on-and-off)
-* [jquery.on](http://api.jquery.com/on/)
+* [jQuery.fn.on](http://api.jquery.com/on/)
 
 ### Node
 * [Node js](http://nodejs.org/)
