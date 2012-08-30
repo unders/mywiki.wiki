@@ -46,6 +46,7 @@
 * [using-objects-in-jquerys-css](http://javascriptplayground.com/blog/2012/04/using-objects-in-jquerys-css)
 * [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
+
 ### Javascript blogs
 * [Javascriptplayground](http://javascriptplayground.com/blog)
 
@@ -57,6 +58,7 @@
 ### jQuery
 * [Online book: jQuery Fundamentals](http://jqfundamentals.com/book/index.html)
 * [jquery-is-not-an-architecture](http://jimmycuadra.com/posts/jquery-is-not-an-architecture)
+* [jQuery source viewer](http://james.padolsey.com/jquery/#v=git&fn=jQuery.fn.on)
 
 ### Node
 * [Node js](http://nodejs.org/)
