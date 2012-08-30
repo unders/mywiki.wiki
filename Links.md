@@ -52,6 +52,9 @@
 * [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
 
 
+## JAvascript tools
+* [jsfiddle](http://jsfiddle.net/)
+
 ### Javascript blogs
 * [Javascriptplayground](http://javascriptplayground.com/blog)
 
