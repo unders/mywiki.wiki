@@ -6,6 +6,7 @@
 * [Eloquent JavaScript A Modern Introduction to Programming](http://eloquentjavascript.net/)
 * [CoffeeScript Cookbook](http://coffeescriptcookbook.com/) 
 * [The Little Book on CoffeeScript](http://arcturo.github.com/library/coffeescript/)
+* [Node beginner](http://www.nodebeginner.org/)
 
 ### Javascript libs
 * [Rails Pjax](https://github.com/rails/pjax_rails)
