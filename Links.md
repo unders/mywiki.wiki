@@ -59,6 +59,8 @@
 * [Online book: jQuery Fundamentals](http://jqfundamentals.com/book/index.html)
 * [jquery-is-not-an-architecture](http://jimmycuadra.com/posts/jquery-is-not-an-architecture)
 * [jQuery source viewer](http://james.padolsey.com/jquery/#v=git&fn=jQuery.fn.on)
+* [jQuery 1.7 Event Binding: .on() & .off()](http://javascriptplayground.com/blog/2012/04/jquery-1-7-event-binding-on-and-off)
+* [jquery.on](http://api.jquery.com/on/)
 
 ### Node
 * [Node js](http://nodejs.org/)
