@@ -42,11 +42,8 @@
 * [A Brief Lesson on Scope](http://dailyjs.com/2012/07/23/js101-scope/)
 * [JS Bin - Collaborative JavaScript Debugging](http://jsbin.com/)
 * [A JavaScript Security Flaw (in Rails)](http://blog.alexmaccaw.com/a-javascript-security-flaw)
-
-### Javascript JQuery
+* [javascript-module-pattern](http://javascriptplayground.com/blog/2012/04/javascript-module-pattern)
 * [using-objects-in-jquerys-css](http://javascriptplayground.com/blog/2012/04/using-objects-in-jquerys-css)
-
-### JavaScript books
 * [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 ### Javascript blogs
