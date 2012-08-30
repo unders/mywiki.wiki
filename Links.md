@@ -2,6 +2,9 @@
 * [Dochub - CSS, HTML, Javascript, DOM, jQuery ](http://dochub.io/)
 * [Mozilla Javascript](https://developer.mozilla.org/en/JavaScript)
 
+### Online books
+ * [Eloquent JavaScript A Modern Introduction to Programming](http://eloquentjavascript.net/)
+
 ### Javascript libs
 * [Rails Pjax](https://github.com/rails/pjax_rails)
 * [Railscasts 294: playing-with-pjax](http://railscasts.com/episodes/294-playing-with-pjax)
