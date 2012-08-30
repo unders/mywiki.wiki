@@ -31,6 +31,7 @@
 * [AAC decoder in JavaScrip](https://github.com/ofmlabs/aac.js)
 * [Timeline JS](http://timeline.verite.co/)
 * [EpicEditor - An Embeddable JavaScript Markdown Editor](http://oscargodson.github.com/EpicEditor/)
+* [Cookies - JavaScript Client-Side Cookie Manipulation Library ](https://github.com/ScottHamper/Cookies)
 
 ### JavaScript
 * [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
