@@ -7,6 +7,7 @@
 * [CoffeeScript Cookbook](http://coffeescriptcookbook.com/) 
 * [The Little Book on CoffeeScript](http://arcturo.github.com/library/coffeescript/)
 * [Node beginner](http://www.nodebeginner.org/)
+* [masteringnode/book](http://visionmedia.github.com/masteringnode/book.html)
 
 ### Javascript libs
 * [Rails Pjax](https://github.com/rails/pjax_rails)
