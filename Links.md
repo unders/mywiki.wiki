@@ -49,7 +49,7 @@
 * [using-objects-in-jquerys-css](http://javascriptplayground.com/blog/2012/04/using-objects-in-jquerys-css)
 * [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 * [understanding-javascript-function-invocation-and-this](http://yehudakatz.com/2011/08/11/understanding-javascript-function-invocation-and-this/)
-* [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
+* [fixingthesejquery - info about debugging](http://fixingthesejquery.com/)
 
 
 ## JAvascript tools
