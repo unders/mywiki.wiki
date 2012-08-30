@@ -43,6 +43,15 @@
 * [JS Bin - Collaborative JavaScript Debugging](http://jsbin.com/)
 * [A JavaScript Security Flaw (in Rails)](http://blog.alexmaccaw.com/a-javascript-security-flaw)
 
+### Javascript JQuery
+* [using-objects-in-jquerys-css](http://javascriptplayground.com/blog/2012/04/using-objects-in-jquerys-css)
+
+### JavaScript books
+* [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
+
+### Javascript blogs
+* [Javascriptplayground](http://javascriptplayground.com/blog)
+
 ### CoffeeScript
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
 * [coffeescriptcookbook](http://coffeescriptcookbook.com/)
