@@ -58,9 +58,8 @@
 * [fixingthesejquery - info about debugging](http://fixingthesejquery.com/)
 
 
-## Javascript tools
+### Javascript tools
 * [jsfiddle](http://jsfiddle.net/)
-* 
 
 
 ### Javascript blogs
