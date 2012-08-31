@@ -10,6 +10,7 @@
 * [masteringnode/book](http://visionmedia.github.com/masteringnode/book.html)
 
 ### Javascript libs
+* [A lightweight javascript implementation of promises. (ajax)](https://github.com/stackp/promisejs/blob/master/promise.js)
 * [Rails Pjax](https://github.com/rails/pjax_rails)
 * [Railscasts 294: playing-with-pjax](http://railscasts.com/episodes/294-playing-with-pjax)
 * [rails-behaviors](https://github.com/josh/rails-behaviors)
