@@ -60,6 +60,11 @@
 * [understanding-javascript-function-invocation-and-this](http://yehudakatz.com/2011/08/11/understanding-javascript-function-invocation-and-this/)
 * [fixingthesejquery - info about debugging](http://fixingthesejquery.com/)
 
+### Serenade.js
+* [Github: serenade.js](https://github.com/elabs/serenade.js)
+* [serenade_todomvc](https://github.com/elabs/serenade_todomvc)
+* [serenade_rails](https://github.com/elabs/serenade_rails)
+
 
 ### Javascript tools
 * [jsfiddle](http://jsfiddle.net/)
