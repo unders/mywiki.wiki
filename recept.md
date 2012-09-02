@@ -18,12 +18,18 @@
 * [kidney_beans_curry](http://www.recept.nu/recept_nu/huvudratt/artor/kidney_beans_curry/)
 * [black_beans_quesadillas](http://www.recept.nu/recept_nu/smaratter_ochamp__tillbehor/artor/black_beans_quesadillas/)
 * [chili_sin_carne](http://www.recept.nu/gert_klotzke/soppor_och_grytor/artor__bonor_och_linser/chili_sin_carne/)
+* [vegetarisk_tacos](http://www.recept.nu/tina_nordstrom/varmratter/gronsaker/vegetarisk_tacos/)
+* [paprika_och_bongryta](http://www.recept.nu/gi_viktkoll/varmratter/gronsaker/paprika_och_bongryta/)
+* [curry_pa_bonor_och_linser](http://www.recept.nu/recept_nu/huvudratt/artor/curry_pa_bonor_och_linser/)
+* [linscurry](http://www.recept.nu/recept_nu/huvudratt/artor/linscurry/)
+* [indisk_gryta](http://www.recept.nu/krake_lithander/soppor_och_grytor/gronsaker__potatis_och_andra_rotfrukter/indisk_gryta/)
 
 ## Soppa
 * [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
 
 ## Sallad
 * [sallad_pa_roda_bonor_och_avokado](http://www.recept.nu/recept_nu/sallader/artor/sallad_pa_roda_bonor_och_avokado/)
+* [rodbetssallad_med_vasterbottenost](http://www.recept.nu/jacob_wismar/sallader/gronsaker/rodbetssallad_med_vasterbottenost/)
 
 ## Dryck
 * [Kall kaffedrink: daniels vinnardrink 2008: cafferinha](http://www.recept.nu/daniel_remheden/drycker/_/daniels_vinnardrink_2008___cafferinha/)
