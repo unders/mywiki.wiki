@@ -29,10 +29,12 @@
 
 ## Macka
 * [macka_med_mozzarella__pesto_och_tomat](http://www.recept.nu/recept_nu/smaratter_ochamp_tillbehor/agg_och_mejerier/macka_med_mozzarella__pesto_och_tomat/)
+* [vegetarisk_pytt_med_linser](http://www.recept.nu/recept_nu/huvudratt/gronsaker/vegetarisk_pytt_med_linser/)
 
 ## Pasta
 * [pastasallad_med_pesto_och_mozzarella](http://www.recept.nu/recept_nu/huvudratt/agg_och_mejerier/pastasallad_med_pesto_och_mozzarella/)
 * [pappardelle_med_champinjoner_och_getost](http://www.recept.nu/kocklandslaget/huvudratter/pasta_och_nudlar/pappardelle_med_champinjoner_och_getost/)
+* [vegetarisk_gourmetlasagne](http://www.recept.nu/recept_nu/huvudratter/gronsaker/vegetarisk_gourmetlasagne/)
 
 ## Soppa
 * [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
