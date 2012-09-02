@@ -26,10 +26,14 @@
 * [indisk_gryta](http://www.recept.nu/krake_lithander/soppor_och_grytor/gronsaker__potatis_och_andra_rotfrukter/indisk_gryta/)
 * [viktors_nyttigare_pannkakor](http://www.recept.nu/anette_rosvall_och_emma_hamberg/varmratter/mjol/viktors_nyttigare_pannkakor/)
 * [getostfylld_zucchini](http://www.recept.nu/recept_nu/smaratter_och_tillbehor/gronsaker/getostfylld_zucchini/)
+* [vegetarisk_pytt_med_linser](http://www.recept.nu/recept_nu/huvudratt/gronsaker/vegetarisk_pytt_med_linser/)
+* [linser_med_lok](http://www.recept.nu/recept_nu/smaratter_ochamp__tillbehor/artor/linser_med_lok/)
 
 ## Macka
 * [macka_med_mozzarella__pesto_och_tomat](http://www.recept.nu/recept_nu/smaratter_ochamp_tillbehor/agg_och_mejerier/macka_med_mozzarella__pesto_och_tomat/)
-* [vegetarisk_pytt_med_linser](http://www.recept.nu/recept_nu/huvudratt/gronsaker/vegetarisk_pytt_med_linser/)
+* [ricottafyllda_quesadillas](http://www.recept.nu/recept_nu/forratter/agg_och_mejerier/ricottafyllda_quesadillas/)
+* [quesadillas__mozzarella_och_champinjoner](http://www.recept.nu/recept_nu/smaratter_ochamp__tillbehor/svamp/quesadillas__mozzarella_och_champinjoner/)
+
 
 ## Pasta
 * [pastasallad_med_pesto_och_mozzarella](http://www.recept.nu/recept_nu/huvudratt/agg_och_mejerier/pastasallad_med_pesto_och_mozzarella/)
