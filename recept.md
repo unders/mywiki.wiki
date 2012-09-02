@@ -4,6 +4,7 @@
 
 ## Huvudrätt
 * [Ernst - tre sorters pizza](http://www.recept.nu/ernst-kirchsteiger/paj-och-pizza/mjol/tre-sorters-pizza/)
+* [vegetarisk_pizza](http://www.recept.nu/anders_dahlbom/huvudratter/gronsaker/vegetarisk_pizza/)
 * [vegogryta_med_keso_och_gremolata](http://www.recept.nu/pelle_johansson/huvudratter/gronsaker__potatis_och_andra_rotfrukter/vegogryta_med_keso_och_gremolata/)
 * [marockansk gryta](http://www.recept.nu/recept_nu/huvudratt/artor/marockansk_gryta/)
 * [bonor i tomatsas](http://www.recept.nu/recept_nu/huvudratter/gronsaker__potatis_och_andra_rotfrukter/bonor_i_tomatsas/)
@@ -23,6 +24,15 @@
 * [curry_pa_bonor_och_linser](http://www.recept.nu/recept_nu/huvudratt/artor/curry_pa_bonor_och_linser/)
 * [linscurry](http://www.recept.nu/recept_nu/huvudratt/artor/linscurry/)
 * [indisk_gryta](http://www.recept.nu/krake_lithander/soppor_och_grytor/gronsaker__potatis_och_andra_rotfrukter/indisk_gryta/)
+* [viktors_nyttigare_pannkakor](http://www.recept.nu/anette_rosvall_och_emma_hamberg/varmratter/mjol/viktors_nyttigare_pannkakor/)
+* [getostfylld_zucchini](http://www.recept.nu/recept_nu/smaratter_och_tillbehor/gronsaker/getostfylld_zucchini/)
+
+### Macka
+* [macka_med_mozzarella__pesto_och_tomat](http://www.recept.nu/recept_nu/smaratter_ochamp_tillbehor/agg_och_mejerier/macka_med_mozzarella__pesto_och_tomat/)
+
+### Pasta
+* [pastasallad_med_pesto_och_mozzarella](http://www.recept.nu/recept_nu/huvudratt/agg_och_mejerier/pastasallad_med_pesto_och_mozzarella/)
+* [pappardelle_med_champinjoner_och_getost](http://www.recept.nu/kocklandslaget/huvudratter/pasta_och_nudlar/pappardelle_med_champinjoner_och_getost/)
 
 ## Soppa
 * [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
