@@ -27,10 +27,10 @@
 * [viktors_nyttigare_pannkakor](http://www.recept.nu/anette_rosvall_och_emma_hamberg/varmratter/mjol/viktors_nyttigare_pannkakor/)
 * [getostfylld_zucchini](http://www.recept.nu/recept_nu/smaratter_och_tillbehor/gronsaker/getostfylld_zucchini/)
 
-### Macka
+## Macka
 * [macka_med_mozzarella__pesto_och_tomat](http://www.recept.nu/recept_nu/smaratter_ochamp_tillbehor/agg_och_mejerier/macka_med_mozzarella__pesto_och_tomat/)
 
-### Pasta
+## Pasta
 * [pastasallad_med_pesto_och_mozzarella](http://www.recept.nu/recept_nu/huvudratt/agg_och_mejerier/pastasallad_med_pesto_och_mozzarella/)
 * [pappardelle_med_champinjoner_och_getost](http://www.recept.nu/kocklandslaget/huvudratter/pasta_och_nudlar/pappardelle_med_champinjoner_och_getost/)
 
