@@ -43,13 +43,24 @@
 
 ## Soppa
 * [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
+* [kikartsoppa](http://www.vegetariskarecept.se/kikartsoppa)
 
 ## Sallad
 * [sallad_pa_roda_bonor_och_avokado](http://www.recept.nu/recept_nu/sallader/artor/sallad_pa_roda_bonor_och_avokado/)
 * [rodbetssallad_med_vasterbottenost](http://www.recept.nu/jacob_wismar/sallader/gronsaker/rodbetssallad_med_vasterbottenost/)
 
+## Tillbehör
+* [rostade_gronsaker](http://www.recept.nu/ernst_kirchsteiger/smaratter_och_tillbehor/gronsaker__potatis_och_andra_rotfrukter/rostade_gronsaker/)
+
+## Bröd
+* [ernsts_goda_julbrod](http://www.recept.nu/ernst_kirchsteiger/matbrod/mjol/ernsts_goda_julbrod/)
+
+## Fisk
+* [cataplana--grillad-fisk-i-foliepaket](http://www.recept.nu/ernst-kirchsteiger/varmratter/fisk-och-skaldjur/cataplana--grillad-fisk-i-foliepaket/)
+
 ## Efterrätt
 * [farska_rodbetor_med_smor](http://www.recept.nu/recept_nu/forratter/gronsaker/farska_rodbetor_med_smor/)
 * [rodbetor_med_grillad_chevre_och_honung](http://www.recept.nu/recept_nu/forratter/gronsaker/rodbetor_med_grillad_chevre_och_honung/)
+
 ## Dryck
 * [Kall kaffedrink: daniels vinnardrink 2008: cafferinha](http://www.recept.nu/daniel_remheden/drycker/_/daniels_vinnardrink_2008___cafferinha/)
