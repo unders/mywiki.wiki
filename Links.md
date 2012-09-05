@@ -39,7 +39,12 @@
 * [Cookies - JavaScript Client-Side Cookie Manipulation Library ](https://github.com/ScottHamper/Cookies)
 
 ### JavaScript
+* [ECMAScript 5 compatibility table](http://kangax.github.com/es5-compat-table/)
+* [introducing-ecmascript-5-1](http://dev.opera.com/articles/view/introducing-ecmascript-5-1/)
+* [cdnjs - a CDN for different js libs](http://cdnjs.com/)
+* [Patterns For Large-Scale JavaScript Application Architecture](http://addyosmani.com/largescalejavascript/)
 * [a-baseline-for-front-end-developers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/)
+* [Understanding JavaScript OOP](http://killdream.github.com/blog/2011/10/understanding-javascript-oop/index.html)
 * [idiomatic.js -JavaScript style guide](https://github.com/rwldrn/idiomatic.js)
 * [JavaScript-Garden: Documentation about the most quirky parts of the JavaScript programming language](http://bonsaiden.github.com/JavaScript-Garden/)
 * [javascriptweblog](http://javascriptweblog.wordpress.com/)
