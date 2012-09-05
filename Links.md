@@ -39,6 +39,7 @@
 * [Cookies - JavaScript Client-Side Cookie Manipulation Library ](https://github.com/ScottHamper/Cookies)
 
 ### JavaScript
+* [captain-obvious-on-javascript - $('input').toArray().map(get('value')).map(parseFloat)](https://github.com/raganwald/homoiconic/blob/master/2012/01/captain-obvious-on-javascript.md#readme)
 * [ECMAScript 5 compatibility table](http://kangax.github.com/es5-compat-table/)
 * [introducing-ecmascript-5-1](http://dev.opera.com/articles/view/introducing-ecmascript-5-1/)
 * [cdnjs - a CDN for different js libs](http://cdnjs.com/)
