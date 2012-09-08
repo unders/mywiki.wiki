@@ -10,6 +10,7 @@
 * [masteringnode/book](http://visionmedia.github.com/masteringnode/book.html)
 
 ### Javascript libs
+* [jasmine](http://pivotal.github.com/jasmine/)
 * [WYSIHTML5 - A better approach to rich text editing](http://xing.github.com/wysihtml5/)
 * [promise.js - A lightweight javascript implementation of promises. (ajax)](https://github.com/stackp/promisejs/blob/master/promise.js)
 * [Rails Pjax](https://github.com/rails/pjax_rails)
