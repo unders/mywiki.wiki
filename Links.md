@@ -203,6 +203,7 @@
 * [modular-front-end-code-in-rails](http://arjanvandergaag.nl/blog/modular-front-end-code-in-rails.html)
 * [Don't include all helpers](http://henrik.nyh.se/2012/08/helpers/)
 * [Zeus - Boot any rails app in under a second](https://github.com/burke/zeus)
+* [rack-insight - Debugging toolbar for Rack applications implemented as middleware ](https://github.com/pboling/rack-insight)
 
 ### Pry
 * [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
