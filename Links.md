@@ -358,6 +358,7 @@
 ### Amazon
 * [amazon-cloudfront-support-for-custom-origins](http://aws.typepad.com/aws/2010/11/amazon-cloudfront-support-for-custom-origins.html)
 * [A capistrano/rails plugin that makes it easy to deploy/manage/scale to EC2 ](https://github.com/wr0ngway/rubber)
+* [Enabling Cross-Origin Resource Sharing](http://docs.amazonwebservices.com/AmazonS3/latest/dev/cors.html)
 
 ### Web Design
 * [Fireworks: 50_reasons_not_to_use_photoshop_for_webdesign](http://www.reinegger.net/50_reasons_not_to_use_photoshop_for_webdesign.html)
