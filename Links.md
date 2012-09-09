@@ -202,6 +202,7 @@
 * [direct_image_uploads_from_the_browser_to_the_cloud_with_jquery](http://cloudinary.com/blog/direct_image_uploads_from_the_browser_to_the_cloud_with_jquery)
 * [modular-front-end-code-in-rails](http://arjanvandergaag.nl/blog/modular-front-end-code-in-rails.html)
 * [Don't include all helpers](http://henrik.nyh.se/2012/08/helpers/)
+* [Zeus - Boot any rails app in under a second](https://github.com/burke/zeus)
 
 ### Pry
 * [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
