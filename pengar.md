@@ -22,13 +22,14 @@
 * X [AMF Räntefond Lång - 1032:-](http://morningstar.se/Funds/Quicktake/History.aspx?perfid=0P00000K19&programid=)
 
 ## Investmentbolag
+* [L E Lundbergforetagen AB - (PE: 12.29 16 september 2012)](http://www.google.com/finance?q=STO%3ALUND-B&ei=jpNVUNjNIuqOwAOShwE)
 * [Industrivärden C](http://bors-nliv.svd.se/index.php/detail/index/3275) (obefintlig förvaltningsavgift)
 * [Investor](http://bors-nliv.svd.se/index.php/detail/index/354) (har en målsättning att avkasta 15 procent.)
 * [Kinnevik B](http://bors-nliv.svd.se/index.php/detail/index/924)
 * Ratos
 
 ## Aktier
-* [L E Lundbergforetagen AB - (PE: 12.29 16 september 2012)](http://www.google.com/finance?q=STO%3ALUND-B&ei=jpNVUNjNIuqOwAOShwE)
+
 * [H&M B](http://bors-nliv.svd.se/index.php/detail/index/2926)
 * [Atlas Copco B](http://bors-nliv.svd.se/index.php/detail/index/1279)
 * [SEB ??](http://bors-nliv.svd.se/index.php/detail/index/342)
