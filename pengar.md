@@ -28,6 +28,7 @@
 * Ratos
 
 ## Aktier
+* [L E Lundbergforetagen AB - (PE: 12.29 16 september 2012)](http://www.google.com/finance?q=STO%3ALUND-B&ei=jpNVUNjNIuqOwAOShwE)
 * [H&M B](http://bors-nliv.svd.se/index.php/detail/index/2926)
 * [Atlas Copco B](http://bors-nliv.svd.se/index.php/detail/index/1279)
 * [SEB ??](http://bors-nliv.svd.se/index.php/detail/index/342)
