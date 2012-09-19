@@ -362,6 +362,12 @@
 * [Enabling Cross-Origin Resource Sharing](http://docs.amazonwebservices.com/AmazonS3/latest/dev/cors.html)
 * [2012/08/amazon-s3-cross-origin-resource-sharing](http://aws.typepad.com/aws/2012/08/amazon-s3-cross-origin-resource-sharing.html)
 
+### Rackspace
+* [mycloud.rackspace.com](https://mycloud.rackspace.com/)
+* [docs.rackspace.com/api/](http://docs.rackspace.com/api/)
+* [cloud/public/servers/howitworks/](http://www.rackspace.com/cloud/public/servers/howitworks/)
+* [creating-a-dns-records-for-cloud-servers-next-generation-control-panel](http://www.rackspace.com/knowledge_center/article/creating-a-dns-records-for-cloud-servers-next-generation-control-panel)
+
 ### Bosh
 * [drnic/bosh-getting-started](https://github.com/drnic/bosh-getting-started)
 * [2012/09/06/deploying-to-aws-using-cloud-foundry-bosh/](http://blog.cloudfoundry.org/2012/09/06/deploying-to-aws-using-cloud-foundry-bosh/)
