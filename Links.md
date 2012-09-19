@@ -362,6 +362,10 @@
 * [Enabling Cross-Origin Resource Sharing](http://docs.amazonwebservices.com/AmazonS3/latest/dev/cors.html)
 * [2012/08/amazon-s3-cross-origin-resource-sharing](http://aws.typepad.com/aws/2012/08/amazon-s3-cross-origin-resource-sharing.html)
 
+### Bosh
+* [drnic/bosh-getting-started](https://github.com/drnic/bosh-getting-started)
+* [2012/09/06/deploying-to-aws-using-cloud-foundry-bosh/](http://blog.cloudfoundry.org/2012/09/06/deploying-to-aws-using-cloud-foundry-bosh/)
+
 ### Web Design
 * [Fireworks: 50_reasons_not_to_use_photoshop_for_webdesign](http://www.reinegger.net/50_reasons_not_to_use_photoshop_for_webdesign.html)
 * [why-i-prefer-adobe-fireworks-over-photoshop-for-designing-websites](http://www.mlwebco.com/2011/04/why-i-prefer-adobe-fireworks-over-photoshop-for-designing-websites/)
