@@ -10,6 +10,7 @@
 * [masteringnode/book](http://visionmedia.github.com/masteringnode/book.html)
 
 ### Javascript libs
+* [Prism is a new lightweight, extensible syntax highlighter](http://prismjs.com/)
 * [jasmine](http://pivotal.github.com/jasmine/)
 * [WYSIHTML5 - A better approach to rich text editing](http://xing.github.com/wysihtml5/)
 * [promise.js - A lightweight javascript implementation of promises. (ajax)](https://github.com/stackp/promisejs/blob/master/promise.js)
@@ -322,6 +323,7 @@
 * [heroku accounts](https://github.com/ddollar/heroku-accounts)
 * [applying_the_unix_process_model_to_web_apps](http://adam.heroku.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/)
 * [Maximizing the Uptime of your Heroku App](https://devcenter.heroku.com/articles/maximizing-availability)
+* [heroku-cedar-background-jobs-for-free/](http://blog.nofail.de/2011/07/heroku-cedar-background-jobs-for-free/)
 
 ### Heroku JRuby
 * [heroku-buildpack-jruby](https://github.com/jruby/heroku-buildpack-jruby)
