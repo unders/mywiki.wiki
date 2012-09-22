@@ -256,6 +256,7 @@
 * [Vim: revisited](http://mislav.uniqpath.com/2011/12/vim-revisited/)
 * [understanding-the-improved-in-vim](http://blog.superuser.com/2012/03/06/understanding-the-improved-in-vim/)
 * [Vundle, the plug-in manager for Vim](https://github.com/gmarik/vundle)
+* [how-i-boosted-my-vim](http://nvie.com/posts/how-i-boosted-my-vim/)
 
 ### Tmux
 * [vimux-simple-vim-and-tmux-integration](https://www.braintreepayments.com/braintrust/vimux-simple-vim-and-tmux-integration)
