@@ -153,6 +153,7 @@
 * [ruby-http-performance-shootout-redux](http://bibwild.wordpress.com/2012/04/30/ruby-http-performance-shootout-redux/)
 * [ruby-openssl-cheat-sheet](https://github.com/augustl/ruby-openssl-cheat-sheet)
 * [Online book: Read Ruby 1.9](http://ruby.runpaint.org/)
+* [make-your-rails-development-faster-with-ruby-perf-and](http://progfu.com/post/32050264470/make-your-rails-development-faster-with-ruby-perf-and)
 
 ### Gems
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
