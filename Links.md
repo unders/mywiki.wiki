@@ -180,6 +180,7 @@
 * [Image Sorcery: A ruby ImageMagick library that doesn't suck.](https://github.com/EricR/image_sorcery)
 * [FailFast is a collection of assertion methods intended for lightweight contract checking.](http://fail-fast.rubyforge.org/)
 * [Railscasts 283-authentication-with-sorcery](http://railscasts.com/episodes/283-authentication-with-sorcery)
+* [Mina - Really fast deployer and server automation tool](http://nadarei.co/mina)
 
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
@@ -211,6 +212,7 @@
 
 ### Sinatra
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
+* [shotgun](https://github.com/rtomayko/shotgun)
 
 ### Pry
 * [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
