@@ -71,6 +71,7 @@
 * [understanding-javascript-function-invocation-and-this](http://yehudakatz.com/2011/08/11/understanding-javascript-function-invocation-and-this/)
 * [fixingthesejquery - info about debugging](http://fixingthesejquery.com/)
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
+* [async-scripts-cached are cached](http://www.stevesouders.com/blog/2012/09/24/async-scripts-cached/)
 
 ### Serenade.js
 * [Github: serenade.js](https://github.com/elabs/serenade.js)
