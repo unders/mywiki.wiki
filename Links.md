@@ -338,6 +338,7 @@
 * [heroku-buildpack-nginx (mchung)](https://github.com/mchung/heroku-buildpack-nginx)
 * [Nginx chapter from - The Architecture of Open Source Applications](http://www.aosabook.org/en/nginx.html)
 * [handling-redirects-with-varnish-and-nginx](http://danielmiessler.com/blog/handling-redirects-with-varnish-and-nginx)
+* [optimizing-nginx-for-high-traffic-loads](http://blog.martinfjordvald.com/2011/04/optimizing-nginx-for-high-traffic-loads/)
 
 ### HAProxy
 * [load-balancing-in-ec2-with-nginx-and-haproxy](http://www.evanhoffman.com/evan/2012/01/09/load-balancing-in-ec2-with-nginx-and-haproxy/)
