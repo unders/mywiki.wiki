@@ -40,6 +40,7 @@
 * [Timeline JS](http://timeline.verite.co/)
 * [EpicEditor - An Embeddable JavaScript Markdown Editor](http://oscargodson.github.com/EpicEditor/)
 * [Cookies - JavaScript Client-Side Cookie Manipulation Library ](https://github.com/ScottHamper/Cookies)
+* [Baseline.js - A simple jQuery plugin for restoring vertical baselines thrown off by odd image sizes](https://github.com/daneden/Baseline.js)
 
 ### JavaScript
 * [ JavaScript/Guide](https://developer.mozilla.org/en-US/docs/JavaScript/Guide)
@@ -154,6 +155,7 @@
 * [ruby-openssl-cheat-sheet](https://github.com/augustl/ruby-openssl-cheat-sheet)
 * [Online book: Read Ruby 1.9](http://ruby.runpaint.org/)
 * [make-your-rails-development-faster-with-ruby-perf-and](http://progfu.com/post/32050264470/make-your-rails-development-faster-with-ruby-perf-and)
+* [a-glance-on-lambda](http://prashantsahni.in/blog/2012/09/10/a-glance-on-lambda/)
 
 ### Gems
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
@@ -206,6 +208,9 @@
 * [Don't include all helpers](http://henrik.nyh.se/2012/08/helpers/)
 * [Zeus - Boot any rails app in under a second](https://github.com/burke/zeus)
 * [rack-insight - Debugging toolbar for Rack applications implemented as middleware ](https://github.com/pboling/rack-insight)
+
+### Sinatra
+* [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
 
 ### Pry
 * [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
@@ -327,9 +332,10 @@
 * [Maximizing the Uptime of your Heroku App](https://devcenter.heroku.com/articles/maximizing-availability)
 * [heroku-cedar-background-jobs-for-free/](http://blog.nofail.de/2011/07/heroku-cedar-background-jobs-for-free/)
 
-### Heroku JRuby
+### Heroku buildpacks
 * [heroku-buildpack-jruby](https://github.com/jruby/heroku-buildpack-jruby)
 * [jruby-trinidad-heroku](https://github.com/jkutner/jruby-trinidad-heroku)
+* [monit-buildpack](https://github.com/k33l0r/monit-buildpack)
 
 ### Nginx
 * [nginx-heroku](https://github.com/jasonwmiller/nginx-heroku)
