@@ -342,6 +342,7 @@
 ### HAProxy
 * [load-balancing-in-ec2-with-nginx-and-haproxy](http://www.evanhoffman.com/evan/2012/01/09/load-balancing-in-ec2-with-nginx-and-haproxy/)
 * [hacker news about Nginx and HAProxy ](http://news.ycombinator.com/item?id=180311)
+* [haproxy-buildpack](https://github.com/tenthbitinc/haproxy-buildpack)
 
 ### Unicorn
 * [unicorn-heroku server](https://github.com/michaelfairley/unicorn-heroku)
