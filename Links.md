@@ -334,6 +334,7 @@
 * [applying_the_unix_process_model_to_web_apps](http://adam.heroku.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/)
 * [Maximizing the Uptime of your Heroku App](https://devcenter.heroku.com/articles/maximizing-availability)
 * [heroku-cedar-background-jobs-for-free/](http://blog.nofail.de/2011/07/heroku-cedar-background-jobs-for-free/)
+* [pgtransfer-is-the-new-taps](http://www.ryandaigle.com/a/pgtransfer-is-the-new-taps)
 
 ### Heroku buildpacks
 * [heroku-buildpack-jruby](https://github.com/jruby/heroku-buildpack-jruby)
