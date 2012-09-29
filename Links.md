@@ -143,6 +143,9 @@
 ### Compass
 * [Font-icons](http://krisbulman.github.com/font-icons/)
 
+### Susy
+* [creating-adaptive-grid-compass-and-susy](http://www.outlier.com/thinktank/2012-08/creating-adaptive-grid-compass-and-susy)
+
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
 * [bbatsov/ruby-style-guide](https://github.com/bbatsov/ruby-style-guide)
