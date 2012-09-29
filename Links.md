@@ -145,6 +145,7 @@
 
 ### Susy
 * [creating-adaptive-grid-compass-and-susy](http://www.outlier.com/thinktank/2012-08/creating-adaptive-grid-compass-and-susy)
+* [susy-off-canvas](http://eric.andmeyer.com/2012/07/25/susy-off-canvas/)
 
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
