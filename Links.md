@@ -128,6 +128,8 @@
 * [Tool: CSS with vertical rhythm](http://drewish.com/tools/vertical-rhythm/)
 * [Compass - Vertical Rhythm](http://compass-style.org/reference/compass/typography/vertical_rhythm/)
 * [Compass Tutorials #10 - Vertical Rhythm](http://www.youtube.com/watch?v=ls3Clk-kz3s)
+* [Tim Brown - More Perfect Typography - Modular scale](http://vimeo.com/17079380)
+* [modularscale](http://modularscale.com/)
 
 ### Twitter Bootstrap
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
@@ -148,6 +150,8 @@
 * [susy-off-canvas](http://eric.andmeyer.com/2012/07/25/susy-off-canvas/)
 * [Susy 0.9 Tutorial](https://gist.github.com/1163463)
 * [Using modular scale with vertical rhythms](https://gist.github.com/3601836)
+* [modular-scale](https://github.com/scottkellum/modular-scale)
+* [Modular scale: more-meaningful-typography](http://www.alistapart.com/articles/more-meaningful-typography/)
 
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
