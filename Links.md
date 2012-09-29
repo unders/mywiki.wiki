@@ -146,6 +146,8 @@
 ### Susy
 * [creating-adaptive-grid-compass-and-susy](http://www.outlier.com/thinktank/2012-08/creating-adaptive-grid-compass-and-susy)
 * [susy-off-canvas](http://eric.andmeyer.com/2012/07/25/susy-off-canvas/)
+* [Susy 0.9 Tutorial](https://gist.github.com/1163463)
+* [Using modular scale with vertical rhythms](https://gist.github.com/3601836)
 
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
