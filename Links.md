@@ -210,6 +210,7 @@
 * [Don't include all helpers](http://henrik.nyh.se/2012/08/helpers/)
 * [Zeus - Boot any rails app in under a second](https://github.com/burke/zeus)
 * [rack-insight - Debugging toolbar for Rack applications implemented as middleware ](https://github.com/pboling/rack-insight)
+* [lightning-json-in-rails](http://brainspec.com/blog/2012/09/28/lightning-json-in-rails/)
 
 ### Sinatra
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
