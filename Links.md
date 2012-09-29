@@ -367,6 +367,7 @@
 * [I like Unicorn because it's Unix](http://tomayko.com/writings/unicorn-is-unix)
 * [everything-you-need-to-know-about-unicorn](http://www.engineyard.com/blog/2010/everything-you-need-to-know-about-unicorn/)
 * [passenger-vs-unicorn/](http://www.engineyard.com/blog/2012/passenger-vs-unicorn/)
+* [How to get 4x the performance out of Heroku with Unicorn](http://blog.railsonfire.com/2012/05/06/Unicorn-on-Heroku.html)
 
 ### Deployment
 * [Mina: Really fast deployer and server automation tool](http://nadarei.co/mina/)
