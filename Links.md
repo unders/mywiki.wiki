@@ -225,6 +225,7 @@
 ### Sinatra
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
 * [shotgun](https://github.com/rtomayko/shotgun)
+* [Sinatra the book](http://sinatra-book.gittr.com/)
 
 ### Pry
 * [Railscasts 54-debugging-ruby-revised](http://railscasts.com/episodes/54-debugging-ruby-revised)
