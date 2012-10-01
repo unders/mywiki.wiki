@@ -341,6 +341,11 @@
 * [Amazon DevPay - Amazon DevPay is a simple-to-use online billing and account management service](http://aws.amazon.com/devpay/)
 * [DevPay outside of US?](https://forums.aws.amazon.com/thread.jspa?threadID=22805&tstart=0)
 
+### Amazon Route 53
+* [Route 53](http://aws.amazon.com/route53/)
+* [Creating Latency Resource Record Sets](http://docs.amazonwebservices.com/Route53/latest/DeveloperGuide/CreatingLatencyRRSets.html)
+
+
 ### Heroku
 * [Heroku Buildpacks](http://gh-buildpacks.herokuapp.com/)
 * [rails-heroku-tutorial](http://railsapps.github.com/rails-heroku-tutorial.html)
