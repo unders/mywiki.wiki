@@ -41,6 +41,7 @@
 * [EpicEditor - An Embeddable JavaScript Markdown Editor](http://oscargodson.github.com/EpicEditor/)
 * [Cookies - JavaScript Client-Side Cookie Manipulation Library ](https://github.com/ScottHamper/Cookies)
 * [Baseline.js - A simple jQuery plugin for restoring vertical baselines thrown off by odd image sizes](https://github.com/daneden/Baseline.js)
+* [Verimail.js](https://github.com/comfirm/Verimail.js)
 
 ### JavaScript
 * [ JavaScript/Guide](https://developer.mozilla.org/en-US/docs/JavaScript/Guide)
