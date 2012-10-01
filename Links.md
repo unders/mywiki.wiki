@@ -122,6 +122,7 @@
 * [CSS3 Please](http://css3please.com/)
 
 ### Vertical Rhythm
+* [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
 * [compose-to-a-vertical-rhythm](http://24ways.org/2006/compose-to-a-vertical-rhythm)
 * [Setting Type on the Web to a Baseline Grid](http://www.alistapart.com/articles/settingtypeontheweb/)
 * [Add and delete vertical space in measured intervals](http://webtypography.net/Rhythm_and_Proportion/Vertical_Motion/2.2.2/)
