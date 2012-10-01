@@ -16,6 +16,7 @@
 * [promise.js - A lightweight javascript implementation of promises. (ajax)](https://github.com/stackp/promisejs/blob/master/promise.js)
 * [Rails Pjax](https://github.com/rails/pjax_rails)
 * [Railscasts 294: playing-with-pjax](http://railscasts.com/episodes/294-playing-with-pjax)
+* [learning-pjax](http://theadmin.org/articles/learning-pjax/)
 * [rails-behaviors](https://github.com/josh/rails-behaviors)
 * [async-analytics-snippet](http://mathiasbynens.be/notes/async-analytics-snippet)
 * [rails-ajax-and-exceptions-bring-it-on](http://daneharrigan.github.com/blog/2010/08/rails-ajax-and-exceptions-bring-it-on/)
