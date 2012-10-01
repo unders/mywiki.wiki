@@ -338,6 +338,7 @@
 
 ### Amazon
 * [AWS Free Usage Tier ](http://aws.amazon.com/free/)
+* [Amazon DevPay - Amazon DevPay is a simple-to-use online billing and account management service](http://aws.amazon.com/devpay/)
 
 ### Heroku
 * [Heroku Buildpacks](http://gh-buildpacks.herokuapp.com/)
