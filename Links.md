@@ -342,6 +342,8 @@
 * [DevPay outside of US?](https://forums.aws.amazon.com/thread.jspa?threadID=22805&tstart=0)
 
 ### Amazon Route 53
+* [Amazon Route 53 API Reference](http://docs.amazonwebservices.com/Route53/latest/APIReference/API_CreateHostedZone.html)
+* [Route53/latest/DeveloperGuide](http://docs.amazonwebservices.com/Route53/latest/DeveloperGuide/Welcome.html)
 * [Route 53](http://aws.amazon.com/route53/)
 * [Creating Latency Resource Record Sets](http://docs.amazonwebservices.com/Route53/latest/DeveloperGuide/CreatingLatencyRRSets.html)
 
