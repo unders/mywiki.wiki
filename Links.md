@@ -266,6 +266,7 @@
 * [custom-rspec-2-matchers](http://solnic.eu/2011/01/14/custom-rspec-2-matchers.html)
 * [rspecs-new-expectation-syntax](http://myronmars.to/n/dev-blog/2012/06/rspecs-new-expectation-syntax)
 * [testing-file-downloads-with-capybara-and-chromedriver](http://collectiveidea.com/blog/archives/2012/01/27/testing-file-downloads-with-capybara-and-chromedriver/)
+* [betterspecs - Better Specs { rspec best practices with ruby }](http://betterspecs.org/)
 
 ### Testing JavaScript
 * [konacha-tutorial-javascript-testing-with-rails](http://www.solitr.com/blog/2012/04/konacha-tutorial-javascript-testing-with-rails/)
