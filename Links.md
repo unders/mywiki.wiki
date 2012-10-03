@@ -399,6 +399,7 @@
 * [everything-you-need-to-know-about-unicorn](http://www.engineyard.com/blog/2010/everything-you-need-to-know-about-unicorn/)
 * [passenger-vs-unicorn/](http://www.engineyard.com/blog/2012/passenger-vs-unicorn/)
 * [How to get 4x the performance out of Heroku with Unicorn](http://blog.railsonfire.com/2012/05/06/Unicorn-on-Heroku.html)
+* [nginx_proxied_to_unicorn](http://recipes.sinatrarb.com/p/deployment/nginx_proxied_to_unicorn)
 
 ### Deployment
 * [Mina: Really fast deployer and server automation tool](http://nadarei.co/mina/)
