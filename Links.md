@@ -22,6 +22,7 @@
 * [rails-ajax-and-exceptions-bring-it-on](http://daneharrigan.github.com/blog/2010/08/rails-ajax-and-exceptions-bring-it-on/)
 * [Client side validations](https://github.com/bcardarella/client_side_validations)
 * [XDate - A Modern JavaScript Date Library](http://arshaw.com/xdate/)
+* [momentjs - A 5k javascript date library for parsing, validating, manipulating, and formatting dates](http://momentjs.com/)
 * [Sugar - It's a Javascript library that extends native objects with helpful methods](http://sugarjs.com/)
 * [Sugar compared with Ruby](http://sugarjs.com/libs/Ruby)
 * [microjs - a list of JavaScripts libs](http://microjs.com/#)
