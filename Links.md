@@ -344,6 +344,7 @@
 * [maxcdn-versus-amazon-cloudfront](http://blog.mattheworiordan.com/post/18070022782/maxcdn-versus-amazon-cloudfront)
 
 ### Amazon
+* [Gist - Amazon free server setup for Rails / Sinatra ](https://gist.github.com/3831874)
 * [AWS Free Usage Tier ](http://aws.amazon.com/free/)
 * [deploying-to-aws-using-cloud-foundry-bosh](http://blog.cloudfoundry.org/2012/09/06/deploying-to-aws-using-cloud-foundry-bosh/)
 * [Amazon DevPay - Amazon DevPay is a simple-to-use online billing and account management service](http://aws.amazon.com/devpay/)
