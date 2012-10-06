@@ -124,6 +124,9 @@
 * [HTML5 Please](http://html5please.com/)
 * [CSS3 Please](http://css3please.com/)
 
+### CSS
+* [css3-multi-columns/](http://www.hongkiat.com/blog/css3-multi-columns/)
+
 ### Vertical Rhythm
 * [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
 * [compose-to-a-vertical-rhythm](http://24ways.org/2006/compose-to-a-vertical-rhythm)
