@@ -130,6 +130,8 @@
 * [truncating-text-with-css](http://www.mobalean.com/blog/2012/10/05/truncating-text-with-css)
 * [basic-css3-techniques-that-you-should-know](http://sixrevisions.com/css/basic-css3-techniques-that-you-should-know/)
 * [receding-background-modal-boxes](http://css-tricks.com/receding-background-modal-boxes/)
+* [css3-slideup-slide-down](http://stackoverflow.com/questions/7418548/css3-slideup-slide-down)
+* [jsfiddle - css3 slideup](http://jsfiddle.net/R8zca/4/)
 
 ### Vertical Rhythm
 * [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
