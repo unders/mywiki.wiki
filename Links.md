@@ -129,7 +129,7 @@
 * [box-sizing-border-box-ftw](http://paulirish.com/2012/box-sizing-border-box-ftw/)
 * [truncating-text-with-css](http://www.mobalean.com/blog/2012/10/05/truncating-text-with-css)
 * [basic-css3-techniques-that-you-should-know](http://sixrevisions.com/css/basic-css3-techniques-that-you-should-know/)
-
+* [receding-background-modal-boxes](http://css-tricks.com/receding-background-modal-boxes/)
 
 ### Vertical Rhythm
 * [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
