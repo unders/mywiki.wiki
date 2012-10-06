@@ -127,6 +127,8 @@
 ### CSS
 * [css3-multi-columns/](http://www.hongkiat.com/blog/css3-multi-columns/)
 * [box-sizing-border-box-ftw](http://paulirish.com/2012/box-sizing-border-box-ftw/)
+* [truncating-text-with-css](http://www.mobalean.com/blog/2012/10/05/truncating-text-with-css)
+* [basic-css3-techniques-that-you-should-know](http://sixrevisions.com/css/basic-css3-techniques-that-you-should-know/)
 
 
 ### Vertical Rhythm
