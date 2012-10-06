@@ -126,7 +126,7 @@
 
 ### CSS
 * [css3-multi-columns/](http://www.hongkiat.com/blog/css3-multi-columns/)
-
+* [box-sizing-border-box-ftw](http://paulirish.com/2012/box-sizing-border-box-ftw/)
 ### Vertical Rhythm
 * [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
 * [compose-to-a-vertical-rhythm](http://24ways.org/2006/compose-to-a-vertical-rhythm)
