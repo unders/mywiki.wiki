@@ -134,6 +134,7 @@
 * [jsfiddle - css3 slideup](http://jsfiddle.net/R8zca/4/)
 * [Mozilla develper - Using CSS transitions](https://developer.mozilla.org/en-US/docs/CSS/Using_CSS_transitions?redirectlocale=en-US&redirectslug=CSS%2FCSS_transitions)
 * [css3-multi-columns](http://www.hongkiat.com/blog/css3-multi-columns/)
+* [truncating-text-with-css](http://www.mobalean.com/blog/2012/10/05/truncating-text-with-css)
 
 ### Vertical Rhythm
 * [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
