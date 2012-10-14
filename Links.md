@@ -133,6 +133,7 @@
 * [css3-slideup-slide-down](http://stackoverflow.com/questions/7418548/css3-slideup-slide-down)
 * [jsfiddle - css3 slideup](http://jsfiddle.net/R8zca/4/)
 * [Mozilla develper - Using CSS transitions](https://developer.mozilla.org/en-US/docs/CSS/Using_CSS_transitions?redirectlocale=en-US&redirectslug=CSS%2FCSS_transitions)
+* [css3-multi-columns](http://www.hongkiat.com/blog/css3-multi-columns/)
 
 ### Vertical Rhythm
 * [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
