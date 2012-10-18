@@ -185,6 +185,7 @@
 * [a-glance-on-lambda](http://prashantsahni.in/blog/2012/09/10/a-glance-on-lambda/)
 
 ### Gems
+* [virtus - Attributes on Steroids for Plain Old Ruby Objects](https://github.com/solnic/virtus)
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
 * [Railscasts 326-activeattr](http://railscasts.com/episodes/326-activeattr)
 * [Foreigner - Adds foreign key helpers](https://github.com/matthuhiggins/foreigner)
