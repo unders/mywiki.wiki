@@ -240,7 +240,7 @@
 * [lightning-json-in-rails](http://brainspec.com/blog/2012/09/28/lightning-json-in-rails/)
 * [using-fastgettext-to-translate-a-rails-application](http://renderedtext.com/blog/2012/10/02/using-fastgettext-to-translate-a-rails-application/)
 * [lightning-json-in-rails](http://brainspec.com/blog/2012/09/28/lightning-json-in-rails/)
-* [ways-to-decompose-fat-activerecord-models (very good)](http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/)
+* [7 ways-to-decompose-fat-activerecord-models (very good)](http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/)
 
 ### Sinatra
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
