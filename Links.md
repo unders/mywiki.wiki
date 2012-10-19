@@ -210,6 +210,9 @@
 * [Railscasts 283-authentication-with-sorcery](http://railscasts.com/episodes/283-authentication-with-sorcery)
 * [Mina - Really fast deployer and server automation tool](http://nadarei.co/mina)
 
+#### Rails 4
+* [rails-4.0-whirlwind-tour](http://highgroove.com/articles/2012/10/16/rails-4.0-whirlwind-tour.html)
+
 ### Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
 * [Vendor everything still applies](http://ryan.mcgeary.org/2011/02/09/vendor-everything-still-applies/)
