@@ -209,6 +209,7 @@
 * [FailFast is a collection of assertion methods intended for lightweight contract checking.](http://fail-fast.rubyforge.org/)
 * [Railscasts 283-authentication-with-sorcery](http://railscasts.com/episodes/283-authentication-with-sorcery)
 * [Mina - Really fast deployer and server automation tool](http://nadarei.co/mina)
+* [gem-browse](https://github.com/tpope/gem-browse)
 
 #### Rails 4
 * [rails-4.0-whirlwind-tour](http://highgroove.com/articles/2012/10/16/rails-4.0-whirlwind-tour.html)
@@ -309,11 +310,16 @@
 * [understanding-the-improved-in-vim](http://blog.superuser.com/2012/03/06/understanding-the-improved-in-vim/)
 * [Vundle, the plug-in manager for Vim](https://github.com/gmarik/vundle)
 * [how-i-boosted-my-vim](http://nvie.com/posts/how-i-boosted-my-vim/)
+* [vim-rake](https://github.com/tpope/vim-rake)
+* [gem-ctags](https://github.com/tpope/gem-ctags)
+* [vim-and-ctags](http://andrewradev.com/2011/06/08/vim-and-ctags/)
 
 ### Tmux
 * [vimux-simple-vim-and-tmux-integration](https://www.braintreepayments.com/braintrust/vimux-simple-vim-and-tmux-integration)
 * [Pivotallabs: 2199-how-we-use-tmux-for-remote-pair-programming](http://pivotallabs.com/users/joe/blog/articles/2199-how-we-use-tmux-for-remote-pair-programming-)
 * [project-wide-search-and-replace-in-vim-with-qdo](http://henrik.nyh.se/octopress/2012/07/project-wide-search-and-replace-in-vim-with-qdo/)
+* [love-hate-tmux](http://robots.thoughtbot.com/post/2166174647/love-hate-tmux)
+* [remote-pairing-with-vim-and-tmux](http://blog.voxdolo.me/remote-pairing-with-vim-and-tmux.html)
 
 ### SQL & Arel
 * [Arel](https://github.com/rails/arel)
