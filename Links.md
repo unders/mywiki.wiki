@@ -278,6 +278,9 @@
 
 ### RSpec
 * [rspec-custom-matcher-expect-block](http://vitobotta.com/rspec-custom-matcher-expect-block/)
+* [spec-smell-explicit-use-of-subject](http://blog.davidchelimsky.net/2012/05/13/spec-smell-explicit-use-of-subject/)
+* [rspecs-new-expectation-syntax](http://myronmars.to/n/dev-blog/2012/06/rspecs-new-expectation-syntax)
+* [making-your-gem-warning-free](http://myronmars.to/n/dev-blog/2011/08/making-your-gem-warning-free)
 
 ### Testing Ruby
 * [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
