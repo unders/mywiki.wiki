@@ -276,6 +276,9 @@
 * [Issue: Enable threadsafe! by default](https://github.com/rails/rails/pull/6685)
 * [Railscasts 365-thread-safety](http://railscasts.com/episodes/365-thread-safety)
 
+### RSpec
+* [rspec-custom-matcher-expect-block](http://vitobotta.com/rspec-custom-matcher-expect-block/)
+
 ### Testing Ruby
 * [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
 * [Capybara with Rack::Test](https://gist.github.com/1220869)
