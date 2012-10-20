@@ -305,6 +305,7 @@
 ### Git
 * [An off-the-shelf git log](http://www.theint.ro/blogs/outro/4649682-git-for-busy-people-see-what-youre-doing)
 * [gitimmersion tutorial](http://gitimmersion.com/)
+* [My gist of git cheat sheets](https://gist.github.com/3923556)
 
 ### Vim
 * [Vim: revisited](http://mislav.uniqpath.com/2011/12/vim-revisited/)
