@@ -391,6 +391,10 @@
 * [Creating Latency Resource Record Sets](http://docs.amazonwebservices.com/Route53/latest/DeveloperGuide/CreatingLatencyRRSets.html)
 
 
+### Hosting
+* [Amazon alternatives: ec2-is-basically-one-big-ripoff ](http://blog.carlmercier.com/2012/01/05/ec2-is-basically-one-big-ripoff/)
+* [Hetzner: Dedicated Server EX 4S (very fast 59 Euro)](http://www.hetzner.de/en/hosting/produkte_rootserver/ex4s)
+
 ### Heroku
 * [Heroku Buildpacks](http://gh-buildpacks.herokuapp.com/)
 * [rails-heroku-tutorial](http://railsapps.github.com/rails-heroku-tutorial.html)
