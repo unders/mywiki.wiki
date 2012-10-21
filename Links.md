@@ -416,7 +416,7 @@
 * [Nginx chapter from - The Architecture of Open Source Applications](http://www.aosabook.org/en/nginx.html)
 * [handling-redirects-with-varnish-and-nginx](http://danielmiessler.com/blog/handling-redirects-with-varnish-and-nginx)
 * [optimizing-nginx-for-high-traffic-loads](http://blog.martinfjordvald.com/2011/04/optimizing-nginx-for-high-traffic-loads/)
-* [Speakerdeck: cranking-nginx-to-11-dpc-2012](https://speakerdeck.com/u/helgi/p/cranking-nginx-to-11-dpc-2012]
+* [Speakerdeck: cranking-nginx-to-11-dpc-2012](https://speakerdeck.com/u/helgi/p/cranking-nginx-to-11-dpc-2012)
 
 ### HAProxy
 * [load-balancing-in-ec2-with-nginx-and-haproxy](http://www.evanhoffman.com/evan/2012/01/09/load-balancing-in-ec2-with-nginx-and-haproxy/)
