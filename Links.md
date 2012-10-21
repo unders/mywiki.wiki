@@ -282,6 +282,7 @@
 
 ### RSpec
 * [rspec-custom-matcher-expect-block](http://vitobotta.com/rspec-custom-matcher-expect-block/)
+* [rspec rails matcher: rails/matchers/be_a_new.rb](https://github.com/rspec/rspec-rails/blob/master/lib/rspec/rails/matchers/be_a_new.rb)
 * [spec-smell-explicit-use-of-subject](http://blog.davidchelimsky.net/2012/05/13/spec-smell-explicit-use-of-subject/)
 * [rspecs-new-expectation-syntax](http://myronmars.to/n/dev-blog/2012/06/rspecs-new-expectation-syntax)
 * [making-your-gem-warning-free](http://myronmars.to/n/dev-blog/2011/08/making-your-gem-warning-free)
