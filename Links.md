@@ -394,6 +394,7 @@
 ### Hosting
 * [Amazon alternatives: ec2-is-basically-one-big-ripoff ](http://blog.carlmercier.com/2012/01/05/ec2-is-basically-one-big-ripoff/)
 * [Hetzner: Dedicated Server EX 4S (very fast 59 Euro)](http://www.hetzner.de/en/hosting/produkte_rootserver/ex4s)
+* [Hetzner: rootserver-produktmatrix-ex](http://www.hetzner.de/en/hosting/produktmatrix/rootserver-produktmatrix-ex)
 
 ### Heroku
 * [Heroku Buildpacks](http://gh-buildpacks.herokuapp.com/)
