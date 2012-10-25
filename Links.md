@@ -183,6 +183,7 @@
 * [Online book: Read Ruby 1.9](http://ruby.runpaint.org/)
 * [make-your-rails-development-faster-with-ruby-perf-and](http://progfu.com/post/32050264470/make-your-rails-development-faster-with-ruby-perf-and)
 * [a-glance-on-lambda](http://prashantsahni.in/blog/2012/09/10/a-glance-on-lambda/)
+* [101-things-you-didnt-know-ruby-could-do](https://speakerdeck.com/jeg2/10-things-you-didnt-know-ruby-could-do)
 
 ### Gems
 * [virtus - Attributes on Steroids for Plain Old Ruby Objects](https://github.com/solnic/virtus)
