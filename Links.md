@@ -246,6 +246,7 @@
 * [using-fastgettext-to-translate-a-rails-application](http://renderedtext.com/blog/2012/10/02/using-fastgettext-to-translate-a-rails-application/)
 * [lightning-json-in-rails](http://brainspec.com/blog/2012/09/28/lightning-json-in-rails/)
 * [7 ways-to-decompose-fat-activerecord-models (very good)](http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/)
+* [virtus/#value-objects](https://github.com/solnic/virtus/#value-objects)
 * [Filter Queries - Building Blocks of DDD: Services][http://iain.nl/building-blocks-of-ddd-services]
 
 ### Sinatra
