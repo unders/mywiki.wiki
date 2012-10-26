@@ -247,8 +247,8 @@
 * [lightning-json-in-rails](http://brainspec.com/blog/2012/09/28/lightning-json-in-rails/)
 * [7 ways-to-decompose-fat-activerecord-models (very good)](http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/)
 * [virtus/#value-objects](https://github.com/solnic/virtus/#value-objects)
-* [Filter Queries - Building Blocks of DDD: Services][http://iain.nl/building-blocks-of-ddd-services]
-* (Don't include all helpers)[http://henrik.nyh.se/2012/08/helpers/)
+* [Filter Queries - Building Blocks of DDD: Services](http://iain.nl/building-blocks-of-ddd-services)
+* [Don't include all helpers](http://henrik.nyh.se/2012/08/helpers/)
 
 ### Sinatra
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
