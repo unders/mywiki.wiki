@@ -215,7 +215,7 @@
 #### Rails 4
 * [rails-4.0-whirlwind-tour](http://highgroove.com/articles/2012/10/16/rails-4.0-whirlwind-tour.html)
 
-### Rails
+### <a id="rails"></a>Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
 * [Vendor everything still applies](http://ryan.mcgeary.org/2011/02/09/vendor-everything-still-applies/)
 * [Use concerns to keep your models manageable](https://gist.github.com/1427613)
