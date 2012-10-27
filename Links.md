@@ -214,6 +214,7 @@
 
 #### Rails 4
 * [rails-4.0-whirlwind-tour](http://highgroove.com/articles/2012/10/16/rails-4.0-whirlwind-tour.html)
+* [include ActiveModel::Model](https://github.com/rails/rails/blob/master/activemodel/lib/active_model/model.rb)
 
 ### <a id="rails"></a>Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
