@@ -365,6 +365,7 @@
 * [Inductionapp -  A polyglot Database Client for Mac OS X ](http://inductionapp.com/)
 
 ### HTTP
+* [HTTP status codes](http://httpstatus.es/)
 * [Advanced http caching](http://railslab.newrelic.com/2009/02/26/episode-11-advanced-http-caching)
 * [Railscasts 321: http-caching](http://railscasts.com/episodes/321-http-caching?view=asciicast)
 * [Google - Optimize caching](https://developers.google.com/speed/docs/best-practices/caching?hl=sv)
