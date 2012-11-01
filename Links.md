@@ -331,6 +331,7 @@
 * [remote-pairing-with-vim-and-tmux](http://blog.voxdolo.me/remote-pairing-with-vim-and-tmux.html)
 
 ### SQL & Arel
+* [Arel outer join -complex ](https://gist.github.com/3993636)
 * [Arel](https://github.com/rails/arel)
 * [Railscasts 355-hacking-with-arel](http://railscasts.com/episodes/355-hacking-with-arel)
 * [Railscasts 239-activerecord-relation-walkthrough](http://railscasts.com/episodes/239-activerecord-relation-walkthrough?view=asciicast)
