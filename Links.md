@@ -251,6 +251,7 @@
 * [virtus/#value-objects](https://github.com/solnic/virtus/#value-objects)
 * [Filter Queries - Building Blocks of DDD: Services](http://iain.nl/building-blocks-of-ddd-services)
 * [Don't include all helpers](http://henrik.nyh.se/2012/08/helpers/)
+* [view_models](https://github.com/floere/view_models)
 
 ### Sinatra
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
@@ -269,6 +270,7 @@
 
 ### Presenters
 * [Railscasts 287 - presenters from scratch](http://railscasts.com/episodes/287-presenters-from-scratch)
+* [view_models](https://github.com/floere/view_models)
 
 ### REST
 * [vary-header-for-restful-applications](http://www.subbu.org/blog/2007/12/vary-header-for-restful-applications)
