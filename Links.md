@@ -483,3 +483,8 @@
 * [website-design-training](http://mlwebco.com/website-design-training/)
 * [Adobe Fireworks](http://www.adobe.com/products/fireworks.html)
 * [40-extremely-useful-adobe-fireworks-tutorials-for-designers](http://www.smashingapps.com/2011/09/14/40-extremely-useful-adobe-fireworks-tutorials-for-designers.html)
+
+
+### Resto
+* [Presentation: ruby-http-clients-comparison](https://speakerdeck.com/nahi/ruby-http-clients-comparison)
+* [Code: ruby-http-clients-comparison](https://github.com/asakusarb/odrk-http-client/blob/master/perf/bm.rb)
