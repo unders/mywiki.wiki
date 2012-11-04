@@ -172,6 +172,7 @@
 
 ### JRuby
 * [fast-tests-on-jruby](http://m12y.com/blog/fast-tests-on-jruby/)
+* [jruby-startup-time-tips](http://blog.headius.com/2010/03/jruby-startup-time-tips.html)
 
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
