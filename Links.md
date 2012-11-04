@@ -170,6 +170,9 @@
 * [modular-scale](https://github.com/scottkellum/modular-scale)
 * [Modular scale: more-meaningful-typography](http://www.alistapart.com/articles/more-meaningful-typography/)
 
+### JRuby
+* [fast-tests-on-jruby](http://m12y.com/blog/fast-tests-on-jruby/)
+
 ### Ruby
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
 * [bbatsov/ruby-style-guide](https://github.com/bbatsov/ruby-style-guide)
