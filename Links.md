@@ -113,6 +113,7 @@
 * [creating-a-basic-site-with-node-and-express](http://shapeshed.com/creating-a-basic-site-with-node-and-express/)
 * [nodecloud](http://www.nodecloud.org/)
 * [chaijs - BDD test framework](http://chaijs.com/)
+* [A featureful static file server for Node.js](http://weltschmerz.github.com/Lactate/)
 
 ### HTML
 * [Learn HTML & CSS in one easy to use guide](http://learn.shayhowe.com/html-css/)
