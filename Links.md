@@ -221,6 +221,8 @@
 #### Rails 4
 * [rails-4.0-whirlwind-tour](http://highgroove.com/articles/2012/10/16/rails-4.0-whirlwind-tour.html)
 * [include ActiveModel::Model](https://github.com/rails/rails/blob/master/activemodel/lib/active_model/model.rb)
+* [ActiveModel::Model commit](https://github.com/rails/rails/commit/3b822e91d1a6c4eab0064989bbd07aae3a6d0d08)
+* [barebone-models-to-use-with-actionpack-in-rails-4-0](http://blog.plataformatec.com.br/2012/03/barebone-models-to-use-with-actionpack-in-rails-4-0/)
 
 ### <a id="rails"></a>Rails
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
