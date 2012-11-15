@@ -428,6 +428,7 @@
 * [pgtransfer-is-the-new-taps](http://www.ryandaigle.com/a/pgtransfer-is-the-new-taps)
 
 ### Heroku buildpacks
+* [hacking-buildpacks](http://blog.heroku.com/archives/2012/11/13/hacking-buildpacks)
 * [heroku-buildpack-jruby](https://github.com/jruby/heroku-buildpack-jruby)
 * [jruby-trinidad-heroku](https://github.com/jkutner/jruby-trinidad-heroku)
 * [monit-buildpack](https://github.com/k33l0r/monit-buildpack)
