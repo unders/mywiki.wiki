@@ -305,13 +305,14 @@
 * [rspecs-new-expectation-syntax](http://myronmars.to/n/dev-blog/2012/06/rspecs-new-expectation-syntax)
 * [making-your-gem-warning-free](http://myronmars.to/n/dev-blog/2011/08/making-your-gem-warning-free)
 
-### Testing Ruby
+### Testing Ruby / Capybara
 * [without-page refresh capybara helper](http://pivotallabs.com/users/dmitriy/blog/articles/2055-without-page-refresh-capybara-helper)
 * [Capybara with Rack::Test](https://gist.github.com/1220869)
 * [custom-rspec-2-matchers](http://solnic.eu/2011/01/14/custom-rspec-2-matchers.html)
 * [rspecs-new-expectation-syntax](http://myronmars.to/n/dev-blog/2012/06/rspecs-new-expectation-syntax)
 * [testing-file-downloads-with-capybara-and-chromedriver](http://collectiveidea.com/blog/archives/2012/01/27/testing-file-downloads-with-capybara-and-chromedriver/)
 * [betterspecs - Better Specs { rspec best practices with ruby }](http://betterspecs.org/)
+* [rspec-rails and capybara 2.0: what you need to know](http://alindeman.github.com/2012/11/11/rspec-rails-and-capybara-2.0-what-you-need-to-know.html)
 
 ### Testing JavaScript
 * [konacha-tutorial-javascript-testing-with-rails](http://www.solitr.com/blog/2012/04/konacha-tutorial-javascript-testing-with-rails/)
