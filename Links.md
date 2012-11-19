@@ -176,6 +176,7 @@
 * [jruby-startup-time-tips](http://blog.headius.com/2010/03/jruby-startup-time-tips.html)
 
 ### Ruby
+* [concurrency-patterns-in-ruby-futures](http://tx.pignata.com/2012/11/concurrency-patterns-in-ruby-futures.html)
 * [Ruby Styleguide by Github](https://github.com/styleguide/ruby)
 * [bbatsov/ruby-style-guide](https://github.com/bbatsov/ruby-style-guide)
 * [wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-1](http://www.philaquilina.com/2012/04/04/wisdom-from-eloquent-ruby-from-oh-to-oh-yeah-part-1/)
