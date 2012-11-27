@@ -342,6 +342,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [vim-and-ctags](http://andrewradev.com/2011/06/08/vim-and-ctags/)
 
 ### Tmux
+* [improve-your-ruby-workflow-by-integrating-vim-tmux-pry](http://velvetpulse.com/2012/11/19/improve-your-ruby-workflow-by-integrating-vim-tmux-pry/)
 * [vimux-simple-vim-and-tmux-integration](https://www.braintreepayments.com/braintrust/vimux-simple-vim-and-tmux-integration)
 * [Pivotallabs: 2199-how-we-use-tmux-for-remote-pair-programming](http://pivotallabs.com/users/joe/blog/articles/2199-how-we-use-tmux-for-remote-pair-programming-)
 * [project-wide-search-and-replace-in-vim-with-qdo](http://henrik.nyh.se/octopress/2012/07/project-wide-search-and-replace-in-vim-with-qdo/)
