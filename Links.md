@@ -50,6 +50,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Verimail.js](https://github.com/comfirm/Verimail.js)
 
 ### JavaScript
+* [computer-science-in-javascript-quicksort](http://www.nczonline.net/blog/2012/11/27/computer-science-in-javascript-quicksort/)
 * [ JavaScript/Guide](https://developer.mozilla.org/en-US/docs/JavaScript/Guide)
 * [captain-obvious-on-javascript - $('input').toArray().map(get('value')).map(parseFloat)](https://github.com/raganwald/homoiconic/blob/master/2012/01/captain-obvious-on-javascript.md#readme)
 * [ECMAScript 5 compatibility table](http://kangax.github.com/es5-compat-table/)
