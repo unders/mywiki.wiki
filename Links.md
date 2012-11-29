@@ -128,6 +128,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Inline validation in web forms](http://www.alistapart.com/articles/inline-validation-in-web-forms/)
 * [HTML5 Please](http://html5please.com/)
 * [CSS3 Please](http://css3please.com/)
+* [howbrowserswork](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
 
 ### CSS
 * [css3-multi-columns/](http://www.hongkiat.com/blog/css3-multi-columns/)
