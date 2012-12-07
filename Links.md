@@ -225,6 +225,9 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Mina - Really fast deployer and server automation tool](http://nadarei.co/mina)
 * [gem-browse](https://github.com/tpope/gem-browse)
 
+### Regexp
+* [Oniguruma Regular Expressions Version 5.9.1 ](http://www.geocities.jp/kosako3/oniguruma/doc/RE.txt)
+
 #### Rails 4
 * [rails-4-compilation-links](http://blog.wyeworks.com/2012/11/13/rails-4-compilation-links/)
 * [rails-4.0-whirlwind-tour](http://highgroove.com/articles/2012/10/16/rails-4.0-whirlwind-tour.html)
