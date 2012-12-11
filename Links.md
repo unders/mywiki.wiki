@@ -272,6 +272,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Filter Queries - Building Blocks of DDD: Services](http://iain.nl/building-blocks-of-ddd-services)
 * [Don't include all helpers](http://henrik.nyh.se/2012/08/helpers/)
 * [view_models](https://github.com/floere/view_models)
+* [better_errors in development](https://github.com/charliesome/better_errors)
 
 ### Sinatra
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
