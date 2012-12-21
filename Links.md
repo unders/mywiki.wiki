@@ -273,6 +273,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Don't include all helpers](http://henrik.nyh.se/2012/08/helpers/)
 * [view_models](https://github.com/floere/view_models)
 * [better_errors in development](https://github.com/charliesome/better_errors)
+* [inter-service-authentication-with-ss](http://collectiveidea.com/blog/archives/2012/12/17/inter-service-authentication-with-ssl/)
 
 ### Sinatra
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
