@@ -10,6 +10,7 @@
 * [masteringnode/book](http://visionmedia.github.com/masteringnode/book.html)
 
 ### Javascript libs
+* [Spin.js - Javascript spinner](http://fgnass.github.com/spin.js/)
 * [Prism is a new lightweight, extensible syntax highlighter](http://prismjs.com/)
 * [jasmine](http://pivotal.github.com/jasmine/)
 * [WYSIHTML5 - A better approach to rich text editing](http://xing.github.com/wysihtml5/)
