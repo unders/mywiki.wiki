@@ -40,6 +40,7 @@
 * [pastasallad_med_pesto_och_mozzarella](http://www.recept.nu/recept_nu/huvudratt/agg_och_mejerier/pastasallad_med_pesto_och_mozzarella/)
 * [pappardelle_med_champinjoner_och_getost](http://www.recept.nu/kocklandslaget/huvudratter/pasta_och_nudlar/pappardelle_med_champinjoner_och_getost/)
 * [vegetarisk_gourmetlasagne](http://www.recept.nu/recept_nu/huvudratter/gronsaker/vegetarisk_gourmetlasagne/)
+* [Makaronsnäckor med ärtpesto, kyckling och gröna bönor](http://lantmannen.se/Mobilsajt/Recept/?srcid=11531)
 
 ## Soppa
 * [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
