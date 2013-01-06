@@ -31,6 +31,7 @@
 * [paj_pa_pinje__feta_och_broccoli](http://www.recept.nu/recept_nu/huvudratt/ris/paj_pa_pinje__feta_och_broccoli/)
 
 ## Macka
+* [kyckling kebab](http://lantmannen.se/Mobilsajt/Recept/?srcid=7744)
 * [macka_med_mozzarella__pesto_och_tomat](http://www.recept.nu/recept_nu/smaratter_ochamp_tillbehor/agg_och_mejerier/macka_med_mozzarella__pesto_och_tomat/)
 * [ricottafyllda_quesadillas](http://www.recept.nu/recept_nu/forratter/agg_och_mejerier/ricottafyllda_quesadillas/)
 * [quesadillas__mozzarella_och_champinjoner](http://www.recept.nu/recept_nu/smaratter_ochamp__tillbehor/svamp/quesadillas__mozzarella_och_champinjoner/)
