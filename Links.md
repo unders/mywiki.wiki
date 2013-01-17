@@ -88,6 +88,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [fixingthesejquery - info about debugging](http://fixingthesejquery.com/)
 * [quick-tip-easily-create-single-page-applications-with-sprockets](http://omgninjas.net/2012/09/01/quick-tip-easily-create-single-page-applications-with-sprockets/)
 * [async-scripts-cached are cached](http://www.stevesouders.com/blog/2012/09/24/async-scripts-cached/)
+* [better-error-handling-with-window-onerror](http://dev.opera.com/articles/view/better-error-handling-with-window-onerror/)
 
 ### Serenade.js
 * [Github: serenade.js](https://github.com/elabs/serenade.js)
