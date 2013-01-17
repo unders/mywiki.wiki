@@ -143,6 +143,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 
 ### CSS
 * [off-canvas-navigation-for-responsive-website <- 5star](http://coding.smashingmagazine.com/2013/01/15/off-canvas-navigation-for-responsive-website/)
+* [css-transitions](http://blog.alexmaccaw.com/css-transitions)
 * [css3-multi-columns/](http://www.hongkiat.com/blog/css3-multi-columns/)
 * [box-sizing-border-box-ftw](http://paulirish.com/2012/box-sizing-border-box-ftw/)
 * [truncating-text-with-css](http://www.mobalean.com/blog/2012/10/05/truncating-text-with-css)
