@@ -50,6 +50,11 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Baseline.js - A simple jQuery plugin for restoring vertical baselines thrown off by odd image sizes](https://github.com/daneden/Baseline.js)
 * [Verimail.js](https://github.com/comfirm/Verimail.js)
 
+### D3
+* [d3js](http://d3js.org/)
+* [D3 Tutorials - online book - release 2013](http://alignedleft.com/tutorials/d3/)
+* [map and D3](http://bost.ocks.org/mike/map/)
+
 ### JavaScript
 * [javascript-apis-youve-never-heard-of-and-some-you-have](http://www.slideshare.net/nzakas/javascript-apis-youve-never-heard-of-and-some-you-have)
 * [computer-science-in-javascript-quicksort](http://www.nczonline.net/blog/2012/11/27/computer-science-in-javascript-quicksort/)
@@ -131,6 +136,8 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [HTML5 Please](http://html5please.com/)
 * [CSS3 Please](http://css3please.com/)
 * [howbrowserswork](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
+* [beginners guide html-css](http://learn.shayhowe.com/html-css/)
+* [advanced-html-css](http://learn.shayhowe.com/advanced-html-css/)
 
 ### CSS
 * [css3-multi-columns/](http://www.hongkiat.com/blog/css3-multi-columns/)
