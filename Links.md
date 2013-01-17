@@ -49,6 +49,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Cookies - JavaScript Client-Side Cookie Manipulation Library ](https://github.com/ScottHamper/Cookies)
 * [Baseline.js - A simple jQuery plugin for restoring vertical baselines thrown off by odd image sizes](https://github.com/daneden/Baseline.js)
 * [Verimail.js](https://github.com/comfirm/Verimail.js)
+* [50-javascript-charting-and-graphics-libraries](http://techslides.com/50-javascript-charting-and-graphics-libraries/)
 
 ### D3
 * [d3js](http://d3js.org/)
