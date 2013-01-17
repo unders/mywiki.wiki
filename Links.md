@@ -54,6 +54,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [d3js](http://d3js.org/)
 * [D3 Tutorials - online book - release 2013](http://alignedleft.com/tutorials/d3/)
 * [map and D3](http://bost.ocks.org/mike/map/)
+* [d3/wiki/API-Reference](https://github.com/mbostock/d3/wiki/API-Reference)
 
 ### JavaScript
 * [javascript-apis-youve-never-heard-of-and-some-you-have](http://www.slideshare.net/nzakas/javascript-apis-youve-never-heard-of-and-some-you-have)
