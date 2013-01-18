@@ -4,6 +4,7 @@
 
 ### Google
 * [Google's Python Class](https://developers.google.com/edu/python/)
+* [forum/python-gcu-forum](https://groups.google.com/forum/?fromgroups#!forum/python-gcu-forum)
 
 ### Online Books
 * [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
