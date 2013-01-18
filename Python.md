@@ -2,6 +2,9 @@
 * [python-fundamentals-screencast-tutorials.html](http://marakana.com/techtv/python-fundamentals-screencast-tutorials.html)
 * [videotutorials/python](http://showmedo.com/videotutorials/python)
 
+### Google
+* [Google's Python Class](https://developers.google.com/edu/python/)
+
 ### Online Books
 * [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
 
