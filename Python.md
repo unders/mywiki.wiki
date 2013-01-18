@@ -3,7 +3,7 @@
 * [videotutorials/python](http://showmedo.com/videotutorials/python)
 
 ### Online Books
-* [learnpythonthehardway](http://learnpythonthehardway.org/book/9
+* [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
 
 ### Articles
 * [learning-python-from-ruby-differences-and-similarities](http://stackoverflow.com/questions/4769004/learning-python-from-ruby-differences-and-similarities)
