@@ -9,6 +9,7 @@
 ### Documentation
 * [Python v3.3.0 documentation](http://docs.python.org/3/)
 * [The Python Standard Library](http://docs.python.org/2/library/)
+* [Stackoverflow Python](http://stackoverflow.com/questions/tagged/python)
 
 ### Online Books
 * [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
