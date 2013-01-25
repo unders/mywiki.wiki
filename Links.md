@@ -156,6 +156,8 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [css3-multi-columns](http://www.hongkiat.com/blog/css3-multi-columns/)
 * [truncating-text-with-css](http://www.mobalean.com/blog/2012/10/05/truncating-text-with-css)
 * [line-height](http://www.slideshare.net/maxdesign/line-height)
+* [css-tricks](http://css-tricks.com/)
+* [Symbolsets are semantic symbol fonts](http://symbolset.com/)
 
 ### Vertical Rhythm
 * [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
