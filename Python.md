@@ -19,7 +19,10 @@
 
 ### Tools
 * [pip - A tool for installing and managing Python packages (ruby gems)](http://www.pip-installer.org/en/latest/)
+* [Crate is a new kind of Python package index.](https://crate.io/)
 * [Distribute - Easily download, build, install, upgrade, and uninstall Python packages (Ruby rvm)](http://pypi.python.org/pypi/distribute)
+* [virtualenv - Virtual Python Environment builder](http://pypi.python.org/pypi/virtualenv)
+
 
 ### Online Books
 * [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
