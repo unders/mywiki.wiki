@@ -28,6 +28,7 @@
 * [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
 
 ### Articles
+* [Heroku - articles/python](https://devcenter.heroku.com/articles/python)
 * [Installing Python on Mac OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
 * [Homebrew-and-Python](https://github.com/mxcl/homebrew/wiki/Homebrew-and-Python)
 * [learning-python-from-ruby-differences-and-similarities](http://stackoverflow.com/questions/4769004/learning-python-from-ruby-differences-and-similarities)
