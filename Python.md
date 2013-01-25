@@ -17,8 +17,13 @@
 * [TurboGears Web Framework](http://turbogears.org/)
 * [Django](https://www.djangoproject.com/)
 
+### Tools
+* [pip - A tool for installing and managing Python packages (ruby gems)](http://www.pip-installer.org/en/latest/)
+* [Distribute - Easily download, build, install, upgrade, and uninstall Python packages (Ruby rvm)](http://pypi.python.org/pypi/distribute)
+
 ### Online Books
 * [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
 
 ### Articles
+* [Homebrew-and-Python](https://github.com/mxcl/homebrew/wiki/Homebrew-and-Python)
 * [learning-python-from-ruby-differences-and-similarities](http://stackoverflow.com/questions/4769004/learning-python-from-ruby-differences-and-similarities)
