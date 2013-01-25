@@ -14,6 +14,7 @@
 ### Web
 * [Pyramid web framework from Pylon](http://www.pylonsproject.org/)
 * [TurboGears Web Framework](http://turbogears.org/)
+* [Django](https://www.djangoproject.com/)
 
 ### Online Books
 * [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
