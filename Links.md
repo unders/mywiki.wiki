@@ -1,4 +1,5 @@
-[Testing IE in the browser](http://www.modern.ie)
+* [Testing IE in the browser](http://www.modern.ie)
+
 ### Documentation
 * [Dochub - CSS, HTML, Javascript, DOM, jQuery ](http://dochub.io/)
 * [Mozilla Javascript](https://developer.mozilla.org/en/JavaScript)
@@ -11,6 +12,7 @@
 * [masteringnode/book](http://visionmedia.github.com/masteringnode/book.html)
 
 ### Javascript libs
+*[howler.js - Modern Web Audio Javascript Library](http://goldfirestudios.com/blog/104/howler.js-Modern-Web-Audio-Javascript-Library)
 * [Spin.js - Javascript spinner](http://fgnass.github.com/spin.js/)
 * [Prism is a new lightweight, extensible syntax highlighter](http://prismjs.com/)
 * [jasmine](http://pivotal.github.com/jasmine/)
