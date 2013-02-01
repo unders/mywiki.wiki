@@ -12,7 +12,8 @@
 * [masteringnode/book](http://visionmedia.github.com/masteringnode/book.html)
 
 ### Javascript libs
-*[howler.js - Modern Web Audio Javascript Library](http://goldfirestudios.com/blog/104/howler.js-Modern-Web-Audio-Javascript-Library)
+[front-end-performance-for-web-designers-and-front-end-developers](http://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/)
+* [howler.js - Modern Web Audio Javascript Library](http://goldfirestudios.com/blog/104/howler.js-Modern-Web-Audio-Javascript-Library)
 * [Spin.js - Javascript spinner](http://fgnass.github.com/spin.js/)
 * [Prism is a new lightweight, extensible syntax highlighter](http://prismjs.com/)
 * [jasmine](http://pivotal.github.com/jasmine/)
