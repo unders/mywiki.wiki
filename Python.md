@@ -24,7 +24,8 @@
 * [virtualenv - Virtual Python Environment builder](http://pypi.python.org/pypi/virtualenv)
 
 
-### Online Books
+### Online Books / learning
+* [Python Koans](https://github.com/gregmalcolm/python_koans)
 * [learnpythonthehardway](http://learnpythonthehardway.org/book/9)
 
 ### Articles
