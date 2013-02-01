@@ -1,1 +1,1 @@
-(Clojure koans](http://clojurekoans.com/)
+[Clojure koans](http://clojurekoans.com/)
