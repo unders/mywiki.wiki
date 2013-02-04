@@ -429,6 +429,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [AmazonCloudFront/latest/DeveloperGuide/Introduction.html](http://docs.amazonwebservices.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html?r=9406)
 * [maxcdn-versus-amazon-cloudfront](http://blog.mattheworiordan.com/post/18070022782/maxcdn-versus-amazon-cloudfront)
 
+
 ### Amazon
 * [Gist - Amazon free server setup for Rails / Sinatra ](https://gist.github.com/3831874)
 * [AWS Free Usage Tier ](http://aws.amazon.com/free/)
@@ -467,6 +468,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [monit-buildpack](https://github.com/k33l0r/monit-buildpack)
 
 ### Nginx
+* [Puma and Nginx](http://tommy.chheng.com/2013/01/23/deploying-a-rails-app-on-nginxpuma-with-capistrano/)
 * [nginx-heroku](https://github.com/jasonwmiller/nginx-heroku)
 * [nginx-as-heroku-app (adamwiggins)](https://github.com/adamwiggins/nginx-as-heroku-app)
 * [heroku-buildpack-nginx (essh)](https://github.com/essh/heroku-buildpack-nginx)
