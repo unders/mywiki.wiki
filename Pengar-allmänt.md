@@ -5,3 +5,4 @@
 * [Introduction to Finance](https://www.coursera.org/course/introfinance)
 * [Principles of Macroeconomics
 ](https://www.coursera.org/course/macroeconomics)
+* [Introduction to Computational Finance and Financial Econometrics](https://www.coursera.org/course/compfinance)
