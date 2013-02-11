@@ -394,6 +394,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [active_record_querying.html#conditions](http://guides.rubyonrails.org/active_record_querying.html#conditions)
 * [rails3-and-arel-to-select-using-in-and-subselect](http://stackoverflow.com/questions/3471477/rails3-and-arel-to-select-using-in-and-subselect)
 * [Join_(SQL)](http://en.wikipedia.org/wiki/Join_(SQL))
+* [active-record-scopes-vs-class-methods](http://blog.plataformatec.com.br/2013/02/active-record-scopes-vs-class-methods/)
 
 ### PostgreSQL
 * [Tenderlove: full-text-search-on-heroku](http://tenderlovemaking.com/2009/10/17/full-text-search-on-heroku.html)
