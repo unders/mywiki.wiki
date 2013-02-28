@@ -6,3 +6,4 @@
 ## Nginx
 * [Chef recipes nginx ](https://github.com/opscode-cookbooks/nginx/tree/master/recipes)
 * [install-nginx-from-source-on-ubuntu](http://blog.thehippo.de/2012/12/server/install-nginx-from-source-on-ubuntu/)
+* [nginx modules](http://wiki.nginx.org/Modules)
