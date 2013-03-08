@@ -17,6 +17,18 @@
 * [foreman - manage Procfile-based applications](http://ddollar.github.com/foreman/)
 * [introducing-foreman](http://blog.daviddollar.org/2011/05/06/introducing-foreman.html)
 
+### Addons
+* [memcachier](https://addons.heroku.com/memcachier)
+* [memcachier#getting-started](https://devcenter.heroku.com/articles/memcachier#getting-started)
+* [heroku-postgresql](https://addons.heroku.com/heroku-postgresql)
+* [pgbackups](https://addons.heroku.com/pgbackups)
+* [scheduler](https://addons.heroku.com/scheduler)
+* [deployhooks](https://addons.heroku.com/deployhooks)
+* [newrelic](https://addons.heroku.com/newrelic)
+* [airbrake](https://addons.heroku.com/airbrake)
+* [cloudassault - performance testing](https://addons.heroku.com/cloudassault)
+* [blitz - Load Testing from the Cloud](https://addons.heroku.com/blitz)
+
 ### Postgres
 * [more-out-of-psql](http://craigkerstiens.com/2013/02/21/more-out-of-psql/)
 * [Postgres - the Bits You Haven't found](http://postgres-bits.herokuapp.com/#1)
