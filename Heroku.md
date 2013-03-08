@@ -36,6 +36,9 @@
 * [sql-window-functions](http://blog.hashrocket.com/posts/sql-window-functions)
 * [building-faceted-search-with-postgresql](http://tech.pro/tutorial/1142/building-faceted-search-with-postgresql)
 
+### Logging
+* [logging](https://devcenter.heroku.com/articles/logging)
+
 ### Articles
 * [Tales From a Heroku User](https://gist.github.com/ryandotsmith/4741242)
 * [maximizing-availability](https://devcenter.heroku.com/articles/maximizing-availability)
