@@ -24,8 +24,19 @@
 * [Assets-Sprites-CDN](http://blog.codeship.io/2012/05/18/Assets-Sprites-CDN.html)
 
 
-## DNS
+### http cache
+* [http-caching-ruby-rails](https://devcenter.heroku.com/articles/http-caching-ruby-rails)
+* [rack-cache-memcached-rails31](https://devcenter.heroku.com/articles/rack-cache-memcached-rails31)
+
+### DNS
 * [Configuring Amazon Route 53 DNS for your Heroku App](https://devcenter.heroku.com/articles/route-53)
+
+
+### Mail
+* [Mailbox Simulator for the Amazon Simple Email Service](http://aws.typepad.com/aws/2012/10/mailbox-simulator-for-the-amazon-simple-email-service.html)
+*[Amazon Simple Email Service](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/Welcome.html)
+* [aws-ses: Provides an easy ruby DSL & interface to AWS SES](https://github.com/drewblas/aws-ses)
+*[rails-send-email](http://railsapps.github.com/rails-send-email.html)
 
 ### Addons
 * [memcachier](https://addons.heroku.com/memcachier)
