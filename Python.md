@@ -12,6 +12,9 @@
 * [The Python Standard Library](http://docs.python.org/2/library/)
 * [Stackoverflow Python](http://stackoverflow.com/questions/tagged/python)
 
+### Web Server
+* [Gunicorn](http://gunicorn.org/)
+
 ### Web
 * [Pyramid web framework from Pylon](http://www.pylonsproject.org/)
 * [TurboGears Web Framework](http://turbogears.org/)
