@@ -110,6 +110,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Javascriptplayground](http://javascriptplayground.com/blog)
 
 ### CoffeeScript
+* [coffee-rails-source-maps](https://github.com/markbates/coffee-rails-source-maps)
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
 * [coffeescriptcookbook](http://coffeescriptcookbook.com/)
 * [The Little Book on CoffeeScript](http://arcturo.github.com/library/coffeescript/)
