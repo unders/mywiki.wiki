@@ -21,3 +21,4 @@
 
 ### Articles
 * [Tales From a Heroku User](https://gist.github.com/ryandotsmith/4741242)
+* [maximizing-availability](https://devcenter.heroku.com/articles/maximizing-availability)
