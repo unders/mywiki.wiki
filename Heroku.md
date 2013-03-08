@@ -17,6 +17,16 @@
 * [foreman - manage Procfile-based applications](http://ddollar.github.com/foreman/)
 * [introducing-foreman](http://blog.daviddollar.org/2011/05/06/introducing-foreman.html)
 
+### CDN
+* [Introduction to Amazon CloudFront](http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html?r=9406)
+* [Specifying How Long Objects Stay in a CloudFront Edge Cache](http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html)
+* [cloudfront-cdn-on-rails](http://ryantownsend.co.uk/post/13126016608/cloudfront-cdn-on-rails)
+* [Assets-Sprites-CDN](http://blog.codeship.io/2012/05/18/Assets-Sprites-CDN.html)
+
+
+## DNS
+* [Configuring Amazon Route 53 DNS for your Heroku App](https://devcenter.heroku.com/articles/route-53)
+
 ### Addons
 * [memcachier](https://addons.heroku.com/memcachier)
 * [memcachier#getting-started](https://devcenter.heroku.com/articles/memcachier#getting-started)
