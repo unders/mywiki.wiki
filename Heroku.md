@@ -13,6 +13,10 @@
 ### Buildpacks
 * [GitHub Markdown Buildpack](http://afternoon-peak-2333.herokuapp.com/README.html)
 
+### Foreman
+* [foreman - manage Procfile-based applications](http://ddollar.github.com/foreman/)
+* [introducing-foreman](http://blog.daviddollar.org/2011/05/06/introducing-foreman.html)
+
 ### Postgres
 * [more-out-of-psql](http://craigkerstiens.com/2013/02/21/more-out-of-psql/)
 * [Postgres - the Bits You Haven't found](http://postgres-bits.herokuapp.com/#1)
@@ -25,3 +29,5 @@
 * [maximizing-availability](https://devcenter.heroku.com/articles/maximizing-availability)
 * [heroku-dynos-in-depth](http://rdegges.com/heroku-dynos-in-depth)
 * [route-53](https://devcenter.heroku.com/articles/route-53)
+* [The unix process model is a simple and powerful abstraction for running server-side programs](https://devcenter.heroku.com/articles/process-model)
+* [heroku-isnt-for-idiots](http://rdegges.com/heroku-isnt-for-idiots)
