@@ -18,6 +18,7 @@
 * [Postgres - the Bits You Haven't found](http://postgres-bits.herokuapp.com/#1)
 * [tutorial-window](http://www.postgresql.org/docs/9.1/static/tutorial-window.html)
 * [sql-window-functions](http://blog.hashrocket.com/posts/sql-window-functions)
+* [building-faceted-search-with-postgresql](http://tech.pro/tutorial/1142/building-faceted-search-with-postgresql)
 
 ### Articles
 * [Tales From a Heroku User](https://gist.github.com/ryandotsmith/4741242)
