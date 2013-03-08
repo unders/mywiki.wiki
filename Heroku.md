@@ -1,3 +1,6 @@
+### Philosophy
+* [12factor](http://www.12factor.net/)
+
 ### JRuby
 * [moving-an-existing-rails-app-to-run-on-jruby](https://devcenter.heroku.com/articles/moving-an-existing-rails-app-to-run-on-jruby)
 
@@ -6,3 +9,10 @@
 
 ### New Relic
 * [running-new-relic-with-puma-on-heroku](http://wehostels.com/fr/post/WeHackers/running-new-relic-with-puma-on-heroku)
+
+### Buildpacks
+[GitHub Markdown Buildpack](http://afternoon-peak-2333.herokuapp.com/README.html)
+
+### Postgres
+[more-out-of-psql](http://craigkerstiens.com/2013/02/21/more-out-of-psql/)
+[Postgres - the Bits You Haven't found](http://postgres-bits.herokuapp.com/#1)
