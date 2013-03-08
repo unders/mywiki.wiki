@@ -260,6 +260,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [Tenderloves blog post about removing-config-threadsafe](http://tenderlovemaking.com/2012/06/18/removing-config-threadsafe.html)
 
 ### <a id="rails"></a>Rails
+* [Schneems Rails tutorial](http://schneems.com/ut-rails)
 * [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
 * [Vendor everything still applies](http://ryan.mcgeary.org/2011/02/09/vendor-everything-still-applies/)
 * [Use concerns to keep your models manageable](https://gist.github.com/1427613)
