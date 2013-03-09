@@ -20,10 +20,14 @@
 * [TurboGears Web Framework](http://turbogears.org/)
 * [Django](https://www.djangoproject.com/)
 
+### Stack
+* [How to build a news app that never goes down and costs you practically nothing
+](http://blog.apps.npr.org/2013/02/14/app-template-redux.html)
+
 ### Tools
 * [pip - A tool for installing and managing Python packages (ruby gems)](http://www.pip-installer.org/en/latest/)
 * [Crate is a new kind of Python package index.](https://crate.io/)
-* [Distribute - Easily download, build, install, upgrade, and uninstall Python packages (Ruby rvm)](http://pypi.python.org/pypi/distribute)
+* [Distribute - Easily download, build, install, upgrade, and uninstall Python packages (Ruby rvm)](http://pypi.python.org/pypi/#
 * [virtualenv - Virtual Python Environment builder](http://pypi.python.org/pypi/virtualenv)
 
 
