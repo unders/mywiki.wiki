@@ -221,6 +221,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [101-things-you-didnt-know-ruby-could-do](https://speakerdeck.com/jeg2/10-things-you-didnt-know-ruby-could-do)
 
 ### Gems
+*[RbNaCl - A Ruby binding to the state-of-the-art Networking and Cryptography library](https://github.com/cryptosphere/rbnacl)
 * [sucker_punch](https://github.com/brandonhilkert/sucker_punch)
 * [virtus - Attributes on Steroids for Plain Old Ruby Objects](https://github.com/solnic/virtus)
 * [active_attr - What ActiveModel left out](https://github.com/cgriego/active_attr)
