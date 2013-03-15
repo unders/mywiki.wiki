@@ -1,6 +1,11 @@
-
-### ClojurScript
-[Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
+### ClojureScript
+* [Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
 
 ### Clojure
-[Clojure koans](http://clojurekoans.com/)
+* [Clojure koans](http://clojurekoans.com/)
+* [Clojure: All grown up](http://wit.io/posts/clojure-all-grown-up)
+
+### Tools / Libraries
+* [Clojure Werkz - A collection of Clojure libraries](http://clojurewerkz.org/)
+* [The Clojure Toolbox](http://www.clojure-toolbox.com/)
+* [leiningen - Automate Clojure projects without setting your hair on fire](https://github.com/technomancy/leiningen)
