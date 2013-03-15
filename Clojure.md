@@ -5,8 +5,11 @@
 * [Clojure koans](http://clojurekoans.com/)
 * [Clojure: All grown up](http://wit.io/posts/clojure-all-grown-up)
 * [results-of-the-2012-state-of-clojure-survey](http://cemerick.com/2012/08/06/results-of-the-2012-state-of-clojure-survey/)
+* [clojure-doc](http://clojure-doc.org/)
 
 ### Tools / Libraries
 * [Clojure Werkz - A collection of Clojure libraries](http://clojurewerkz.org/)
 * [The Clojure Toolbox](http://www.clojure-toolbox.com/)
 * [leiningen - Automate Clojure projects without setting your hair on fire](https://github.com/technomancy/leiningen)
+* [Lening](http://leiningen.org/)
+* [Immutant - Immutant is an application server for Clojure.](http://immutant.org/)
