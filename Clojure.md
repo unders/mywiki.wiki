@@ -4,6 +4,7 @@
 ### Clojure
 * [Clojure koans](http://clojurekoans.com/)
 * [Clojure: All grown up](http://wit.io/posts/clojure-all-grown-up)
+* [results-of-the-2012-state-of-clojure-survey](http://cemerick.com/2012/08/06/results-of-the-2012-state-of-clojure-survey/)
 
 ### Tools / Libraries
 * [Clojure Werkz - A collection of Clojure libraries](http://clojurewerkz.org/)
