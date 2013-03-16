@@ -13,6 +13,9 @@
 * [leiningen - Automate Clojure projects without setting your hair on fire](https://github.com/technomancy/leiningen)
 * [Lening](http://leiningen.org/)
 * [Immutant - Immutant is an application server for Clojure.](http://immutant.org/)
-
 * [Clojure Programming - April 2012](http://www.amazon.com/gp/product/1449394701)
 * [The Joy of Clojure: Thinking the Clojure Way - April 2011](http://www.amazon.com/gp/product/1935182641)
+
+### Lisp
+* [The Little Schemer - 4th Edition](http://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992)
+* [Structure and Interpretation of Computer Programs - 2nd Edition](http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871)
