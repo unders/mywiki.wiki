@@ -24,6 +24,9 @@
 * [Clojure Programming - April 2012](http://www.amazon.com/gp/product/1449394701)
 * [The Joy of Clojure: Thinking the Clojure Way - April 2011](http://www.amazon.com/gp/product/1935182641)
 
-### Lisp
+### Lisp books
 * [The Little Schemer - 4th Edition](http://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992)
 * [Structure and Interpretation of Computer Programs - 2nd Edition](http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871)
+
+### Lisp books online
+* [Structure and Interpretation of Computer Programs](http://www.readability.com/articles/giohiuhg)
