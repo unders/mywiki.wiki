@@ -3,6 +3,7 @@
 * [ClojureScript compiler as web service](http://himera.herokuapp.com/index.html)
 * [ClojureScript synonyms to JavaScript](http://himera.herokuapp.com/synonym.html)
 * [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
+* [Leiningen plugin to make ClojureScript development easy](https://github.com/emezeske/lein-cljsbuild)
 
 ### Clojure
 * [Clojure koans](http://clojurekoans.com/)
