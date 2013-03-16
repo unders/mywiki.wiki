@@ -13,6 +13,8 @@
 * [leiningen - Automate Clojure projects without setting your hair on fire](https://github.com/technomancy/leiningen)
 * [Lening](http://leiningen.org/)
 * [Immutant - Immutant is an application server for Clojure.](http://immutant.org/)
+
+### Clojure books
 * [Clojure Programming - April 2012](http://www.amazon.com/gp/product/1449394701)
 * [The Joy of Clojure: Thinking the Clojure Way - April 2011](http://www.amazon.com/gp/product/1935182641)
 
