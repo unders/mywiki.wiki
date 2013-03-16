@@ -4,6 +4,7 @@
 * [ClojureScript synonyms to JavaScript](http://himera.herokuapp.com/synonym.html)
 * [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
 * [Leiningen plugin to make ClojureScript development easy](https://github.com/emezeske/lein-cljsbuild)
+* [Video: rich-hickey-unveils-clojurescript-5399498](http://blip.tv/clojure/rich-hickey-unveils-clojurescript-5399498)
 
 ### Clojure
 * [Clojure koans](http://clojurekoans.com/)
