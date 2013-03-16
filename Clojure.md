@@ -2,12 +2,14 @@
 * [Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
 * [ClojureScript compiler as web service](http://himera.herokuapp.com/index.html)
 * [ClojureScript synonyms to JavaScript](http://himera.herokuapp.com/synonym.html)
+* [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
 
 ### Clojure
 * [Clojure koans](http://clojurekoans.com/)
 * [Clojure: All grown up](http://wit.io/posts/clojure-all-grown-up)
 * [results-of-the-2012-state-of-clojure-survey](http://cemerick.com/2012/08/06/results-of-the-2012-state-of-clojure-survey/)
 * [clojure-doc](http://clojure-doc.org/)
+* [clojuredocs](http://clojuredocs.org/)
 
 ### Tools / Libraries
 * [Clojure Werkz - A collection of Clojure libraries](http://clojurewerkz.org/)
