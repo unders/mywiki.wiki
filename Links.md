@@ -64,6 +64,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [d3/wiki/API-Reference](https://github.com/mbostock/d3/wiki/API-Reference)
 
 ### JavaScript
+*[JavaScript: Required Reading](http://jamesonjavascript.wordpress.com/2013/03/11/javascript-required-reading/)
 * [javascript-apis-youve-never-heard-of-and-some-you-have](http://www.slideshare.net/nzakas/javascript-apis-youve-never-heard-of-and-some-you-have)
 * [computer-science-in-javascript-quicksort](http://www.nczonline.net/blog/2012/11/27/computer-science-in-javascript-quicksort/)
 * [ JavaScript/Guide](https://developer.mozilla.org/en-US/docs/JavaScript/Guide)
