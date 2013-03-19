@@ -1,3 +1,7 @@
+### Rouge
+* [Rouge lang - Clojure Ruby clone](https://github.com/rouge-lang/rouge)
+
+
 ### ClojureScript
 * [Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
 * [ClojureScript compiler as web service](http://himera.herokuapp.com/index.html)
