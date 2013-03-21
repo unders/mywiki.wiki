@@ -1,3 +1,6 @@
+### Installing
+* [Setting Up Clojure on OS X](https://gist.github.com/rakhmad/2407109)
+
 ### Rouge
 * [Rouge lang - Clojure Ruby clone](https://github.com/rouge-lang/rouge)
 
