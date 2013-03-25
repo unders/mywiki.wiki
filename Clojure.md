@@ -15,11 +15,17 @@
 * [ClojureScript one](http://clojurescriptone.com/index.html)
 
 ### Clojure
+* [cheatsheet](http://clojure.org/cheatsheet)
 * [Clojure koans](http://clojurekoans.com/)
 * [Clojure: All grown up](http://wit.io/posts/clojure-all-grown-up)
 * [results-of-the-2012-state-of-clojure-survey](http://cemerick.com/2012/08/06/results-of-the-2012-state-of-clojure-survey/)
 * [clojure-doc](http://clojure-doc.org/)
 * [clojuredocs](http://clojuredocs.org/)
+* [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
+* [Clojure on Reddit](http://www.reddit.com/r/Clojure)
+
+### Vim
+* [writing-clojure-with-vim-in-2013](http://mybuddymichael.com/writings/writing-clojure-with-vim-in-2013.html)
 
 ### Tools / Libraries
 * [Clojure Werkz - A collection of Clojure libraries](http://clojurewerkz.org/)
@@ -27,14 +33,16 @@
 * [leiningen - Automate Clojure projects without setting your hair on fire](https://github.com/technomancy/leiningen)
 * [Lening](http://leiningen.org/)
 * [Immutant - Immutant is an application server for Clojure.](http://immutant.org/)
+* [lightning-fast-startup-times-for-clojure-programs](http://eigenhombre.com/Clojure/2012/11/16/lightning-fast-startup-times-for-clojure-programs/)
 
 ### Clojure books
 * [Clojure Programming - April 2012](http://www.amazon.com/gp/product/1449394701)
-* [The Joy of Clojure: Thinking the Clojure Way - April 2011](http://www.amazon.com/gp/product/1935182641)
+* [The Joy of Clojure 2ed: Thinking the Clojure Way - Fall 2013](http://www.manning.com/fogus2/)
 
 ### Lisp books
 * [The Little Schemer - 4th Edition](http://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992)
 * [Structure and Interpretation of Computer Programs - 2nd Edition](http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871)
+* [A BOOK IS COMING - book on web development using Clojure](http://yogthos.net/blog/42)
 
 ### Lisp books online
 * [Structure and Interpretation of Computer Programs](http://www.readability.com/articles/giohiuhg)
