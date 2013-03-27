@@ -24,6 +24,9 @@
 * [How to build a news app that never goes down and costs you practically nothing
 ](http://blog.apps.npr.org/2013/02/14/app-template-redux.html)
 
+### Flask
+* [debugging-a-flask-app-running-in-gunicorn](http://stackoverflow.com/questions/8950674/debugging-a-flask-app-running-in-gunicorn)
+
 ### Tools
 * [pip - A tool for installing and managing Python packages (ruby gems)](http://www.pip-installer.org/en/latest/)
 * [Crate is a new kind of Python package index.](https://crate.io/)
