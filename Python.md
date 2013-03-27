@@ -26,6 +26,7 @@
 
 ### Flask
 * [debugging-a-flask-app-running-in-gunicorn](http://stackoverflow.com/questions/8950674/debugging-a-flask-app-running-in-gunicorn)
+* [flask-assets](http://elsdoerfer.name/docs/flask-assets/)
 
 ### Tools
 * [pip - A tool for installing and managing Python packages (ruby gems)](http://www.pip-installer.org/en/latest/)
