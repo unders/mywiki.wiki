@@ -2,6 +2,13 @@
 * [python-fundamentals-screencast-tutorials.html](http://marakana.com/techtv/python-fundamentals-screencast-tutorials.html)
 * [videotutorials/python](http://showmedo.com/videotutorials/python)
 
+
+### Flask
+* [debugging-a-flask-app-running-in-gunicorn](http://stackoverflow.com/questions/8950674/debugging-a-flask-app-running-in-gunicorn)
+* [flask-assets](http://elsdoerfer.name/docs/flask-assets/)
+* [Flask-Cake](http://flask-cake.readthedocs.org/en/latest/)
+
+
 ### Google
 * [Google's Python Class](https://developers.google.com/edu/python/)
 * [forum/python-gcu-forum](https://groups.google.com/forum/?fromgroups#!forum/python-gcu-forum)
@@ -24,10 +31,7 @@
 * [How to build a news app that never goes down and costs you practically nothing
 ](http://blog.apps.npr.org/2013/02/14/app-template-redux.html)
 
-### Flask
-* [debugging-a-flask-app-running-in-gunicorn](http://stackoverflow.com/questions/8950674/debugging-a-flask-app-running-in-gunicorn)
-* [flask-assets](http://elsdoerfer.name/docs/flask-assets/)
-* [Flask-Cake](http://flask-cake.readthedocs.org/en/latest/)
+
 
 ### Tools
 * [pip - A tool for installing and managing Python packages (ruby gems)](http://www.pip-installer.org/en/latest/)
