@@ -35,6 +35,9 @@
 * [Immutant - Immutant is an application server for Clojure.](http://immutant.org/)
 * [lightning-fast-startup-times-for-clojure-programs](http://eigenhombre.com/Clojure/2012/11/16/lightning-fast-startup-times-for-clojure-programs/)
 
+### ZeroMQ
+* [zeromq-and-clojure-a-brief-introduction](http://antoniogarrote.wordpress.com/2010/09/08/zeromq-and-clojure-a-brief-introduction/)
+
 ### Clojure books
 * [Clojure Programming - April 2012](http://www.amazon.com/gp/product/1449394701)
 * [The Joy of Clojure 2ed: Thinking the Clojure Way - Fall 2013](http://www.manning.com/fogus2/)
