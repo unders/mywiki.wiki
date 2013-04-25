@@ -166,6 +166,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [line-height](http://www.slideshare.net/maxdesign/line-height)
 * [css-tricks](http://css-tricks.com/)
 * [Symbolsets are semantic symbol fonts](http://symbolset.com/)
+* [what-no-one-told-you-about-z-index](http://philipwalton.com/articles/what-no-one-told-you-about-z-index/)
 
 ### Vertical Rhythm
 * [vertical-rhythm-compass](http://atendesigngroup.com/blog/vertical-rhythm-compass)
