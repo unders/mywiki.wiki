@@ -7,6 +7,7 @@
 ### Scheme
 * [CHICKEN Scheme](http://call-cc.org/)
 * [Schemers](http://www.schemers.org/)
+* [Videos: 6-001-structure-and-interpretation-of-computer-programs-spring-2005](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
 
 ### ClojureScript
 * [Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
