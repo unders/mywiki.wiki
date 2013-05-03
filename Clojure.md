@@ -6,6 +6,7 @@
 
 ### Scheme
 * [CHICKEN Scheme](http://call-cc.org/)
+* [Welcome to the Chicken wiki](http://wiki.call-cc.org/)
 * [Schemers](http://www.schemers.org/)
 * [Videos: 6-001-structure-and-interpretation-of-computer-programs-spring-2005](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
 * [Other video lectures: The Structure and Interpretation of Computer Programs](http://www.aduni.org/courses/sicp/index.php?view=cw)
