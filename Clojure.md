@@ -1,9 +1,12 @@
 ### Installing
 * [Setting Up Clojure on OS X](https://gist.github.com/rakhmad/2407109)
 
-### Other Clojure
+### Rouge lang
 * [Rouge lang - Clojure Ruby clone](https://github.com/rouge-lang/rouge)
+
+### Scheme
 * [CHICKEN Scheme](http://call-cc.org/)
+* [Schemers](http://www.schemers.org/)
 
 ### ClojureScript
 * [Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
