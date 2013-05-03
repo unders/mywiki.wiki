@@ -9,7 +9,7 @@
 * [Schemers](http://www.schemers.org/)
 * [Videos: 6-001-structure-and-interpretation-of-computer-programs-spring-2005](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
 * [Other video lectures: The Structure and Interpretation of Computer Programs](http://www.aduni.org/courses/sicp/index.php?view=cw)
-* (Guy Steele Interviews John McCarthy, Father of Lisp)[http://www.infoq.com/interviews/Steele-Interviews-John-McCarthy]
+* [Guy Steele Interviews John McCarthy, Father of Lisp](http://www.infoq.com/interviews/Steele-Interviews-John-McCarthy)
 
 ### ClojureScript
 * [Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
@@ -52,6 +52,7 @@
 * [The Little Schemer - 4th Edition](http://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992)
 * [Structure and Interpretation of Computer Programs - 2nd Edition](http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871)
 * [A BOOK IS COMING - book on web development using Clojure](http://yogthos.net/blog/42)
+
 
 ### Lisp books online
 * [Structure and Interpretation of Computer Programs](http://www.readability.com/articles/giohiuhg)
