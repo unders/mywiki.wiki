@@ -1,6 +1,9 @@
 ### Installing
 * [Setting Up Clojure on OS X](https://gist.github.com/rakhmad/2407109)
 
+### Web servers
+* [HTTP Kit is a minimalist, efficient, Ring-compatible HTTP client/server for Clojure](http://http-kit.org/)
+
 ### Rouge lang
 * [Rouge lang - Clojure Ruby clone](https://github.com/rouge-lang/rouge)
 
