@@ -4,6 +4,7 @@
 
 ### Clojure libs docs
 * [ClojureWerkz - A growing collection of open source Clojure libraries](http://clojurewerkz.org/)
+* [clj-http](https://github.com/dakrone/clj-http)
 
 ### Web servers
 * [HTTP Kit is a minimalist, efficient, Ring-compatible HTTP client/server for Clojure](http://http-kit.org/)
