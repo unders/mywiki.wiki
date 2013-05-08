@@ -33,6 +33,7 @@
 ### Clojure
 * [cheatsheet](http://clojure.org/cheatsheet)
 * [Clojure koans](http://clojurekoans.com/)
+* [Github clojure-koans](https://github.com/functional-koans/clojure-koans)
 * [Clojure: All grown up](http://wit.io/posts/clojure-all-grown-up)
 * [results-of-the-2012-state-of-clojure-survey](http://cemerick.com/2012/08/06/results-of-the-2012-state-of-clojure-survey/)
 * [clojure-doc](http://clojure-doc.org/)
@@ -68,6 +69,9 @@
 * [The Reasoned Schemer](http://mitpress.mit.edu/books/reasoned-schemer)
 * [online pdf: essentials_of_programming_languages_friedman](http://dl.taq.ir/computer/essentials_of_programming_languages_friedman.pdf)
 * [Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/)
+
+### Videos
+* [Clojure/ClojureScript: One Language to Rule the Web](http://www.youtube.com/watch?v=EpcNDd8nuYY)
 
 ### Lisp books online
 * [Structure and Interpretation of Computer Programs](http://www.readability.com/articles/giohiuhg)
