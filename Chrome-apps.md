@@ -1,4 +1,5 @@
 ### learning
+* [chrome-app-samples](https://github.com/GoogleChrome/chrome-app-samples)
 * [discover-devtools.codeschool](http://discover-devtools.codeschool.com/)
 
 ### Blog 
