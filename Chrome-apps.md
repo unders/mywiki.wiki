@@ -6,6 +6,9 @@
 ### Blog 
 * [blog.chromium](http://blog.chromium.org/)
 
+### HTML5
+* [webrtc/basics](http://www.html5rocks.com/en/tutorials/webrtc/basics/)
+
 ### Videos
 * [Introduction to Chrome Apps](https://www.youtube.com/watch?v=wSEMg29QVmo)
 * [Building Awesome multi-window apps](https://developers.google.com/live/shows/9118010/)
