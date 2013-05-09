@@ -1,3 +1,5 @@
+### learning
+* [discover-devtools.codeschool](http://discover-devtools.codeschool.com/)
 
 ### Blog 
 * [blog.chromium](http://blog.chromium.org/)
