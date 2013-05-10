@@ -1,5 +1,8 @@
 ### Apps
-* [chrome-app-codelab](https://github.com/GoogleChrome/chrome-app-codelab)
+* [multicast](https://github.com/GoogleChrome/chrome-app-samples/tree/master/multicast)
+* [browser](https://github.com/GoogleChrome/chrome-app-samples/tree/master/browser)
+* [mini-code-edit](https://github.com/GoogleChrome/chrome-app-samples/tree/master/mini-code-edit)
+* [webserver](https://github.com/GoogleChrome/chrome-app-samples/tree/master/webserver)
 
 ### Learning
 * [Docs: Chrome Packaged Apps](http://developer.chrome.com/apps/about_apps.html)
