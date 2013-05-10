@@ -1,4 +1,7 @@
-### learning
+### Apps
+* [chrome-app-codelab](https://github.com/GoogleChrome/chrome-app-codelab)
+
+### Learning
 * [Docs: Chrome Packaged Apps](http://developer.chrome.com/apps/about_apps.html)
 * [chrome-app-samples](https://github.com/GoogleChrome/chrome-app-samples)
 * [discover-devtools.codeschool](http://discover-devtools.codeschool.com/)
