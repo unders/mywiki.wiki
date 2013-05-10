@@ -1,6 +1,9 @@
 ### Installing
 * [Setting Up Clojure on OS X](https://gist.github.com/rakhmad/2407109)
 
+### Tutorials
+[A short series of tutorials on ClojureScript- modern-cljs](https://github.com/magomimmo/modern-cljs)
+
 
 ### Clojure libs docs
 * [ClojureWerkz - A growing collection of open source Clojure libraries](http://clojurewerkz.org/)
