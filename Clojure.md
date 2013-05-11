@@ -19,6 +19,7 @@
 * [Clojure+Contrib+Libraries](http://dev.clojure.org/display/doc/Clojure+Contrib+Libraries)
 * [ClojureWerkz - A growing collection of open source Clojure libraries](http://clojurewerkz.org/)
 * [clj-http](https://github.com/dakrone/clj-http)
+* [Incanter is a Clojure-based, R-like platform for statistical computing and graphics.](http://incanter.org/)
 
 ### Web servers
 * [HTTP Kit is a minimalist, efficient, Ring-compatible HTTP client/server for Clojure](http://http-kit.org/)
