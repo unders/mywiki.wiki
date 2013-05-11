@@ -2,7 +2,8 @@
 * [Setting Up Clojure on OS X](https://gist.github.com/rakhmad/2407109)
 
 ### Tutorials
-[A short series of tutorials on ClojureScript- modern-cljs](https://github.com/magomimmo/modern-cljs)
+* [labrepl](https://github.com/relevance/labrepl)
+* [A short series of tutorials on ClojureScript- modern-cljs](https://github.com/magomimmo/modern-cljs)
 
 
 ### Clojure libs docs
