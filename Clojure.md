@@ -14,6 +14,7 @@
 * [Evil wiki](http://www.emacswiki.org/emacs/Evil)
 
 ### Clojure libs docs
+* [clojuredocs](http://clojuredocs.org/)
 * [Clojure-doc contents](http://clojure-doc.org/articles/content.html)
 * [Clojure+Contrib+Libraries](http://dev.clojure.org/display/doc/Clojure+Contrib+Libraries)
 * [ClojureWerkz - A growing collection of open source Clojure libraries](http://clojurewerkz.org/)
