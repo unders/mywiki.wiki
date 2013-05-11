@@ -7,6 +7,7 @@
 
 
 ### Clojure libs docs
+* [Clojure+Contrib+Libraries](http://dev.clojure.org/display/doc/Clojure+Contrib+Libraries)
 * [ClojureWerkz - A growing collection of open source Clojure libraries](http://clojurewerkz.org/)
 * [clj-http](https://github.com/dakrone/clj-http)
 
