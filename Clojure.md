@@ -6,6 +6,10 @@
 * [A short series of tutorials on ClojureScript- modern-cljs](https://github.com/magomimmo/modern-cljs)
 
 
+### Emacs
+* [tutorials/emacs.html](http://clojure-doc.org/articles/tutorials/emacs.html)
+* [emacs-starter-kit](https://github.com/technomancy/emacs-starter-kit)
+
 ### Clojure libs docs
 * [Clojure-doc contents](http://clojure-doc.org/articles/content.html)
 * [Clojure+Contrib+Libraries](http://dev.clojure.org/display/doc/Clojure+Contrib+Libraries)
