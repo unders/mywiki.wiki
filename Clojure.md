@@ -21,6 +21,12 @@
 * [clj-http](https://github.com/dakrone/clj-http)
 * [Incanter is a Clojure-based, R-like platform for statistical computing and graphics.](http://incanter.org/)
 
+### Datomic
+* [docs.datomic](http://docs.datomic.com/)
+* [Datomic-Information-Model](http://www.infoq.com/articles/Datomic-Information-Model)
+* [infoq video: hickey-datomic](http://www.infoq.com/interviews/hickey-datomic)
+* [infoq vidoe: The-Design-of-Datomic](http://www.infoq.com/presentations/The-Design-of-Datomic)
+
 ### Web servers
 * [HTTP Kit is a minimalist, efficient, Ring-compatible HTTP client/server for Clojure](http://http-kit.org/)
 
