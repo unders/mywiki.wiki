@@ -151,6 +151,7 @@ jQuery dateinput picker pickadate.js](http://amsul.github.com/pickadate.js/)
 * [advanced-html-css](http://learn.shayhowe.com/advanced-html-css/)
 
 ### CSS
+* [cssmatic - border-radius, noise-texture,box-shadow](http://www.cssmatic.com/border-radius)
 * [off-canvas-navigation-for-responsive-website <- 5star](http://coding.smashingmagazine.com/2013/01/15/off-canvas-navigation-for-responsive-website/)
 * [css-transitions](http://blog.alexmaccaw.com/css-transitions)
 * [css3-multi-columns/](http://www.hongkiat.com/blog/css3-multi-columns/)
