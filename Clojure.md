@@ -15,6 +15,7 @@
 
 ### Clojure dev tools
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
+* [clj-ns-browser](https://github.com/franks42/clj-ns-browser)
 
 ### Clojure libs docs
 * [clojuredocs](http://clojuredocs.org/)
