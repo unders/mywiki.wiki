@@ -13,6 +13,9 @@
 * [Evil](http://gitorious.org/evil/pages/Home)
 * [Evil wiki](http://www.emacswiki.org/emacs/Evil)
 
+### Clojure dev tools
+* [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
+
 ### Clojure libs docs
 * [clojuredocs](http://clojuredocs.org/)
 * [Clojure-doc contents](http://clojure-doc.org/articles/content.html)
