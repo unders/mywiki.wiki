@@ -1,3 +1,6 @@
+### Store
+* [Google chrome docs](https://developers.google.com/chrome/)
+
 ### Apps
 * [multicast](https://github.com/GoogleChrome/chrome-app-samples/tree/master/multicast)
 * [browser](https://github.com/GoogleChrome/chrome-app-samples/tree/master/browser)
