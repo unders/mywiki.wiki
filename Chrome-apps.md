@@ -19,5 +19,6 @@
 * [webrtc/basics](http://www.html5rocks.com/en/tutorials/webrtc/basics/)
 
 ### Videos
+* [Google I/O 2012 - The Next Evolution of Chrome Apps] (http://www.youtube.com/watch?v=j8oFAr1YR-0)
 * [Introduction to Chrome Apps](https://www.youtube.com/watch?v=wSEMg29QVmo)
 * [Building Awesome multi-window apps](https://developers.google.com/live/shows/9118010/)
