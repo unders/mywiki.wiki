@@ -1,5 +1,6 @@
 ### Libs
 * [mouse-touch-pointer](http://smus.com/mouse-touch-pointer/)
+* [Googles Polymer is a new type of library for the web: polymer-project](http://polymer-project.appspot.com/)
 
 ### Online book
 * [Documentation of chrome-developer-tools](https://developers.google.com/chrome-developer-tools/)
