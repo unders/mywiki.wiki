@@ -1,3 +1,6 @@
+### Libs
+* [mouse-touch-pointer](http://smus.com/mouse-touch-pointer/)
+
 ### Online book
 * [Documentation of chrome-developer-tools](https://developers.google.com/chrome-developer-tools/)
 * [doc commandline-api for chrome](https://developers.google.com/chrome-developer-tools/docs/commandline-api)
