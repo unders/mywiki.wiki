@@ -5,6 +5,9 @@
 * [mouse-touch-pointer](http://smus.com/mouse-touch-pointer/)
 * [Googles Polymer is a new type of library for the web: polymer-project](http://polymer-project.appspot.com/)
 
+### Articles
+* [using-dispatch-tables-to-avoid-conditionals-in-javascript](http://designpepper.com/blog/drips/using-dispatch-tables-to-avoid-conditionals-in-javascript)
+
 ### Online book
 * [Documentation of chrome-developer-tools](https://developers.google.com/chrome-developer-tools/)
 * [doc commandline-api for chrome](https://developers.google.com/chrome-developer-tools/docs/commandline-api)
