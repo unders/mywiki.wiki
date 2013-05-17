@@ -15,3 +15,4 @@
 
 ### Online videos
 * [ChromeDevelopers](http://www.youtube.com/user/ChromeDevelopers)
+* [Grunt JavaScript Automation for the Lazy Developer](http://www.youtube.com/watch?v=bntNYzCrzvE)
