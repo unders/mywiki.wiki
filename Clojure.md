@@ -5,6 +5,7 @@
 * [4clojure](http://www.4clojure.com/)
 * [labrepl](https://github.com/relevance/labrepl)
 * [A short series of tutorials on ClojureScript- modern-cljs](https://github.com/magomimmo/modern-cljs)
+* [ClojureScript One](http://clojurescriptone.com/index.html)
 
 
 ### Emacs
