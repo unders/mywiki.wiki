@@ -1,3 +1,6 @@
 ### Program
 * [bli-snabbare-pa-10-kilometer- 12 veckor inför midnattsloppet](http://aktivtraning.se/lopning/lopprogram/bli-snabbare-pa-10-kilometer-1)
 * [Pressa dig själv och slå nya rekord - för män som springer milen på 45 min]()
+
+## Klocka
+* [GARMIN - Forerunner 210 HR](http://www.outnorth.com/garmin-eu/forerunner-210-hr.php?rdir=1)
