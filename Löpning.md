@@ -3,4 +3,4 @@
 * [Pressa dig själv och slå nya rekord - för män som springer milen på 45 min]()
 
 ## Klocka
-* [GARMIN - Forerunner 210 HR](http://www.outnorth.com/garmin-eu/forerunner-210-hr.php?rdir=1)
+* [GARMIN - Forerunner 210 HR](http://www.electroworld.se/product/mobil-tele-gps/gps-traningsklocka/GARFOR210HR/garmin-forerunner-210-hr-gps-traningsklocka?scid=PRICECOMP_PRISJAKT)
