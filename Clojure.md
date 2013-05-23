@@ -86,6 +86,7 @@
 ### Clojure books
 * [Clojure Programming - April 2012](http://www.amazon.com/gp/product/1449394701)
 * [The Joy of Clojure 2ed: Thinking the Clojure Way - Fall 2013](http://www.manning.com/fogus2/)
+* [clj-data-analysis](http://www.ericrochester.com/pages/announcements/clj-data-analysis/index.html)
 
 ### Intro Lisp books
 * [The Little Schemer - 4th Edition](http://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992)
