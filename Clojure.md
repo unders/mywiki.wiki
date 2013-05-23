@@ -20,6 +20,9 @@
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
 * [clj-ns-browser](https://github.com/franks42/clj-ns-browser)
 
+### libs
+* [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
+
 ### Clojure libs docs
 * [clojuredocs](http://clojuredocs.org/)
 * [Clojure-doc contents](http://clojure-doc.org/articles/content.html)
