@@ -2,6 +2,7 @@
 * [javascript-front-end-grunt](http://spin.atomicobject.com/2013/05/13/javascript-front-end-grunt/)
 
 ### Libs
+* [HeliosJS is an in-memory graph database for modern browsers.](http://entrendipity.github.io/helios.js/)
 * [mouse-touch-pointer](http://smus.com/mouse-touch-pointer/)
 * [Googles Polymer is a new type of library for the web: polymer-project](http://polymer-project.appspot.com/)
 * [Lazy.js it a utility library for JavaScript, similar to Underscore but with one important difference: lazy evaluation](https://github.com/dtao/lazy.js)
