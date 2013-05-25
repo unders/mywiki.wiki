@@ -103,6 +103,7 @@
 * [Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/)
 
 ### Videos
+* [Concurrency-Clojure](http://www.infoq.com/presentations/Concurrency-Clojure)
 * [Clojure/ClojureScript: One Language to Rule the Web](http://www.youtube.com/watch?v=EpcNDd8nuYY)
 * [Codeschool - getting-started-with-clojure-part-1](http://www.codeschool.com/code_tv/getting-started-with-clojure-part-1)
 * [Clojure in the Field](http://www.infoq.com/presentations/Clojure-tips)
