@@ -19,6 +19,7 @@
 * [webrtc/basics](http://www.html5rocks.com/en/tutorials/webrtc/basics/)
 
 ### Videos
+* [Google I/O 2013 - The Chrome Packaged Apps State of the Nation](https://www.youtube.com/watch?v=f2tJRXDTMuY&list=PLg5dRHeDFEAWKN4weNJYDrC533aCVX7ME&index=6)
 * [Google I/O 2012 - The Next Evolution of Chrome Apps] (http://www.youtube.com/watch?v=j8oFAr1YR-0)
 * [Introduction to Chrome Apps](https://www.youtube.com/watch?v=wSEMg29QVmo)
 * [Building Awesome multi-window apps](https://developers.google.com/live/shows/9118010/)
