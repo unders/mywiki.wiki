@@ -10,8 +10,8 @@
 
 
 ### Game engines
-[iioengine](http://iioengine.com/)
-[Impact](http://impactjs.com/)
+* [iioengine](http://iioengine.com/)
+* [Impact](http://impactjs.com/)
 
 ### Articles
 * [using-dispatch-tables-to-avoid-conditionals-in-javascript](http://designpepper.com/blog/drips/using-dispatch-tables-to-avoid-conditionals-in-javascript)
