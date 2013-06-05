@@ -9,6 +9,10 @@
 * [Lazy.js it a utility library for JavaScript, similar to Underscore but with one important difference: lazy evaluation](https://github.com/dtao/lazy.js)
 
 
+### Game engines
+[iioengine](http://iioengine.com/)
+[Impact](http://impactjs.com/)
+
 ### Articles
 * [using-dispatch-tables-to-avoid-conditionals-in-javascript](http://designpepper.com/blog/drips/using-dispatch-tables-to-avoid-conditionals-in-javascript)
 * [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
