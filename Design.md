@@ -5,6 +5,7 @@
 * [html-css](http://learn.shayhowe.com/html-css/)
 * [advanced-html-css](http://learn.shayhowe.com/advanced-html-css/)
 * [CSS Tutorials from Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS/Tutorials)
+* [Scalable and Modular Architecture for CSS](http://smacss.com/)
 * [on writing css - many links](http://signaltower.co/2013/06/12/on-writing-css/)
 * [centering-elements-with-flexbox](http://coding.smashingmagazine.com/2013/05/22/centering-elements-with-flexbox/)
 * [A set of small, responsive CSS modules that you can use in every web project](http://purecss.io/)
