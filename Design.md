@@ -1,5 +1,6 @@
 ### CSS
 * [codeschool](http://www.codeschool.com/)
+* [html-css](http://learn.shayhowe.com/html-css/)
 * [advanced-html-css](http://learn.shayhowe.com/advanced-html-css/)
 * [CSS Tutorials from Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS/Tutorials)
 * [on writing css - many links](http://signaltower.co/2013/06/12/on-writing-css/)
