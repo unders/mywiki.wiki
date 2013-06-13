@@ -1,5 +1,6 @@
 ### CSS
 * [codeschool](http://www.codeschool.com/)
+* [advanced-html-css](http://learn.shayhowe.com/advanced-html-css/)
 * [on writing css - many links](http://signaltower.co/2013/06/12/on-writing-css/)
 * [centering-elements-with-flexbox](http://coding.smashingmagazine.com/2013/05/22/centering-elements-with-flexbox/)
 * [A set of small, responsive CSS modules that you can use in every web project](http://purecss.io/)
