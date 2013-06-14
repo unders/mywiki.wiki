@@ -40,14 +40,7 @@
 
 
 
-### ClojureScript
-* [Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
-* [Himera: ClojureScript compiler as web service](http://himera.herokuapp.com/index.html)
-* [Himera: ClojureScript synonyms to JavaScript](http://himera.herokuapp.com/synonym.html)
-* [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
-* [Leiningen plugin to make ClojureScript development easy](https://github.com/emezeske/lein-cljsbuild)
-* [Video: rich-hickey-unveils-clojurescript-5399498](http://blip.tv/clojure/rich-hickey-unveils-clojurescript-5399498)
-* [ClojureScript one](http://clojurescriptone.com/index.html)
+
 
 ### Clojure
 * [cheatsheet](http://clojure.org/cheatsheet)
