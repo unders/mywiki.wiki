@@ -10,11 +10,6 @@
 ### Articles
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
 
-### Emacs
-* [tutorials/emacs.html](http://clojure-doc.org/articles/tutorials/emacs.html)
-* [emacs-starter-kit](https://github.com/technomancy/emacs-starter-kit)
-* [Evil](http://gitorious.org/evil/pages/Home)
-* [Evil wiki](http://www.emacswiki.org/emacs/Evil)
 
 ### Clojure dev tools
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
