@@ -1,6 +1,12 @@
-### Articles
-* [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki/_pages)
-
 ### Node
 * [clojurescript-nodejs](http://mmcgrana.github.io/2011/09/clojurescript-nodejs.html)
 * [Nodifying your Clojure](http://narkisr.com/2013-05/node-cljs.html)
+
+### Links
+* [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
+* [ClojureScript one](http://clojurescriptone.com/index.html)
+* [Using JavaScript libraries in ClojureScript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
+* [Himera: ClojureScript compiler as web service](http://himera.herokuapp.com/index.html)
+* [Himera: ClojureScript synonyms to JavaScript](http://himera.herokuapp.com/synonym.html)
+* [Leiningen plugin to make ClojureScript development easy](https://github.com/emezeske/lein-cljsbuild)
+* [Video: rich-hickey-unveils-clojurescript-5399498](http://blip.tv/clojure/rich-hickey-unveils-clojurescript-5399498)
