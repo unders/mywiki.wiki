@@ -1,4 +1,4 @@
-### Scheme
+
 * [CHICKEN Scheme](http://call-cc.org/)
 * [Welcome to the Chicken wiki](http://wiki.call-cc.org/)
 *[The CHICKEN User's Manual](http://wiki.call-cc.org/man/4/The%20User%27s%20Manual)
