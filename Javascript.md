@@ -30,3 +30,4 @@
 ### Online videos
 * [ChromeDevelopers](http://www.youtube.com/user/ChromeDevelopers)
 * [Grunt JavaScript Automation for the Lazy Developer](http://www.youtube.com/watch?v=bntNYzCrzvE)
+* [Hey Underscore, You're Doing It Wrong!](http://www.youtube.com/watch?v=m3svKOdZijA)
