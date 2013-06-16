@@ -12,6 +12,7 @@
 * [wu.js - A lazy, functional Javascript library that ain't nuthin' ta f*ck wit.](http://fitzgen.github.io/wu.js/)
 * [Functional Javascript](http://osteele.com/sources/javascript/functional/)
 * [underscorejs](http://underscorejs.org/)
+* [Like underscore.js, but lazier ](https://github.com/dtao/lazy.js)
 
 
 ### Game engines
