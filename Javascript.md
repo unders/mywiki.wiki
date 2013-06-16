@@ -9,6 +9,7 @@
 * [Googles Polymer is a new type of library for the web: polymer-project](http://polymer-project.appspot.com/)
 * [Lazy.js it a utility library for JavaScript, similar to Underscore but with one important difference: lazy evaluation](https://github.com/dtao/lazy.js)
 * [Ladda: Buttons with built-in loading indicators.](https://github.com/hakimel/Ladda)
+* [wu.js - A lazy, functional Javascript library that ain't nuthin' ta f*ck wit.](http://fitzgen.github.io/wu.js/)
 
 
 ### Game engines
