@@ -6,6 +6,7 @@
 * [labrepl](https://github.com/relevance/labrepl)
 * [A short series of tutorials on ClojureScript- modern-cljs](https://github.com/magomimmo/modern-cljs)
 * [ClojureScript One](http://clojurescriptone.com/index.html)
+* [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
 
 ### Articles
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
