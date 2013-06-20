@@ -68,6 +68,9 @@
 * [The Joy of Clojure 2ed: Thinking the Clojure Way - Fall 2013](http://www.manning.com/fogus2/)
 * [clj-data-analysis](http://www.ericrochester.com/pages/announcements/clj-data-analysis/index.html)
 
+### Screencasts
+* [lispcasts](http://blip.tv/lispcast)
+
 
 ### Videos
 * [Concurrency-Clojure](http://www.infoq.com/presentations/Concurrency-Clojure)
