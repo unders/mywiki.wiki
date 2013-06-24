@@ -22,6 +22,7 @@
 ### Articles
 * [using-dispatch-tables-to-avoid-conditionals-in-javascript](http://designpepper.com/blog/drips/using-dispatch-tables-to-avoid-conditionals-in-javascript)
 * [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
+* [Effectively Managing Memory at Gmail scale](http://www.html5rocks.com/en/tutorials/memory/effectivemanagement/)
 
 ### Online book
 * [Documentation of chrome-developer-tools](https://developers.google.com/chrome-developer-tools/)
