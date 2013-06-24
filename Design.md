@@ -2,6 +2,7 @@
 * [thoughtbots design-for-developers-resources](https://learn.thoughtbot.com/design-for-developers-resources)
 
 ### CSS
+* [Beginning HTML & CSS](https://learn.thoughtbot.com/html-css)
 * [Object-Oriented CSS](http://oocss.org/)
 * [codeschool](http://www.codeschool.com/)
 * [codecademy/web](http://www.codecademy.com/tracks/web)
