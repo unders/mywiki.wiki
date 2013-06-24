@@ -60,6 +60,7 @@
 * [Lening](http://leiningen.org/)
 * [Immutant - Immutant is an application server for Clojure.](http://immutant.org/)
 * [lightning-fast-startup-times-for-clojure-programs](http://eigenhombre.com/Clojure/2012/11/16/lightning-fast-startup-times-for-clojure-programs/)
+[clj-time - A date and time library for Clojure, wrapping the Joda Time library.](https://github.com/clj-time/clj-time)
 
 ### ZeroMQ
 * [zeromq-and-clojure-a-brief-introduction](http://antoniogarrote.wordpress.com/2010/09/08/zeromq-and-clojure-a-brief-introduction/)
