@@ -5,6 +5,7 @@
 * [The Little Schemer online book](http://www.ccs.neu.edu/home/matthias/BTLS/)
 
 ### Advance books
+* [The-Metaobject-Protocol-Gregor-Kiczales - This book details the meta-object protocol, the framework on which the Common Lisp object system (CLOS) is based.](http://www.amazon.com/The-Metaobject-Protocol-Gregor-Kiczales/dp/0262610744)
 * [The Reasoned Schemer](http://mitpress.mit.edu/books/reasoned-schemer)
 * [online pdf: essentials_of_programming_languages_friedman](http://dl.taq.ir/computer/essentials_of_programming_languages_friedman.pdf)
 * [Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/)
