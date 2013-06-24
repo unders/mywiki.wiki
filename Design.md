@@ -1,3 +1,6 @@
+### Must reads
+* [thoughtbots design-for-developers-resources](https://learn.thoughtbot.com/design-for-developers-resources)
+
 ### CSS
 * [Object-Oriented CSS](http://oocss.org/)
 * [codeschool](http://www.codeschool.com/)
