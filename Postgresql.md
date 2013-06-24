@@ -1,3 +1,6 @@
+### Tutorials
+* [Thoughtbots Postgres links](https://learn.thoughtbot.com/sql)
+
 #### Commands
 
     psql -l -U root # list all databases
