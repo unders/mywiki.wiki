@@ -19,3 +19,6 @@
 * [Himera: ClojureScript synonyms to JavaScript](http://himera.herokuapp.com/synonym.html)
 * [Leiningen plugin to make ClojureScript development easy](https://github.com/emezeske/lein-cljsbuild)
 * [Video: rich-hickey-unveils-clojurescript-5399498](http://blip.tv/clojure/rich-hickey-unveils-clojurescript-5399498)
+
+### Video
+* [David Nolen: ClojureScript: Lisp's Revenge](http://vimeo.com/68334908)
