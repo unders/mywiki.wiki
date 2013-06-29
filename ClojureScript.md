@@ -3,6 +3,9 @@
 * [clojurescript-nodejs](http://mmcgrana.github.io/2011/09/clojurescript-nodejs.html)
 * [Nodifying your Clojure](http://narkisr.com/2013-05/node-cljs.html)
 
+### Channels
+* [ClojureScript gets async, coroutining, and escapes from callback hell all at once](https://gist.github.com/swannodette/5882323)
+
 
 ### Links
 * [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
