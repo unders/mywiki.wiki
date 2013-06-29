@@ -7,6 +7,7 @@
 * [A short series of tutorials on ClojureScript- modern-cljs](https://github.com/magomimmo/modern-cljs)
 * [ClojureScript One](http://clojurescriptone.com/index.html)
 * [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
+* [clojure-in-15-minutes](http://adambard.com/blog/clojure-in-15-minutes/)
 
 ### Articles
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
