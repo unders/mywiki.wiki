@@ -3,6 +3,9 @@
 * [clojurescript-nodejs](http://mmcgrana.github.io/2011/09/clojurescript-nodejs.html)
 * [Nodifying your Clojure](http://narkisr.com/2013-05/node-cljs.html)
 
+### Compilation
+* [Compiling Clojure to Javascript series](http://blog.fogus.me/tag/clj-compilation/)
+
 ### Channels
 * [ClojureScript gets async, coroutining, and escapes from callback hell all at once](https://gist.github.com/swannodette/5882323)
 * [This walkthrough introduces the core concepts of core.async.](https://github.com/clojure/core.async/blob/master/examples/walkthrough.clj)
