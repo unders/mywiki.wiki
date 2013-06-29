@@ -5,6 +5,7 @@
 
 ### Channels
 * [ClojureScript gets async, coroutining, and escapes from callback hell all at once](https://gist.github.com/swannodette/5882323)
+* [This walkthrough introduces the core concepts of core.async.](https://github.com/clojure/core.async/blob/master/examples/walkthrough.clj)
 
 
 ### Links
