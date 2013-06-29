@@ -24,6 +24,7 @@
 * [using-dispatch-tables-to-avoid-conditionals-in-javascript](http://designpepper.com/blog/drips/using-dispatch-tables-to-avoid-conditionals-in-javascript)
 * [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
 * [Effectively Managing Memory at Gmail scale](http://www.html5rocks.com/en/tutorials/memory/effectivemanagement/)
+* [online slideshow: Bodil Stokke: What Every Hipster Should Know About Functional Programming](http://bodil.org/hipster/#/1)
 
 ### Online book
 * [Documentation of chrome-developer-tools](https://developers.google.com/chrome-developer-tools/)
@@ -37,3 +38,4 @@
 * [ChromeDevelopers](http://www.youtube.com/user/ChromeDevelopers)
 * [Grunt JavaScript Automation for the Lazy Developer](http://www.youtube.com/watch?v=bntNYzCrzvE)
 * [Hey Underscore, You're Doing It Wrong!](http://www.youtube.com/watch?v=m3svKOdZijA)
+* [Bodil Stokke: What Every Hipster Should Know About Functional Programming](http://vimeo.com/68331937)
