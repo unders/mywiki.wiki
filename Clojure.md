@@ -11,6 +11,7 @@
 ### Articles
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
 * [Clojure - Functional Programming for the JVM](http://java.ociweb.com/mark/clojure/article.html)
+* [CLOJURE.CORE: BATTERIES (ALMOST) INCLUDED](http://adambard.com/blog/clojure-batteries-included/)
 
 
 ### Clojure dev tools
