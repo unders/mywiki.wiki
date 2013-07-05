@@ -14,7 +14,7 @@
 * [Clojure - Functional Programming for the JVM](http://java.ociweb.com/mark/clojure/article.html)
 * [CLOJURE.CORE: BATTERIES (ALMOST) INCLUDED](http://adambard.com/blog/clojure-batteries-included/)
 * [slurp-and-spit](http://www.brandonbloom.name/blog/2013/06/26/slurp-and-spit/)
-
+* [clojure-core-dot-async-and-go-a-code-comparison](http://blog.drewolson.org/blog/2013/07/04/clojure-core-dot-async-and-go-a-code-comparison/)
 
 ### Clojure dev tools
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
