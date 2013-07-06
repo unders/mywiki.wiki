@@ -9,6 +9,7 @@
 * [css3-transitions-thank-god-specification](http://coding.smashingmagazine.com/2013/04/26/css3-transitions-thank-god-specification)
 * [Transitional Interfaces](https://medium.com/design-ux/926eb80d64e3)
 * [Meaningful Transitions](http://www.ui-transitions.com/#home)
+* [css-transitions](http://blog.alexmaccaw.com/css-transitions)
 
 ### Flexbox
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
