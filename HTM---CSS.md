@@ -5,6 +5,10 @@
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
 * [Flexbox cheatsheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
 * [css-flexbox](http://dev.w3.org/csswg/css-flexbox/)
+* [a-guide-to-flexbox](http://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [flexplorer](http://bennettfeely.com/flexplorer/)
+* [using-flexbox](http://css-tricks.com/using-flexbox/)
+* [using-flexbox demo on CodePen](http://codepen.io/chriscoyier/pen/zlntC)
 
 ### HTML
 * [html-inspector - HTML Inspector is a code quality tool to help you and your team write better markup.](https://github.com/philipwalton/html-inspector)
