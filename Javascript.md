@@ -2,6 +2,7 @@
 * [javascript-front-end-grunt](http://spin.atomicobject.com/2013/05/13/javascript-front-end-grunt/)
 * [building-a-javascript-library-with-grunt-js](http://flippinawesome.org/2013/07/01/building-a-javascript-library-with-grunt-js)
 * [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
+* [grunt-webfont](https://github.com/sapegin/grunt-webfont)
 
 ### Functional Javascript
 * [get-functional-with-underscore-contrib](http://darrenknewton.com/2013/05/05/get-functional-with-underscore-contrib)
