@@ -4,13 +4,15 @@
 ### Flexbox
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
 * [Flexbox cheatsheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
-* [css-flexbox](http://dev.w3.org/csswg/css-flexbox/)
+* [w3 CSS Flexible Box Layout Module](http://dev.w3.org/csswg/css-flexbox/)
 * [a-guide-to-flexbox](http://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 * [flexplorer](http://bennettfeely.com/flexplorer/)
 * [using-flexbox](http://css-tricks.com/using-flexbox/)
 * [using-flexbox demo on CodePen](http://codepen.io/chriscoyier/pen/zlntC)
 * [Dive into Flexbox](http://weblog.bocoup.com/dive-into-flexbox/)
 * [flexbox-basics by Opera](http://dev.opera.com/articles/view/flexbox-basics/)
+* [flexbox playground and code generator](http://the-echoplex.net/flexyboxes/)
+* [mozilla Flexible_boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes)
 
 ### HTML
 * [html-inspector - HTML Inspector is a code quality tool to help you and your team write better markup.](https://github.com/philipwalton/html-inspector)
