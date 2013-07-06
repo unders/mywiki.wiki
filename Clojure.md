@@ -83,6 +83,7 @@
 * [Clojure/ClojureScript: One Language to Rule the Web](http://www.youtube.com/watch?v=EpcNDd8nuYY)
 * [Codeschool - getting-started-with-clojure-part-1](http://www.codeschool.com/code_tv/getting-started-with-clojure-part-1)
 * [Clojure in the Field](http://www.infoq.com/presentations/Clojure-tips)
+* [Clojure-Large-scale-patterns-techniques](http://www.infoq.com/presentations/Clojure-Large-scale-patterns-techniques)
 
 ### Lisp books online
 * [Structure and Interpretation of Computer Programs](http://www.readability.com/articles/giohiuhg)
