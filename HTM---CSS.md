@@ -9,6 +9,8 @@
 * [flexplorer](http://bennettfeely.com/flexplorer/)
 * [using-flexbox](http://css-tricks.com/using-flexbox/)
 * [using-flexbox demo on CodePen](http://codepen.io/chriscoyier/pen/zlntC)
+* [Dive into Flexbox](http://weblog.bocoup.com/dive-into-flexbox/)
+* [flexbox-basics by Opera](http://dev.opera.com/articles/view/flexbox-basics/)
 
 ### HTML
 * [html-inspector - HTML Inspector is a code quality tool to help you and your team write better markup.](https://github.com/philipwalton/html-inspector)
