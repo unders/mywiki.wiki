@@ -21,6 +21,7 @@
 * [Stream Updates with Server-Sent Events](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
 
 ### Libs
+* [Toolkit for building a bash-like shell in the browser](https://github.com/sdether/josh.js)
 * [JSDB is a collection of the best javascript libraries](http://www.jsdb.io/?sort=trending)
 * [Transit - Super-smooth CSS transitions & transformations for jQuery](http://ricostacruz.com/jquery.transit/)
 * [HeliosJS is an in-memory graph database for modern browsers.](http://entrendipity.github.io/helios.js/)
