@@ -24,7 +24,6 @@
 ### Articles
 * [thoughtbots javascript links](https://learn.thoughtbot.com/javascript)
 * [using-dispatch-tables-to-avoid-conditionals-in-javascript](http://designpepper.com/blog/drips/using-dispatch-tables-to-avoid-conditionals-in-javascript)
-
 * [Effectively Managing Memory at Gmail scale](http://www.html5rocks.com/en/tutorials/memory/effectivemanagement/)
 * [online slideshow: Bodil Stokke: What Every Hipster Should Know About Functional Programming](http://bodil.org/hipster/#/1)
 
