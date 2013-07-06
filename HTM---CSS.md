@@ -5,7 +5,10 @@
 * [thoughtbots design-for-developers-resources](https://learn.thoughtbot.com/design-for-developers-resources)
 
 ### CSS3 Transitions
+* [W3 specification css-transitions](http://dev.w3.org/csswg/css-transitions/)
 * [css3-transitions-thank-god-specification](http://coding.smashingmagazine.com/2013/04/26/css3-transitions-thank-god-specification)
+* [Transitional Interfaces](https://medium.com/design-ux/926eb80d64e3)
+* [Meaningful Transitions](http://www.ui-transitions.com/#home)
 
 ### Flexbox
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
