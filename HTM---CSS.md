@@ -4,6 +4,9 @@
 ### Must reads
 * [thoughtbots design-for-developers-resources](https://learn.thoughtbot.com/design-for-developers-resources)
 
+### CSS3 Transitions
+* [css3-transitions-thank-god-specification](http://coding.smashingmagazine.com/2013/04/26/css3-transitions-thank-god-specification)
+
 ### Flexbox
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
 * [Flexbox cheatsheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
