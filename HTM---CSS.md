@@ -1,5 +1,6 @@
 ### HTML5 
 * [http://platform.html5.org/](http://platform.html5.org/)
+* [http://www.html5rocks.com/en/resources](http://www.html5rocks.com/en/resources)
 
 ### Tutorial
 * [Emergent Web Technologies - great tutorials](http://iam.colum.edu/Jon.Petto/classes/ewt/)
