@@ -6,6 +6,9 @@
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
 
+### Regular Expressions
+* [javascript-regular-expression-enlightenment](http://tech.pro/tutorial/1214/javascript-regular-expression-enlightenment)
+
 ### Animation
 * [Animate.css](https://github.com/daneden/animate.css)
 
