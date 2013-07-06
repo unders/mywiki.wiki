@@ -27,6 +27,7 @@
 * [Functional Javascript](http://osteele.com/sources/javascript/functional/)
 * [underscorejs](http://underscorejs.org/)
 * [Like underscore.js, but lazier ](https://github.com/dtao/lazy.js)
+* [momentjs - A 5.5kb javascript date library for parsing, validating, manipulating, and formatting dates.](http://momentjs.com/)
 
 
 ### Game engines
