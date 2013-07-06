@@ -12,6 +12,7 @@
 
 ### Regular Expressions
 * [javascript-regular-expression-enlightenment](http://tech.pro/tutorial/1214/javascript-regular-expression-enlightenment)
+* [Video Regular Expressions](http://www.youtube.com/watch?v=EkluES9Rvak)
 
 ### Animation
 * [Animate.css](https://github.com/daneden/animate.css)
