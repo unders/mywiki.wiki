@@ -6,6 +6,9 @@
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
 
+### Animation
+* [Animate.css](https://github.com/daneden/animate.css)
+
 ### Libs
 * [JSDB is a collection of the best javascript libraries](http://www.jsdb.io/?sort=trending)
 * [Transit - Super-smooth CSS transitions & transformations for jQuery](http://ricostacruz.com/jquery.transit/)
