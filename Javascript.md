@@ -3,6 +3,9 @@
 * [building-a-javascript-library-with-grunt-js](http://flippinawesome.org/2013/07/01/building-a-javascript-library-with-grunt-js)
 * [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
 
+### Functional Javascript
+* [get-functional-with-underscore-contrib](http://darrenknewton.com/2013/05/05/get-functional-with-underscore-contrib)
+
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
 
