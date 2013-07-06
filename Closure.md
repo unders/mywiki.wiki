@@ -1,3 +1,5 @@
 * [Closure Tools](https://developers.google.com/closure/)
 * [online closure compiler](http://closure-compiler.appspot.com/home)
 * [closurecheatsheet](http://www.closurecheatsheet.com/)
+* [Closure API Reference](http://docs.closure-library.googlecode.com/git/index.html)
+* [Closure UI demos](http://closure-library.googlecode.com/git/closure/goog/demos/index.html)
