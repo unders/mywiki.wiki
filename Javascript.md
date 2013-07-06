@@ -1,5 +1,7 @@
-### Tools
+### Grunt
 * [javascript-front-end-grunt](http://spin.atomicobject.com/2013/05/13/javascript-front-end-grunt/)
+* [building-a-javascript-library-with-grunt-js](http://flippinawesome.org/2013/07/01/building-a-javascript-library-with-grunt-js)
+* [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
 
 ### Libs
 * [JSDB is a collection of the best javascript libraries](http://www.jsdb.io/?sort=trending)
@@ -22,7 +24,7 @@
 ### Articles
 * [thoughtbots javascript links](https://learn.thoughtbot.com/javascript)
 * [using-dispatch-tables-to-avoid-conditionals-in-javascript](http://designpepper.com/blog/drips/using-dispatch-tables-to-avoid-conditionals-in-javascript)
-* [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
+
 * [Effectively Managing Memory at Gmail scale](http://www.html5rocks.com/en/tutorials/memory/effectivemanagement/)
 * [online slideshow: Bodil Stokke: What Every Hipster Should Know About Functional Programming](http://bodil.org/hipster/#/1)
 
