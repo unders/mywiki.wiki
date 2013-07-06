@@ -3,6 +3,9 @@
 * [building-a-javascript-library-with-grunt-js](http://flippinawesome.org/2013/07/01/building-a-javascript-library-with-grunt-js)
 * [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
 
+### Worker
+* [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
+
 ### Libs
 * [JSDB is a collection of the best javascript libraries](http://www.jsdb.io/?sort=trending)
 * [Transit - Super-smooth CSS transitions & transformations for jQuery](http://ricostacruz.com/jquery.transit/)
