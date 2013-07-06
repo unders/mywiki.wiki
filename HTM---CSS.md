@@ -3,6 +3,7 @@
 
 ### Flexbox
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
+* [Flexbox cheatsheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
 
 ### HTML
 * [html-inspector - HTML Inspector is a code quality tool to help you and your team write better markup.](https://github.com/philipwalton/html-inspector)
