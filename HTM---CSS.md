@@ -1,6 +1,9 @@
 ### Must reads
 * [thoughtbots design-for-developers-resources](https://learn.thoughtbot.com/design-for-developers-resources)
 
+# HTML
+* [html-inspector - HTML Inspector is a code quality tool to help you and your team write better markup.](https://github.com/philipwalton/html-inspector)
+
 ### CSS
 * [Beginning HTML & CSS](https://learn.thoughtbot.com/html-css)
 * [Object-Oriented CSS](http://oocss.org/)
