@@ -16,6 +16,9 @@
 ### Animation
 * [Animate.css](https://github.com/daneden/animate.css)
 
+### SSE
+* [Stream Updates with Server-Sent Events](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
+
 ### Libs
 * [JSDB is a collection of the best javascript libraries](http://www.jsdb.io/?sort=trending)
 * [Transit - Super-smooth CSS transitions & transformations for jQuery](http://ricostacruz.com/jquery.transit/)
