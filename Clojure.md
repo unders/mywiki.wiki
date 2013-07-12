@@ -14,12 +14,17 @@
 * [Clojure - Functional Programming for the JVM](http://java.ociweb.com/mark/clojure/article.html)
 * [CLOJURE.CORE: BATTERIES (ALMOST) INCLUDED](http://adambard.com/blog/clojure-batteries-included/)
 * [slurp-and-spit](http://www.brandonbloom.name/blog/2013/06/26/slurp-and-spit/)
+
+### Core.async
 * [clojure-core-dot-async-and-go-a-code-comparison](http://blog.drewolson.org/blog/2013/07/04/clojure-core-dot-async-and-go-a-code-comparison/)
 * [core.async walkthrough ](https://github.com/clojure/core.async/blob/master/examples/walkthrough.clj)
 * [Clojure, core.async and the Lisp Advantage](http://www.leonardoborges.com/writings/2013/07/06/clojure-core-dot-async-lisp-advantage/)
 * [Rock Paper Scissors with core.async](http://tech.puredanger.com/2013/07/10/rps-core-async)
 * [core.async and Blocking IO](http://martintrojer.github.io/clojure/2013/07/07/coreasync-and-blocking-io/)
 * [Code Read of core.async Timeouts](http://hueypetersen.com/posts/2013/07/10/code-read-of-core-async-timeouts/)
+
+### Reducers
+* [reducers-a-library-and-model-for-collection-processing.html](http://clojure.com/blog/2012/05/08/reducers-a-library-and-model-for-collection-processing.html)
 
 ### Clojure dev tools
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
