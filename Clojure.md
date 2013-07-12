@@ -17,6 +17,7 @@
 * [clojure-core-dot-async-and-go-a-code-comparison](http://blog.drewolson.org/blog/2013/07/04/clojure-core-dot-async-and-go-a-code-comparison/)
 * [core.async walkthrough ](https://github.com/clojure/core.async/blob/master/examples/walkthrough.clj)
 * [Clojure, core.async and the Lisp Advantage](http://www.leonardoborges.com/writings/2013/07/06/clojure-core-dot-async-lisp-advantage/)
+* [Rock Paper Scissors with core.async](http://tech.puredanger.com/2013/07/10/rps-core-async)
 
 ### Clojure dev tools
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
