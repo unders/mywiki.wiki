@@ -23,7 +23,7 @@
 * [core.async and Blocking IO](http://martintrojer.github.io/clojure/2013/07/07/coreasync-and-blocking-io/)
 * [Code Read of core.async Timeouts](http://hueypetersen.com/posts/2013/07/10/code-read-of-core-async-timeouts/)
 
-### Reducers
+### clojure.core.reducers
 * [reducers-a-library-and-model-for-collection-processing.html](http://clojure.com/blog/2012/05/08/reducers-a-library-and-model-for-collection-processing.html)
 
 ### Clojure dev tools
