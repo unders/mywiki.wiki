@@ -1,4 +1,5 @@
 ### HTML5 
+* [HTML5 resources on Mozilla](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
 * [http://platform.html5.org/](http://platform.html5.org/)
 * [http://www.html5rocks.com/en/resources](http://www.html5rocks.com/en/resources)
 
