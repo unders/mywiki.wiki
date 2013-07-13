@@ -1,4 +1,5 @@
 * [JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference?redirectlocale=en-US&redirectslug=JavaScript%2FReference)
+* [JavaScript Resources on Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript?redirectlocale=en-US&redirectslug=JavaScript)
 
 ### Grunt
 * [javascript-front-end-grunt](http://spin.atomicobject.com/2013/05/13/javascript-front-end-grunt/)
