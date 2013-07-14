@@ -14,3 +14,5 @@
 * [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
 * [Clojurescript source code on gitray](http://gitray.com/Clojure/clojurescript)
 * [Compare with JavaScript](http://himera.herokuapp.com/synonym.html)
+* [Clojure/ClojureScript: One Language to Rule the Web](http://stuartsierra.com/download/2013-04-03-clojurescript-phillyete.html)
+* [using-javascript-and-clojurescript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
