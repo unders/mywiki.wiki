@@ -29,14 +29,22 @@
 * [CSS Reference 1](http://devdocs.io/css/)
 * [CSS Reference 2](http://dochub.io/#css/)
 
-#### JavaScript
+#### [[JavaScript | HTM---CSS]]
 * [JavaScript Reference 1](http://devdocs.io/javascript/)
 * [JavaScript Reference 2](http://dochub.io/#javascript/)
 * [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference?redirectlocale=en-US&redirectslug=JavaScript%2FReference)
 * [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 * [Functional-programming](https://github.com/bebraw/jswiki/wiki/Functional-programming)
 * [eloquentjavascript](http://eloquentjavascript.net/contents.html)
+* [idiomatic.js](https://github.com/rwldrn/idiomatic.js)
 
 #### DOM
 * [DOM Reference 1](http://devdocs.io/dom/)
 * [Dom Reference 2](http://dochub.io/#dom/)
+
+#### CoffeeScript
+* [coffeescriptcookbook](http://coffeescriptcookbook.com/)
+* [The Little Book on CoffeeScript](http://arcturo.github.io/library/coffeescript/)
+
+#### Node
+* [masteringnode/book](http://visionmedia.github.io/masteringnode/book.html)
