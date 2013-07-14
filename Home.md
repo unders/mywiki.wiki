@@ -29,7 +29,7 @@
 * [CSS Reference 1](http://devdocs.io/css/)
 * [CSS Reference 2](http://dochub.io/#css/)
 
-#### [[JavaScript | HTM---CSS]]
+#### [[JavaScript | JavaScript]]
 * [JavaScript Reference 1](http://devdocs.io/javascript/)
 * [JavaScript Reference 2](http://dochub.io/#javascript/)
 * [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference?redirectlocale=en-US&redirectslug=JavaScript%2FReference)
