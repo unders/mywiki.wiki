@@ -12,6 +12,7 @@
 
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
+* [concurrency-in-javascript](http://typedarray.org/concurrency-in-javascript/)
 
 ### Regular Expressions
 * [javascript-regular-expression-enlightenment](http://tech.pro/tutorial/1214/javascript-regular-expression-enlightenment)
