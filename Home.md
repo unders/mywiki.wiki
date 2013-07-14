@@ -19,13 +19,17 @@
 * [using-javascript-and-clojurescript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
 
 #### [[HTML | HTM---CSS]]
-* [HTML reference](http://devdocs.io/html/)
+* [HTML reference 1](http://devdocs.io/html/)
+* [HTML Reference 2](http://dochub.io/#html/)
 
 #### [[CSS | HTM---CSS]]
-* [CSS Reference](http://devdocs.io/css/)
+* [CSS Reference 1](http://devdocs.io/css/)
+* [CSS Reference 2](http://dochub.io/#css/)
 
 #### JavaScript
-* [JavaScript Reference](http://devdocs.io/javascript/)
+* [JavaScript Reference 1](http://devdocs.io/javascript/)
+* [JavaScript Reference 2](http://dochub.io/#javascript/)
 
 #### DOM
-* [DOM Reference](http://devdocs.io/dom/)
+* [DOM Reference 1](http://devdocs.io/dom/)
+* [Dom Reference 2](http://dochub.io/#dom/)
