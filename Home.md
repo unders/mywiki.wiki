@@ -19,8 +19,11 @@
 * [using-javascript-and-clojurescript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
 
 #### [[HTML | HTM---CSS]]
+* [HTML5 Specifications](http://platform.html5.org/)
 * [HTML reference 1](http://devdocs.io/html/)
 * [HTML Reference 2](http://dochub.io/#html/)
+* [Mozilla HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
+* [HTML5 Rocks resources](http://www.html5rocks.com/en/resources)
 
 #### [[CSS | HTM---CSS]]
 * [CSS Reference 1](http://devdocs.io/css/)
@@ -29,6 +32,10 @@
 #### JavaScript
 * [JavaScript Reference 1](http://devdocs.io/javascript/)
 * [JavaScript Reference 2](http://dochub.io/#javascript/)
+* [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference?redirectlocale=en-US&redirectslug=JavaScript%2FReference)
+* [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
+* [Functional-programming](https://github.com/bebraw/jswiki/wiki/Functional-programming)
+* [eloquentjavascript](http://eloquentjavascript.net/contents.html)
 
 #### DOM
 * [DOM Reference 1](http://devdocs.io/dom/)
