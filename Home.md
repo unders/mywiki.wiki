@@ -6,6 +6,7 @@
 * [Welcome to the community-driven documentation](http://clojure-doc.org/)
 * [Clojars](https://clojars.org/)
 * [clojuresphere - Browse the open-source Clojure ecosystem](http://www.clojuresphere.com/)
+* [clojure-toolbox - A categorised directory of libraries and tools for Clojure](http://www.clojure-toolbox.com/)
 * [clojure style guide](https://github.com/bbatsov/clojure-style-guide)
 * [Clojure on Reddit](http://www.reddit.com/r/Clojure)
 
