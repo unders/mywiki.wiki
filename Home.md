@@ -5,6 +5,7 @@
 * [clojure_contrib](http://clojuredocs.org/clojure_contrib)
 * [Welcome to the community-driven documentation](http://clojure-doc.org/)
 * [Clojars](https://clojars.org/)
+* [clojuresphere - Browse the open-source Clojure ecosystem](http://www.clojuresphere.com/)
 * [clojure style guide](https://github.com/bbatsov/clojure-style-guide)
 * [Clojure on Reddit](http://www.reddit.com/r/Clojure)
 
