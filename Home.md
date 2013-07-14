@@ -1,1 +1,1 @@
-[[Pages | _pages]]
+[[Clojure | _clojure]]
