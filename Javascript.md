@@ -26,6 +26,7 @@
 * [Stream Updates with Server-Sent Events](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
 
 ### Libs
+* [Mousetrap - A simple library for handling keyboard shortcuts in Javascript](http://craig.is/killing/mice)
 * [Toolkit for building a bash-like shell in the browser](https://github.com/sdether/josh.js)
 * [JSDB is a collection of the best javascript libraries](http://www.jsdb.io/?sort=trending)
 * [Transit - Super-smooth CSS transitions & transformations for jQuery](http://ricostacruz.com/jquery.transit/)
