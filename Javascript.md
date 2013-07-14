@@ -9,6 +9,7 @@
 
 ### Functional Javascript
 * [get-functional-with-underscore-contrib](http://darrenknewton.com/2013/05/05/get-functional-with-underscore-contrib)
+* [why-curry-helps](http://hughfdjackson.com/javascript/2013/07/06/why-curry-helps/)
 
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
