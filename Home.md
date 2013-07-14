@@ -1,8 +1,12 @@
 #### [[Clojure | Clojure]]
+* [Cheat Sheet](http://clojure.org/cheatsheet)
 * [Clojure Reference Documentation](http://clojure.org/documentation)
 * [Quick Ref for Clojure Core](http://clojuredocs.org/quickref/Clojure%20Core)
 * [clojure_contrib](http://clojuredocs.org/clojure_contrib)
 * [Welcome to the community-driven documentation](http://clojure-doc.org/)
+* [Clojars](https://clojars.org/)
+* [clojure style guide](https://github.com/bbatsov/clojure-style-guide)
+* [Clojure on Reddit](http://www.reddit.com/r/Clojure)
 
 #### [[ ClojureScript | ClojureScript]]
 * [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
