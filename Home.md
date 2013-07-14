@@ -1,1 +1,1 @@
-[[Clojure | _Clojure]]
+[[Clojure | Clojure]]
