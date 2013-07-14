@@ -4,6 +4,7 @@
 * [Quick Ref for Clojure Core](http://clojuredocs.org/quickref/Clojure%20Core)
 * [clojure_contrib](http://clojuredocs.org/clojure_contrib)
 * [Welcome to the community-driven documentation](http://clojure-doc.org/)
+* [Clojure resources](http://clojurewebdev.com/resources.html)
 * [Clojars](https://clojars.org/)
 * [clojuresphere - Browse the open-source Clojure ecosystem](http://www.clojuresphere.com/)
 * [clojure-toolbox - A categorised directory of libraries and tools for Clojure](http://www.clojure-toolbox.com/)
