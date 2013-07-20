@@ -34,6 +34,7 @@
 * [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems/)
 * [Golden Ratio Typography Calculator](http://www.pearsonified.com/typography/)
 * [Font-Awesome/cheatsheet](http://fortawesome.github.io/Font-Awesome/cheatsheet/)
+* [Effeckt.css](https://github.com/h5bp/Effeckt.css)
 * [Learn HTML & CSS in one easy to use guide](http://learn.shayhowe.com/html-css/)
 * [Learn Advanced HTML & CSS with one useful guide](http://learn.shayhowe.com/advanced-html-css/)
 
