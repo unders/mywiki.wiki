@@ -51,6 +51,10 @@
 * [A set of small, responsive CSS modules that you can use in every web project](http://purecss.io/)
 * [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems)
 
+### CSS REM
+* [font-size-with-rem](http://snook.ca/archives/html_and_css/font-size-with-rem)
+* [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems/)
+
 ### Articles
 * [text-align-justify-and-rwd](http://www.barrelny.com/blog/text-align-justify-and-rwd)
 
