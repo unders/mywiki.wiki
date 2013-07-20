@@ -1,3 +1,6 @@
+### Frontend
+* [Lineman helps you build fat-client JavaScript apps](https://github.com/testdouble/lineman)
+
 #### [[Clojure | Clojure]]
 * [Cheat Sheet](http://clojure.org/cheatsheet)
 * [Clojure Reference Documentation](http://clojure.org/documentation)
