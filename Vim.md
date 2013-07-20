@@ -1,5 +1,7 @@
 ### Plugins
 * [zencoding-vim](https://github.com/mattn/zencoding-vim)
+* [Emmet](http://emmet.io/)
+
 ### Articles
 * [thoughtbots Vim links](https://learn.thoughtbot.com/vim)
 
