@@ -1,3 +1,7 @@
+### Chrome Tools
+* [turn-chrome-developer-tools-into-an-ide](http://gregrickaby.com/turn-chrome-developer-tools-into-an-ide/)
+* [chrome-workspaces-edit-source-from-the-chrome-dev-tools](http://odetocode.com/blogs/scott/archive/2013/07/15/chrome-workspaces-edit-source-from-the-chrome-dev-tools.aspx)
+
 ### Store
 * [Google chrome docs](https://developers.google.com/chrome/)
 
