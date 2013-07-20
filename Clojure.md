@@ -27,6 +27,7 @@
 * [Code Read of core.async Timeouts](http://hueypetersen.com/posts/2013/07/10/code-read-of-core-async-timeouts/)
 * [escaping-callback-hell-with-core-async](http://bryangilbert.com/code/2013/07/19/escaping-callback-hell-with-core-async/)
 * [clojurescript-core-async-todos.html](http://rigsomelight.com/2013/07/18/clojurescript-core-async-todos.html)
+* [code-read-of-core-async-timeouts](http://hueypetersen.com/posts/2013/07/10/code-read-of-core-async-timeouts/)
 
 ### clojure.core.reducers
 * [reducers-a-library-and-model-for-collection-processing.html](http://clojure.com/blog/2012/05/08/reducers-a-library-and-model-for-collection-processing.html)
