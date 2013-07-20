@@ -66,3 +66,4 @@
 
 ### Blog inspiration
 * [Ian Storm Taylor](http://ianstormtaylor.com/)
+* [hakim](http://hakim.se/)
