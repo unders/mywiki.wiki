@@ -53,6 +53,7 @@
 * [centering-elements-with-flexbox](http://coding.smashingmagazine.com/2013/05/22/centering-elements-with-flexbox/)
 * [A set of small, responsive CSS modules that you can use in every web project](http://purecss.io/)
 * [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems)
+* [centering-percentage-widthheight-elements](http://css-tricks.com/centering-percentage-widthheight-elements/)
 
 ### CSS REM
 * [font-size-with-rem](http://snook.ca/archives/html_and_css/font-size-with-rem)
