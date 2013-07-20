@@ -19,6 +19,9 @@
 * [Meaningful Transitions](http://www.ui-transitions.com/#home)
 * [css-transitions](http://blog.alexmaccaw.com/css-transitions)
 
+### CSS Animations
+* [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
+
 ### Flexbox
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
 * [Flexbox cheatsheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
