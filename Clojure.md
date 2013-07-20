@@ -36,6 +36,7 @@
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
 * [clj-ns-browser](https://github.com/franks42/clj-ns-browser)
 * [REPL-y](https://github.com/trptcolin/reply)
+* [lein-ancient](https://github.com/xsc/lein-ancient)
 
 ### Libs
 * [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
