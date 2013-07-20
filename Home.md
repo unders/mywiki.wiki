@@ -30,6 +30,7 @@
 * [CSS Reference 2](http://dochub.io/#css/)
 * [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems/)
 * [Golden Ratio Typography Calculator](http://www.pearsonified.com/typography/)
+* [Font-Awesome/cheatsheet](http://fortawesome.github.io/Font-Awesome/cheatsheet/)
 
 #### [[JavaScript | JavaScript]]
 * [JavaScript Reference 1](http://devdocs.io/javascript/)
