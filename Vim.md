@@ -1,3 +1,6 @@
 ### Articles
 
 * [thoughtbots Vim links](https://learn.thoughtbot.com/vim)
+
+### Ctags
+* [Vim and Ctags](http://blog.stwrt.ca/2012/10/31/vim-ctags)
