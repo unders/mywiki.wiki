@@ -28,6 +28,7 @@
 #### [[CSS | HTM---CSS]]
 * [CSS Reference 1](http://devdocs.io/css/)
 * [CSS Reference 2](http://dochub.io/#css/)
+* [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems/)
 
 #### [[JavaScript | JavaScript]]
 * [JavaScript Reference 1](http://devdocs.io/javascript/)
