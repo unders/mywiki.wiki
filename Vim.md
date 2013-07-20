@@ -1,5 +1,6 @@
+### Plugins
+* [zencoding-vim](https://github.com/mattn/zencoding-vim)
 ### Articles
-
 * [thoughtbots Vim links](https://learn.thoughtbot.com/vim)
 
 ### Ctags
