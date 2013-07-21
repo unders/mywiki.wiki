@@ -16,6 +16,7 @@
 * [CLOJURE.CORE: BATTERIES (ALMOST) INCLUDED](http://adambard.com/blog/clojure-batteries-included/)
 * [slurp-and-spit](http://www.brandonbloom.name/blog/2013/06/26/slurp-and-spit/)
 * [the-threading-macro](http://www.greghendershott.com/2013/05/the-threading-macro.html)
+* [Example implementation of Norvig's Spellchecker in Clojure, using core.async](https://gist.github.com/stuartsierra/5954022)
 
 ### Core.async
 * [Core.async API Reference](http://clojure.github.io/core.async/)
