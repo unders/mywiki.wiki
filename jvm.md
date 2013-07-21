@@ -1,1 +1,2 @@
-[jvm-performance-optimization-java-scalability](http://www.javaworld.com/javaworld/jw-03-2013/130301-jvm-performance-optimization-java-scalability.html)
+* [jvm-performance-optimization-java-scalability](http://www.javaworld.com/javaworld/jw-03-2013/130301-jvm-performance-optimization-java-scalability.html)
+* [10-examples-of-hotspot-jvm-options-in](http://www.rejuntedetemas.com.ar/2013/06/10-examples-of-hotspot-jvm-options-in.html)
