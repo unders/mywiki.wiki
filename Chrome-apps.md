@@ -6,6 +6,7 @@
 * [Google chrome docs](https://developers.google.com/chrome/)
 
 ### Apps
+* [text-app](https://github.com/GoogleChrome/text-app)
 * [multicast](https://github.com/GoogleChrome/chrome-app-samples/tree/master/multicast)
 * [browser](https://github.com/GoogleChrome/chrome-app-samples/tree/master/browser)
 * [mini-code-edit](https://github.com/GoogleChrome/chrome-app-samples/tree/master/mini-code-edit)
