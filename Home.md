@@ -41,6 +41,7 @@
 * [Effeckt.css](https://github.com/h5bp/Effeckt.css)
 * [Learn HTML & CSS in one easy to use guide](http://learn.shayhowe.com/html-css/)
 * [Learn Advanced HTML & CSS with one useful guide](http://learn.shayhowe.com/advanced-html-css/)
+* [](http://www.damln.com/log/sassc-and-bourbon-it-works/)
 
 #### [[JavaScript | JavaScript]]
 * [JavaScript Reference 1](http://devdocs.io/javascript/)
