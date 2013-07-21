@@ -73,8 +73,6 @@
 * [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
 * [Clojure on Reddit](http://www.reddit.com/r/Clojure)
 
-### Vim
-* [writing-clojure-with-vim-in-2013](http://mybuddymichael.com/writings/writing-clojure-with-vim-in-2013.html)
 
 ### Tools / Libraries
 * [Clojure Werkz - A collection of Clojure libraries](http://clojurewerkz.org/)
