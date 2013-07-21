@@ -3,6 +3,11 @@
 * [Emmet](http://emmet.io/)
 * [vimfox](https://github.com/dbsr/vimfox)
 
+### Clojure
+* [unboxing-vim-fireplace](http://www.boxuk.com/blog/unboxing-vim-fireplace/)
+* [writing-clojure-with-vim-in-2013](http://mybuddymichael.com/writings/writing-clojure-with-vim-in-2013.html)
+
+
 ### Articles
 * [thoughtbots Vim links](https://learn.thoughtbot.com/vim)
 
