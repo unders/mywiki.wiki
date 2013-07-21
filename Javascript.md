@@ -7,6 +7,7 @@
 * [get-up-and-running-with-grunt-js](http://moduscreate.com/get-up-and-running-with-grunt-js/)
 * [grunt-webfont](https://github.com/sapegin/grunt-webfont)
 * [Grunt-Boilerplate.html](http://integralist.co.uk/Grunt-Boilerplate.html)
+* [use-grunt-js-and-the-power-of-javascript-to-automating-repetitive-tasks](http://blog.strongloop.com/use-grunt-js-and-the-power-of-javascript-to-automating-repetitive-tasks/)
 
 ### Functional Javascript
 * [get-functional-with-underscore-contrib](http://darrenknewton.com/2013/05/05/get-functional-with-underscore-contrib)
