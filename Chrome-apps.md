@@ -3,6 +3,9 @@
 * [chrome-workspaces-edit-source-from-the-chrome-dev-tools](http://odetocode.com/blogs/scott/archive/2013/07/15/chrome-workspaces-edit-source-from-the-chrome-dev-tools.aspx)
 * [browserify-chrome](https://github.com/GoogleChrome/browserify-chrome)
 
+### Extensions
+* [How-to-add-a-panel-to-Chrome-Dev-Tools](http://www.raymondcamden.com/index.cfm/2012/7/15/How-to-add-a-panel-to-Chrome-Dev-Tools)
+
 ### Store
 * [Google chrome docs](https://developers.google.com/chrome/)
 
