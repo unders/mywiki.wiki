@@ -2,6 +2,7 @@
 * [modern.ie](http://www.modern.ie/)
 * [browserstack](http://www.browserstack.com/)
 * [Lineman helps you build fat-client JavaScript apps](https://github.com/testdouble/lineman)
+* [supporting-typescript-in-lineman-js](http://jasonkarns.com/blog/supporting-typescript-in-lineman-js/)
 
 #### [[Clojure | Clojure]]
 * [Cheat Sheet](http://clojure.org/cheatsheet)
