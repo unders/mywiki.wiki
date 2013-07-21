@@ -37,6 +37,7 @@
 * [clj-ns-browser](https://github.com/franks42/clj-ns-browser)
 * [REPL-y](https://github.com/trptcolin/reply)
 * [lein-ancient](https://github.com/xsc/lein-ancient)
+* [lein-spell](https://github.com/cldwalker/lein-spell)
 
 ### Libs
 * [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
