@@ -5,6 +5,7 @@
 
 ### Clojure
 * [unboxing-vim-fireplace](http://www.boxuk.com/blog/unboxing-vim-fireplace/)
+* [vim-fireplace-easy](https://github.com/ctford/vim-fireplace-easy)
 * [writing-clojure-with-vim-in-2013](http://mybuddymichael.com/writings/writing-clojure-with-vim-in-2013.html)
 
 
