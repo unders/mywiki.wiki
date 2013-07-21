@@ -1,6 +1,7 @@
 ### Chrome Tools
 * [turn-chrome-developer-tools-into-an-ide](http://gregrickaby.com/turn-chrome-developer-tools-into-an-ide/)
 * [chrome-workspaces-edit-source-from-the-chrome-dev-tools](http://odetocode.com/blogs/scott/archive/2013/07/15/chrome-workspaces-edit-source-from-the-chrome-dev-tools.aspx)
+* [browserify-chrome](https://github.com/GoogleChrome/browserify-chrome)
 
 ### Store
 * [Google chrome docs](https://developers.google.com/chrome/)
@@ -13,6 +14,7 @@
 * [webserver](https://github.com/GoogleChrome/chrome-app-samples/tree/master/webserver)
 
 ### Learning
+* [chrome-app-codelab](https://github.com/GoogleChrome/chrome-app-codelab)
 * [Docs: Chrome Packaged Apps](http://developer.chrome.com/apps/about_apps.html)
 * [chrome-app-samples](https://github.com/GoogleChrome/chrome-app-samples)
 * [discover-devtools.codeschool](http://discover-devtools.codeschool.com/)
