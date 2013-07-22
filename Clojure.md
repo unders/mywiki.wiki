@@ -41,6 +41,7 @@
 * [REPL-y](https://github.com/trptcolin/reply)
 * [lein-ancient](https://github.com/xsc/lein-ancient)
 * [lein-spell](https://github.com/cldwalker/lein-spell)
+* [lein-simpleton - A Leiningen plugin to serve files out of a local directory](https://github.com/fogus/lein-simpleton)
 
 ### Libs
 * [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
