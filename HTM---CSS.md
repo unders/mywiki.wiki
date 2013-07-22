@@ -56,6 +56,7 @@
 * [centering-percentage-widthheight-elements](http://css-tricks.com/centering-percentage-widthheight-elements/)
 * [conditional-stylesheets-vs-css-hacks-answer-neither](http://www.paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/)
 * [10-awesome-css3-code-snippet-generators-help-you-be-more-productive](http://klangweltdesign.com/2012/10/10-awesome-css3-code-snippet-generators-help-you-be-more-productive/)
+* [line-height](http://www.slideshare.net/maxdesign/line-height)
 
 ### CSS REM
 * [font-size-with-rem](http://snook.ca/archives/html_and_css/font-size-with-rem)
