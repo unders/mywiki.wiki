@@ -8,6 +8,9 @@
 * [vim-fireplace-easy](https://github.com/ctford/vim-fireplace-easy)
 * [writing-clojure-with-vim-in-2013](http://mybuddymichael.com/writings/writing-clojure-with-vim-in-2013.html)
 
+### Macros
+* [advanced-vim-macros](http://blog.sanctum.geek.nz/advanced-vim-macros/)
+
 
 ### Articles
 * [thoughtbots Vim links](https://learn.thoughtbot.com/vim)
