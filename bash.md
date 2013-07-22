@@ -1,0 +1,1 @@
+* [the-fundamentals-of-bash-scripting](http://net.tutsplus.com/tutorials/other/the-fundamentals-of-bash-scripting/)
