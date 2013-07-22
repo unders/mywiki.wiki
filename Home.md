@@ -44,6 +44,7 @@
 * [Learn Advanced HTML & CSS with one useful guide](http://learn.shayhowe.com/advanced-html-css/)
 * [sassc-and-bourbon-it-works](http://www.damln.com/log/sassc-and-bourbon-it-works/)
 * [cssarrowplease](http://cssarrowplease.com/)
+* [css3shapes](http://www.css3shapes.com/)
 
 #### [[JavaScript | JavaScript]]
 * [JavaScript Reference 1](http://devdocs.io/javascript/)
