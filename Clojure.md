@@ -17,6 +17,7 @@
 * [slurp-and-spit](http://www.brandonbloom.name/blog/2013/06/26/slurp-and-spit/)
 * [the-threading-macro](http://www.greghendershott.com/2013/05/the-threading-macro.html)
 * [Example implementation of Norvig's Spellchecker in Clojure, using core.async](https://gist.github.com/stuartsierra/5954022)
+* [clojures-mini-languages](http://blog.fogus.me/2010/03/23/clojures-mini-languages/)
 
 ### Core.async
 * [Core.async API Reference](http://clojure.github.io/core.async/)
