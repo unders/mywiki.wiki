@@ -1,5 +1,6 @@
 * [JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference?redirectlocale=en-US&redirectslug=JavaScript%2FReference)
 * [JavaScript Resources on Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript?redirectlocale=en-US&redirectslug=JavaScript)
+* [what-to-read-to-get-up-to-speed-in-javascript](http://blog.reybango.com/2010/12/15/what-to-read-to-get-up-to-speed-in-javascript/)
 
 ### Grunt
 * [javascript-front-end-grunt](http://spin.atomicobject.com/2013/05/13/javascript-front-end-grunt/)
