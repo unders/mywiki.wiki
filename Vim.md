@@ -19,6 +19,7 @@
 * [vim-anti-patterns](http://blog.sanctum.geek.nz/vim-anti-patterns/)
 * [advanced-vim-registers](http://blog.sanctum.geek.nz/advanced-vim-registers/)
 * [vimtips.html](http://rayninfo.co.uk/vimtips.html)
+* [Vim: g + norm](http://briancarper.net/blog/165/)
 
 ### Ctags
 * [Vim and Ctags](http://blog.stwrt.ca/2012/10/31/vim-ctags)
