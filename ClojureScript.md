@@ -6,6 +6,9 @@
 * [clojurescript-nodejs](http://mmcgrana.github.io/2011/09/clojurescript-nodejs.html)
 * [Nodifying your Clojure](http://narkisr.com/2013-05/node-cljs.html)
 
+### Articles
+* [two-ways-to-access-properties-in-clojurescript](http://squirrel.pl/blog/2013/03/28/two-ways-to-access-properties-in-clojurescript/)
+
 ### Compilation
 * [Compiling Clojure to Javascript series](http://blog.fogus.me/tag/clj-compilation/)
 
