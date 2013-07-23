@@ -1,0 +1,1 @@
+* [CoffeeScript Cookbook](http://coffeescriptcookbook.com/)
