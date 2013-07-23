@@ -21,6 +21,7 @@
 * [vimtips.html](http://rayninfo.co.uk/vimtips.html)
 * [Vim: g + norm](http://briancarper.net/blog/165/)
 * [understanding-the-improved-in-vim](http://blog.superuser.com/2012/03/06/understanding-the-improved-in-vim/)
+* [vim-revisited](http://mislav.uniqpath.com/2011/12/vim-revisited/)
 
 ### Ctags
 * [Vim and Ctags](http://blog.stwrt.ca/2012/10/31/vim-ctags)
