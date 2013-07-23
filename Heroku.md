@@ -11,6 +11,7 @@
 * [running-new-relic-with-puma-on-heroku](http://wehostels.com/fr/post/WeHackers/running-new-relic-with-puma-on-heroku)
 
 ### Buildpacks
+* [Heroku buildpacks](https://buildkits.herokuapp.com/)
 * [nginx-buildpack](https://github.com/ryandotsmith/nginx-buildpack)
 * [GitHub Markdown Buildpack](http://afternoon-peak-2333.herokuapp.com/README.html)
 
