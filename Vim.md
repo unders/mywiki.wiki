@@ -11,6 +11,9 @@
 ### Macros
 * [advanced-vim-macros](http://blog.sanctum.geek.nz/advanced-vim-macros/)
 
+### Search
+* [find-and-replace-in-multiple-files-in](http://www.ibrahim-ahmed.com/2008/01/find-and-replace-in-multiple-files-in.html)
+
 
 ### Articles
 * [thoughtbots Vim links](https://learn.thoughtbot.com/vim)
