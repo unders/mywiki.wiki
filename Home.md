@@ -21,6 +21,7 @@
 
 #### [[ ClojureScript | ClojureScript]]
 * [lein-cljsbuild](https://github.com/emezeske/lein-cljsbuild)
+* [clojurescript/wiki/Quick-Start](https://github.com/clojure/clojurescript/wiki/Quick-Start)
 * [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
 * [Clojurescript source code on gitray](http://gitray.com/Clojure/clojurescript)
 * [Compare with JavaScript](http://himera.herokuapp.com/synonym.html)
