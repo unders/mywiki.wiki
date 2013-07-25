@@ -23,6 +23,7 @@
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
 
 ### Flexbox
+* [old-flexbox-and-new-flexbox](http://css-tricks.com/old-flexbox-and-new-flexbox/)
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
 * [Flexbox cheatsheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
 * [w3 CSS Flexible Box Layout Module](http://dev.w3.org/csswg/css-flexbox/)
