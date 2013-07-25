@@ -4,7 +4,7 @@
 * [Lineman helps you build fat-client JavaScript apps](https://github.com/testdouble/lineman)
 * [supporting-typescript-in-lineman-js](http://jasonkarns.com/blog/supporting-typescript-in-lineman-js/)
 * [frontend-tools](https://github.com/codylindley/frontend-tools)
-* [A badass list of frontend development resources](https://gist.github.com/dypsilon/5819504)
+* [A badass list of frontend development resources](https://github.com/dypsilon/frontend-dev-bookmarks)
 * [Chrome DevTools Revolutions 2013](http://www.html5rocks.com/en/tutorials/developertools/revolutions2013/)
 
 #### [[Clojure | Clojure]]
