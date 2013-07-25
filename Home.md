@@ -28,6 +28,7 @@
 * [using-javascript-and-clojurescript](http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html)
 
 #### [[HTML | HTM---CSS]]
+* [html5please](http://html5please.com/)
 * [HTML5 Boilerplate documentation](https://github.com/h5bp/html5-boilerplate/blob/master/doc/TOC.md)
 * [HTML5 Mobile Boilerplate documentation](https://github.com/h5bp/mobile-boilerplate/blob/master/doc/README.md)
 * [HTML5 Specifications](http://platform.html5.org/)
