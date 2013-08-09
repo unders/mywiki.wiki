@@ -9,6 +9,7 @@
 * [ClojureScript One](http://clojurescriptone.com/index.html)
 * [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
 * [clojure-in-15-minutes](http://adambard.com/blog/clojure-in-15-minutes/)
+* [Beginners guide to Pedestal](https://github.com/taylorSando/pedestal-todo/blob/master/beginners.md)
 
 ### Articles
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
