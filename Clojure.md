@@ -44,6 +44,7 @@
 * [lein-ancient](https://github.com/xsc/lein-ancient)
 * [lein-spell](https://github.com/cldwalker/lein-spell)
 * [lein-simpleton - A Leiningen plugin to serve files out of a local directory](https://github.com/fogus/lein-simpleton)
+* [reloaded - A Leiningen 2 template to generate ](https://github.com/stuartsierra/reloaded)
 
 ### Libs
 * [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
