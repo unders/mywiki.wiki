@@ -93,6 +93,7 @@
 
 ### ZeroMQ
 * [zeromq-and-clojure-a-brief-introduction](http://antoniogarrote.wordpress.com/2010/09/08/zeromq-and-clojure-a-brief-introduction/)
+* [zmq-async](https://github.com/lynaghk/zmq-async)
 
 ### Clojure books
 * [Clojure Programming - April 2012](http://www.amazon.com/gp/product/1449394701)
