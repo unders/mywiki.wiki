@@ -16,6 +16,7 @@
 * [ClojureScript gets async, coroutining, and escapes from callback hell all at once](https://gist.github.com/swannodette/5882323)
 * [This walkthrough introduces the core concepts of core.async.](https://github.com/clojure/core.async/blob/master/examples/walkthrough.clj)
 * [making-http-requests-from-clojurescript-with-core.async](http://dimagog.github.io/blog/clojure/clojurescript/2013/07/12/making-http-requests-from-clojurescript-with-core.async/)
+* [core.async example thing](https://gist.github.com/bodil/6120565)
 
 
 ### Links
