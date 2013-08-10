@@ -51,6 +51,7 @@
 * [Effeckt.css](https://github.com/h5bp/Effeckt.css)
 * [Learn HTML & CSS in one easy to use guide](http://learn.shayhowe.com/html-css/)
 * [Learn Advanced HTML & CSS with one useful guide](http://learn.shayhowe.com/advanced-html-css/)
+* [lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass](http://benfrain.com/lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass/)
 * [sassc-and-bourbon-it-works](http://www.damln.com/log/sassc-and-bourbon-it-works/)
 * [cssarrowplease](http://cssarrowplease.com/)
 * [css3shapes](http://www.css3shapes.com/)
