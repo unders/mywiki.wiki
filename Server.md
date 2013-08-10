@@ -10,6 +10,7 @@
 * [install-nginx-from-source-on-ubuntu](http://blog.thehippo.de/2012/12/server/install-nginx-from-source-on-ubuntu/)
 * [nginx modules](http://wiki.nginx.org/Modules)
 * [adding-vary-header-support-nginx](http://jimpurbrick.com/2012/10/14/adding-vary-header-support-nginx/)
+* [nginx-webserver-best-security-practices](http://techwatch.keeward.com/geeks-and-nerds/nginx-webserver-best-security-practices/)
 
 ## Puma
 * [how-to-setup-rails-app-with-puma-and-nginx](http://ruby-journal.com/how-to-setup-rails-app-with-puma-and-nginx/)
