@@ -49,6 +49,7 @@
 ### Libs
 * [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
 * [Luminus - A Clojure web framework](http://www.luminusweb.net/)
+* [amazonica - A comprehensive Clojure client for the entire Amazon AWS api.](https://github.com/mcohen01/amazonica)
 
 ### Clojure libs docs
 * [clojuredocs](http://clojuredocs.org/)
