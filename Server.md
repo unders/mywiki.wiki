@@ -13,6 +13,7 @@
 * [nginx-webserver-best-security-practices](http://techwatch.keeward.com/geeks-and-nerds/nginx-webserver-best-security-practices/)
 * [OPTIMIZING NGINX FOR HIGH TRAFFIC LOADS](http://blog.martinfjordvald.com/2011/04/optimizing-nginx-for-high-traffic-loads/)
 * [nginx-performance-tips-with-the-google-pagespeed-team](http://blog.netdna.com/developer/nginx-performance-tips-with-the-google-pagespeed-team/)
+* [nginx-tuning-for-best-performance-255](http://www.codestance.com/tutorials-archive/nginx-tuning-for-best-performance-255)
 
 ## Puma
 * [how-to-setup-rails-app-with-puma-and-nginx](http://ruby-journal.com/how-to-setup-rails-app-with-puma-and-nginx/)
