@@ -2,6 +2,7 @@
 * [turn-chrome-developer-tools-into-an-ide](http://gregrickaby.com/turn-chrome-developer-tools-into-an-ide/)
 * [chrome-workspaces-edit-source-from-the-chrome-dev-tools](http://odetocode.com/blogs/scott/archive/2013/07/15/chrome-workspaces-edit-source-from-the-chrome-dev-tools.aspx)
 * [browserify-chrome](https://github.com/GoogleChrome/browserify-chrome)
+* [Tips And Tricks](https://developers.google.com/chrome-developer-tools/docs/tips-and-tricks)
 
 ### Extensions
 * [How-to-add-a-panel-to-Chrome-Dev-Tools](http://www.raymondcamden.com/index.cfm/2012/7/15/How-to-add-a-panel-to-Chrome-Dev-Tools)
