@@ -63,6 +63,7 @@
 * [logging](https://devcenter.heroku.com/articles/logging)
 * [how/observe](http://www.heroku.com/how/observe)
 * [logplex](https://github.com/heroku/logplex)
+* [logging-on-heroku](https://blog.heroku.com/archives/2013/7/15/logging-on-heroku)
 
 ### Articles
 * [Tales From a Heroku User](https://gist.github.com/ryandotsmith/4741242)
