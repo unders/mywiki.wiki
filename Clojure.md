@@ -69,6 +69,7 @@
 
 ### Web servers
 * [HTTP Kit is a minimalist, efficient, Ring-compatible HTTP client/server for Clojure](http://http-kit.org/)
+* [HTTP kit discussion](https://news.ycombinator.com/item?id=5127251)
 
 
 
