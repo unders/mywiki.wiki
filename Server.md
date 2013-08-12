@@ -16,11 +16,13 @@
 * [nginx-tuning-for-best-performance-255](http://www.codestance.com/tutorials-archive/nginx-tuning-for-best-performance-255)
 * [optimizing-nginx-for-high-traffic-loads](http://blog.martinfjordvald.com/2011/04/optimizing-nginx-for-high-traffic-loads/)
 
-#### Nginx Memcached
+### Nginx Memcached
 * [http-caching-with-nginx-and-memcached](http://blog.octo.com/en/http-caching-with-nginx-and-memcached/)
+* [ngx_http_enhanced_memcached_module](https://github.com/bpaquet/ngx_http_enhanced_memcached_module)
 
 ## Puma
 * [how-to-setup-rails-app-with-puma-and-nginx](http://ruby-journal.com/how-to-setup-rails-app-with-puma-and-nginx/)
+
 
 ## Chef
 * [cookboks](https://github.com/jsierles/chef_cookbooks)
