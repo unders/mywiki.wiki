@@ -15,8 +15,11 @@
 * [nginx-performance-tips-with-the-google-pagespeed-team](http://blog.netdna.com/developer/nginx-performance-tips-with-the-google-pagespeed-team/)
 * [nginx-tuning-for-best-performance-255](http://www.codestance.com/tutorials-archive/nginx-tuning-for-best-performance-255)
 * [optimizing-nginx-for-high-traffic-loads](http://blog.martinfjordvald.com/2011/04/optimizing-nginx-for-high-traffic-loads/)
+* [ngx_http_upstream_module](http://nginx.org/en/docs/http/ngx_http_upstream_module.html)
+* [ngx_http_proxy_module](http://nginx.org/en/docs/http/ngx_http_proxy_module.html)
 
 ### Nginx Memcached
+* [ngx_http_memcached_module](http://nginx.org/en/docs/http/ngx_http_memcached_module.html)
 * [http-caching-with-nginx-and-memcached](http://blog.octo.com/en/http-caching-with-nginx-and-memcached/)
 * [ngx_http_enhanced_memcached_module](https://github.com/bpaquet/ngx_http_enhanced_memcached_module)
 
