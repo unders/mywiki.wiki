@@ -11,6 +11,10 @@
 * [clojure-in-15-minutes](http://adambard.com/blog/clojure-in-15-minutes/)
 * [Beginners guide to Pedestal](https://github.com/taylorSando/pedestal-todo/blob/master/beginners.md)
 
+### Pedestal
+* [documentation](http://pedestal.io/documentation/)
+* [app-tutorial](https://github.com/pedestal/app-tutorial)
+
 ### Articles
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
 * [Clojure - Functional Programming for the JVM](http://java.ociweb.com/mark/clojure/article.html)
