@@ -51,6 +51,7 @@
 * [reloaded - A Leiningen 2 template to generate ](https://github.com/stuartsierra/reloaded)
 * [xrepl](https://github.com/reborg/xrepl)
 * [Fast JVM launching without the hassle of persistent JVMs.](https://github.com/flatland/drip/wiki/Clojure)
+* [clojure-debugging-13-emacs-nrepl-and-ritz](http://ianeslick.com/2013/05/17/clojure-debugging-13-emacs-nrepl-and-ritz/)
 
 ### Libs
 * [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
