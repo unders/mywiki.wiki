@@ -1,6 +1,8 @@
 ### Emacs
+* [Emacs documentation](http://www.emacswiki.org/emacs/)
 * [tutorials/emacs.html](http://clojure-doc.org/articles/tutorials/emacs.html)
 * [emacs-starter-kit](https://github.com/technomancy/emacs-starter-kit)
+* [complete-guide-mastering-eshell](http://www.masteringemacs.org/articles/2010/12/13/complete-guide-mastering-eshell/)
 
 
 ### Clojure
