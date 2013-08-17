@@ -4,9 +4,14 @@
 * [emacs-starter-kit](https://github.com/technomancy/emacs-starter-kit)
 * [complete-guide-mastering-eshell](http://www.masteringemacs.org/articles/2010/12/13/complete-guide-mastering-eshell/)
 
+### Paraedit
+* [PareditCheatsheet](http://www.emacswiki.org/emacs/PareditCheatsheet)
+* [Paraedit walkthrough](https://github.com/technomancy/paredit-screencast/blob/master/outline.markdown)
+
 
 ### Clojure
 * [Clojure with Emacs - Getting started](http://clojure-doc.org/articles/tutorials/emacs.html)
+* [nrepl.el#keyboard-shortcuts](https://github.com/clojure-emacs/nrepl.el#keyboard-shortcuts)
 
 ### Evil
 * [Evil](http://gitorious.org/evil/pages/Home)
