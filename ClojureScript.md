@@ -6,6 +6,13 @@
 * [clojurescript-nodejs](http://mmcgrana.github.io/2011/09/clojurescript-nodejs.html)
 * [Nodifying your Clojure](http://narkisr.com/2013-05/node-cljs.html)
 
+### REPL
+* [The-REPL-and-Evaluation-Environments](https://github.com/clojure/clojurescript/wiki/The-REPL-and-Evaluation-Environments)
+* [cljs-noderepl](https://github.com/bodil/cljs-noderepl)
+
+### Test
+* [clojurescript.test](https://github.com/cemerick/clojurescript.test)
+
 ### Articles
 * [two-ways-to-access-properties-in-clojurescript](http://squirrel.pl/blog/2013/03/28/two-ways-to-access-properties-in-clojurescript/)
 
