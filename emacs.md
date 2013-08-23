@@ -11,6 +11,7 @@
 * [ParEdit walkthrough](https://github.com/technomancy/paredit-screencast/blob/master/outline.markdown)
 * [ParEdit](http://www.emacswiki.org/emacs/ParEdit)
 * [ParEdit reference table](http://mumble.net/~campbell/emacs/paredit-beta.html)
+* [ParEdit video](http://emacsrocks.com/e14.html)
 
 
 ### Clojure
