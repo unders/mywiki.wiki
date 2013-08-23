@@ -7,6 +7,7 @@
 
 ### ParEdit
 * [ParEditCheatsheet](http://www.emacswiki.org/emacs/PareditCheatsheet)
+* [paredit-refcard](http://pub.gajendra.net/src/paredit-refcard.pdf)
 * [ParEdit walkthrough](https://github.com/technomancy/paredit-screencast/blob/master/outline.markdown)
 * [ParEdit](http://www.emacswiki.org/emacs/ParEdit)
 * [ParEdit reference table](http://mumble.net/~campbell/emacs/paredit-beta.html)
