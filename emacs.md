@@ -5,6 +5,9 @@
 * [complete-guide-mastering-eshell](http://www.masteringemacs.org/articles/2010/12/13/complete-guide-mastering-eshell/)
 * [emacs config](https://github.com/stuartsierra/dotfiles/blob/d0d1c46ccc4fdd8d2add363615e625cc29d035b0/.emacs)
 
+### Plugins
+* [yasnippet](https://github.com/capitaomorte/yasnippet)
+
 ### ParEdit
 * [ParEditCheatsheet](http://www.emacswiki.org/emacs/PareditCheatsheet)
 * [paredit-refcard](http://pub.gajendra.net/src/paredit-refcard.pdf)
