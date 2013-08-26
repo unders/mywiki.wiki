@@ -9,6 +9,7 @@
 ### REPL
 * [The-REPL-and-Evaluation-Environments](https://github.com/clojure/clojurescript/wiki/The-REPL-and-Evaluation-Environments)
 * [cljs-noderepl](https://github.com/bodil/cljs-noderepl)
+* [cemerick/austin](https://github.com/cemerick/austin)
 
 ### Test
 * [clojurescript.test](https://github.com/cemerick/clojurescript.test)
