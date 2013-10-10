@@ -1,6 +1,9 @@
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
 
+### Source maps
+* [Testing out source-maps with clojurescript](http://beandipper.github.io/)
+
 ### Node
 * [node-clojurescript](http://michaelsbradleyjr.github.io/node-clojurescript/)
 * [clojurescript-nodejs](http://mmcgrana.github.io/2011/09/clojurescript-nodejs.html)
