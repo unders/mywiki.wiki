@@ -3,6 +3,7 @@
 
 ### Source maps
 * [Testing out source-maps with clojurescript](http://beandipper.github.io/)
+* [source-maps](http://swannodette.github.io/2013/09/15/source-maps/)
 
 ### Node
 * [node-clojurescript](http://michaelsbradleyjr.github.io/node-clojurescript/)
