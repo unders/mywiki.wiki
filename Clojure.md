@@ -29,6 +29,7 @@
 * [Example implementation of Norvig's Spellchecker in Clojure, using core.async](https://gist.github.com/stuartsierra/5954022)
 * [clojures-mini-languages](http://blog.fogus.me/2010/03/23/clojures-mini-languages/)
 * [Growing a Language with Clojure and Instaparse](http://gigasquidsoftware.com/wordpress/?p=689)
+* [Clojure Alchemy: Reading, Evaluation, and Macros](http://www.braveclojure.com/read-and-eval/)
 
 ### Core.async
 * [Core.async API Reference](http://clojure.github.io/core.async/)
@@ -42,6 +43,7 @@
 * [escaping-callback-hell-with-core-async](http://bryangilbert.com/code/2013/07/19/escaping-callback-hell-with-core-async/)
 * [clojurescript-core-async-todos.html](http://rigsomelight.com/2013/07/18/clojurescript-core-async-todos.html)
 * [code-read-of-core-async-timeouts](http://hueypetersen.com/posts/2013/07/10/code-read-of-core-async-timeouts/)
+* [rock-paper-scissors-with-coreasync](http://martin.janiczek.cz/clanek/rock-paper-scissors-with-coreasync/)
 
 ### clojure.core.reducers
 * [reducers-a-library-and-model-for-collection-processing.html](http://clojure.com/blog/2012/05/08/reducers-a-library-and-model-for-collection-processing.html)
@@ -62,6 +64,7 @@
 * [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
 * [Luminus - A Clojure web framework](http://www.luminusweb.net/)
 * [amazonica - A comprehensive Clojure client for the entire Amazon AWS api.](https://github.com/mcohen01/amazonica)
+* [ez-image Easy image manipulation.](https://github.com/emil0r/ez-image)
 
 ### Clojure libs docs
 * [clojuredocs](http://clojuredocs.org/)
@@ -129,6 +132,8 @@
 * [DDD-Clojure](http://www.infoq.com/presentations/DDD-Clojure)
 * [Design-Composition-Performance](http://www.infoq.com/presentations/Design-Composition-Performance)
 * [clojure-data-state-value](http://www.infoq.com/presentations/clojure-data-state-value)
+* [ritz-clojure](http://www.infoq.com/presentations/ritz-clojure)
+* [rich-hickeys-greatest-hits](http://thechangelog.com/rich-hickeys-greatest-hits/)
 
 ### Lisp books online
 * [Structure and Interpretation of Computer Programs](http://www.readability.com/articles/giohiuhg)
