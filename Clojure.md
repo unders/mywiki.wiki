@@ -81,6 +81,8 @@
 * [HTTP Kit is a minimalist, efficient, Ring-compatible HTTP client/server for Clojure](http://http-kit.org/)
 * [HTTP kit discussion](https://news.ycombinator.com/item?id=5127251)
 
+### Heroku
+* [getting-started-with-clojure](https://devcenter.heroku.com/articles/getting-started-with-clojure)
 
 
 ### Clojure
@@ -93,6 +95,7 @@
 * [clojuredocs](http://clojuredocs.org/)
 * [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
 * [Clojure on Reddit](http://www.reddit.com/r/Clojure)
+* [clojure-mindmap](http://www.littlebrotherfoundation.org/2012/09/25/clojure-mindmap/)
 
 
 ### Tools / Libraries
@@ -124,6 +127,8 @@
 * [Clojure in the Field](http://www.infoq.com/presentations/Clojure-tips)
 * [Clojure-Large-scale-patterns-techniques](http://www.infoq.com/presentations/Clojure-Large-scale-patterns-techniques)
 * [DDD-Clojure](http://www.infoq.com/presentations/DDD-Clojure)
+* [Design-Composition-Performance](http://www.infoq.com/presentations/Design-Composition-Performance)
+* [clojure-data-state-value](http://www.infoq.com/presentations/clojure-data-state-value)
 
 ### Lisp books online
 * [Structure and Interpretation of Computer Programs](http://www.readability.com/articles/giohiuhg)
