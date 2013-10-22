@@ -4,6 +4,8 @@
 ### SSL
 * [SSLError and Rubyist, sitting in a tree](http://mislav.uniqpath.com/2013/07/ruby-openssl/)
 
+### rvm
+* [openssl install problems](http://railsapps.github.io/openssl-certificate-verify-failed.html)
 
 ## Tools
 * [up-and-running-with-ruby-interactive-ri](http://samuelmullen.com/2012/01/up-and-running-with-ruby-interactive-ri/)
