@@ -1,3 +1,5 @@
 * [activerecord-connection-pool-on-heroku-with-puma-and-sidekiq](http://watsi.github.io/2013/02/16/activerecord-connection-pool-on-heroku-with-puma-and-sidekiq.html)
 * [how-to-setup-rails-app-with-puma-and-nginx](http://ruby-journal.com/how-to-setup-rails-app-with-puma-and-nginx/)
 * [deploying-a-rails-app-on-nginxpuma-with-capistrano](http://tommy.chheng.com/2013/01/23/deploying-a-rails-app-on-nginxpuma-with-capistrano/)
+* [unleash-the-puma-on-heroku](http://blog.codeship.io/2013/10/16/unleash-the-puma-on-heroku.html)
+* [Puma-vs-Phusion-Passenger](https://github.com/phusion/passenger/wiki/Puma-vs-Phusion-Passenger)
