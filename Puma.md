@@ -3,3 +3,4 @@
 * [deploying-a-rails-app-on-nginxpuma-with-capistrano](http://tommy.chheng.com/2013/01/23/deploying-a-rails-app-on-nginxpuma-with-capistrano/)
 * [unleash-the-puma-on-heroku](http://blog.codeship.io/2013/10/16/unleash-the-puma-on-heroku.html)
 * [Puma-vs-Phusion-Passenger](https://github.com/phusion/passenger/wiki/Puma-vs-Phusion-Passenger)
+* [concurrency-and-database-connections](https://devcenter.heroku.com/articles/concurrency-and-database-connections)
