@@ -5,4 +5,3 @@
 * [Puma-vs-Phusion-Passenger](https://github.com/phusion/passenger/wiki/Puma-vs-Phusion-Passenger)
 * [concurrency-and-database-connections](https://devcenter.heroku.com/articles/concurrency-and-database-connections)
 * [puma-cluster-configuration-on-heroku](http://stackoverflow.com/questions/17903689/puma-cluster-configuration-on-heroku)
-* [how-to-setup-rails-app-with-puma-and-nginx](http://ruby-journal.com/how-to-setup-rails-app-with-puma-and-nginx/)
