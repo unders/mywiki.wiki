@@ -1,2 +1,2 @@
 * [michael-michael-kors-13-sleeve-for-macbook-pro](http://store.apple.com/us/product/HA231ZM/A/michael-michael-kors-13-sleeve-for-macbook-pro?fnode=50)
-*[michael-michael-kors-horizontal-tote-for-macbook](http://store.apple.com/us/product/H7444ZM/A/michael-michael-kors-horizontal-tote-for-macbook?fnode=50)
+* [michael-michael-kors-horizontal-tote-for-macbook](http://store.apple.com/us/product/H7444ZM/A/michael-michael-kors-horizontal-tote-for-macbook?fnode=50)
