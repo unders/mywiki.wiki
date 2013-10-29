@@ -6,6 +6,7 @@
 * [frontend-tools](https://github.com/codylindley/frontend-tools)
 * [A badass list of frontend development resources](https://github.com/dypsilon/frontend-dev-bookmarks)
 * [Chrome DevTools Revolutions 2013](http://www.html5rocks.com/en/tutorials/developertools/revolutions2013/)
+* [defer-loading-javascript](http://www.feedthebot.com/pagespeed/defer-loading-javascript.html)
 
 #### [[Clojure | Clojure]]
 * [Cheat Sheet](http://clojure.org/cheatsheet)
