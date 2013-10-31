@@ -18,6 +18,9 @@
 ### Test
 * [clojurescript.test](https://github.com/cemerick/clojurescript.test)
 
+### Firebase
+* [firebase-and-clojurescript-part-one](http://221b-labs.com/2013/10/10/firebase-and-clojurescript-part-one/)
+
 ### Articles
 * [two-ways-to-access-properties-in-clojurescript](http://squirrel.pl/blog/2013/03/28/two-ways-to-access-properties-in-clojurescript/)
 
