@@ -1,6 +1,9 @@
 ### Installing
 * [Setting Up Clojure on OS X](https://gist.github.com/rakhmad/2407109)
 
+### IDE
+* [cursiveclojure](http://cursiveclojure.com)
+
 ### Tutorials
 * [clojure-all-the-way-the-server - mini-series](http://dimagog.github.io/blog/clojure/2013/07/14/clojure-all-the-way-the-server/)
 * [4clojure](http://www.4clojure.com/)
