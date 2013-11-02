@@ -1,6 +1,7 @@
 ### Installation
 * [Clean Install – OS X 10.9 Mavericks](https://gist.github.com/g3d/2709563)
 * [osx-mavericks-setting-up-a-fresh-development-environment](http://empire5.com/development/osx-mavericks-setting-up-a-fresh-development-environment/)
+* [An attempt at The Ultimate Vim Configuration™ with focus on Rails development](https://github.com/astrails/dotvim)
 
 ### Python
 * [setting-up-os-x-mavericks-for-python-development](http://blog.kristian.io/django/2013/10/23/setting-up-os-x-mavericks-for-python-development.html)
