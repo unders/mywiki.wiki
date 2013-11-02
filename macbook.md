@@ -1,3 +1,6 @@
+### Installation
+* (Clean Install – OS X 10.9 Mavericks (Developer Preview 2))[https://gist.github.com/g3d/2709563]
+
 ### Python
 * [setting-up-os-x-mavericks-for-python-development](http://blog.kristian.io/django/2013/10/23/setting-up-os-x-mavericks-for-python-development.html)
 
