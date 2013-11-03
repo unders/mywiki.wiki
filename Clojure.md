@@ -69,6 +69,7 @@
 * [Luminus - A Clojure web framework](http://www.luminusweb.net/)
 * [amazonica - A comprehensive Clojure client for the entire Amazon AWS api.](https://github.com/mcohen01/amazonica)
 * [ez-image Easy image manipulation.](https://github.com/emil0r/ez-image)
+* [useful_libraries.md](http://www.luminusweb.net/docs/useful_libraries.md)
 
 ### Clojure libs docs
 * [clojuredocs](http://clojuredocs.org/)
