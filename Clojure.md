@@ -4,6 +4,9 @@
 ### IDE
 * [cursiveclojure](http://cursiveclojure.com)
 
+### SQL
+* [sqlkorma](http://www.sqlkorma.com)
+
 ### Tutorials
 * [clojure-all-the-way-the-server - mini-series](http://dimagog.github.io/blog/clojure/2013/07/14/clojure-all-the-way-the-server/)
 * [4clojure](http://www.4clojure.com/)
