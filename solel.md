@@ -1,0 +1,1 @@
+* [spara_i_solceller.pdf](http://www.etc.se/sites/all/files/documents/spara_i_solceller.pdf)
