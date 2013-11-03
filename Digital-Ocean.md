@@ -6,6 +6,7 @@
 * [200 requests/s with Ruby on Rails 4 on a 5$ / month server](http://blog.wiemann.name/rails-server)
 
 ## Dokku
+* [host-and-deploy-your-next-rails-project-with-dokku](http://theflyingdeveloper.com/host-and-deploy-your-next-rails-project-with-dokku/#.UnZNSpF0X-l)
 * [Deploy Rails 4 app with Dokku on DigitalOcean](https://gist.github.com/linjunpop/6247236)
 * [Dokku on github](https://github.com/progrium/dokku)
 * [Deployments with Docker, Dokku, & Digital Ocean](https://medium.com/code-adventures/438bce155dcb)
