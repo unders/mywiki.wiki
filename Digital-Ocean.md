@@ -1,3 +1,6 @@
+## Congfigure
+* [how-to-set-up-zero-downtime-rails-deploys-using-puma-and-foreman](https://www.digitalocean.com/community/articles/how-to-set-up-zero-downtime-rails-deploys-using-puma-and-foreman) 
+
 ## Performance
 * [digital-ocean-v-aws-10x-performance-for-13-cost](http://uncrunched.com/2013/08/07/digital-ocean-v-aws-10x-performance-for-13-cost/)
 * [200 requests/s with Ruby on Rails 4 on a 5$ / month server](http://blog.wiemann.name/rails-server)
