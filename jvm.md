@@ -1,6 +1,9 @@
 ### Profiling tools
 * [yourkit](http://www.yourkit.com/overview/index.jsp)
 
+### GC
+* [Garbage First Garbage Collector Tuning](http://www.oracle.com/technetwork/articles/java/g1gc-1984535.html)
+
 ### Articles
 * [jvm-performance-optimization-java-scalability](http://www.javaworld.com/javaworld/jw-03-2013/130301-jvm-performance-optimization-java-scalability.html)
 * [10-examples-of-hotspot-jvm-options-in](http://www.rejuntedetemas.com.ar/2013/06/10-examples-of-hotspot-jvm-options-in.html)
