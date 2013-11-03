@@ -1,5 +1,6 @@
 ## Performance
 * [digital-ocean-v-aws-10x-performance-for-13-cost](http://uncrunched.com/2013/08/07/digital-ocean-v-aws-10x-performance-for-13-cost/)
+* [200 requests/s with Ruby on Rails 4 on a 5$ / month server](http://blog.wiemann.name/rails-server)
 
 ## Dokku
 * [Dokku on github](https://github.com/progrium/dokku)
