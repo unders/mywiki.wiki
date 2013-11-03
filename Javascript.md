@@ -11,6 +11,9 @@
 * [use-grunt-js-and-the-power-of-javascript-to-automating-repetitive-tasks](http://blog.strongloop.com/use-grunt-js-and-the-power-of-javascript-to-automating-repetitive-tasks/)
 * [get-up-running-grunt](http://coding.smashingmagazine.com/2013/10/29/get-up-running-grunt/)
 
+### Profiling
+* [javascript-memory-profiling](https://developers.google.com/chrome-developer-tools/docs/javascript-memory-profiling)
+
 ### Functional Javascript
 * [get-functional-with-underscore-contrib](http://darrenknewton.com/2013/05/05/get-functional-with-underscore-contrib)
 * [why-curry-helps](http://hughfdjackson.com/javascript/2013/07/06/why-curry-helps/)
