@@ -11,6 +11,7 @@
 * [Dokku on github](https://github.com/progrium/dokku)
 * [Deployments with Docker, Dokku, & Digital Ocean](https://medium.com/code-adventures/438bce155dcb)
 * [paas-in-your-pocket-with-dokku](http://beletsky.net/2013/09/paas-in-your-pocket-with-dokku.html)
+* [http://blog.rajivm.com/your-own-mini-heroku-for-5-dollars-per-month.html](Your own mini-Heroku for $5/month)
 
 
 ### Flynn
