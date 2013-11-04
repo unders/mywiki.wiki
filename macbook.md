@@ -7,6 +7,7 @@
 
 ### Vim
 * [An attempt at The Ultimate Vim Configuration™ with focus on Rails development](https://github.com/astrails/dotvim)
+* [the_silver_searcher](https://github.com/ggreer/the_silver_searcher)
 
 ### Python
 * [setting-up-os-x-mavericks-for-python-development](http://blog.kristian.io/django/2013/10/23/setting-up-os-x-mavericks-for-python-development.html)
