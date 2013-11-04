@@ -4,6 +4,8 @@
 
 ### Emacs
 * [2013-09-26-setting-up-emacs-as-development-environment-on-osx](http://crypt.codemancers.com/posts/2013-09-26-setting-up-emacs-as-development-environment-on-osx)
+* [emacs-live/documentation.html](http://overtone.github.io/emacs-live/documentation.html)
+* [eamcs-live/clojure-toolchain-reloaded](http://paradigmx.net/blog/2013/04/01/clojure-toolchain-reloaded/)
 
 ### Vim
 * [An attempt at The Ultimate Vim Configuration™ with focus on Rails development](https://github.com/astrails/dotvim)
