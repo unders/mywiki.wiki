@@ -27,5 +27,8 @@
 * [evil-nerd-commenter](https://github.com/redguardtoo/evil-nerd-commenter)
 * [evil-surround](https://github.com/timcharper/evil-surround)
 
+### Articles
+* [masteringemacs](http://www.masteringemacs.org/reading-guide/)
+
 ### Rails
 * [rinari](https://github.com/eschulte/rinari)
