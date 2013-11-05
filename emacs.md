@@ -1,5 +1,6 @@
-### Emacs Lisp
+### Documentation
 * [An Introduction to Programming in Emacs Lisp](http://www.gnu.org/software/emacs/manual/eintr.html)
+* [emacs/manual](http://www.gnu.org/software/emacs/manual/)
 
 ### Emacs
 * [Emacs documentation](http://www.emacswiki.org/emacs/)
