@@ -28,6 +28,7 @@
 * [evil-surround](https://github.com/timcharper/evil-surround)
 
 ### Articles
+* [beginners-guide-to-emacs](http://www.masteringemacs.org/articles/2010/10/04/beginners-guide-to-emacs/)
 * [masteringemacs](http://www.masteringemacs.org/reading-guide/)
 
 ### Rails
