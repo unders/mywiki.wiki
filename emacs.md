@@ -1,3 +1,6 @@
+### Emacs Lisp
+* [An Introduction to Programming in Emacs Lisp](http://www.gnu.org/software/emacs/manual/eintr.html)
+
 ### Emacs
 * [Emacs documentation](http://www.emacswiki.org/emacs/)
 * [tutorials/emacs.html](http://clojure-doc.org/articles/tutorials/emacs.html)
