@@ -7,6 +7,7 @@
 * [basic-emacs](http://www.braveclojure.com/basic-emacs/)
 * [emacs-live/documentation.html](http://overtone.github.io/emacs-live/documentation.html)
 * [eamcs-live/clojure-toolchain-reloaded](http://paradigmx.net/blog/2013/04/01/clojure-toolchain-reloaded/)
+* [Emacs as My <Leader>: Vim Survival Guide](http://bling.github.io/blog/2013/10/27/emacs-as-my-leader-vim-survival-guide/)
 
 ### Vim
 * [An attempt at The Ultimate Vim Configuration™ with focus on Rails development](https://github.com/astrails/dotvim)
