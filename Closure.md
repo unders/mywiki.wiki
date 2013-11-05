@@ -3,3 +3,4 @@
 * [closurecheatsheet](http://www.closurecheatsheet.com/)
 * [Closure API Reference](http://docs.closure-library.googlecode.com/git/index.html)
 * [Closure UI demos](http://closure-library.googlecode.com/git/closure/goog/demos/index.html)
+* [Closure tools](http://closureplease.com/tools/)
