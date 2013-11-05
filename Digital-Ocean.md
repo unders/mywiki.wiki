@@ -12,6 +12,7 @@
 * [Deployments with Docker, Dokku, & Digital Ocean](https://medium.com/code-adventures/438bce155dcb)
 * [paas-in-your-pocket-with-dokku](http://beletsky.net/2013/09/paas-in-your-pocket-with-dokku.html)
 * [Your own mini-Heroku for $5/month](http://blog.rajivm.com/your-own-mini-heroku-for-5-dollars-per-month.html)
+* [dokku-the-smallest-paas-implementation-youve-ever-seen](http://progrium.com/blog/2013/06/19/dokku-the-smallest-paas-implementation-youve-ever-seen/)
 
 
 ### Flynn
