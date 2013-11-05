@@ -79,4 +79,4 @@
 
 
 ### Server
-* [server-configs nginx](https://github.com/h5bp/server-configs/tree/master/nginx)
+* [server-configs nginx](https://github.com/h5bp/server-configs)
