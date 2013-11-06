@@ -1,1 +1,2 @@
 * [datomic-for-five-year-olds](http://www.flyingmachinestudios.com/programming/datomic-for-five-year-olds/)
+* [getting-started.clj](https://github.com/Datomic/day-of-datomic/blob/master/samples/seattle/getting-started.clj)
