@@ -49,6 +49,7 @@
 * [momentjs - A 5.5kb javascript date library for parsing, validating, manipulating, and formatting dates.](http://momentjs.com/)
 * [fastdom](https://github.com/wilsonpage/fastdom)
 * [lib/event.js](https://github.com/wilsonpage/event/blob/master/lib/event.js)
+* [URI.js](http://medialize.github.io/URI.js/)
 
 
 ### Game engines
