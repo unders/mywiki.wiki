@@ -4,3 +4,4 @@
 * [lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass](http://benfrain.com/lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass/)
 * [sassc-and-bourbon-it-works](http://www.damln.com/log/sassc-and-bourbon-it-works/)
 * [sassandcompass book](http://sassandcompass.com/)
+* [add-sass-compass-debug-info-for-chrome-web-developer-tools](http://benfrain.com/add-sass-compass-debug-info-for-chrome-web-developer-tools/)
