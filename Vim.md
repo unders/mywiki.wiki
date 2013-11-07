@@ -29,3 +29,4 @@
 ### Ctags
 * [Vim and Ctags](http://blog.stwrt.ca/2012/10/31/vim-ctags)
 * [ctags troubleshoot](https://gist.github.com/nazgob/1570678)
+* [vim-ctags](http://blog.stwrt.ca/2012/10/31/vim-ctags)
