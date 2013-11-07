@@ -3,3 +3,4 @@
 * [Working with CSS Preprocessors](https://developers.google.com/chrome-developer-tools/docs/css-preprocessors)
 * [lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass](http://benfrain.com/lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass/)
 * [sassc-and-bourbon-it-works](http://www.damln.com/log/sassc-and-bourbon-it-works/)
+* [sassandcompass book](http://sassandcompass.com/)
