@@ -1,6 +1,9 @@
 ### Philosophy
 * [12factor](http://www.12factor.net/)
 
+### Gems
+* [parity](https://github.com/croaky/parity/blob/master/README.md)
+
 ### JRuby
 * [moving-an-existing-rails-app-to-run-on-jruby](https://devcenter.heroku.com/articles/moving-an-existing-rails-app-to-run-on-jruby)
 
