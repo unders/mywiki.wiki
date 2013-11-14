@@ -1,5 +1,6 @@
 ### Libs
 * [sucker_punch](https://github.com/brandonhilkert/sucker_punch)
+* [concurrent-ruby](https://github.com/jdantonio/concurrent-ruby/blob/master/README.md)
 
 ### SSL
 * [SSLError and Rubyist, sitting in a tree](http://mislav.uniqpath.com/2013/07/ruby-openssl/)
