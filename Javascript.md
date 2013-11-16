@@ -20,6 +20,7 @@
 * [why-curry-helps](http://hughfdjackson.com/javascript/2013/07/06/why-curry-helps/)
 * [Functional data structures in JavaScript with Mori](http://sitr.us/2013/11/04/functional-data-structures.html)
 * [Lazy docs - Lazy.js is a lazy evaluation library for JavaScript](http://danieltao.com/lazy.js/docs/)
+* [wu - A lazy, functional Javascript library that ain't nuthin' ta f*ck wit.](http://fitzgen.github.io/wu.js/)
 
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
