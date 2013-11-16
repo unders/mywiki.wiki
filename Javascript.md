@@ -18,6 +18,7 @@
 ### Functional Javascript
 * [get-functional-with-underscore-contrib](http://darrenknewton.com/2013/05/05/get-functional-with-underscore-contrib)
 * [why-curry-helps](http://hughfdjackson.com/javascript/2013/07/06/why-curry-helps/)
+* [Functional data structures in JavaScript with Mori](http://sitr.us/2013/11/04/functional-data-structures.html)
 
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
@@ -34,6 +35,7 @@
 * [Stream Updates with Server-Sent Events](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
 
 ### Libs
+* [Mori - A library for using ClojureScript's persistent data structures](http://swannodette.github.io/mori/)
 * [Mousetrap - A simple library for handling keyboard shortcuts in Javascript](http://craig.is/killing/mice)
 * [Toolkit for building a bash-like shell in the browser](https://github.com/sdether/josh.js)
 * [JSDB is a collection of the best javascript libraries](http://www.jsdb.io/?sort=trending)
@@ -64,6 +66,7 @@
 * [online slideshow: Bodil Stokke: What Every Hipster Should Know About Functional Programming](http://bodil.org/hipster/#/1)
 * [weaning_yourself_off_jquery](http://substack.net/weaning_yourself_off_jquery)
 * [preventing-layout-thrashing](http://wilsonpage.co.uk/preventing-layout-thrashing)
+
 
 ### Online book
 * [Documentation of chrome-developer-tools](https://developers.google.com/chrome-developer-tools/)
