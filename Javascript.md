@@ -19,6 +19,7 @@
 * [get-functional-with-underscore-contrib](http://darrenknewton.com/2013/05/05/get-functional-with-underscore-contrib)
 * [why-curry-helps](http://hughfdjackson.com/javascript/2013/07/06/why-curry-helps/)
 * [Functional data structures in JavaScript with Mori](http://sitr.us/2013/11/04/functional-data-structures.html)
+* [Lazy docs - Lazy.js is a lazy evaluation library for JavaScript](http://danieltao.com/lazy.js/docs/)
 
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
