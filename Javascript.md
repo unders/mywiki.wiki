@@ -28,6 +28,7 @@
 ### Events
 * [an-introduction-to-dom-events](http://coding.smashingmagazine.com/2013/11/12/an-introduction-to-dom-events)
 * [Creating and triggering events - Mozilla docs](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Events/Creating_and_triggering_events?redirectlocale=en-US&redirectslug=Web%2FGuide%2FDOM%2FEvents%2FCreating_and_triggering_events)
+ [jsbin custom events](http://jsbin.com/aREZIdoJ/1/edit)
 
 ### Regular Expressions
 * [javascript-regular-expression-enlightenment](http://tech.pro/tutorial/1214/javascript-regular-expression-enlightenment)
