@@ -25,6 +25,9 @@
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
 * [concurrency-in-javascript](http://typedarray.org/concurrency-in-javascript/)
 
+### Events
+* [an-introduction-to-dom-events](http://coding.smashingmagazine.com/2013/11/12/an-introduction-to-dom-events)
+
 ### Regular Expressions
 * [javascript-regular-expression-enlightenment](http://tech.pro/tutorial/1214/javascript-regular-expression-enlightenment)
 * [Video Regular Expressions](http://www.youtube.com/watch?v=EkluES9Rvak)
