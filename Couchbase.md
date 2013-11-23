@@ -9,3 +9,4 @@
 * [using-couchbase-ruby-gem-eventmachine](http://blog.couchbase.com/using-couchbase-ruby-gem-eventmachine)
 * [using-couchbaseconnectionpool](http://docs.couchbase.com/couchbase-sdk-ruby-1.3/#using-couchbaseconnectionpool)
 * [multiple-bucket-connections](http://ruby.dzone.com/articles/multiple-bucket-connections)
+* [rvine example app](https://github.com/rbin/rvine)
