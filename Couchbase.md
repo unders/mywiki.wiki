@@ -2,6 +2,7 @@
 * [java/getting-started](http://www.couchbase.com/communities/java/getting-started)
 * [book Developing with Couchbase Server](http://shop.oreilly.com/product/0636920025740.do)
 * [Couchbase Models](http://couchbasemodels.com)
+* [why-nosql/nosql-database](http://www.couchbase.com/why-nosql/nosql-database)
 
 ### Ruby
 * [couchbaseonrails](http://couchbaseonrails.com)
