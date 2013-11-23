@@ -4,6 +4,7 @@
 * [Couchbase Models](http://couchbasemodels.com)
 
 ### Ruby
+* [couchbaseonrails](http://couchbaseonrails.com)
 * [couchbase-sdk-ruby-1.3](http://docs.couchbase.com/couchbase-sdk-ruby-1.3/)
 * [couchbase-ruby-model](https://github.com/couchbase/couchbase-ruby-model)
 * [couchbase-ruby-client](https://github.com/couchbase/couchbase-ruby-client/)
