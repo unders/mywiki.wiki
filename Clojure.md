@@ -1,6 +1,10 @@
 ### Installing
 * [Setting Up Clojure on OS X](https://gist.github.com/rakhmad/2407109)
 
+### Clojure App Development
+* [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
+* [stuartsierra/component](https://github.com/stuartsierra/component)
+
 ### IDE
 * [cursiveclojure](http://cursiveclojure.com)
 
@@ -55,9 +59,6 @@
 ### clojure.core.reducers
 * [reducers-a-library-and-model-for-collection-processing.html](http://clojure.com/blog/2012/05/08/reducers-a-library-and-model-for-collection-processing.html)
 
-### Clojure App Development
-* [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
-* [stuartsierra/component](https://github.com/stuartsierra/component)
 
 ### Clojure dev tools
 * [clj-ns-browser](https://github.com/franks42/clj-ns-browser)
