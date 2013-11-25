@@ -5,3 +5,4 @@
 
 ### Articles
 * [Thoughtbots Git links](https://learn.thoughtbot.com/git)
+* [git-tip-beautiful-colored-and-readable-output](http://www.leaseweblabs.com/2013/08/git-tip-beautiful-colored-and-readable-output/)
