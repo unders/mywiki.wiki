@@ -13,6 +13,7 @@
 * [masteringemacs](http://www.masteringemacs.org/reading-guide/)
 
 ### Vim
+* [vim-is-your-new-ide](http://tmp.devcharm.com/pages/vim-is-your-new-ide)
 * [An attempt at The Ultimate Vim Configuration™ with focus on Rails development](https://github.com/astrails/dotvim)
 * [the_silver_searcher](https://github.com/ggreer/the_silver_searcher)
 
