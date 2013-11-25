@@ -29,6 +29,7 @@
 * [swannodette/enlive-tutorial](https://github.com/swannodette/enlive-tutorial)
 * [Table-and-Layout-Tutorial,-Part-1:-The-Goal](https://github.com/cgrand/enlive/wiki/Table-and-Layout-Tutorial,-Part-1:-The-Goal)
 * [enlive/syntax.html](http://cgrand.github.io/enlive/syntax.html)
+* [a-simple-enlive-example](http://www.bridesmere.com/blog/2013/01/27/a-simple-enlive-example/)
 
 ### Articles
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
