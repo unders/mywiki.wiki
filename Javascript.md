@@ -22,6 +22,9 @@
 * [Lazy docs - Lazy.js is a lazy evaluation library for JavaScript](http://danieltao.com/lazy.js/docs/)
 * [wu - A lazy, functional Javascript library that ain't nuthin' ta f*ck wit.](http://fitzgen.github.io/wu.js/)
 
+### DOM
+* [an-introduction-to-dom-events](http://coding.smashingmagazine.com/2013/11/12/an-introduction-to-dom-events/)
+
 ### Worker
 * [intro-to-web-workers](https://zapier.com/engineering/intro-to-web-workers)
 * [concurrency-in-javascript](http://typedarray.org/concurrency-in-javascript/)
