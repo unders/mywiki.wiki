@@ -16,6 +16,9 @@
 * [cljs-noderepl](https://github.com/bodil/cljs-noderepl)
 * [cemerick/austin](https://github.com/cemerick/austin)
 
+### Libs
+* [servant-cljs](http://marcopolo.io/2013/10/01/servant-cljs.html)
+
 ### Test
 * [clojurescript.test](https://github.com/cemerick/clojurescript.test)
 
