@@ -11,6 +11,7 @@
 * [Emacs as My <Leader>: Vim Survival Guide](http://bling.github.io/blog/2013/10/27/emacs-as-my-leader-vim-survival-guide/)
 * [clojure-emacs/cider](https://github.com/clojure-emacs/cider)
 * [masteringemacs](http://www.masteringemacs.org/reading-guide/)
+* [clojure-cheatsheet](https://github.com/clojure-emacs/clojure-cheatsheet)
 
 ### Vim
 * [programming-clojure-with-vim-2013-edition](http://www.deepbluelambda.org/programming/clojure/programming-clojure-with-vim-2013-edition)
