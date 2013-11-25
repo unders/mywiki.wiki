@@ -5,6 +5,9 @@
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
 * [stuartsierra/component](https://github.com/stuartsierra/component)
 
+### Clojure.test
+* [Running clojure.test Tests on File Changes](http://jakemccrary.com/blog/2013/11/11/running-clojure-dot-test-tests-on-file-changes/)
+
 ### IDE
 * [cursiveclojure](http://cursiveclojure.com)
 
