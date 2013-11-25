@@ -1,0 +1,1 @@
+* [how-to-configure-ssh-and-scp-without-prompting-password](http://www.linuxpathfinder.com/how-to-configure-ssh-and-scp-without-prompting-password/#.UpOYIZHbxSU)
