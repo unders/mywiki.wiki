@@ -41,6 +41,7 @@
 * [clojures-mini-languages](http://blog.fogus.me/2010/03/23/clojures-mini-languages/)
 * [Growing a Language with Clojure and Instaparse](http://gigasquidsoftware.com/wordpress/?p=689)
 * [Clojure Alchemy: Reading, Evaluation, and Macros](http://www.braveclojure.com/read-and-eval/)
+* [lein-trampoline](http://www.flyingmachinestudios.com/programming/lein-trampoline/)
 
 ### Core.async
 * [Core.async API Reference](http://clojure.github.io/core.async/)
