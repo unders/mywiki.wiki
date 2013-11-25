@@ -3,6 +3,7 @@
 
 ### Gems
 * [parity](https://github.com/croaky/parity/blob/master/README.md)
+* [less-painful-heroku-deploys](http://robots.thoughtbot.com/less-painful-heroku-deploys/)
 
 ### JRuby
 * [moving-an-existing-rails-app-to-run-on-jruby](https://devcenter.heroku.com/articles/moving-an-existing-rails-app-to-run-on-jruby)
