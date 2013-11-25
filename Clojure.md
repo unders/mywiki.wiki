@@ -15,6 +15,7 @@
 * [sqlkorma](http://www.sqlkorma.com)
 
 ### Tutorials
+* [clojure-basics](https://github.com/tazjin/clojure-basics)
 * [clojure-all-the-way-the-server - mini-series](http://dimagog.github.io/blog/clojure/2013/07/14/clojure-all-the-way-the-server/)
 * [4clojure](http://www.4clojure.com/)
 * [labrepl](https://github.com/relevance/labrepl)
