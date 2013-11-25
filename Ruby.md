@@ -9,5 +9,8 @@
 ### rvm
 * [openssl install problems](http://railsapps.github.io/openssl-certificate-verify-failed.html)
 
-## Tools
+### GC
+* [demystifying-the-ruby-gc](http://discuss.samsaffron.com/t/demystifying-the-ruby-gc/81)
+
+### Tools
 * [up-and-running-with-ruby-interactive-ri](http://samuelmullen.com/2012/01/up-and-running-with-ruby-interactive-ri/)
