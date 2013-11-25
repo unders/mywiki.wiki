@@ -12,6 +12,7 @@
 * [clojure-emacs/cider](https://github.com/clojure-emacs/cider)
 * [masteringemacs](http://www.masteringemacs.org/reading-guide/)
 * [clojure-cheatsheet](https://github.com/clojure-emacs/clojure-cheatsheet)
+* [a-tip-for-navigating-clojure-files-in-emacs](http://blog.jenkster.com/2013/10/a-tip-for-navigating-clojure-files-in-emacs.html)
 
 ### Vim
 * [programming-clojure-with-vim-2013-edition](http://www.deepbluelambda.org/programming/clojure/programming-clojure-with-vim-2013-edition)
