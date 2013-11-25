@@ -39,6 +39,7 @@
 * [centering-elements-with-flexbox](http://coding.smashingmagazine.com/2013/05/22/centering-elements-with-flexbox)
 * [html5 rocks: tutorials flexbox](http://www.html5rocks.com/en/tutorials/flexbox/quick/)
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
+* [cheatsheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
 
 ### HTML
 * [html-inspector - HTML Inspector is a code quality tool to help you and your team write better markup.](https://github.com/philipwalton/html-inspector)
