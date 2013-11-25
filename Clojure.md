@@ -14,6 +14,9 @@
 ### SQL
 * [sqlkorma](http://www.sqlkorma.com)
 
+### Datbase
+* [893-models-in-clojure](http://gistflow.com/posts/893-models-in-clojure)
+
 ### Tutorials
 * [clojure-basics](https://github.com/tazjin/clojure-basics)
 * [clojure-all-the-way-the-server - mini-series](http://dimagog.github.io/blog/clojure/2013/07/14/clojure-all-the-way-the-server/)
