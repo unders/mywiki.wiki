@@ -76,3 +76,4 @@
 * [route-53](https://devcenter.heroku.com/articles/route-53)
 * [The unix process model is a simple and powerful abstraction for running server-side programs](https://devcenter.heroku.com/articles/process-model)
 * [heroku-isnt-for-idiots](http://rdegges.com/heroku-isnt-for-idiots)
+* [articles/limits](https://devcenter.heroku.com/articles/limits)
