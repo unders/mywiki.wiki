@@ -65,6 +65,7 @@
 * [rock-paper-scissors-with-coreasync](http://martin.janiczek.cz/clanek/rock-paper-scissors-with-coreasync/)
 * [ZeroMQ Async](https://github.com/lynaghk/zmq-async)
 * [clojurescript-core-async-todos](http://rigsomelight.com/2013/07/18/clojurescript-core-async-todos.html)
+* [code-read-of-core-async-timeouts](http://hueypetersen.com/posts/2013/07/10/code-read-of-core-async-timeouts/)
 
 ### clojure.core.reducers
 * [reducers-a-library-and-model-for-collection-processing.html](http://clojure.com/blog/2012/05/08/reducers-a-library-and-model-for-collection-processing.html)
