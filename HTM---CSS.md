@@ -64,6 +64,7 @@
 * [10-awesome-css3-code-snippet-generators-help-you-be-more-productive](http://klangweltdesign.com/2012/10/10-awesome-css3-code-snippet-generators-help-you-be-more-productive/)
 * [line-height](http://www.slideshare.net/maxdesign/line-height)
 * [what-no-one-told-you-about-z-index](http://philipwalton.com/articles/what-no-one-told-you-about-z-index/)
+* [life-changing-css](http://evanhahn.com/life-changing-css/)
 
 ### CSS REM
 * [font-size-with-rem](http://snook.ca/archives/html_and_css/font-size-with-rem)
