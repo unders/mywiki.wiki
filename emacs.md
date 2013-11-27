@@ -19,6 +19,7 @@
 * [ParEdit](http://www.emacswiki.org/emacs/ParEdit)
 * [ParEdit reference table](http://mumble.net/~campbell/emacs/paredit-beta.html)
 * [ParEdit video](http://emacsrocks.com/e14.html)
+* [parenthesical-culture-and-paredit](http://zef.me/6002/parenthesical-culture-and-paredit)
 
 
 ### Clojure
