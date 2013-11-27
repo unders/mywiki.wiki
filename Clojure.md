@@ -111,6 +111,7 @@
 
 ### Clojure
 * [cheatsheet](http://clojure.org/cheatsheet)
+* [emacs - clojure-cheatsheet](https://github.com/clojure-emacs/clojure-cheatsheet)
 * [Clojure koans](http://clojurekoans.com/)
 * [Github clojure-koans](https://github.com/functional-koans/clojure-koans)
 * [Clojure: All grown up](http://wit.io/posts/clojure-all-grown-up)
