@@ -12,3 +12,4 @@
 * [Java SE 6 HotSpot Virtual Machine Garbage Collection Tuning](http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html)
 * [Troubleshooting Memory Issues in Java Applications](https://devcenter.heroku.com/articles/java-memory-issues)
 * [Garbage First Garbage Collector Tuning](http://www.oracle.com/technetwork/articles/java/g1gc-1984535.html)
+* [why-does-my-java-process](http://java.dzone.com/articles/why-does-my-java-process)
