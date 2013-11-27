@@ -5,6 +5,9 @@
 * [Testing out source-maps with clojurescript](http://beandipper.github.io/)
 * [source-maps](http://swannodette.github.io/2013/09/15/source-maps/)
 
+### App Design
+* [cljs-app-designs](http://keminglabs.com/blog/cljs-app-designs/)
+
 
 ### Node
 * [node-clojurescript](http://michaelsbradleyjr.github.io/node-clojurescript/)
