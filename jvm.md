@@ -3,6 +3,7 @@
 
 ### GC
 * [Garbage First Garbage Collector Tuning](http://www.oracle.com/technetwork/articles/java/g1gc-1984535.html)
+* [garbage-collection-adaptive-size-policy-java-performance-tuning](http://www.javacodebook.com/2013/08/13/garbage-collection-adaptive-size-policy-java-performance-tuning/)
 
 ### Articles
 * [jvm-performance-optimization-java-scalability - Eva Andreasson](http://www.javaworld.com/javaworld/jw-03-2013/130301-jvm-performance-optimization-java-scalability.html)
