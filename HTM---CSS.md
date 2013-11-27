@@ -24,6 +24,7 @@
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
 * [controlling-css-animations-transitions-javascript](http://css-tricks.com/controlling-css-animations-transitions-javascript)
 * [css3-transition-tutorials-libraries](http://bashooka.com/coding/css3-transition-tutorials-libraries/)
+* [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
 
 ### Flexbox
 * [old-flexbox-and-new-flexbox](http://css-tricks.com/old-flexbox-and-new-flexbox/)
