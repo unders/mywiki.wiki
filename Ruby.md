@@ -4,6 +4,9 @@
 * [hamster](https://github.com/harukizaemon/hamster)
 * [brakemanscanner](http://brakemanscanner.org)
 
+### Docs
+* [Omniref docs](http://www.omniref.com)
+
 ### SSL
 * [SSLError and Rubyist, sitting in a tree](http://mislav.uniqpath.com/2013/07/ruby-openssl/)
 
