@@ -81,6 +81,7 @@
 * [xrepl](https://github.com/reborg/xrepl)
 * [Fast JVM launching without the hassle of persistent JVMs.](https://github.com/flatland/drip/wiki/Clojure)
 * [clojure-debugging-13-emacs-nrepl-and-ritz](http://ianeslick.com/2013/05/17/clojure-debugging-13-emacs-nrepl-and-ritz/)
+* [lein-spell](https://github.com/cldwalker/lein-spell)
 
 ### Libs
 * [http.async.client/docs](http://neotyk.github.io/http.async.client/docs.html)
