@@ -18,6 +18,7 @@
 * [Transitional Interfaces](https://medium.com/design-ux/926eb80d64e3)
 * [Meaningful Transitions](http://www.ui-transitions.com/#home)
 * [css-transitions](http://blog.alexmaccaw.com/css-transitions)
+* [css3-transition-properties](http://www.sitepoint.com/css3-transition-properties/)
 
 ### CSS Animations
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
