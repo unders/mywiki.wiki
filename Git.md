@@ -4,6 +4,7 @@
 * [Free online: Pro Git by Scott Chacon](http://git-scm.com/book)
 
 ### Articles
+* [please-stay-away-from-rebase](http://geekblog.oneandoneis2.org/index.php/2013/04/30/please-stay-away-from-rebase)
 * [Thoughtbots Git links](https://learn.thoughtbot.com/git)
 * [git-tip-beautiful-colored-and-readable-output](http://www.leaseweblabs.com/2013/08/git-tip-beautiful-colored-and-readable-output/)
 * [resources-for-learning-git](http://speckyboy.com/2013/06/03/resources-for-learning-git/)
