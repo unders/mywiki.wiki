@@ -76,6 +76,7 @@
 * [online slideshow: Bodil Stokke: What Every Hipster Should Know About Functional Programming](http://bodil.org/hipster/#/1)
 * [weaning_yourself_off_jquery](http://substack.net/weaning_yourself_off_jquery)
 * [preventing-layout-thrashing](http://wilsonpage.co.uk/preventing-layout-thrashing)
+* [better-error-handling-with-window-onerror](http://dev.opera.com/articles/view/better-error-handling-with-window-onerror/)
 
 
 ### Online book
