@@ -46,6 +46,7 @@
 
 ### HTML
 * [html-inspector - HTML Inspector is a code quality tool to help you and your team write better markup.](https://github.com/philipwalton/html-inspector)
+* [tutorials/forms/html5forms](http://www.html5rocks.com/en/tutorials/forms/html5forms/)
 
 ### CSS
 * [Beginning HTML & CSS](https://learn.thoughtbot.com/html-css)
