@@ -1,0 +1,1 @@
+[base-tv-bank-90-vit-hogblank](http://www.trademax.se/mobler/tv-bankar/base-tv-bank-90-vit-hogblank-p10801)
