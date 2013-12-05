@@ -70,6 +70,7 @@
 * [css-architectures-new-best-practices](http://www.sitepoint.com/css-architectures-new-best-practices/)
 * [Take Control of the Box Model with box-sizing](http://blog.teamtreehouse.com/take-control-of-the-box-model-with-box-sizing)
 * [css-alignment-and-sizing-snippets](http://flippinawesome.org/2013/11/25/css-alignment-and-sizing-snippets/)
+* [imitating-calc-fallback-fixed-width-sidebar-in-responsive-layout](http://osvaldas.info/imitating-calc-fallback-fixed-width-sidebar-in-responsive-layout)
 
 ### CSS REM
 * [font-size-with-rem](http://snook.ca/archives/html_and_css/font-size-with-rem)
