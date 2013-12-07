@@ -3,6 +3,7 @@
 
 ### Cheat Sheet
 * [Cron Cheat Sheet](https://gist.github.com/plaxdan/4709831)
+* [bash_cheat_sheet](http://cli.learncodethehardway.org/bash_cheat_sheet.pdf)
 
 ### Articles
 * [foreman-as-process-manager-pow-as-dns-server-and-http](http://robots.thoughtbot.com/post/40110176152/foreman-as-process-manager-pow-as-dns-server-and-http)
