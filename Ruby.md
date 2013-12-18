@@ -8,6 +8,9 @@
 ### Docs
 * [Omniref docs](http://www.omniref.com)
 
+### RSpec
+* [verifying-doubles](https://relishapp.com/rspec/rspec-mocks/v/3-0/docs/verifying-doubles)
+
 ### SSL
 * [SSLError and Rubyist, sitting in a tree](http://mislav.uniqpath.com/2013/07/ruby-openssl/)
 
