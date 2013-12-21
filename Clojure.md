@@ -27,6 +27,7 @@
 * [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
 * [clojure-in-15-minutes](http://adambard.com/blog/clojure-in-15-minutes/)
 * [Beginners guide to Pedestal](https://github.com/taylorSando/pedestal-todo/blob/master/beginners.md)
+* [scripting-clojure-with-leiningen-2](http://charsequence.blogspot.in/2012/04/scripting-clojure-with-leiningen-2.html)
 
 ### Pedestal
 * [documentation](http://pedestal.io/documentation/)
