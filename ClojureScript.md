@@ -1,6 +1,9 @@
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
 
+### OM / React
+* [thinking-in-react](http://facebook.github.io/react/blog/2013/11/05/thinking-in-react.html)
+
 ### Source maps
 * [Testing out source-maps with clojurescript](http://beandipper.github.io/)
 * [source-maps](http://swannodette.github.io/2013/09/15/source-maps/)
