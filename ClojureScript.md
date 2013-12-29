@@ -3,6 +3,7 @@
 
 ### OM / React
 * [thinking-in-react](http://facebook.github.io/react/blog/2013/11/05/thinking-in-react.html)
+* [slice-of-reactjs-and-cljs](http://www.lexicallyscoped.com/2013/12/25/slice-of-reactjs-and-cljs.html)
 
 ### Source maps
 * [Testing out source-maps with clojurescript](http://beandipper.github.io/)
