@@ -49,6 +49,7 @@
 
 ### Vegetariskt
 * [Mercimek_koftesi_-_Linsbullar](http://www.tasteline.com/Recept/Mercimek_koftesi_-_Linsbullar)
+* [Falafel](http://receptfavoriter.se/recept/falafel.html)
 
 ## Sallad
 * [NEKTARINSALLAD](http://www.hittarecept.se/click/index/10590003/?site=bamseshonung.blogspot.se)
