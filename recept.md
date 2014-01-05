@@ -47,6 +47,9 @@
 * [indisk_linssoppa](http://www.recept.nu/markus_aujalay/soppor_och_grytor/artor/indisk_linssoppa/)
 * [kikartsoppa](http://www.vegetariskarecept.se/kikartsoppa)
 
+### Vegetariskt
+* [Mercimek_koftesi_-_Linsbullar](http://www.tasteline.com/Recept/Mercimek_koftesi_-_Linsbullar)
+
 ## Sallad
 * [NEKTARINSALLAD](http://www.hittarecept.se/click/index/10590003/?site=bamseshonung.blogspot.se)
 * [sallad_pa_roda_bonor_och_avokado](http://www.recept.nu/recept_nu/sallader/artor/sallad_pa_roda_bonor_och_avokado/)
