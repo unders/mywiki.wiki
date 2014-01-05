@@ -60,7 +60,8 @@
 * [rostade_gronsaker](http://www.recept.nu/ernst_kirchsteiger/smaratter_och_tillbehor/gronsaker__potatis_och_andra_rotfrukter/rostade_gronsaker/)
 
 ## Sås
-[baba-ganoush](http://www.vegetariskarecept.se/baba-ganoush)
+* [baba-ganoush](http://www.vegetariskarecept.se/baba-ganoush)
+* [Hummus-Mellanosterns-smor](http://www.alltommat.se/recept/Hummus-Mellanosterns-smor-9920)
 
 ## Bröd
 * [ernsts_goda_julbrod](http://www.recept.nu/ernst_kirchsteiger/matbrod/mjol/ernsts_goda_julbrod/)
