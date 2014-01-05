@@ -48,6 +48,7 @@
 * [kikartsoppa](http://www.vegetariskarecept.se/kikartsoppa)
 
 ## Sallad
+* [NEKTARINSALLAD](http://www.hittarecept.se/click/index/10590003/?site=bamseshonung.blogspot.se)
 * [sallad_pa_roda_bonor_och_avokado](http://www.recept.nu/recept_nu/sallader/artor/sallad_pa_roda_bonor_och_avokado/)
 * [rodbetssallad_med_vasterbottenost](http://www.recept.nu/jacob_wismar/sallader/gronsaker/rodbetssallad_med_vasterbottenost/)
 
