@@ -3,10 +3,12 @@
 * [concurrent-ruby](https://github.com/jdantonio/concurrent-ruby/blob/master/README.md)
 * [hamster](https://github.com/harukizaemon/hamster)
 * [brakemanscanner](http://brakemanscanner.org)
-* [client_side_validations](https://github.com/bcardarella/client_side_validations)
 
 ### Docs
 * [Omniref docs](http://www.omniref.com)
+
+### Light Table 
+* [Ruby Instarepl for Light Table](https://github.com/existentialmutt/lt-ruby/wiki)
 
 ### RSpec
 * [verifying-doubles](https://relishapp.com/rspec/rspec-mocks/v/3-0/docs/verifying-doubles)
