@@ -2,7 +2,7 @@
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
 
 ### Start script
-https://github.com/magomimmo/cljs-start
+* [cljs-start](https://github.com/magomimmo/cljs-start)
 
 ### OM / React
 * [thinking-in-react](http://facebook.github.io/react/blog/2013/11/05/thinking-in-react.html)
