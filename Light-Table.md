@@ -1,0 +1,5 @@
+* [LightTable@Github](https://github.com/LightTable)
+* [light-table-is-open-source](http://www.chris-granger.com/2014/01/07/light-table-is-open-source/)
+* [tutorials/full](http://docs.lighttable.com/tutorials/full/)
+* [the-ide-as-data](http://www.chris-granger.com/2013/01/24/the-ide-as-data/)
+* [light-table-plugin-tutorial](http://blog.jakubarnold.cz/light-table-plugin-tutorial)
