@@ -1,6 +1,9 @@
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
 
+### Start script
+https://github.com/magomimmo/cljs-start
+
 ### OM / React
 * [thinking-in-react](http://facebook.github.io/react/blog/2013/11/05/thinking-in-react.html)
 * [slice-of-reactjs-and-cljs](http://www.lexicallyscoped.com/2013/12/25/slice-of-reactjs-and-cljs.html)
