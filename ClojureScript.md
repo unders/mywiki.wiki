@@ -5,8 +5,13 @@
 * [cljs-start](https://github.com/magomimmo/cljs-start)
 
 ### OM / React
+* [OM Wiki](https://github.com/swannodette/om/wiki)
 * [thinking-in-react](http://facebook.github.io/react/blog/2013/11/05/thinking-in-react.html)
 * [slice-of-reactjs-and-cljs](http://www.lexicallyscoped.com/2013/12/25/slice-of-reactjs-and-cljs.html)
+* [omtut-starter](https://github.com/jalehman/omtut-starter)
+* [OM Todo example](https://github.com/swannodette/todomvc/tree/gh-pages/labs/architecture-examples/om)
+* [React Turorial](http://facebook.github.io/react/docs/tutorial.html)
+* [React Component Specs and Lifecycle](http://facebook.github.io/react/docs/component-specs.html)
 
 ### Source maps
 * [Testing out source-maps with clojurescript](http://beandipper.github.io/)
