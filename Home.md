@@ -67,6 +67,7 @@
 * [eloquentjavascript](http://eloquentjavascript.net/contents.html)
 * [idiomatic.js](https://github.com/rwldrn/idiomatic.js)
 * [JavaScript guides](http://jstherightway.org/)
+* [teaspoon - Rails JavaScript testing](https://github.com/modeset/teaspoon)
 
 #### DOM
 * [DOM Reference 1](http://devdocs.io/dom/)
