@@ -66,6 +66,7 @@
 * [Functional-programming](https://github.com/bebraw/jswiki/wiki/Functional-programming)
 * [eloquentjavascript](http://eloquentjavascript.net/contents.html)
 * [idiomatic.js](https://github.com/rwldrn/idiomatic.js)
+* [JavaScript guides](http://jstherightway.org/)
 
 #### DOM
 * [DOM Reference 1](http://devdocs.io/dom/)
