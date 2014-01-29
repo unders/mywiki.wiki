@@ -20,6 +20,7 @@
 
 ### Emacs.d
 * [Jell/.emacs.d](https://github.com/Jell/.emacs.d)
+* [bodil/emacs.d](https://github.com/bodil/emacs.d)
 
 
 ### ParEdit
