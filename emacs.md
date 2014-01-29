@@ -2,6 +2,9 @@
 * [An Introduction to Programming in Emacs Lisp](http://www.gnu.org/software/emacs/manual/eintr.html)
 * [emacs/manual](http://www.gnu.org/software/emacs/manual/)
 
+### Macbook
+* [Macbook setup](https://github.com/unders/mywiki/wiki/macbook)
+
 ### Emacs
 * [Emacs documentation](http://www.emacswiki.org/emacs/)
 * [tutorials/emacs.html](http://clojure-doc.org/articles/tutorials/emacs.html)
