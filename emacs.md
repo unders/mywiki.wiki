@@ -9,8 +9,16 @@
 * [complete-guide-mastering-eshell](http://www.masteringemacs.org/articles/2010/12/13/complete-guide-mastering-eshell/)
 * [emacs config](https://github.com/stuartsierra/dotfiles/blob/d0d1c46ccc4fdd8d2add363615e625cc29d035b0/.emacs)
 
+### Package manager
+* [el-get](https://github.com/dimitri/el-get)
+* 
+
 ### Plugins
 * [yasnippet](https://github.com/capitaomorte/yasnippet)
+
+### Emacs.d
+* [Jell/.emacs.d](https://github.com/Jell/.emacs.d)
+
 
 ### ParEdit
 * [ParEditCheatsheet](http://www.emacswiki.org/emacs/PareditCheatsheet)
