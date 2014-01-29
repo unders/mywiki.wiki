@@ -11,7 +11,6 @@
 
 ### Package manager
 * [el-get](https://github.com/dimitri/el-get)
-* 
 
 ### Plugins
 * [yasnippet](https://github.com/capitaomorte/yasnippet)
