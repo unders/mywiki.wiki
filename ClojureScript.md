@@ -5,6 +5,7 @@
 * [cljs-start](https://github.com/magomimmo/cljs-start)
 
 ### OM / React
+* [react-js-in-pure-javascript-facebook-library/](http://www.webdesignporto.com/react-js-in-pure-javascript-facebook-library/)
 * [OM Wiki](https://github.com/swannodette/om/wiki)
 * [thinking-in-react](http://facebook.github.io/react/blog/2013/11/05/thinking-in-react.html)
 * [slice-of-reactjs-and-cljs](http://www.lexicallyscoped.com/2013/12/25/slice-of-reactjs-and-cljs.html)
