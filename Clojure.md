@@ -30,6 +30,9 @@
 * [Beginners guide to Pedestal](https://github.com/taylorSando/pedestal-todo/blob/master/beginners.md)
 * [scripting-clojure-with-leiningen-2](http://charsequence.blogspot.in/2012/04/scripting-clojure-with-leiningen-2.html)
 
+### Docs
+* [Leiningen docs](https://github.com/technomancy/leiningen/tree/master/doc)
+
 ### Pedestal
 * [documentation](http://pedestal.io/documentation/)
 * [app-tutorial](https://github.com/pedestal/app-tutorial)
@@ -111,7 +114,11 @@
 * [HTTP Kit is a minimalist, efficient, Ring-compatible HTTP client/server for Clojure](http://http-kit.org/)
 * [HTTP kit discussion](https://news.ycombinator.com/item?id=5127251)
 
+### DB
+* [Using java.jdbc](http://clojure-doc.org/articles/ecosystem/java_jdbc/home.html)
+
 ### Heroku
+* [clojure-web-application](https://devcenter.heroku.com/articles/clojure-web-application)
 * [getting-started-with-clojure](https://devcenter.heroku.com/articles/getting-started-with-clojure)
 
 
