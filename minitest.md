@@ -1,5 +1,6 @@
 ### Rails
 * [minitest-spec-rails](https://github.com/metaskills/minitest-spec-rails/blob/master/README.md)
+* [minitest_ruby_on_rails4](http://www.elonflegenheimer.com/2013/09/28/minitest_ruby_on_rails4.html)
 
 
 ### Other
