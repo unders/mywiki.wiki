@@ -21,7 +21,7 @@
 * [el-get](https://github.com/dimitri/el-get)
 * [el-get recipes](https://github.com/dimitri/el-get/tree/master/recipes)
 
-### Plugins
+### Plugins - Rails
 * [yasnippet](https://github.com/capitaomorte/yasnippet)
 * [dash-at-point](https://github.com/stanaka/dash-at-point)
 * [multiple-cursors.el](https://github.com/magnars/multiple-cursors.el)
@@ -30,6 +30,11 @@
 * [langtool](http://www.emacswiki.org/emacs/langtool.el)
 * [spellcheck_emacs - langtool](https://joelkuiper.eu/spellcheck_emacs)
 * [evil-nerd-commenter](https://github.com/redguardtoo/evil-nerd-commenter)
+
+### Plugins Clojure
+* [clj-refactor](https://github.com/magnars/clj-refactor.el)
+* [clojure-snippets](https://github.com/swannodette/clojure-snippets)
+
 
 ### Tutorial Emacs.d from scratch
 * [emacs-from-scratch-part-1-extending-emacs-basics](http://toumorokoshi.github.io/emacs-from-scratch-part-1-extending-emacs-basics.html)
