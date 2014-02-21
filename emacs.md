@@ -28,6 +28,12 @@
 * [magit](https://github.com/magit/magit)
 * [langtool](http://www.emacswiki.org/emacs/langtool.el)
 * [spellcheck_emacs - langtool](https://joelkuiper.eu/spellcheck_emacs)
+* [evil-nerd-commenter](https://github.com/redguardtoo/evil-nerd-commenter)
+
+### Tutorial Emacs.d from scratch
+* [emacs-from-scratch-part-1-extending-emacs-basics](http://toumorokoshi.github.io/emacs-from-scratch-part-1-extending-emacs-basics.html)
+* [emacs-from-scratch-part-2-package-management](http://toumorokoshi.github.io/emacs-from-scratch-part-2-package-management.html)
+* [automatic-package-installation-for-emacs-24-part-2](http://toumorokoshi.github.io/automatic-package-installation-for-emacs-24-part-2.html)
 
 ### Emacs.d
 * [Jell/.emacs.d](https://github.com/Jell/.emacs.d)
@@ -59,9 +65,17 @@
 * [beginners-guide-to-emacs](http://www.masteringemacs.org/articles/2010/10/04/beginners-guide-to-emacs/)
 * [masteringemacs](http://www.masteringemacs.org/reading-guide/)
 
+### Discover
+* [Reddit emacs](http://www.reddit.com/r/emacs)
+* [emacs wiki](http://www.emacswiki.org/)
+
 ### Articles
 * [simple-window-configuration-management](http://emacs.wordpress.com/2007/01/28/simple-window-configuration-management/)
 * [emacs-strip-tease](http://bzg.fr/emacs-strip-tease.html)
+* [effective-emacs](https://sites.google.com/site/steveyegge2/effective-emacs)
+
+### Videos
+* [ido mode](http://vimeo.com/1013263)
 
 ### Rails
 * [rinari](https://github.com/eschulte/rinari)
