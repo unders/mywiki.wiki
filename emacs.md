@@ -9,6 +9,8 @@
 * [emacs-as-my-leader-vim-survival-guide](http://bling.github.io/blog/2013/10/27/emacs-as-my-leader-vim-survival-guide/)
 * [2013-09-26-setting-up-emacs-as-development-environment-on-osx](http://crypt.codemancers.com/posts/2013-09-26-setting-up-emacs-as-development-environment-on-osx/)
 * [Configure evil mode (with leader)](https://github.com/joelkuiper/dotfiles/blob/master/emacs)
+* [Emacs prelude](https://github.com/bbatsov/prelude)
+* [dotemacs - evil mode (with leader)](https://github.com/bling/dotemacs/blob/master/init.el)
 
 ### Emacs
 * [masteringemacs](http://www.masteringemacs.org/)
@@ -34,10 +36,17 @@
 * [auto-complete](https://github.com/auto-complete/auto-complete)
 * [the_silver_searcher - ag](https://github.com/ggreer/the_silver_searcher)
 * [ag.el](https://github.com/Wilfred/ag.el)
-
+* [exec-path-from-shell](https://github.com/purcell/exec-path-from-shell)
+* [guide-key](https://github.com/kbkbkbkb1/guide-key)
+* [projectile](https://github.com/bbatsov/projectile)
+* [smex](https://github.com/nonsequitur/smex)
+* [rinari ??](https://github.com/eschulte/rinari)
 ### Plugins Clojure
 * [clj-refactor](https://github.com/magnars/clj-refactor.el)
 * [clojure-snippets](https://github.com/swannodette/clojure-snippets)
+
+### themes
+* [zenburn-emacs](https://github.com/bbatsov/zenburn-emacs)
 
 
 ### Tutorial Emacs.d from scratch
@@ -87,7 +96,4 @@
 ### Videos
 * [ido mode](http://vimeo.com/1013263)
 
-### Rails
-* [rinari](https://github.com/eschulte/rinari)
 
-## Ruby
