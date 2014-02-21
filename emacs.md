@@ -43,6 +43,8 @@
 * [rubocop-emacs](https://github.com/bbatsov/rubocop-emacs)
 * [guru-mode](https://github.com/bbatsov/guru-mode/blob/master/guru-mode.el)
 * [inf-ruby](https://github.com/nonsequitur/inf-ruby)
+* [ido-vertical-mode](https://github.com/gempesaw/ido-vertical-mode.el)
+* [rainbow-mode](http://julien.danjou.info/projects/emacs-packages#rainbow-mode)
 * [rinari ??](https://github.com/eschulte/rinari)
 
 ### Plugins Clojure
@@ -50,6 +52,7 @@
 * [clojure-snippets](https://github.com/swannodette/clojure-snippets)
 
 ### themes
+* [color-themes info](http://emacsredux.com/blog/2013/08/21/color-themes-redux/)
 * [zenburn-emacs](https://github.com/bbatsov/zenburn-emacs)
 * [bubbleberry-theme] (https://gist.github.com/jasonm23/3027622)
 * [solarized-emacs](https://github.com/bbatsov/solarized-emacs)
@@ -100,6 +103,9 @@
 * [emacs-strip-tease](http://bzg.fr/emacs-strip-tease.html)
 * [effective-emacs](https://sites.google.com/site/steveyegge2/effective-emacs)
 * [a-peek-at-emacs-24-dot-4-auto-indentation-by-default](http://emacsredux.com/blog/2014/01/19/a-peek-at-emacs-24-dot-4-auto-indentation-by-default/)
+* [boost-performance-by-leveraging-byte-compilation](http://emacsredux.com/blog/2013/06/25/boost-performance-by-leveraging-byte-compilation/)
+* [highlight-lines-that-exceed-a-certain-length-limit](http://emacsredux.com/blog/2013/05/31/highlight-lines-that-exceed-a-certain-length-limit/)
+*[highlight-current-line](http://emacsredux.com/blog/2013/04/02/highlight-current-line/)
 
 ### Videos
 * [ido mode](http://vimeo.com/1013263)
