@@ -6,6 +6,7 @@
 * [Macbook setup](https://github.com/unders/mywiki/wiki/macbook)
 
 ### Configuring Emacs
+* [emacs-as-my-leader-vim-survival-guide](http://bling.github.io/blog/2013/10/27/emacs-as-my-leader-vim-survival-guide/)
 * [2013-09-26-setting-up-emacs-as-development-environment-on-osx](http://crypt.codemancers.com/posts/2013-09-26-setting-up-emacs-as-development-environment-on-osx/)
 * [Configure evil mode (with leader)](https://github.com/joelkuiper/dotfiles/blob/master/emacs)
 
@@ -30,6 +31,9 @@
 * [langtool](http://www.emacswiki.org/emacs/langtool.el)
 * [spellcheck_emacs - langtool](https://joelkuiper.eu/spellcheck_emacs)
 * [evil-nerd-commenter](https://github.com/redguardtoo/evil-nerd-commenter)
+* [auto-complete](https://github.com/auto-complete/auto-complete)
+* [the_silver_searcher - ag](https://github.com/ggreer/the_silver_searcher)
+* [ag.el](https://github.com/Wilfred/ag.el)
 
 ### Plugins Clojure
 * [clj-refactor](https://github.com/magnars/clj-refactor.el)
