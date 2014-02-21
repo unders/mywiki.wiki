@@ -26,6 +26,8 @@
 * [multiple-cursors.el](https://github.com/magnars/multiple-cursors.el)
 * [web-mode](https://github.com/fxbois/web-mode)
 * [magit](https://github.com/magit/magit)
+* [langtool](http://www.emacswiki.org/emacs/langtool.el)
+* [spellcheck_emacs - langtool](https://joelkuiper.eu/spellcheck_emacs)
 
 ### Emacs.d
 * [Jell/.emacs.d](https://github.com/Jell/.emacs.d)
