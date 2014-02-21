@@ -5,7 +5,12 @@
 ### Macbook
 * [Macbook setup](https://github.com/unders/mywiki/wiki/macbook)
 
+### Configuring Emacs
+* [2013-09-26-setting-up-emacs-as-development-environment-on-osx](http://crypt.codemancers.com/posts/2013-09-26-setting-up-emacs-as-development-environment-on-osx/)
+* [Configure evil mode (with leader)](https://github.com/joelkuiper/dotfiles/blob/master/emacs)
+
 ### Emacs
+* [masteringemacs](http://www.masteringemacs.org/)
 * [Emacs documentation](http://www.emacswiki.org/emacs/)
 * [tutorials/emacs.html](http://clojure-doc.org/articles/tutorials/emacs.html)
 * [emacs-starter-kit](https://github.com/technomancy/emacs-starter-kit)
@@ -17,6 +22,10 @@
 
 ### Plugins
 * [yasnippet](https://github.com/capitaomorte/yasnippet)
+* [dash-at-point](https://github.com/stanaka/dash-at-point)
+* [multiple-cursors.el](https://github.com/magnars/multiple-cursors.el)
+* [web-mode](https://github.com/fxbois/web-mode)
+* [magit](https://github.com/magit/magit)
 
 ### Emacs.d
 * [Jell/.emacs.d](https://github.com/Jell/.emacs.d)
@@ -44,9 +53,15 @@
 * [evil-nerd-commenter](https://github.com/redguardtoo/evil-nerd-commenter)
 * [evil-surround](https://github.com/timcharper/evil-surround)
 
-### Articles
+### Guides
 * [beginners-guide-to-emacs](http://www.masteringemacs.org/articles/2010/10/04/beginners-guide-to-emacs/)
 * [masteringemacs](http://www.masteringemacs.org/reading-guide/)
 
+### Articles
+* [simple-window-configuration-management](http://emacs.wordpress.com/2007/01/28/simple-window-configuration-management/)
+* [emacs-strip-tease](http://bzg.fr/emacs-strip-tease.html)
+
 ### Rails
 * [rinari](https://github.com/eschulte/rinari)
+
+## Ruby
