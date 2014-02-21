@@ -40,13 +40,19 @@
 * [guide-key](https://github.com/kbkbkbkb1/guide-key)
 * [projectile](https://github.com/bbatsov/projectile)
 * [smex](https://github.com/nonsequitur/smex)
+* [rubocop-emacs](https://github.com/bbatsov/rubocop-emacs)
+* [guru-mode](https://github.com/bbatsov/guru-mode/blob/master/guru-mode.el)
+* [inf-ruby](https://github.com/nonsequitur/inf-ruby)
 * [rinari ??](https://github.com/eschulte/rinari)
+
 ### Plugins Clojure
 * [clj-refactor](https://github.com/magnars/clj-refactor.el)
 * [clojure-snippets](https://github.com/swannodette/clojure-snippets)
 
 ### themes
 * [zenburn-emacs](https://github.com/bbatsov/zenburn-emacs)
+* [bubbleberry-theme] (https://gist.github.com/jasonm23/3027622)
+* [solarized-emacs](https://github.com/bbatsov/solarized-emacs)
 
 
 ### Tutorial Emacs.d from scratch
@@ -87,11 +93,13 @@
 ### Discover
 * [Reddit emacs](http://www.reddit.com/r/emacs)
 * [emacs wiki](http://www.emacswiki.org/)
+* [emacsredux](http://emacsredux.com/)
 
 ### Articles
 * [simple-window-configuration-management](http://emacs.wordpress.com/2007/01/28/simple-window-configuration-management/)
 * [emacs-strip-tease](http://bzg.fr/emacs-strip-tease.html)
 * [effective-emacs](https://sites.google.com/site/steveyegge2/effective-emacs)
+* [a-peek-at-emacs-24-dot-4-auto-indentation-by-default](http://emacsredux.com/blog/2014/01/19/a-peek-at-emacs-24-dot-4-auto-indentation-by-default/)
 
 ### Videos
 * [ido mode](http://vimeo.com/1013263)
