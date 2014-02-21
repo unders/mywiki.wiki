@@ -19,6 +19,7 @@
 
 ### Package manager
 * [el-get](https://github.com/dimitri/el-get)
+* [el-get recipes](https://github.com/dimitri/el-get/tree/master/recipes)
 
 ### Plugins
 * [yasnippet](https://github.com/capitaomorte/yasnippet)
