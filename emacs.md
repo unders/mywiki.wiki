@@ -17,6 +17,8 @@
 * [dotemacs - evil mode (with leader)](https://github.com/bling/dotemacs/blob/master/init.el)
 * [oh-my-emacs](http://www.xiaohanyu.me/oh-my-emacs/)
 * [emacs24-starter-kit](http://eschulte.github.io/emacs24-starter-kit/)
+* [Ruby.el](https://gist.github.com/gnufied/7160799)
+* [configuring-emacs-for-rails](http://lorefnon.me/2014/02/02/configuring-emacs-for-rails.html)
 
 ### Emacs
 * [masteringemacs](http://www.masteringemacs.org/)
@@ -29,6 +31,7 @@
 ### Package manager
 * [el-get](https://github.com/dimitri/el-get)
 * [el-get recipes](https://github.com/dimitri/el-get/tree/master/recipes)
+* [package-management-in-emacs-the-good-the-bad-and-the-ugly](http://batsov.com/articles/2012/02/19/package-management-in-emacs-the-good-the-bad-and-the-ugly/)
 
 ### Plugins - Rails
 * [lispy - replaces Paredit!](https://github.com/abo-abo/lispy)
@@ -51,8 +54,10 @@
 * [guru-mode](https://github.com/bbatsov/guru-mode/blob/master/guru-mode.el)
 * [inf-ruby](https://github.com/nonsequitur/inf-ruby)
 * [ido-vertical-mode](https://github.com/gempesaw/ido-vertical-mode.el)
+* [enhanced-ruby-mode](https://github.com/zenspider/enhanced-ruby-mode)
 * [rainbow-mode](http://julien.danjou.info/projects/emacs-packages#rainbow-mode)
 * [rinari ??](https://github.com/eschulte/rinari)
+* [projectile-rails - instead of Rinari](https://github.com/asok/projectile-rails)
 
 ### Plugins Clojure
 * [clj-refactor](https://github.com/magnars/clj-refactor.el)
