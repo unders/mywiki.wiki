@@ -31,6 +31,7 @@
 * [el-get recipes](https://github.com/dimitri/el-get/tree/master/recipes)
 
 ### Plugins - Rails
+* [lispy - replaces Paredit!](https://github.com/abo-abo/lispy)
 * [yasnippet](https://github.com/capitaomorte/yasnippet)
 * [dash-at-point](https://github.com/stanaka/dash-at-point)
 * [multiple-cursors.el](https://github.com/magnars/multiple-cursors.el)
