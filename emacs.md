@@ -59,6 +59,7 @@
 * [rinari ??](https://github.com/eschulte/rinari)
 * [projectile-rails - instead of Rinari](https://github.com/asok/projectile-rails)
 * [rbenv.el](https://github.com/senny/rbenv.el)
+* [use-the-right-ruby-with-emacs-and-rbenv](http://blog.senny.ch/blog/2013/02/11/use-the-right-ruby-with-emacs-and-rbenv/)
 
 ### Plugins Clojure
 * [clj-refactor](https://github.com/magnars/clj-refactor.el)
