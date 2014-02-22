@@ -61,7 +61,9 @@
 ### themes
 * [color-themes info](http://emacsredux.com/blog/2013/08/21/color-themes-redux/)
 * [zenburn-emacs](https://github.com/bbatsov/zenburn-emacs)
+* [Sunburn](https://github.com/chrisdone/zenburn)
 * [bubbleberry-theme] (https://gist.github.com/jasonm23/3027622)
+* [emacs-bubbleberry-theme](https://github.com/jasonm23/emacs-bubbleberry-theme)
 * [solarized-emacs](https://github.com/bbatsov/solarized-emacs)
 
 
