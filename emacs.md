@@ -5,12 +5,18 @@
 ### Macbook
 * [Macbook setup](https://github.com/unders/mywiki/wiki/macbook)
 
+### Testing
+* [various-testing-tools-in-emacs](http://tuxicity.se/emacs/cask/ert/ert-runner/ert-async/ecukes/testing/travis/2014/01/09/various-testing-tools-in-emacs.html)
+* [Cask == Ruby's Bundler](http://cask.github.io/)
+
 ### Configuring Emacs
 * [emacs-as-my-leader-vim-survival-guide](http://bling.github.io/blog/2013/10/27/emacs-as-my-leader-vim-survival-guide/)
 * [2013-09-26-setting-up-emacs-as-development-environment-on-osx](http://crypt.codemancers.com/posts/2013-09-26-setting-up-emacs-as-development-environment-on-osx/)
 * [Configure evil mode (with leader)](https://github.com/joelkuiper/dotfiles/blob/master/emacs)
 * [Emacs prelude](https://github.com/bbatsov/prelude)
 * [dotemacs - evil mode (with leader)](https://github.com/bling/dotemacs/blob/master/init.el)
+* [oh-my-emacs](http://www.xiaohanyu.me/oh-my-emacs/)
+* [emacs24-starter-kit](http://eschulte.github.io/emacs24-starter-kit/)
 
 ### Emacs
 * [masteringemacs](http://www.masteringemacs.org/)
