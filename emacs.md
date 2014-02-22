@@ -58,6 +58,7 @@
 * [rainbow-mode](http://julien.danjou.info/projects/emacs-packages#rainbow-mode)
 * [rinari ??](https://github.com/eschulte/rinari)
 * [projectile-rails - instead of Rinari](https://github.com/asok/projectile-rails)
+* [rbenv.el](https://github.com/senny/rbenv.el)
 
 ### Plugins Clojure
 * [clj-refactor](https://github.com/magnars/clj-refactor.el)
