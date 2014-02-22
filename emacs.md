@@ -18,7 +18,7 @@
 * [oh-my-emacs](http://www.xiaohanyu.me/oh-my-emacs/)
 * [emacs24-starter-kit](http://eschulte.github.io/emacs24-starter-kit/)
 * [Ruby.el](https://gist.github.com/gnufied/7160799)
-* [configuring-emacs-for-rails](http://lorefnon.me/2014/02/02/configuring-emacs-for-rails.html)
+* [configuring-emacs-for-rails!!!!!](http://lorefnon.me/2014/02/02/configuring-emacs-for-rails.html)
 
 ### Emacs
 * [masteringemacs](http://www.masteringemacs.org/)
