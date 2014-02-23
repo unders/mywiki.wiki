@@ -5,6 +5,13 @@
 ### Macbook
 * [Macbook setup](https://github.com/unders/mywiki/wiki/macbook)
 
+### Elisp
+* [elisp_basics](http://ergoemacs.org/emacs/elisp_basics.html)
+* [elisp_idioms](http://ergoemacs.org/emacs/elisp_idioms.html)
+* [elisp_idioms_batch](http://ergoemacs.org/emacs/elisp_idioms_batch.html)
+* [elisp_common_functions](http://ergoemacs.org/emacs/elisp_common_functions.html)
+
+
 ### Testing
 * [various-testing-tools-in-emacs](http://tuxicity.se/emacs/cask/ert/ert-runner/ert-async/ecukes/testing/travis/2014/01/09/various-testing-tools-in-emacs.html)
 * [Cask == Ruby's Bundler](http://cask.github.io/)
@@ -120,7 +127,7 @@
 
 ### Guides
 * [beginners-guide-to-emacs](http://www.masteringemacs.org/articles/2010/10/04/beginners-guide-to-emacs/)
-* [masteringemacs](http://www.masteringemacs.org/reading-guide/)
+* [reading-guide](http://www.masteringemacs.org/reading-guide/)
 
 ### Discover
 * [Reddit emacs](http://www.reddit.com/r/emacs)
