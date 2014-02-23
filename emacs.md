@@ -54,6 +54,7 @@
 * [rubocop-emacs](https://github.com/bbatsov/rubocop-emacs)
 * [guru-mode](https://github.com/bbatsov/guru-mode/blob/master/guru-mode.el)
 * [inf-ruby](https://github.com/nonsequitur/inf-ruby)
+* [company-inf-ruby](https://github.com/company-mode/company-inf-ruby/blob/master/company-inf-ruby.el)
 * [ido-vertical-mode](https://github.com/gempesaw/ido-vertical-mode.el)
 * [enhanced-ruby-mode](https://github.com/zenspider/enhanced-ruby-mode)
 * [rainbow-mode](http://julien.danjou.info/projects/emacs-packages#rainbow-mode)
