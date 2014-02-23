@@ -65,6 +65,7 @@
 ### Plugins Clojure
 * [clj-refactor](https://github.com/magnars/clj-refactor.el)
 * [clojure-snippets](https://github.com/swannodette/clojure-snippets)
+* [cider-nrepl](https://github.com/clojure-emacs/cider-nrepl)
 
 ### themes
 * [color-themes info](http://emacsredux.com/blog/2013/08/21/color-themes-redux/)
