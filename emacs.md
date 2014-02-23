@@ -19,6 +19,7 @@
 ### Configuring Emacs
 * [configuring-emacs-for-rails!!!!!](http://lorefnon.me/2014/02/02/configuring-emacs-for-rails.html)
 * [2013-09-26-setting-up-emacs-as-development-environment-on-osx!!!](http://crypt.codemancers.com/posts/2013-09-26-setting-up-emacs-as-development-environment-on-osx/)
+* [emacs-configuration-tutorial](http://swaroopch.com/2013/10/17/emacs-configuration-tutorial/)
 * [emacs-as-my-leader-vim-survival-guide](http://bling.github.io/blog/2013/10/27/emacs-as-my-leader-vim-survival-guide/)
 * [making-emacs-work-for-me](http://zeekat.nl/articles/making-emacs-work-for-me.html)
 * [Configure evil mode (with leader)](https://github.com/joelkuiper/dotfiles/blob/master/emacs)
