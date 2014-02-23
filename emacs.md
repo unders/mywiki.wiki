@@ -53,8 +53,6 @@
 * [smex](https://github.com/nonsequitur/smex)
 * [rubocop-emacs](https://github.com/bbatsov/rubocop-emacs)
 * [guru-mode](https://github.com/bbatsov/guru-mode/blob/master/guru-mode.el)
-* [inf-ruby](https://github.com/nonsequitur/inf-ruby)
-* [company-inf-ruby](https://github.com/company-mode/company-inf-ruby/blob/master/company-inf-ruby.el)
 * [ido-vertical-mode](https://github.com/gempesaw/ido-vertical-mode.el)
 * [enhanced-ruby-mode](https://github.com/zenspider/enhanced-ruby-mode)
 * [rainbow-mode](http://julien.danjou.info/projects/emacs-packages#rainbow-mode)
@@ -63,10 +61,21 @@
 * [rbenv.el](https://github.com/senny/rbenv.el)
 * [use-the-right-ruby-with-emacs-and-rbenv](http://blog.senny.ch/blog/2013/02/11/use-the-right-ruby-with-emacs-and-rbenv/)
 
+### Plugins Company mode
+* [company-mode](http://company-mode.github.io/)
+* [robe - Ruby](https://github.com/dgutov/robe)
+* [inf-ruby](https://github.com/nonsequitur/inf-ruby)
+* [company-inf-ruby](https://github.com/company-mode/company-inf-ruby/blob/master/company-inf-ruby.el)
+* [readline-complete](https://github.com/monsanto/readline-complete.el)
+
+### Plugins JS
+* [ac-js2](https://github.com/ScottyB/ac-js2)
+
 ### Plugins Clojure
 * [clj-refactor](https://github.com/magnars/clj-refactor.el)
 * [clojure-snippets](https://github.com/swannodette/clojure-snippets)
 * [cider-nrepl](https://github.com/clojure-emacs/cider-nrepl)
+* [company-cider](https://github.com/clojure-emacs/company-cider)
 
 ### themes
 * [color-themes info](http://emacsredux.com/blog/2013/08/21/color-themes-redux/)
