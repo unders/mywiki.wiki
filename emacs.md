@@ -31,6 +31,7 @@
 * [emacs-live](https://github.com/overtone/emacs-live)
 * [purcell/emacs.d](https://github.com/purcell/emacs.d)
 * [magnars/.emacs.d](https://github.com/magnars/.emacs.d)
+* [bodil/emacs.d](https://github.com/bodil/emacs.d)
 
 
 ### Emacs
@@ -97,6 +98,7 @@
 * [emacs-bubbleberry-theme](https://github.com/jasonm23/emacs-bubbleberry-theme)
 * [solarized-emacs](https://github.com/bbatsov/solarized-emacs)
 * [emacs-color-themes](https://github.com/owainlewis/emacs-color-themes)
+* [bodil/themes](https://github.com/bodil/emacs.d/tree/master/themes)
 
 
 ### Tutorial Emacs.d from scratch
