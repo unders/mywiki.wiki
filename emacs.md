@@ -28,6 +28,9 @@
 * [oh-my-emacs](http://www.xiaohanyu.me/oh-my-emacs/)
 * [emacs24-starter-kit](http://eschulte.github.io/emacs24-starter-kit/)
 * [Ruby.el](https://gist.github.com/gnufied/7160799)
+* [emacs-live](https://github.com/overtone/emacs-live)
+* [purcell/emacs.d](https://github.com/purcell/emacs.d)
+* [magnars/.emacs.d](https://github.com/magnars/.emacs.d)
 
 
 ### Emacs
@@ -93,6 +96,7 @@
 * [bubbleberry-theme] (https://gist.github.com/jasonm23/3027622)
 * [emacs-bubbleberry-theme](https://github.com/jasonm23/emacs-bubbleberry-theme)
 * [solarized-emacs](https://github.com/bbatsov/solarized-emacs)
+* [emacs-color-themes](https://github.com/owainlewis/emacs-color-themes)
 
 
 ### Tutorial Emacs.d from scratch
