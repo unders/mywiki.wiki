@@ -10,6 +10,9 @@
 * [elisp_idioms](http://ergoemacs.org/emacs/elisp_idioms.html)
 * [elisp_idioms_batch](http://ergoemacs.org/emacs/elisp_idioms_batch.html)
 * [elisp_common_functions](http://ergoemacs.org/emacs/elisp_common_functions.html)
+* [inline_doc](http://ergoemacs.org/emacs/inline_doc.html)
+* [elisp_examples](http://ergoemacs.org/emacs/elisp_examples.html)
+* [emacs_templates with YASnippet](http://ergoemacs.org/emacs/emacs_templates.html)
 
 
 ### Testing
@@ -32,6 +35,7 @@
 * [purcell/emacs.d](https://github.com/purcell/emacs.d)
 * [magnars/.emacs.d](https://github.com/magnars/.emacs.d)
 * [bodil/emacs.d](https://github.com/bodil/emacs.d)
+* [ergoemacs-mode](https://github.com/ergoemacs/ergoemacs-mode)
 
 
 ### Emacs
@@ -41,6 +45,8 @@
 * [emacs-starter-kit](https://github.com/technomancy/emacs-starter-kit)
 * [complete-guide-mastering-eshell](http://www.masteringemacs.org/articles/2010/12/13/complete-guide-mastering-eshell/)
 * [emacs config](https://github.com/stuartsierra/dotfiles/blob/d0d1c46ccc4fdd8d2add363615e625cc29d035b0/.emacs)
+* [emacs_fun](http://ergoemacs.org/emacs/emacs_fun.html)
+* [emacs_unix - shell](http://ergoemacs.org/emacs/emacs_unix.html)
 
 ### Package manager
 * [el-get](https://github.com/dimitri/el-get)
