@@ -54,6 +54,7 @@
 * [Growing a Language with Clojure and Instaparse](http://gigasquidsoftware.com/wordpress/?p=689)
 * [Clojure Alchemy: Reading, Evaluation, and Macros](http://www.braveclojure.com/read-and-eval/)
 * [lein-trampoline](http://www.flyingmachinestudios.com/programming/lein-trampoline/)
+* [functional-xml-editing-using-zippers-in-clojure](http://ravi.pckl.me/short/functional-xml-editing-using-zippers-in-clojure/)
 
 ### Core.async
 * [Core.async API Reference](http://clojure.github.io/core.async/)
