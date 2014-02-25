@@ -47,11 +47,13 @@
 * [emacs config](https://github.com/stuartsierra/dotfiles/blob/d0d1c46ccc4fdd8d2add363615e625cc29d035b0/.emacs)
 * [emacs_fun](http://ergoemacs.org/emacs/emacs_fun.html)
 * [emacs_unix - shell](http://ergoemacs.org/emacs/emacs_unix.html)
+* [emacs24_features](http://ergoemacs.org/emacs/emacs24_features.html)
 
 ### Package manager
 * [el-get](https://github.com/dimitri/el-get)
 * [el-get recipes](https://github.com/dimitri/el-get/tree/master/recipes)
 * [package-management-in-emacs-the-good-the-bad-and-the-ugly](http://batsov.com/articles/2012/02/19/package-management-in-emacs-the-good-the-bad-and-the-ugly/)
+* [emacs_package_system](http://ergoemacs.org/emacs/emacs_package_system.html)
 
 ### Plugins - Rails
 * [lispy - replaces Paredit!](https://github.com/abo-abo/lispy)
