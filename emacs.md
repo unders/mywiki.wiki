@@ -56,6 +56,7 @@
 * [emacs_package_system](http://ergoemacs.org/emacs/emacs_package_system.html)
 
 ### Plugins - Rails
+* [skewer-mode](https://github.com/skeeto/skewer-mode)
 * [lispy - replaces Paredit!](https://github.com/abo-abo/lispy)
 * [yasnippet](https://github.com/capitaomorte/yasnippet)
 * [dash-at-point](https://github.com/stanaka/dash-at-point)
