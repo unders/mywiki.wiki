@@ -20,6 +20,7 @@
 * [Cask == Ruby's Bundler](http://cask.github.io/)
 
 ### Configuring Emacs
+* [Emacs Prelude](http://batsov.com/prelude/)
 * [configuring-emacs-for-rails!!!!!](http://lorefnon.me/2014/02/02/configuring-emacs-for-rails.html)
 * [2013-09-26-setting-up-emacs-as-development-environment-on-osx!!!](http://crypt.codemancers.com/posts/2013-09-26-setting-up-emacs-as-development-environment-on-osx/)
 * [emacs-configuration-tutorial](http://swaroopch.com/2013/10/17/emacs-configuration-tutorial/)
