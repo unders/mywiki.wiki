@@ -56,6 +56,7 @@
 * [emacs_package_system](http://ergoemacs.org/emacs/emacs_package_system.html)
 
 ### Plugins - Rails
+* [ruby plugins - Robe, bundler, RSpec-mode](https://github.com/asok/projectile-rails#miscellaneous)
 * [skewer-mode](https://github.com/skeeto/skewer-mode)
 * [lispy - replaces Paredit!](https://github.com/abo-abo/lispy)
 * [yasnippet](https://github.com/capitaomorte/yasnippet)
