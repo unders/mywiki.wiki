@@ -6,6 +6,7 @@
 * [Macbook setup](https://github.com/unders/mywiki/wiki/macbook)
 
 ### Elisp
+* [emacs-lisp-introduction](http://kunigami.wordpress.com/2014/02/28/emacs-lisp-introduction/)
 * [elisp_basics](http://ergoemacs.org/emacs/elisp_basics.html)
 * [elisp_idioms](http://ergoemacs.org/emacs/elisp_idioms.html)
 * [elisp_idioms_batch](http://ergoemacs.org/emacs/elisp_idioms_batch.html)
