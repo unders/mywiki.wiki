@@ -49,6 +49,7 @@
 * [emacs_fun](http://ergoemacs.org/emacs/emacs_fun.html)
 * [emacs_unix - shell](http://ergoemacs.org/emacs/emacs_unix.html)
 * [emacs24_features](http://ergoemacs.org/emacs/emacs24_features.html)
+* [emacs_adv_tips](http://ergoemacs.org/emacs/emacs_adv_tips.html)
 
 ### Package manager
 * [el-get](https://github.com/dimitri/el-get)
