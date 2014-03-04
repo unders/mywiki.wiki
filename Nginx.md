@@ -1,4 +1,8 @@
 * [h5bp/server-configs-nginx](https://github.com/h5bp/server-configs-nginx/blob/master/nginx.conf)
 * [nginx-setup](http://blog.zachorr.com/nginx-setup/)
 * [12-nginx-performance-tuning](http://dak1n1.com/blog/12-nginx-performance-tuning)
+
+
+### Security
+* [naxsi](http://www.proteansec.com/linux/naxsi/)
 * [nginx-webserver-best-security-practices](http://techwatch.keeward.com/geeks-and-nerds/nginx-webserver-best-security-practices/)
