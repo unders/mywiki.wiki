@@ -28,3 +28,4 @@
 
 ### Articles
 * [view-source-ruby-methods](http://pragmaticstudio.com/blog/2013/2/13/view-source-ruby-methods)
+* [CircuitBreaker - By Martin Fowler](http://martinfowler.com/bliki/CircuitBreaker.html)
