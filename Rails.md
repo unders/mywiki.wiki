@@ -5,3 +5,6 @@
 
 ### Coding Guidelines
 * [7-ways-to-decompose-fat-activerecord-models](http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/)
+
+### Exceptions
+* [writing-robust-web-applications-the-lost-art-of-exception-handling--net-36395](http://code.tutsplus.com/articles/writing-robust-web-applications-the-lost-art-of-exception-handling--net-36395)
