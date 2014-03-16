@@ -3,6 +3,7 @@
 * [concurrent-ruby](https://github.com/jdantonio/concurrent-ruby/blob/master/README.md)
 * [hamster](https://github.com/harukizaemon/hamster)
 * [brakemanscanner](http://brakemanscanner.org)
+* [circuit_breaker](https://github.com/wsargent/circuit_breaker/tree/master)
 
 ### Docs
 * [Omniref docs](http://www.omniref.com)
