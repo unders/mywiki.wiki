@@ -8,6 +8,7 @@
 * [Anima - Read only attributes initialized from attributes hash](https://github.com/mbj/anima)
 * [charlatan - Neat delegation for ruby objects](https://github.com/solnic/charlatan)
 * [micromachine](https://github.com/soveran/micromachine)
+* [NYNY - a (ridiculously) small and powerful web framework](http://alisnic.github.io/nyny/)
 
 ### Docs
 * [Omniref docs](http://www.omniref.com)
