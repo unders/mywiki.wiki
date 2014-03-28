@@ -5,6 +5,7 @@
 * [brakemanscanner](http://brakemanscanner.org)
 * [circuit_breaker](https://github.com/wsargent/circuit_breaker/tree/master)
 * [retryable](https://github.com/nfedyashev/retryable)
+* [Anima - Read only attributes initialized from attributes hash](https://github.com/mbj/anima)
 
 ### Docs
 * [Omniref docs](http://www.omniref.com)
