@@ -7,6 +7,7 @@
 * [retryable](https://github.com/nfedyashev/retryable)
 * [Anima - Read only attributes initialized from attributes hash](https://github.com/mbj/anima)
 * [charlatan - Neat delegation for ruby objects](https://github.com/solnic/charlatan)
+* [micromachine](https://github.com/soveran/micromachine)
 
 ### Docs
 * [Omniref docs](http://www.omniref.com)
