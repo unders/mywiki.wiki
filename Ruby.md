@@ -9,6 +9,7 @@
 * [charlatan - Neat delegation for ruby objects](https://github.com/solnic/charlatan)
 * [micromachine](https://github.com/soveran/micromachine)
 * [NYNY - a (ridiculously) small and powerful web framework](http://alisnic.github.io/nyny/)
+* [secureheaders](https://github.com/twitter/secureheaders)
 
 ### Docs
 * [Omniref docs](http://www.omniref.com)
