@@ -88,6 +88,10 @@
 * [use-the-right-ruby-with-emacs-and-rbenv](http://blog.senny.ch/blog/2013/02/11/use-the-right-ruby-with-emacs-and-rbenv/)
 * [yari.el](https://github.com/hron/yari.el/blob/master/yari.el)
 
+### Rsense
+* [rsense](http://cx4a.org/software/rsense/manual.html)
+* [.emacs.d/init-ruby.el](https://github.com/ananthakumaran/dotfiles/blob/master/.emacs.d/init-ruby.el)
+
 ### Plugins Company mode
 * [company-mode](http://company-mode.github.io/)
 * [robe - Ruby](https://github.com/dgutov/robe)
