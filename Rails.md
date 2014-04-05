@@ -11,3 +11,4 @@
 
 ### Gems
 * [mailcatcher](https://github.com/sj26/mailcatcher)
+* [ffaker](https://github.com/EmmanuelOga/ffaker)
