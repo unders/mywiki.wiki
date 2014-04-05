@@ -11,6 +11,7 @@
 
 ### Gems
 * [mailcatcher](https://github.com/sj26/mailcatcher)
+* [roadie](https://github.com/Mange/roadie)
 * [ffaker](https://github.com/EmmanuelOga/ffaker)
 * [image_sorcery](https://github.com/EricR/image_sorcery)
 * [active_model_serializers](https://github.com/rails-api/active_model_serializers)
