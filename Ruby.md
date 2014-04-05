@@ -1,4 +1,5 @@
 ### Libs
+* [gibberish - Making Ruby encryption easier](https://github.com/mdp/gibberish)
 * [fail fast](http://fail-fast.rubyforge.org/)
 * [sucker_punch](https://github.com/brandonhilkert/sucker_punch)
 * [concurrent-ruby](https://github.com/jdantonio/concurrent-ruby/blob/master/README.md)
