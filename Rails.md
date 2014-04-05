@@ -12,3 +12,4 @@
 ### Gems
 * [mailcatcher](https://github.com/sj26/mailcatcher)
 * [ffaker](https://github.com/EmmanuelOga/ffaker)
+* [image_sorcery](https://github.com/EricR/image_sorcery)
