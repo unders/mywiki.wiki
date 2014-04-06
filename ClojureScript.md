@@ -34,6 +34,8 @@
 
 ### Libs
 * [servant-cljs](http://marcopolo.io/2013/10/01/servant-cljs.html)
+* [secretary](https://github.com/gf3/secretary)
+* [enfocus](https://github.com/ckirkendall/enfocus)
 
 ### Test
 * [clojurescript.test](https://github.com/cemerick/clojurescript.test)
