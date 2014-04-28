@@ -28,8 +28,12 @@
 ### rvm
 * [openssl install problems](http://railsapps.github.io/openssl-certificate-verify-failed.html)
 
+### rbenv
+* [ruby-installations-on-steroids](http://dev.housetrip.com/2014/03/17/ruby-installations-on-steroids/)
+
 ### GC
 * [demystifying-the-ruby-gc](http://discuss.samsaffron.com/t/demystifying-the-ruby-gc/81)
+* [ruby21-rgengc](http://tmm1.net/ruby21-rgengc/)
 
 ### Tools
 * [up-and-running-with-ruby-interactive-ri](http://samuelmullen.com/2012/01/up-and-running-with-ruby-interactive-ri/)
