@@ -1,0 +1,1 @@
+* [why-how-start-sicp](http://hackerretreat.com/why-how-start-sicp/)
