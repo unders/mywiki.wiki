@@ -19,6 +19,7 @@
 * [Meaningful Transitions](http://www.ui-transitions.com/#home)
 * [css-transitions](http://blog.alexmaccaw.com/css-transitions)
 * [css3-transition-properties](http://www.sitepoint.com/css3-transition-properties/)
+* [understanding-css-timing-functions](http://www.smashingmagazine.com/2014/04/15/understanding-css-timing-functions/)
 
 ### CSS Animations
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
