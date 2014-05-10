@@ -13,6 +13,9 @@
 * [NYNY - a (ridiculously) small and powerful web framework](http://alisnic.github.io/nyny/)
 * [secureheaders](https://github.com/twitter/secureheaders)
 
+### 2.1
+* [ruby-2-1-in-detail](http://globaldev.co.uk/2014/05/ruby-2-1-in-detail/)
+
 ### Docs
 * [Omniref docs](http://www.omniref.com)
 
@@ -41,4 +44,4 @@
 ### Articles
 * [view-source-ruby-methods](http://pragmaticstudio.com/blog/2013/2/13/view-source-ruby-methods)
 * [CircuitBreaker - By Martin Fowler](http://martinfowler.com/bliki/CircuitBreaker.html)
-* [recursion-and-memoization/](http://rayhightower.com/blog/2014/04/12/recursion-and-memoization/
+* [recursion-and-memoization/](http://rayhightower.com/blog/2014/04/12/recursion-and-memoization/)
