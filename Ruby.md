@@ -45,3 +45,4 @@
 * [view-source-ruby-methods](http://pragmaticstudio.com/blog/2013/2/13/view-source-ruby-methods)
 * [CircuitBreaker - By Martin Fowler](http://martinfowler.com/bliki/CircuitBreaker.html)
 * [recursion-and-memoization/](http://rayhightower.com/blog/2014/04/12/recursion-and-memoization/)
+* [ruby-tips-part-5](http://globaldev.co.uk/2014/04/ruby-tips-part-5/)
