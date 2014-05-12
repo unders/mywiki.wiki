@@ -1,0 +1,1 @@
+[Rust intro](http://static.rust-lang.org/doc/master/intro.html)
