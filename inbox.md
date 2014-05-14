@@ -1,0 +1,1 @@
+[recommended-viewing-a-rubyist-in-clojure-land](http://www.digitalcld.com/cld/recommended-viewing-a-rubyist-in-clojure-land/)
