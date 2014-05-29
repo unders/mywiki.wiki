@@ -141,6 +141,7 @@
 
 
 ### Clojure
+* [my-optimal-gnu-emacs-settings-for-developing-clojure-so-far](http://fgiasson.com/blog/index.php/2014/05/22/my-optimal-gnu-emacs-settings-for-developing-clojure-so-far/)
 * [Clojure with Emacs - Getting started](http://clojure-doc.org/articles/tutorials/emacs.html)
 * [nrepl.el#keyboard-shortcuts](https://github.com/clojure-emacs/nrepl.el#keyboard-shortcuts)
 * [my-clojure-emacs-setup.html](http://bowmanb.com/blog/2013/07/09/my-clojure-emacs-setup.html)
