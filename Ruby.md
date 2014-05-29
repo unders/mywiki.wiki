@@ -37,6 +37,7 @@
 ### GC
 * [demystifying-the-ruby-gc](http://discuss.samsaffron.com/t/demystifying-the-ruby-gc/81)
 * [ruby21-rgengc](http://tmm1.net/ruby21-rgengc/)
+* [upgrading-to-ruby-2.1](http://engineering.freeagent.com/2014/05/23/upgrading-to-ruby-2.1/)
 
 ### Tools
 * [up-and-running-with-ruby-interactive-ri](http://samuelmullen.com/2012/01/up-and-running-with-ruby-interactive-ri/)
