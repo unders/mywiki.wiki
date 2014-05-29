@@ -44,6 +44,7 @@
 * [a-simple-enlive-example](http://www.bridesmere.com/blog/2013/01/27/a-simple-enlive-example/)
 
 ### Articles
+* [the-weird-and-wonderful-characters-of-clojure](http://yobriefca.se/blog/2014/05/19/the-weird-and-wonderful-characters-of-clojure/)
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
 * [Clojure - Functional Programming for the JVM](http://java.ociweb.com/mark/clojure/article.html)
 * [CLOJURE.CORE: BATTERIES (ALMOST) INCLUDED](http://adambard.com/blog/clojure-batteries-included/)
