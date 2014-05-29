@@ -19,6 +19,9 @@
 ### Docs
 * [Omniref docs](http://www.omniref.com)
 
+### Rspec
+* [notable-changes-in-rspec-3](http://myronmars.to/n/dev-blog/2014/05/notable-changes-in-rspec-3)
+
 ### Light Table 
 * [Ruby Instarepl for Light Table](https://github.com/existentialmutt/lt-ruby/wiki)
 
