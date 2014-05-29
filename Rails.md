@@ -9,6 +9,9 @@
 ### Exceptions
 * [writing-robust-web-applications-the-lost-art-of-exception-handling--net-36395](http://code.tutsplus.com/articles/writing-robust-web-applications-the-lost-art-of-exception-handling--net-36395)
 
+### Arel
+* [more-than-enough-arel](http://programming.oreilly.com/2014/05/more-than-enough-arel.html)
+
 ### Gems
 * [mailcatcher](https://github.com/sj26/mailcatcher)
 * [roadie](https://github.com/Mange/roadie)
