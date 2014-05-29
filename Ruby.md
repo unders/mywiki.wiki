@@ -16,6 +16,9 @@
 ### 2.1
 * [ruby-2-1-in-detail](http://globaldev.co.uk/2014/05/ruby-2-1-in-detail/)
 
+### Tips
+* [ruby-tips-part-5](http://globaldev.co.uk/2014/04/ruby-tips-part-5/
+
 ### Docs
 * [Omniref docs](http://www.omniref.com)
 
