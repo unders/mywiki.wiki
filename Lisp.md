@@ -1,5 +1,6 @@
 ### Make your own LISP
 * [Lispy in Phyton](http://norvig.com/lispy.html)
+* [Test correctness of scheme implementations](http://www.norvig.com/jscheme/r4rstest.scm)
 
 ### Intro books
 * [The Little Schemer - 4th Edition](http://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992)
