@@ -1,3 +1,6 @@
+### Make your own LISP
+* [Lispy in Phyton](http://norvig.com/lispy.html)
+
 ### Intro books
 * [The Little Schemer - 4th Edition](http://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992)
 * [Structure and Interpretation of Computer Programs - 2nd Edition](http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871)
