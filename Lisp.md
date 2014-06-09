@@ -1,5 +1,5 @@
 ### Make your own LISP
-* [Lispy in Phyton](http://norvig.com/lispy.html)
+* [Lispy in Phython](http://norvig.com/lispy.html)
 * [Test correctness of scheme implementations](http://www.norvig.com/jscheme/r4rstest.scm)
 
 ### Intro books
