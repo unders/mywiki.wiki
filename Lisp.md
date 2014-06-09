@@ -2,6 +2,9 @@
 * [Lispy in Phython](http://norvig.com/lispy.html)
 * [Test correctness of scheme implementations](http://www.norvig.com/jscheme/r4rstest.scm)
 
+### Online
+* [The roots of Lisp](http://languagelog.ldc.upenn.edu/myl/ldc/llog/jmc.pdf)
+
 ### Intro books
 * [The Little Schemer - 4th Edition](http://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992)
 * [Structure and Interpretation of Computer Programs - 2nd Edition](http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871)
