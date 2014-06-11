@@ -9,6 +9,9 @@
 ### Exceptions
 * [writing-robust-web-applications-the-lost-art-of-exception-handling--net-36395](http://code.tutsplus.com/articles/writing-robust-web-applications-the-lost-art-of-exception-handling--net-36395)
 
+### Security
+* [ruby-security-tools-and-resources](https://hakiri.io/blog/ruby-security-tools-and-resources)
+
 ### Arel
 * [more-than-enough-arel](http://programming.oreilly.com/2014/05/more-than-enough-arel.html)
 
