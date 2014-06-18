@@ -7,6 +7,7 @@
 * [SICP](http://mitpress.mit.edu/sicp/)
 * [SICP pdf](http://deptinfo.unice.fr/~roy/sicp.pdf)
 * [SICP interactive version](http://xuanji.appspot.com/isicp/)
+* [Teach Yourself Scheme in Fixnum Days](http://www.ccs.neu.edu/home/dorai/t-y-scheme/t-y-scheme.html)
 
 ## Online essays
 * [The Roots of Lisp](http://languagelog.ldc.upenn.edu/myl/ldc/llog/jmc.pdf)
