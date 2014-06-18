@@ -8,5 +8,8 @@
 ## Online essays
 * [The Roots of Lisp](http://languagelog.ldc.upenn.edu/myl/ldc/llog/jmc.pdf)
 
+## Online Videos
+* [SICP videos](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
+
 ## Books
 * [Compilers: Principles, Techniques, and Tools](http://dragonbook.stanford.edu/)
