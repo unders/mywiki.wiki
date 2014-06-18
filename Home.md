@@ -42,6 +42,7 @@
 * [Mozilla HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
 * [HTML5 Rocks resources](http://www.html5rocks.com/en/resources)
 * [code-guide](http://mdo.github.io/code-guide/)
+* [client-side-form-validation-html5](http://www.sitepoint.com/client-side-form-validation-html5/)
 
 #### [[CSS | HTM---CSS]]
 * [Bourbon](http://bourbon.io/docs/)
