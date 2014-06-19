@@ -18,5 +18,5 @@
 * [SICP videos](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
 
 ## Books
-* [Compilers: Principles, Techniques, and Tools](http://dragonbook.stanford.edu/)
-* [Compilers: Principles, Techniques, and Tools (2nd Edition)](http://www.amazon.com/dp/0321486811/)
+* [Compilers: Principles, Techniques, and Tools - Dragon Book](http://dragonbook.stanford.edu/)
+* [Compilers: Principles, Techniques, and Tools (2nd Edition) - Dragon Book](http://www.amazon.com/dp/0321486811/)
