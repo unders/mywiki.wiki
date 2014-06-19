@@ -19,3 +19,4 @@
 
 ## Books
 * [Compilers: Principles, Techniques, and Tools](http://dragonbook.stanford.edu/)
+* [Compilers: Principles, Techniques, and Tools (2nd Edition)](http://www.amazon.com/dp/0321486811/)
