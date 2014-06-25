@@ -3,3 +3,4 @@
 * [A Guide to the Rust Runtime](http://doc.rust-lang.org/guide-runtime.html)
 * [Rust Standard Library](http://static.rust-lang.org/doc/master/std/index.html)
 * [Implementing Rosetta Code problems in Rust.](https://github.com/Hoverbear/rust-rosetta)
+* [Rust by Example](http://rustbyexample.com/)
