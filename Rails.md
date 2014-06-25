@@ -22,6 +22,7 @@
 * [image_sorcery](https://github.com/EricR/image_sorcery)
 * [active_model_serializers](https://github.com/rails-api/active_model_serializers)
 * [bunyip](https://github.com/ryanseddon/bunyip)
+* [translation - lit](https://github.com/prograils/lit)
 
 ### Articles
 * [2014-04-17-getting-started-with-queue-classic](https://blog.rainforestqa.com/2014-04-17-getting-started-with-queue-classic/)
