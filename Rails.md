@@ -12,6 +12,7 @@
 ### Security
 * [ruby-security-tools-and-resources](https://hakiri.io/blog/ruby-security-tools-and-resources)
 * [rails-insecure-defaults](http://blog.codeclimate.com/blog/2013/03/27/rails-insecure-defaults/)
+* [Rails SQL Injection](http://rails-sqli.org/)
 
 ### Arel
 * [more-than-enough-arel](http://programming.oreilly.com/2014/05/more-than-enough-arel.html)
