@@ -30,3 +30,4 @@
 
 ### Articles
 * [2014-04-17-getting-started-with-queue-classic](https://blog.rainforestqa.com/2014-04-17-getting-started-with-queue-classic/)
+* [rails-unsubscribe-with-active-support-message-verifier](http://ngauthier.com/2013/01/rails-unsubscribe-with-active-support-message-verifier.html)
