@@ -2,6 +2,14 @@
 * [4_1_release_notes](http://edgeguides.rubyonrails.org/4_1_release_notes.html)
 * [Time Travel](https://github.com/rails/rails/pull/12824)
 * [Spring: faster start ups](https://github.com/jonleighton/spring)
+* http://edgeguides.rubyonrails.org/upgrading_ruby_on_rails.html
+* http://edgeguides.rubyonrails.org/4_1_release_notes.html
+* http://brewhouse.io/blog/2013/12/17/whats-new-in-rails-4-1.html?brewPubStart=1
+* https://github.com/rails/docrails/blob/master/guides/source/upgrading_ruby_on_rails.md
+* http://blog.plataformatec.com.br/2014/04/3-features-from-rails-4-1-that-im-excited-about/
+* https://github.com/rails/docrails/blob/master/guides/source/4_1_release_notes.md
+* http://robots.thoughtbot.com/foolproof-i18n-setup-in-rails
+* https://github.com/rails/rails/pull/10576/files
 
 ### Coding Guidelines
 * [7-ways-to-decompose-fat-activerecord-models](http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/)
