@@ -5,3 +5,6 @@
 * [Implementing Rosetta Code problems in Rust.](https://github.com/Hoverbear/rust-rosetta)
 * [Rust by Example](http://rustbyexample.com/)
 * [Crate - for Rust dependencies](http://crates.io/)
+
+### Emacs
+* [Racer - code completion for Rust](https://github.com/phildawes/racer)
