@@ -7,6 +7,7 @@
 * [The Rust Core Library](http://doc.rust-lang.org/core/)
 * [Implementing Rosetta Code problems in Rust.](https://github.com/Hoverbear/rust-rosetta)
 * [Rust by Example](http://rustbyexample.com/)
+* [Rust docs](https://github.com/rust-lang/rust/wiki/Docs)
 * [Crate - for Rust dependencies](http://crates.io/)
 
 ### Emacs
