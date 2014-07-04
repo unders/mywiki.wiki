@@ -4,6 +4,7 @@
 * [tutorial.html](http://static.rust-lang.org/doc/master/tutorial.html)
 * [A Guide to the Rust Runtime](http://doc.rust-lang.org/guide-runtime.html)
 * [Rust Standard Library](http://static.rust-lang.org/doc/master/std/index.html)
+* [The Rust Core Library](http://doc.rust-lang.org/core/)
 * [Implementing Rosetta Code problems in Rust.](https://github.com/Hoverbear/rust-rosetta)
 * [Rust by Example](http://rustbyexample.com/)
 * [Crate - for Rust dependencies](http://crates.io/)
