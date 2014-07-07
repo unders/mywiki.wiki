@@ -17,6 +17,7 @@
 
 ### Exceptions
 * [writing-robust-web-applications-the-lost-art-of-exception-handling--net-36395](http://code.tutsplus.com/articles/writing-robust-web-applications-the-lost-art-of-exception-handling--net-36395)
+* [Bulletproof 404s](http://blog.jerodsanto.net/2014/06/a-step-by-step-guide-to-bulletproof-404s-on-rails/)
 
 ### Security
 * [ruby-security-tools-and-resources](https://hakiri.io/blog/ruby-security-tools-and-resources)
