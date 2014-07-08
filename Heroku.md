@@ -1,3 +1,6 @@
+####
+* [the-hot-and-heavy-list-of-heroku-development-resources](https://www.expeditedssl.com/pages/the-hot-and-heavy-list-of-heroku-development-resources)
+
 ### Philosophy
 * [12factor](http://www.12factor.net/)
 
