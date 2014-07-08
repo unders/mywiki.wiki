@@ -6,6 +6,7 @@
 * [Macbook setup](https://github.com/unders/mywiki/wiki/macbook)
 
 ### Elisp
+* [read-lisp-tweak-emacs](http://sachachua.com/blog/series/read-lisp-tweak-emacs/)
 * [quickly-find-emacs-lisp-sources](http://emacsredux.com/blog/2014/06/18/quickly-find-emacs-lisp-sources/)
 * [how-to-read-emacs-lisp](http://emacslife.com/how-to-read-emacs-lisp.html)
 * [emacs-lisp-introduction](http://kunigami.wordpress.com/2014/02/28/emacs-lisp-introduction/)
