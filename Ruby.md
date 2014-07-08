@@ -22,6 +22,9 @@
 ### Docs
 * [Omniref docs](http://www.omniref.com)
 
+### Minitet
+* [dress-up-your-minitest-output](http://chriskottom.com/blog/2014/06/dress-up-your-minitest-output/)
+
 ### Rspec
 * [notable-changes-in-rspec-3](http://myronmars.to/n/dev-blog/2014/05/notable-changes-in-rspec-3)
 
