@@ -1,6 +1,7 @@
 ####
 * [the-hot-and-heavy-list-of-heroku-development-resources](https://www.expeditedssl.com/pages/the-hot-and-heavy-list-of-heroku-development-resources)
 
+
 ### Philosophy
 * [12factor](http://www.12factor.net/)
 
@@ -31,11 +32,12 @@
 * [Specifying How Long Objects Stay in a CloudFront Edge Cache](http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html)
 * [cloudfront-cdn-on-rails](http://ryantownsend.co.uk/post/13126016608/cloudfront-cdn-on-rails)
 * [Assets-Sprites-CDN](http://blog.codeship.io/2012/05/18/Assets-Sprites-CDN.html)
-
+* [Fastly](https://devcenter.heroku.com/articles/fastly)
 
 ### http cache
 * [http-caching-ruby-rails](https://devcenter.heroku.com/articles/http-caching-ruby-rails)
 * [rack-cache-memcached-rails31](https://devcenter.heroku.com/articles/rack-cache-memcached-rails31)
+
 
 ### DNS
 * [Configuring Amazon Route 53 DNS for your Heroku App](https://devcenter.heroku.com/articles/route-53)
@@ -58,6 +60,7 @@
 * [airbrake](https://addons.heroku.com/airbrake)
 * [cloudassault - performance testing](https://addons.heroku.com/cloudassault)
 * [blitz - Load Testing from the Cloud](https://addons.heroku.com/blitz)
+
 
 ### Postgres
 * [more-out-of-psql](http://craigkerstiens.com/2013/02/21/more-out-of-psql/)
