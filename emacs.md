@@ -6,10 +6,14 @@
 * [Macbook setup](https://github.com/unders/mywiki/wiki/macbook)
 
 ### Elisp
+* [Learn elisp in 15 minutes](http://learnxinyminutes.com/docs/elisp/)
+* [GNU Emacs Lisp Reference Manual](http://www.gnu.org/software/emacs/manual/html_node/elisp/index.html)
+* [An Introduction to Programming in Emacs Lisp](https://www.gnu.org/software/emacs/manual/html_mono/eintr.html)
 * [read-lisp-tweak-emacs](http://sachachua.com/blog/series/read-lisp-tweak-emacs/)
 * [quickly-find-emacs-lisp-sources](http://emacsredux.com/blog/2014/06/18/quickly-find-emacs-lisp-sources/)
 * [how-to-read-emacs-lisp](http://emacslife.com/how-to-read-emacs-lisp.html)
 * [emacs-lisp-introduction](http://kunigami.wordpress.com/2014/02/28/emacs-lisp-introduction/)
+* [elisp_Index](http://ergoemacs.org/emacs/elisp.html)
 * [elisp_basics](http://ergoemacs.org/emacs/elisp_basics.html)
 * [elisp_idioms](http://ergoemacs.org/emacs/elisp_idioms.html)
 * [elisp_idioms_batch](http://ergoemacs.org/emacs/elisp_idioms_batch.html)
@@ -17,6 +21,9 @@
 * [inline_doc](http://ergoemacs.org/emacs/inline_doc.html)
 * [elisp_examples](http://ergoemacs.org/emacs/elisp_examples.html)
 * [emacs_templates with YASnippet](http://ergoemacs.org/emacs/emacs_templates.html)
+* [emergency-elisp](http://steve-yegge.blogspot.se/2008/01/emergency-elisp.html)
+* [an-introduction-to-elisp](http://cjohansen.no/an-introduction-to-elisp)
+
 
 
 ### Testing
@@ -174,5 +181,4 @@
 
 ### Videos
 * [ido mode](http://vimeo.com/1013263)
-
 
