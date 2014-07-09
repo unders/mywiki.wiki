@@ -3,6 +3,9 @@
 * [what-to-read-to-get-up-to-speed-in-javascript](http://blog.reybango.com/2010/12/15/what-to-read-to-get-up-to-speed-in-javascript/)
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 
+### Modules
+* [The next version of JavaScript comes with a module system](http://jsmodules.io/)
+
 ### Grunt
 * [javascript-front-end-grunt](http://spin.atomicobject.com/2013/05/13/javascript-front-end-grunt/)
 * [building-a-javascript-library-with-grunt-js](http://flippinawesome.org/2013/07/01/building-a-javascript-library-with-grunt-js)
