@@ -7,5 +7,8 @@
 * [Simplify by Matsercard](https://www.simplify.com/commerce/)
 * [braintrust/braintree-js](https://www.braintreepayments.com/braintrust/braintree-js)
 
+### New ways
+* [Braintree v.zero](https://www.braintreepayments.com/v.zero)
+
 ### Books
 * [mastering-modern-payments](https://www.petekeen.net/mastering-modern-payments)
