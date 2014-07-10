@@ -1,6 +1,7 @@
 ### Design
 * [Google: material-design](http://www.google.com/design/spec/material-design/introduction.html)
-* [Web starter kit 0.4.0](https://github.com/google/web-starter-kit/releases/tag/v0.4.0)
+* [Web starter kit ](https://github.com/google/web-starter-kit)
+* [Web Starter Kit](https://developers.google.com/web/starter-kit/)
 
 ### HTML5 
 * [HTML5 resources on Mozilla](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
