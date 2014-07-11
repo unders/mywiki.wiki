@@ -12,6 +12,9 @@
 * http://robots.thoughtbot.com/foolproof-i18n-setup-in-rails
 * https://github.com/rails/rails/pull/10576/files
 
+### REST
+* [Rails swagger-docs](https://github.com/richhollis/swagger-docs)
+
 ### Coding Guidelines
 * [7-ways-to-decompose-fat-activerecord-models](http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/)
 
