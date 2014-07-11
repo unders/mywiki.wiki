@@ -52,6 +52,7 @@
 * [up-and-running-with-ruby-interactive-ri](http://samuelmullen.com/2012/01/up-and-running-with-ruby-interactive-ri/)
 
 ### Articles
+* [A collection of awesome Ruby libraries, tools, frameworks and software (http://marcanguera.net/awesome-ruby/)
 * [view-source-ruby-methods](http://pragmaticstudio.com/blog/2013/2/13/view-source-ruby-methods)
 * [CircuitBreaker - By Martin Fowler](http://martinfowler.com/bliki/CircuitBreaker.html)
 * [recursion-and-memoization/](http://rayhightower.com/blog/2014/04/12/recursion-and-memoization/)
