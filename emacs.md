@@ -154,6 +154,7 @@
 * [Clojure with Emacs - Getting started](http://clojure-doc.org/articles/tutorials/emacs.html)
 * [nrepl.el#keyboard-shortcuts](https://github.com/clojure-emacs/nrepl.el#keyboard-shortcuts)
 * [my-clojure-emacs-setup.html](http://bowmanb.com/blog/2013/07/09/my-clojure-emacs-setup.html)
+* [emacs-customization-for-clojure/](http://eigenhombre.com/clojure/2014/07/05/emacs-customization-for-clojure/)
 
 ### Evil
 * [Evil](http://gitorious.org/evil/pages/Home)
