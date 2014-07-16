@@ -7,6 +7,8 @@
 * [what-no-one-told-you-about-z-index](http://philipwalton.com/articles/what-no-one-told-you-about-z-index/)
 * [Golden-Grid-System](https://github.com/jonikorpi/Golden-Grid-System)
 * [design-for-developers-resources](https://learn.thoughtbot.com/design-for-developers-resources)
+* [Lear to Code HTML & CSS](http://learn.shayhowe.com/html-css/)
+* [Learn to Code Advanced HTML & CSS](http://learn.shayhowe.com/advanced-html-css/)
 * [CSS Tutorials](https://developer.mozilla.org/en-US/docs/Web/CSS/Tutorials)
 
 
