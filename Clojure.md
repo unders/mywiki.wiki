@@ -43,6 +43,9 @@
 * [enlive/syntax.html](http://cgrand.github.io/enlive/syntax.html)
 * [a-simple-enlive-example](http://www.bridesmere.com/blog/2013/01/27/a-simple-enlive-example/)
 
+### Collections
+* [Collections and Sequences in Clojure](http://www.brainonfire.net/files/seqs-and-colls/main.html)
+
 ### Articles
 * [the-weird-and-wonderful-characters-of-clojure](http://yobriefca.se/blog/2014/05/19/the-weird-and-wonderful-characters-of-clojure/)
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
