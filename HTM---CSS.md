@@ -5,6 +5,7 @@
 * [Normalize](http://necolas.github.io/normalize.css/)
 * [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems/)
 * [what-no-one-told-you-about-z-index](http://philipwalton.com/articles/what-no-one-told-you-about-z-index/)
+* [Golden-Grid-System](https://github.com/jonikorpi/Golden-Grid-System)
 
 
 ### Design
