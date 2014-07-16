@@ -1,6 +1,7 @@
 ### TOP CSS
 * [prevent-common-problems-when-writing-css-from-scratch](http://helabs.com.br/blog/2014/01/21/prevent-common-problems-when-writing-css-from-scratch/)
 * [Grid - A simple guide to responsive design](http://www.adamkaplan.me/grid/)
+* [Normalize](http://necolas.github.io/normalize.css/)
 
 ### Design
 * [Google: material-design](http://www.google.com/design/spec/material-design/introduction.html)
