@@ -7,6 +7,7 @@
 
 ### Elisp
 * [Learn elisp in 15 minutes](http://learnxinyminutes.com/docs/elisp/)
+* [confusing-about-the-emacs-custom-system](http://stackoverflow.com/questions/12058717/confusing-about-the-emacs-custom-system)
 * [GNU Emacs Lisp Reference Manual](http://www.gnu.org/software/emacs/manual/html_node/elisp/index.html)
 * [An Introduction to Programming in Emacs Lisp](https://www.gnu.org/software/emacs/manual/html_mono/eintr.html)
 * [read-lisp-tweak-emacs](http://sachachua.com/blog/series/read-lisp-tweak-emacs/)
