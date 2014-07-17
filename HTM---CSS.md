@@ -95,6 +95,7 @@
 ### CSS REM
 * [font-size-with-rem](http://snook.ca/archives/html_and_css/font-size-with-rem)
 * [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems/)
+* [baseline-rem](http://jakegiltsoff.co.uk/posts/baseline-rem)
 
 ### SASS
 * [chrome-developer-tools/docs/css-preprocessors](https://developers.google.com/chrome-developer-tools/docs/css-preprocessors)
