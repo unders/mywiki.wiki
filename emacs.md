@@ -32,6 +32,7 @@
 * [Cask == Ruby's Bundler](http://cask.github.io/)
 
 ### Configuring Emacs
+* [whattheemacsd](http://whattheemacsd.com/)
 * [implementing-an-emacs-programming-language-mode-beyond-the-basics](http://www.davidchristiansen.dk/2014/07/16/implementing-an-emacs-programming-language-mode-beyond-the-basics/)
 * [Emacs Prelude](http://batsov.com/prelude/)
 * [configuring-emacs-for-rails!!!!!](http://lorefnon.me/2014/02/02/configuring-emacs-for-rails.html)
