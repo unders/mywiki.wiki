@@ -13,5 +13,8 @@
 * [Rust docs](https://github.com/rust-lang/rust/wiki/Docs)
 * [Crate - for Rust dependencies](http://crates.io/)
 
+### Articles
+* [rust-for-functional-programmers](http://science.raphael.poss.name/rust-for-functional-programmers.html)
+
 ### Emacs
 * [Racer - code completion for Rust](https://github.com/phildawes/racer)
