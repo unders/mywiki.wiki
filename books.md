@@ -4,7 +4,9 @@
 
 ### Books
 * [Best_Spiritual_Books](http://www.goodreads.com/list/show/4880.Best_Spiritual_Books#209574)
-* [Books_That_Everyone_Should_Read_At_Least_Onc](http://www.goodreads.com/list/show/264.Books_That_Everyone_Should_Read_At_Least_Once#52036)
+* [Books_That_Everyone_Should_Read_At_Least_Onc]
+(http://www.goodreads.com/list/show/264.Books_That_Everyone_Should_Read_At_Least_Once#52036)
+* [Best_Historical_Fiction](http://www.goodreads.com/list/show/15.Best_Historical_Fiction)
 * [A very short introduction to](http://www.fritankesmedja.se/kort-om-serien)
 * [ETC Forlag](http://varuhuset.etc.se/sv/category/3/ETC-Forlag)
 * [The History of Jazz](http://www.amazon.com/dp/0195399706)
