@@ -2,6 +2,7 @@
 * [A_Buddhist_Reading_List](http://www.goodreads.com/list/show/26.A_Buddhist_Reading_List#209574)
 
 ### Best of book lists
+* [6Star_Books](http://www.goodreads.com/list/show/38221.6Star_Books)
 * [Best_Books_of_the_20th_Century](http://www.goodreads.com/list/show/6.Best_Books_of_the_20th_Century)
 * [Best_Spiritual_Books](http://www.goodreads.com/list/show/4880.Best_Spiritual_Books#209574)
 * [Books_That_Everyone_Should_Read_At_Least_Onc]
