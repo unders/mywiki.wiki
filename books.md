@@ -1,3 +1,10 @@
+### A Buddhist Reading List
+* [A_Buddhist_Reading_List](http://www.goodreads.com/list/show/26.A_Buddhist_Reading_List#209574)
+
+
+### Books
+* [Best_Spiritual_Books](http://www.goodreads.com/list/show/4880.Best_Spiritual_Books#209574)
+* [Books_That_Everyone_Should_Read_At_Least_Onc](http://www.goodreads.com/list/show/264.Books_That_Everyone_Should_Read_At_Least_Once#52036)
 * [A very short introduction to](http://www.fritankesmedja.se/kort-om-serien)
 * [ETC Forlag](http://varuhuset.etc.se/sv/category/3/ETC-Forlag)
 * [The History of Jazz](http://www.amazon.com/dp/0195399706)
