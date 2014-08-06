@@ -1,13 +1,16 @@
 ### A Buddhist Reading List
 * [A_Buddhist_Reading_List](http://www.goodreads.com/list/show/26.A_Buddhist_Reading_List#209574)
 
-
-### Books
+### Best of book lists
+* [Best_Books_of_the_20th_Century](http://www.goodreads.com/list/show/6.Best_Books_of_the_20th_Century)
 * [Best_Spiritual_Books](http://www.goodreads.com/list/show/4880.Best_Spiritual_Books#209574)
 * [Books_That_Everyone_Should_Read_At_Least_Onc]
 (http://www.goodreads.com/list/show/264.Books_That_Everyone_Should_Read_At_Least_Once#52036)
 * [Best_Historical_Fiction](http://www.goodreads.com/list/show/15.Best_Historical_Fiction)
 * [A very short introduction to](http://www.fritankesmedja.se/kort-om-serien)
+
+### Books
+
 * [ETC Forlag](http://varuhuset.etc.se/sv/category/3/ETC-Forlag)
 * [The History of Jazz](http://www.amazon.com/dp/0195399706)
 * [Briefer-History-Time-Stephen-Hawking](http://www.amazon.com/Briefer-History-Time-Stephen-Hawking/dp/0553385461/)
