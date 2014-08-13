@@ -1,7 +1,7 @@
 ### Books
-* [learnyouahaskell](http://learnyouahaskell.com/)
-* [Write_Yourself_a_Scheme_in_48_Hours](http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
-* [realworldhaskell](http://book.realworldhaskell.org/read/)
+* [learn you a haskell](http://learnyouahaskell.com/)
+* [Write Yourself a Scheme in 48 Hours](http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
+* [real world haskell](http://book.realworldhaskell.org/read/)
 
 ### Learn
 * [School of Haskell](https://www.fpcomplete.com/school)
