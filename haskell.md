@@ -1,3 +1,8 @@
+### Books
+* [learnyouahaskell](http://learnyouahaskell.com/)
+* [Write_Yourself_a_Scheme_in_48_Hours](http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
+* [realworldhaskell](http://book.realworldhaskell.org/read/)
+
 ### Learn
 * [School of Haskell](https://www.fpcomplete.com/school)
 * [CheatSheet](http://blog.codeslower.com/static/CheatSheet.pdf)
