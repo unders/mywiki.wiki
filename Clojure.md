@@ -1,6 +1,9 @@
 ### Installing
 * [Setting Up Clojure on OS X](https://gist.github.com/rakhmad/2407109)
 
+### Tutorials
+* [whys-guide-to-ruby-in-clojure-part-1](http://daveyarwood.github.io/2014/01/06/whys-guide-to-ruby-in-clojure-part-1/)
+
 ### Clojure App Development
 * [tools.namespace - Tools for managing namespaces in Clojure](https://github.com/clojure/tools.namespace)
 * [stuartsierra/component](https://github.com/stuartsierra/component)
