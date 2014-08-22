@@ -12,7 +12,7 @@
 * http://robots.thoughtbot.com/foolproof-i18n-setup-in-rails
 * https://github.com/rails/rails/pull/10576/files
 
-#### REact
+#### React
 * [reactjs-and-rails](http://rny.io/rails/react/2014/07/31/reactjs-and-rails.html)
 
 ### REST
@@ -44,6 +44,7 @@
 * [translation - lit](https://github.com/prograils/lit)
 * [solnic/virtus](https://github.com/solnic/virtus)
 * [headhunter - Zero config HTML/CSS validation & optimization tool for Rails apps](https://github.com/jmuheim/headhunter)
+* [Que](https://github.com/chanks/que)
 
 ### Articles
 * [2014-04-17-getting-started-with-queue-classic](https://blog.rainforestqa.com/2014-04-17-getting-started-with-queue-classic/)
