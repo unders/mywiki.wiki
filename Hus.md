@@ -3,6 +3,9 @@
 * [Goteborg-Orgryte-Torp](http://bostad.skanska.se/bostader-och-projekt/Goteborg-Orgryte-Torp/)
 * [samtliga bostuader i örgryte-torp](http://www.mynewsdesk.com/se/bostads-ab-poseidon/pressreleases/poseidon-bygger-hyresraetter-i-oergryte-torp-1001256)
 
+#### Prsiutveckling
+* [global-house-prices](http://www.economist.com/blogs/dailychart/2011/11/global-house-prices)
+
 ### övrigt
 * [Bostadsmarknaderna-i-Norden 2011](http://www.boverket.se/Global/Webbokhandel/Dokument/2011/Bostadsmarknaderna-i-Norde-och-%20regionalt.pdf)
 * [onv-huset](http://www.onv-huset.dk/Type-A3-125+23-m%C2%B2.1874.aspx)
