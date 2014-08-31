@@ -1,5 +1,6 @@
 ### Online book
 * [SICP Book - Online](http://sarabander.github.io/sicp/)
+* [SICP Book - Curren Page - Foreword](http://sarabander.github.io/sicp/html/Foreword.xhtml#Foreword)
 
 #### Other 
 * [why-how-start-sicp](http://hackerretreat.com/why-how-start-sicp/)
