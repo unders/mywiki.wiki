@@ -11,3 +11,4 @@
 
 #### Video Lecturs
 * [6-001-structure-and-interpretation-of-computer-programs-spring-2005](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
+* [Organizing Functional Code for Parallel Execution; or, foldl and foldr Considered Slightly Harmful](http://vimeo.com/6624203)
