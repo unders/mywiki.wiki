@@ -1,3 +1,7 @@
+### Online book
+* [SICP Book - Online](http://sarabander.github.io/sicp/)
+
+#### Other 
 * [why-how-start-sicp](http://hackerretreat.com/why-how-start-sicp/)
 * [buildyourownlisp in C](http://www.buildyourownlisp.com/contents)
 
