@@ -1,5 +1,8 @@
 * [why-how-start-sicp](http://hackerretreat.com/why-how-start-sicp/)
 * [buildyourownlisp in C](http://www.buildyourownlisp.com/contents)
 
+### 
+* [Lisp - A language of stratified Design](http://dspace.mit.edu/bitstream/handle/1721.1/6064/AIM-986.pdf?sequence=2)
+
 #### Video Lecturs
 * [6-001-structure-and-interpretation-of-computer-programs-spring-2005](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
