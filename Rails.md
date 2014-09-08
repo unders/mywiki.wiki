@@ -1,3 +1,6 @@
+### Rails 4.2
+* [new-features-in-rails-4-2](http://raysrashmi.com/2014/09/02/new-features-in-rails-4-2)
+
 ### Rails 4.1
 * [4_1_release_notes](http://edgeguides.rubyonrails.org/4_1_release_notes.html)
 * [Time Travel](https://github.com/rails/rails/pull/12824)
