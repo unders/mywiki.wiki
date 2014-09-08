@@ -50,6 +50,7 @@
 * [Collections and Sequences in Clojure](http://www.brainonfire.net/files/seqs-and-colls/main.html)
 
 ### Articles
+* [Getting-started-with-Clojure-web-apps and deploy to Heroku](http://adambard.com/blog/Getting-started-with-Clojure-web-apps/)
 * [the-weird-and-wonderful-characters-of-clojure](http://yobriefca.se/blog/2014/05/19/the-weird-and-wonderful-characters-of-clojure/)
 * [downloading-data-in-parallel](http://www.ericrochester.com/pages/code/downloading-data-in-parallel/index.html)
 * [Clojure - Functional Programming for the JVM](http://java.ociweb.com/mark/clojure/article.html)
