@@ -35,6 +35,8 @@
 
 ### Compojure
 * [Getting Started with Compojure](http://learnxinyminutes.com/docs/compojure/)
+* [sinatra-docs-in-clojure](http://adambard.com/blog/sinatra-docs-in-clojure/)
+
 ### Docs
 * [Leiningen docs](https://github.com/technomancy/leiningen/tree/master/doc)
 
