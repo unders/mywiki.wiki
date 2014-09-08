@@ -2,6 +2,7 @@
 * [4_2_release_notes](http://edgeguides.rubyonrails.org/4_2_release_notes.html)
 * [new-features-in-rails-4-2](http://raysrashmi.com/2014/09/02/new-features-in-rails-4-2)
 * [the-lesser-known-features-in-rails-4-dot-2](http://www.justinweiss.com/blog/2014/08/25/the-lesser-known-features-in-rails-4-dot-2/)
+* [rails-4-2-new-gems-active-job-and-global-id](http://dev.mikamai.com/post/96343027199/rails-4-2-new-gems-active-job-and-global-id)
 
 ### Rails 4.1
 * [4_1_release_notes](http://edgeguides.rubyonrails.org/4_1_release_notes.html)
