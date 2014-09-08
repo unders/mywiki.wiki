@@ -57,6 +57,7 @@
 * [Que](https://github.com/chanks/que)
 
 ### Articles
+* [Que - writing_reliable_jobs](https://github.com/chanks/que/blob/master/docs/writing_reliable_jobs.md)
 * [2014-04-17-getting-started-with-queue-classic](https://blog.rainforestqa.com/2014-04-17-getting-started-with-queue-classic/)
 * [rails-unsubscribe-with-active-support-message-verifier](http://ngauthier.com/2013/01/rails-unsubscribe-with-active-support-message-verifier.html)
 * [Rails cookies implementation](https://github.com/rails/rails/blob/c91d266cdfcdc15d101d3d4360ef6c5a730d36e9/actionpack/lib/action_dispatch/middleware/cookies.rb#L425)
