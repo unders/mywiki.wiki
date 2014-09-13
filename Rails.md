@@ -36,6 +36,7 @@
 * [Bulletproof 404s](http://blog.jerodsanto.net/2014/06/a-step-by-step-guide-to-bulletproof-404s-on-rails/)
 
 ### Security
+* [understanding-protectfromforgery](http://blog.nvisium.com/2014/09/understanding-protectfromforgery.html)
 * [ruby-security-tools-and-resources](https://hakiri.io/blog/ruby-security-tools-and-resources)
 * [rails-insecure-defaults](http://blog.codeclimate.com/blog/2013/03/27/rails-insecure-defaults/)
 * [Rails SQL Injection](http://rails-sqli.org/)
