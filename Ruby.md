@@ -37,6 +37,7 @@
 ### SSL
 * [SSLError and Rubyist, sitting in a tree](http://mislav.uniqpath.com/2013/07/ruby-openssl/)
 * [Convert a certificate from PKCS12/PEM to PEM/PKCS12 format](http://cc.in2p3.fr/docenligne/84/en)
+* [httpi/ssl](https://github.com/savonrb/httpi/blob/master/lib/httpi/auth/ssl.rb)
 
 ### rvm
 * [openssl install problems](http://railsapps.github.io/openssl-certificate-verify-failed.html)
