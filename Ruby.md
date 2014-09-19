@@ -38,6 +38,7 @@
 * [SSLError and Rubyist, sitting in a tree](http://mislav.uniqpath.com/2013/07/ruby-openssl/)
 * [Convert a certificate from PKCS12/PEM to PEM/PKCS12 format](http://cc.in2p3.fr/docenligne/84/en)
 * [httpi/ssl](https://github.com/savonrb/httpi/blob/master/lib/httpi/auth/ssl.rb)
+* [httpi/adapter/net_http](https://github.com/savonrb/httpi/blob/master/lib/httpi/adapter/net_http.rb)
 * [keyless-ssl-the-nitty-gritty-technical-details](http://blog.cloudflare.com/keyless-ssl-the-nitty-gritty-technical-details/)
 
 ### rvm
