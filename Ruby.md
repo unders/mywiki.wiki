@@ -12,6 +12,7 @@
 * [micromachine](https://github.com/soveran/micromachine)
 * [NYNY - a (ridiculously) small and powerful web framework](http://alisnic.github.io/nyny/)
 * [secureheaders](https://github.com/twitter/secureheaders)
+* [TTY](http://peter-murach.github.io/tty/)
 
 ### 2.1
 * [ruby-2-1-in-detail](http://globaldev.co.uk/2014/05/ruby-2-1-in-detail/)
