@@ -57,6 +57,7 @@
 * [up-and-running-with-ruby-interactive-ri](http://samuelmullen.com/2012/01/up-and-running-with-ruby-interactive-ri/)
 
 ### Articles
+* [shape-at-the-bottom-of-all-things](http://www.sandimetz.com/blog/2014/9/9/shape-at-the-bottom-of-all-things)
 * [start with Ruby](http://www.howistart.org/posts/ruby/1)
 * [Awesome Ruby - A collection of awesome Ruby libraries, tools, frameworks and software] (http://marcanguera.net/awesome-ruby/)
 * [view-source-ruby-methods](http://pragmaticstudio.com/blog/2013/2/13/view-source-ruby-methods)
