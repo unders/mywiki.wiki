@@ -15,6 +15,6 @@
 
 ### Articles
 * [rust-for-functional-programmers](http://science.raphael.poss.name/rust-for-functional-programmers.html)
-
+* [bending-the-curve-writing-safe-fast-native-gems-with-rust](http://blog.skylight.io/bending-the-curve-writing-safe-fast-native-gems-with-rust/)
 ### Emacs
 * [Racer - code completion for Rust](https://github.com/phildawes/racer)
