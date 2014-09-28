@@ -22,6 +22,7 @@
 
 #### postgres
 * [postgres-window-functions](http://robots.thoughtbot.com/postgres-window-functions)
+* [working-with-complex-sql-statements](http://www.rigelgroupllc.com/blog/2014/09/14/working-with-complex-sql-statements/)
 
 #### Payment
 * [integrate-braintree-payments-rails](http://www.sitepoint.com/integrate-braintree-payments-rails)
