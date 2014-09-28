@@ -1,4 +1,6 @@
 ### Rails 4.2
+* [rails-4-2-overview-part-1-of-2](http://blog.revelry.co/post/97583778070/rails-4-2-overview-part-1-of-2)
+* [rails-4-2-overview-part-2-of-2](http://blog.revelry.co/post/97819403240/rails-4-2-overview-part-2-of-2)
 * [interesting-rails-4-2-changes](https://www.reinteractive.net/posts/211-interesting-rails-4-2-changes)
 * [digging-into-new-features-in-ruby-on-rails-42](http://www.icicletech.com/blog/digging-into-new-features-in-ruby-on-rails-42)
 * [4_2_release_notes](http://edgeguides.rubyonrails.org/4_2_release_notes.html)
