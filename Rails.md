@@ -20,6 +20,9 @@
 * http://robots.thoughtbot.com/foolproof-i18n-setup-in-rails
 * https://github.com/rails/rails/pull/10576/files
 
+
+
+
 #### postgres
 * [postgres-window-functions](http://robots.thoughtbot.com/postgres-window-functions)
 * [working-with-complex-sql-statements](http://www.rigelgroupllc.com/blog/2014/09/14/working-with-complex-sql-statements/)
@@ -64,6 +67,7 @@
 * [Que](https://github.com/chanks/que)
 
 ### Articles
+* [diving-in-rails-the-request-handling](http://blog.siami.fr/diving-in-rails-the-request-handling)
 * [mastering-rails-validations-contexts](http://blog.arkency.com/2014/04/mastering-rails-validations-contexts/)
 * [Que - writing_reliable_jobs](https://github.com/chanks/que/blob/master/docs/writing_reliable_jobs.md)
 * [2014-04-17-getting-started-with-queue-classic](https://blog.rainforestqa.com/2014-04-17-getting-started-with-queue-classic/)
