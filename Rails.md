@@ -46,6 +46,7 @@
 * [rails-insecure-defaults](http://blog.codeclimate.com/blog/2013/03/27/rails-insecure-defaults/)
 * [Rails SQL Injection](http://rails-sqli.org/)
 * [secureheaders](https://github.com/twitter/secureheaders#readme)
+* [understanding-protectfromforgery](http://blog.nvisium.com/2014/09/understanding-protectfromforgery.html)
 
 ### Arel
 * [more-than-enough-arel](http://programming.oreilly.com/2014/05/more-than-enough-arel.html)
