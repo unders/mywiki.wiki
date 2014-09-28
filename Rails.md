@@ -67,6 +67,7 @@
 * [Que](https://github.com/chanks/que)
 
 ### Articles
+* [pluck-subset-rails-activerecord-model-attributes](http://viget.com/extend/pluck-subset-rails-activerecord-model-attributes)
 * [diving-in-rails-the-request-handling](http://blog.siami.fr/diving-in-rails-the-request-handling)
 * [mastering-rails-validations-contexts](http://blog.arkency.com/2014/04/mastering-rails-validations-contexts/)
 * [Que - writing_reliable_jobs](https://github.com/chanks/que/blob/master/docs/writing_reliable_jobs.md)
