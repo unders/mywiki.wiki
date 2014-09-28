@@ -1,4 +1,5 @@
 ### Rails 4.2
+* [interesting-rails-4-2-changes](https://www.reinteractive.net/posts/211-interesting-rails-4-2-changes)
 * [4_2_release_notes](http://edgeguides.rubyonrails.org/4_2_release_notes.html)
 * [new-features-in-rails-4-2](http://raysrashmi.com/2014/09/02/new-features-in-rails-4-2)
 * [the-lesser-known-features-in-rails-4-dot-2](http://www.justinweiss.com/blog/2014/08/25/the-lesser-known-features-in-rails-4-dot-2/)
