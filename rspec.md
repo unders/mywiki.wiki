@@ -1,0 +1,1 @@
+* [betterspecs](http://betterspecs.org/)
