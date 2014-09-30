@@ -75,6 +75,7 @@
 * [awesome-ruby](https://github.com/markets/awesome-ruby)
 
 ### Articles
+* [rails-style-guide](https://github.com/bbatsov/rails-style-guide)
 * [pluck-subset-rails-activerecord-model-attributes](http://viget.com/extend/pluck-subset-rails-activerecord-model-attributes)
 * [diving-in-rails-the-request-handling](http://blog.siami.fr/diving-in-rails-the-request-handling)
 * [mastering-rails-validations-contexts](http://blog.arkency.com/2014/04/mastering-rails-validations-contexts/)
