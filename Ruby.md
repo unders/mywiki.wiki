@@ -14,6 +14,7 @@
 * [secureheaders](https://github.com/twitter/secureheaders)
 * [TTY](http://peter-murach.github.io/tty/)
 * [airborne - RSpec driven API testing framework](https://github.com/brooklynDev/airborne)
+* [lurker - Get pretty, documented and visible API](http://razum2um.github.io/lurker/)
 
 ### 2.1
 * [ruby-2-1-in-detail](http://globaldev.co.uk/2014/05/ruby-2-1-in-detail/)
