@@ -36,6 +36,9 @@
 #### React
 * [reactjs-and-rails](http://rny.io/rails/react/2014/07/31/reactjs-and-rails.html)
 
+#### Capybara
+* [write-reliable-asynchronous-integration-tests-with-capybara](http://robots.thoughtbot.com/write-reliable-asynchronous-integration-tests-with-capybara)
+
 ### REST
 * [Rails swagger-docs](https://github.com/richhollis/swagger-docs)
 
