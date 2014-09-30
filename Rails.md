@@ -77,6 +77,7 @@
 * [diving-in-rails-the-request-handling](http://blog.siami.fr/diving-in-rails-the-request-handling)
 * [mastering-rails-validations-contexts](http://blog.arkency.com/2014/04/mastering-rails-validations-contexts/)
 * [Que - writing_reliable_jobs](https://github.com/chanks/que/blob/master/docs/writing_reliable_jobs.md)
+* [easy-background-tasks-on-heroku-with-que](http://jamonholmgren.com/easy-background-tasks-on-heroku-with-que)
 * [2014-04-17-getting-started-with-queue-classic](https://blog.rainforestqa.com/2014-04-17-getting-started-with-queue-classic/)
 * [rails-unsubscribe-with-active-support-message-verifier](http://ngauthier.com/2013/01/rails-unsubscribe-with-active-support-message-verifier.html)
 * [Rails cookies implementation](https://github.com/rails/rails/blob/c91d266cdfcdc15d101d3d4360ef6c5a730d36e9/actionpack/lib/action_dispatch/middleware/cookies.rb#L425)
