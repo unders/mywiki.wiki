@@ -72,6 +72,7 @@
 * [headhunter - Zero config HTML/CSS validation & optimization tool for Rails apps](https://github.com/jmuheim/headhunter)
 * [Que](https://github.com/chanks/que)
 * [interactor - inspiration](https://github.com/collectiveidea/interactor)
+* [awesome-ruby](https://github.com/markets/awesome-ruby)
 
 ### Articles
 * [pluck-subset-rails-activerecord-model-attributes](http://viget.com/extend/pluck-subset-rails-activerecord-model-attributes)
