@@ -73,6 +73,7 @@
 * [Que](https://github.com/chanks/que)
 * [interactor - inspiration](https://github.com/collectiveidea/interactor)
 * [awesome-ruby](https://github.com/markets/awesome-ruby)
+* [paperdragon](https://github.com/apotonick/paperdragon)
 
 ### Articles
 * [rails-style-guide](https://github.com/bbatsov/rails-style-guide)
