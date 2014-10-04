@@ -16,6 +16,7 @@
 ### OSX
 * [how-to-use-docker-on-os-x-the-missing-guide](http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide)
 * [boot2docker/osx-installer](https://github.com/boot2docker/osx-installer/releases)
+* [install on mac](https://docs.docker.com/installation/mac/)
 
 ### Blogs
 * [container42](http://container42.com/)
