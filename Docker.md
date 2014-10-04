@@ -1,5 +1,5 @@
 ### Reading
-* Docker restart policies
+* Docker restart policies (instead of monit, upstart and systemd)
 
 ### OSX
 * [how-to-use-docker-on-os-x-the-missing-guide](http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide)
