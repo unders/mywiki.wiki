@@ -14,6 +14,9 @@
 * [Your own mini-Heroku for $5/month](http://blog.rajivm.com/your-own-mini-heroku-for-5-dollars-per-month.html)
 * [dokku-the-smallest-paas-implementation-youve-ever-seen](http://progrium.com/blog/2013/06/19/dokku-the-smallest-paas-implementation-youve-ever-seen/)
 
+### Logging
+* [how-to-use-logstash-and-kibana-to-centralize-and-visualize-logs-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-use-logstash-and-kibana-to-centralize-and-visualize-logs-on-ubuntu-14-04)
+
 ### Docker
 * [running-couchbase-cluster-under-docker](http://tleyden.github.io/blog/2013/11/14/running-couchbase-cluster-under-docker/)
 * [docker-on-osx](http://tleyden.github.io/blog/2013/11/12/docker-on-osx/)
