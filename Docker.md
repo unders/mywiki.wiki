@@ -15,5 +15,8 @@
 ### Blogs
 * [container42](http://container42.com/)
 
+### Videos
+* [4615-e4e2014-doing-cool-things-with-docker](http://confreaks.com/videos/4615-e4e2014-doing-cool-things-with-docker)
+
 ### Books
 * [dockerbook](http://dockerbook.com/)
