@@ -20,3 +20,4 @@
 
 ### Books
 * [dockerbook](http://dockerbook.com/)
+* [docker-guidebook](https://github.com/kencochrane/docker-guidebook/blob/master/docker-guidebook.rst)
