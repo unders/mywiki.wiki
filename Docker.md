@@ -7,6 +7,9 @@
 * https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/
 * Docker restart policies (instead of monit, upstart and systemd)
 
+### Dokku
+* [dokku/tree/master/docs](https://github.com/progrium/dokku/tree/master/docs)
+
 ### Rails
 * [docker-rails-dev-demo](https://github.com/cpuguy83/docker-rails-dev-demo)
 
