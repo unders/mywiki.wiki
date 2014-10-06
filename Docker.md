@@ -10,12 +10,16 @@
 ### Dokku
 * [dokku/tree/master/docs](https://github.com/progrium/dokku/tree/master/docs)
 
+### Nginx
+* [docker-library/nginx](https://github.com/docker-library/nginx)
+
 ### Rails
 * [docker-rails-dev-demo](https://github.com/cpuguy83/docker-rails-dev-demo)
 * [Rails Dockerfile on Docker Hub](https://registry.hub.docker.com/_/rails/)
 
 ### Postgres
 * [docker-postgres](https://github.com/cpuguy83/docker-postgres)
+* [docker-library/postgres](https://github.com/docker-library/postgres)
 
 ### OSX
 * [how-to-use-docker-on-os-x-the-missing-guide](http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide)
