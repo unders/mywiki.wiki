@@ -9,6 +9,7 @@
 
 ### Dokku
 * [dokku/tree/master/docs](https://github.com/progrium/dokku/tree/master/docs)
+* [zero-downtime-deploy-with-dokku](https://labnotes.org/zero-downtime-deploy-with-dokku/)
 
 ### Nginx
 * [docker-library/nginx](https://github.com/docker-library/nginx)
