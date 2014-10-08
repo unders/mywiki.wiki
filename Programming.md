@@ -12,6 +12,7 @@
 * [Teach Yourself Scheme in Fixnum Days](http://www.ccs.neu.edu/home/dorai/t-y-scheme/t-y-scheme.html)
 * [High-Performance Browser Networking](http://chimera.labs.oreilly.com/books/1230000000545/index.html)
 * [statisticsdonewrong](http://www.statisticsdonewrong.com/)
+* [MySQL_Essentials](http://www.techotopia.com/index.php/MySQL_Essentials)
 
 ## Online essays
 * [The Roots of Lisp](http://languagelog.ldc.upenn.edu/myl/ldc/llog/jmc.pdf)
