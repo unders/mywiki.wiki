@@ -13,6 +13,9 @@
 * [Rust docs](https://github.com/rust-lang/rust/wiki/Docs)
 * [Crate - for Rust dependencies](http://crates.io/)
 
+### Threading
+* [0000-remove-runtime](https://github.com/aturon/rfcs/blob/remove-runtime/active/0000-remove-runtime.md)
+
 ### Articles
 * [rust-for-functional-programmers](http://science.raphael.poss.name/rust-for-functional-programmers.html)
 * [bending-the-curve-writing-safe-fast-native-gems-with-rust](http://blog.skylight.io/bending-the-curve-writing-safe-fast-native-gems-with-rust/)
