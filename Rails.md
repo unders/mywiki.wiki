@@ -8,6 +8,7 @@
 * [the-lesser-known-features-in-rails-4-dot-2](http://www.justinweiss.com/blog/2014/08/25/the-lesser-known-features-in-rails-4-dot-2/)
 * [rails-4-2-new-gems-active-job-and-global-id](http://dev.mikamai.com/post/96343027199/rails-4-2-new-gems-active-job-and-global-id)
 * [active_job_basics](http://edgeguides.rubyonrails.org/active_job_basics.html)
+* [get-jazzed-for-active-job](http://revelry.co/2014/10/08/get-jazzed-for-active-job/)
 
 ### Rails 4.1
 * [4_1_release_notes](http://edgeguides.rubyonrails.org/4_1_release_notes.html)
