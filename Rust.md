@@ -13,6 +13,9 @@
 * [Rust docs](https://github.com/rust-lang/rust/wiki/Docs)
 * [Crate - for Rust dependencies](http://crates.io/)
 
+### Standard lib
+* [std/stability](http://doc.rust-lang.org/std/stability.html)
+
 ### Threading
 * [0000-remove-runtime](https://github.com/aturon/rfcs/blob/remove-runtime/active/0000-remove-runtime.md)
 
