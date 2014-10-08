@@ -13,6 +13,9 @@
 * [Rust docs](https://github.com/rust-lang/rust/wiki/Docs)
 * [Crate - for Rust dependencies](http://crates.io/)
 
+### Books
+* [rustbyexample](http://rustbyexample.com/)
+
 ### Standard lib
 * [std/stability](http://doc.rust-lang.org/std/stability.html)
 
