@@ -2,6 +2,7 @@
 * [Racket](http://racket-lang.org/)
 
 ## Online Books
+* [free-programming-books](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md)
 * [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/)
 * [How to Design Programs - An introduction to Computing and Programming](http://www.htdp.org/2003-09-26/)
 * [Getting started with Racket](http://docs.racket-lang.org/getting-started/)
