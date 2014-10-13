@@ -25,7 +25,8 @@
 * https://github.com/rails/rails/pull/10576/files
 
 
-
+### Fronend
+* [integrating-webpack-and-the-es6-transpiler-into-an-existing-rails-project](http://www.railsonmaui.com/blog/2014/10/02/integrating-webpack-and-the-es6-transpiler-into-an-existing-rails-project/)
 
 #### postgres
 * [postgres-window-functions](http://robots.thoughtbot.com/postgres-window-functions)
