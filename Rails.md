@@ -24,8 +24,10 @@
 * http://robots.thoughtbot.com/foolproof-i18n-setup-in-rails
 * https://github.com/rails/rails/pull/10576/files
 
+### Testing
+* [page object](https://github.com/natritmeyer/site_prism/blob/master/README.md)
 
-### Fronend
+### Frotnend
 * [integrating-webpack-and-the-es6-transpiler-into-an-existing-rails-project](http://www.railsonmaui.com/blog/2014/10/02/integrating-webpack-and-the-es6-transpiler-into-an-existing-rails-project/)
 
 #### postgres
