@@ -12,6 +12,7 @@
 * [Rust by Example](http://rustbyexample.com/)
 * [Rust docs](https://github.com/rust-lang/rust/wiki/Docs)
 * [Crate - for Rust dependencies](http://crates.io/)
+* [The Rusticon - definitions](https://github.com/rust-lang/rust/wiki/The-Rusticon)
 
 ### Books
 * [rustbyexample](http://rustbyexample.com/)
