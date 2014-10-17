@@ -25,6 +25,7 @@
 * [0000-remove-runtime](https://github.com/aturon/rfcs/blob/remove-runtime/active/0000-remove-runtime.md)
 
 ### Articles
+* [on-error-handling - try!](http://lucumr.pocoo.org/2014/10/16/on-error-handling/)
 * [rust-fizzbuzz](http://chrismorgan.info/blog/rust-fizzbuzz.html)
 * [rust-for-functional-programmers](http://science.raphael.poss.name/rust-for-functional-programmers.html)
 * [bending-the-curve-writing-safe-fast-native-gems-with-rust](http://blog.skylight.io/bending-the-curve-writing-safe-fast-native-gems-with-rust/)
