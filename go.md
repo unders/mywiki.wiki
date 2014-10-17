@@ -3,6 +3,9 @@
 
 ### Web framework
 * [martini](https://github.com/go-martini/martini)
+* [net/http](http://golang.org/pkg/net/http/)
+* [beego](http://beego.me/)
+* [a-restful-micro-framework-in-go](http://dougblack.io/words/a-restful-micro-framework-in-go.html)
 
 #### errors
 * [error-handling-and-go](http://blog.golang.org/error-handling-and-go)
