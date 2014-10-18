@@ -15,8 +15,17 @@
 * [The Rusticon - definitions](https://github.com/rust-lang/rust/wiki/The-Rusticon)
 * [guide-lifetimes](http://static.rust-lang.org/doc/master/guide-lifetimes.html)
 
+### Help
+* [discuss.rust-lang](http://discuss.rust-lang.org/)
+* [stackoverflow](http://stackoverflow.com/questions/tagged/rust)
+* [reddit.com/r/rust](http://www.reddit.com/r/rust)
+
+### Travis
+* [2014-09-3-travis-ci-gets-a-little-rusty](http://blog.travis-ci.com/2014-09-3-travis-ci-gets-a-little-rusty/)
+
 ### Books
 * [rustbyexample](http://rustbyexample.com/)
+
 
 ### Standard lib
 * [std/stability](http://doc.rust-lang.org/std/stability.html)
