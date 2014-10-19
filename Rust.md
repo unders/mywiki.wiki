@@ -1,3 +1,4 @@
+* [reference](http://doc.rust-lang.org/reference.html)
 * [Rust documentation](http://doc.rust-lang.org/)
 * [Detailed-release-notes](https://github.com/rust-lang/rust/wiki/Doc-detailed-release-notes)
 * [Note-style-guide](https://github.com/rust-lang/rust/wiki/Note-style-guide)
