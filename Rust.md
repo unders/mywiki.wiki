@@ -18,6 +18,7 @@
 
 ### Web
 * [arewewebyet](http://arewewebyet.com/)
+* [rustful](https://github.com/Ogeon/rustful)
 
 ### Help
 * [discuss.rust-lang](http://discuss.rust-lang.org/)
