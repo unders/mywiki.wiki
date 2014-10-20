@@ -16,6 +16,9 @@
 * [The Rusticon - definitions](https://github.com/rust-lang/rust/wiki/The-Rusticon)
 * [guide-lifetimes](http://static.rust-lang.org/doc/master/guide-lifetimes.html)
 
+### Web
+* [arewewebyet](http://arewewebyet.com/)
+
 ### Help
 * [discuss.rust-lang](http://discuss.rust-lang.org/)
 * [stackoverflow](http://stackoverflow.com/questions/tagged/rust)
