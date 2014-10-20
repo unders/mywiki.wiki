@@ -10,5 +10,8 @@
 ### New ways
 * [Braintree v.zero](https://www.braintreepayments.com/v.zero)
 
+### Strip
+* [introducing-payola](https://www.petekeen.net/introducing-payola)
+
 ### Books
 * [mastering-modern-payments](https://www.petekeen.net/mastering-modern-payments)
