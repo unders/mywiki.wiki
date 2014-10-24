@@ -17,4 +17,5 @@
 * [error-handling-and-go](http://blog.golang.org/error-handling-and-go)
 
 ### Articles
+* [introduction-to-go-golang-part-1](http://www.zhubert.com/blog/2014/01/12/introduction-to-go-golang-part-1/)
 * [functional-options-for-friendly-apis](http://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis)
