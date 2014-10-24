@@ -18,4 +18,5 @@
 
 ### Articles
 * [introduction-to-go-golang-part-1](http://www.zhubert.com/blog/2014/01/12/introduction-to-go-golang-part-1/)
+* [Go at Google: Language Design in the Service of Software Engineering](http://talks.golang.org/2012/splash.article)
 * [functional-options-for-friendly-apis](http://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis)
