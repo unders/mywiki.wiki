@@ -15,3 +15,6 @@
 
 #### errors
 * [error-handling-and-go](http://blog.golang.org/error-handling-and-go)
+
+### Articles
+* [functional-options-for-friendly-apis](http://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis)
