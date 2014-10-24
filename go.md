@@ -1,6 +1,9 @@
 ### spec
 * [spec](http://golang.org/ref/spec)
 
+### Installing Go
+* [setting-up-go](http://www.zhubert.com/blog/2014/02/11/setting-up-go/)
+
 ### Web framework
 * [martini](https://github.com/go-martini/martini)
 * [net/http](http://golang.org/pkg/net/http/)
