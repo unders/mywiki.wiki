@@ -27,10 +27,13 @@
 ### Testing
 * [page object](https://github.com/natritmeyer/site_prism/blob/master/README.md)
 
-### Frotnend
+### Validations
+* [activemodel-model](http://www.zhubert.com/blog/2013/07/08/activemodel-model/)
+
+### Frontend
 * [integrating-webpack-and-the-es6-transpiler-into-an-existing-rails-project](http://www.railsonmaui.com/blog/2014/10/02/integrating-webpack-and-the-es6-transpiler-into-an-existing-rails-project/)
 
-#### postgres
+#### Postgres
 * [postgres-window-functions](http://robots.thoughtbot.com/postgres-window-functions)
 * [working-with-complex-sql-statements](http://www.rigelgroupllc.com/blog/2014/09/14/working-with-complex-sql-statements/)
 
