@@ -4,6 +4,7 @@
 
 ### Installing Go
 * [setting-up-go](http://www.zhubert.com/blog/2014/02/11/setting-up-go/)
+* [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
 
 ### Web framework
 * [martini](https://github.com/go-martini/martini)
