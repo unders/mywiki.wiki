@@ -30,6 +30,9 @@
 ### Validations
 * [activemodel-model](http://www.zhubert.com/blog/2013/07/08/activemodel-model/)
 
+### Concerns
+* [activesupport-concern-digression](http://www.zhubert.com/blog/2013/06/13/activesupport-concern-digression/)
+
 ### Frontend
 * [integrating-webpack-and-the-es6-transpiler-into-an-existing-rails-project](http://www.railsonmaui.com/blog/2014/10/02/integrating-webpack-and-the-es6-transpiler-into-an-existing-rails-project/)
 
