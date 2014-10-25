@@ -21,6 +21,9 @@
 * [rustful](https://github.com/Ogeon/rustful)
 * [rest_client](https://github.com/gtolle/rest_client)
 
+### repl
+* [implement a proper REPL](https://github.com/rust-lang/rust/issues/9898)
+
 ### Help
 * [discuss.rust-lang](http://discuss.rust-lang.org/)
 * [stackoverflow](http://stackoverflow.com/questions/tagged/rust)
