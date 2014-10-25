@@ -4,6 +4,8 @@
 
 ### Installing Go
 * [setting-up-go](http://www.zhubert.com/blog/2014/02/11/setting-up-go/)
+* [How to Write Go Code](http://golang.org/doc/code.html)
+* [effective_go](http://golang.org/doc/effective_go.html)
 * [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
 
 ### Web framework
