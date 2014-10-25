@@ -9,7 +9,7 @@
 * [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
 
 ### Web framework
-* [martini](https://github.com/go-martini/martini)
+* [gin web framework](https://github.com/gin-gonic/gin)
 * [net/http](http://golang.org/pkg/net/http/)
 * [httprouter](https://github.com/julienschmidt/httprouter)
 * [beego](http://beego.me/)
