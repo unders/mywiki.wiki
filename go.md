@@ -3,6 +3,7 @@
 * [gos-declaration-syntax](http://blog.golang.org/gos-declaration-syntax)
 * [Packages](http://golang.org/pkg/)
 
+
 ### Installing Go
 * [setting-up-go](http://www.zhubert.com/blog/2014/02/11/setting-up-go/)
 * [How to Write Go Code](http://golang.org/doc/code.html)
@@ -11,6 +12,8 @@
 
 ### Tutorials
 * [learnxinyminutes - Go](http://learnxinyminutes.com/docs/go/)
+* [gobyexample](https://gobyexample.com/)
+* [CodeReviewComments](https://code.google.com/p/go-wiki/wiki/CodeReviewComments)
 
 ### Web framework
 * [gin web framework](https://github.com/gin-gonic/gin)
@@ -34,6 +37,9 @@
 
 #### errors
 * [error-handling-and-go](http://blog.golang.org/error-handling-and-go)
+
+#### Testing
+* [writing-table-driven-tests-in-go](http://dave.cheney.net/2013/06/09/writing-table-driven-tests-in-go)
 
 ### Articles
 * [introduction-to-go-golang-part-1](http://www.zhubert.com/blog/2014/01/12/introduction-to-go-golang-part-1/)
