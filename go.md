@@ -39,3 +39,6 @@
 
 ### Videos
 * [concurrency-is-not-parallelism](http://blog.golang.org/concurrency-is-not-parallelism)
+
+### Books
+* [golang-book](http://www.golang-book.com/)
