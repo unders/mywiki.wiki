@@ -8,6 +8,9 @@
 * [effective_go](http://golang.org/doc/effective_go.html)
 * [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
 
+### Tutorials
+* [learnxinyminutes - Go](http://learnxinyminutes.com/docs/go/)
+
 ### Web framework
 * [gin web framework](https://github.com/gin-gonic/gin)
 * [net/http](http://golang.org/pkg/net/http/)
