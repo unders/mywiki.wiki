@@ -1,6 +1,7 @@
 ### spec
 * [spec](http://golang.org/ref/spec)
 * [gos-declaration-syntax](http://blog.golang.org/gos-declaration-syntax)
+* [Packages](http://golang.org/pkg/)
 
 ### Installing Go
 * [setting-up-go](http://www.zhubert.com/blog/2014/02/11/setting-up-go/)
