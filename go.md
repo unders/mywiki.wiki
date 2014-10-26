@@ -39,6 +39,7 @@
 
 #### errors
 * [error-handling-and-go](http://blog.golang.org/error-handling-and-go)
+* [effective_go.html#errors](http://golang.org/doc/effective_go.html#errors)
 
 #### Testing
 * [writing-table-driven-tests-in-go](http://dave.cheney.net/2013/06/09/writing-table-driven-tests-in-go)
