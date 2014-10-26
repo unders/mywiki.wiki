@@ -13,6 +13,7 @@
 ### Tutorials
 * [learnxinyminutes - Go](http://learnxinyminutes.com/docs/go/)
 * [gobyexample](https://gobyexample.com/)
+* [golang-book](http://www.golang-book.com/)
 * [golang doc](http://golang.org/doc/)
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
 * [CodeReviewComments](https://code.google.com/p/go-wiki/wiki/CodeReviewComments)
