@@ -13,6 +13,7 @@
 ### Tutorials
 * [learnxinyminutes - Go](http://learnxinyminutes.com/docs/go/)
 * [gobyexample](https://gobyexample.com/)
+* [golangbootcamp](http://www.golangbootcamp.com/book/)
 * [CodeReviewComments](https://code.google.com/p/go-wiki/wiki/CodeReviewComments)
 
 ### Web framework
