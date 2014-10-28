@@ -15,6 +15,8 @@
 * [gobyexample](https://gobyexample.com/)
 * [golang-book](http://www.golang-book.com/)
 * [golang doc](http://golang.org/doc/)
+* [GoNotebook](https://leanpub.com/GoNotebook)
+* [GoNotebook/read - ch 1](https://leanpub.com/GoNotebook/read)
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
 * [CodeReviewComments](https://code.google.com/p/go-wiki/wiki/CodeReviewComments)
 
