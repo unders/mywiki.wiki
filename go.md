@@ -54,6 +54,7 @@
 
 ### Videos
 * [concurrency-is-not-parallelism](http://blog.golang.org/concurrency-is-not-parallelism)
+* [GopherCon 2014 Opening Keynote by Rob Pike](https://www.youtube.com/watch?v=VoS7DsT1rdM&list=UUWnPjmqvljcafA0z2U1fwKQ)
 
 ### Books
 * [golang-book](http://www.golang-book.com/)
