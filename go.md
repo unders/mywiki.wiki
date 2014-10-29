@@ -20,6 +20,9 @@
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
 * [CodeReviewComments](https://code.google.com/p/go-wiki/wiki/CodeReviewComments)
 
+### Go News
+* [golangweekly](http://www.golangweekly.com/archive/)
+
 ### Web framework
 * [gin web framework](https://github.com/gin-gonic/gin)
 * [net/http](http://golang.org/pkg/net/http/)
