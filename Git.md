@@ -1,6 +1,7 @@
 * [a-successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ### Books
+* [Pro Git 2nd edition 2014 by Scott Chacon](http://git-scm.com/book/en/v2)
 * [Free online: Pro Git by Scott Chacon](http://git-scm.com/book)
 
 ### Articles
