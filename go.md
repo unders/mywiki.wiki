@@ -56,6 +56,7 @@
 * [Go at Google: Language Design in the Service of Software Engineering](http://talks.golang.org/2012/splash.article)
 * [functional-options-for-friendly-apis](http://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis)
 * [interfaces](http://research.swtch.com/interfaces)
+* [not-another-go-net-http-tutorial](http://soryy.com/blog/2014/not-another-go-net-http-tutorial/)
 
 ### Videos
 * [concurrency-is-not-parallelism](http://blog.golang.org/concurrency-is-not-parallelism)
