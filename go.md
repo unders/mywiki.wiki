@@ -1,3 +1,7 @@
+### Go News
+* [golangweekly](http://www.golangweekly.com/archive/)
+* [Subreddit Golang](http://www.reddit.com/r/golang)
+
 ### spec
 * [spec](http://golang.org/ref/spec)
 * [gos-declaration-syntax](http://blog.golang.org/gos-declaration-syntax)
@@ -20,8 +24,7 @@
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
 * [CodeReviewComments](https://code.google.com/p/go-wiki/wiki/CodeReviewComments)
 
-### Go News
-* [golangweekly](http://www.golangweekly.com/archive/)
+
 
 ### Web framework
 * [gin web framework](https://github.com/gin-gonic/gin)
@@ -60,11 +63,15 @@
 * [functional-options-for-friendly-apis](http://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis)
 * [interfaces](http://research.swtch.com/interfaces)
 * [not-another-go-net-http-tutorial](http://soryy.com/blog/2014/not-another-go-net-http-tutorial/)
+* [2013/bestpractices.slide](http://talks.golang.org/2013/bestpractices.slide)
 
 ### Videos
 * [concurrency-is-not-parallelism](http://blog.golang.org/concurrency-is-not-parallelism)
 * [GopherCon 2014 Opening Keynote by Rob Pike](https://www.youtube.com/watch?v=VoS7DsT1rdM&list=UUWnPjmqvljcafA0z2U1fwKQ)
 * [dotGo 2014 - John Graham-Cumming - I came for the easy concurrency I stayed for the easy composition](https://www.youtube.com/watch?v=woCg2zaIVzQ)
+* [Lexical Scanning in Go - Rob Pike](https://www.youtube.com/watch?v=HxaD_trXwRE)
+* [Google I/O 2012 - Go Concurrency Patterns](https://www.youtube.com/watch?v=f6kdp27TYZs)
+* [Google I/O 2013 - Advanced Go Concurrency Patterns](https://www.youtube.com/watch?v=QDDwwePbDtw)
 
 ### Books
 * [golang-book](http://www.golang-book.com/)
