@@ -41,6 +41,10 @@
 * [qbs orm](https://github.com/coocood/qbs)
 * [Cayley - A Graph database](https://github.com/google/cayley)
 
+### Postgres
+* [github.com/lib/pq](http://godoc.org/github.com/lib/pq)
+* [database/sql](http://golang.org/pkg/database/sql/)
+
 ### Emacs
 * [configure-emacs-as-a-go-editor-from-scratch](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)
 
