@@ -14,6 +14,10 @@
 * [effective_go](http://golang.org/doc/effective_go.html)
 * [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
 
+### dependencies
+* [tools/godep](https://github.com/tools/godep)
+
+
 ### Tutorials
 * [learnxinyminutes - Go](http://learnxinyminutes.com/docs/go/)
 * [gobyexample](https://gobyexample.com/)
