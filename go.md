@@ -44,6 +44,7 @@
 ### Postgres
 * [github.com/lib/pq](http://godoc.org/github.com/lib/pq)
 * [database/sql](http://golang.org/pkg/database/sql/)
+* [go-database-sql](http://go-database-sql.org/)
 
 ### Emacs
 * [configure-emacs-as-a-go-editor-from-scratch](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)
