@@ -41,6 +41,10 @@
 * [qbs orm](https://github.com/coocood/qbs)
 * [Cayley - A Graph database](https://github.com/google/cayley)
 
+### database/sql
+* [gos-database-sql](http://jmoiron.net/blog/gos-database-sql/)
+* [built-in-interfaces](http://jmoiron.net/blog/built-in-interfaces/)
+
 ### Postgres
 * [github.com/lib/pq](http://godoc.org/github.com/lib/pq)
 * [database/sql](http://golang.org/pkg/database/sql/)
