@@ -61,6 +61,7 @@
 * [up-and-running-with-ruby-interactive-ri](http://samuelmullen.com/2012/01/up-and-running-with-ruby-interactive-ri/)
 
 ### Articles
+* [ruby-memoization](http://nithinbekal.com/posts/ruby-memoization/)
 * [heroku-http-api-toolchain](https://blog.heroku.com/archives/2014/5/20/heroku-http-api-toolchain)
 * [shape-at-the-bottom-of-all-things](http://www.sandimetz.com/blog/2014/9/9/shape-at-the-bottom-of-all-things)
 * [start with Ruby](http://www.howistart.org/posts/ruby/1)
