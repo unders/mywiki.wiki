@@ -79,6 +79,7 @@
 * [2013/bestpractices.slide](http://talks.golang.org/2013/bestpractices.slide)
 
 ### Videos
+* [+golang/videos](https://plus.google.com/+golang/videos)
 * [concurrency-is-not-parallelism](http://blog.golang.org/concurrency-is-not-parallelism)
 * [GopherCon 2014 Opening Keynote by Rob Pike](https://www.youtube.com/watch?v=VoS7DsT1rdM&list=UUWnPjmqvljcafA0z2U1fwKQ)
 * [dotGo 2014 - John Graham-Cumming - I came for the easy concurrency I stayed for the easy composition](https://www.youtube.com/watch?v=woCg2zaIVzQ)
