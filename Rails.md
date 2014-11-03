@@ -69,6 +69,7 @@
 
 ### Arel
 * [more-than-enough-arel](http://programming.oreilly.com/2014/05/more-than-enough-arel.html)
+* [the-definitive-guide-to-arel-the-sql-manager-for-ruby](http://jpospisil.com/2014/06/16/the-definitive-guide-to-arel-the-sql-manager-for-ruby.html)
 
 ### Gems
 * [mailcatcher](https://github.com/sj26/mailcatcher)
