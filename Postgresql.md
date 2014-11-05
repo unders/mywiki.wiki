@@ -1,4 +1,5 @@
 ### Articles
+* [postgresguide](http://postgresguide.com/)
 * [more-out-of-psql](http://www.craigkerstiens.com/2013/02/21/more-out-of-psql/)
 * [postgresql-awesomeness-for-rails-developers](http://www.amberbit.com/blog/2014/2/4/postgresql-awesomeness-for-rails-developers)
 ### Tutorials
