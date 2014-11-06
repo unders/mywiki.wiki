@@ -10,3 +10,7 @@
 
 ## Books
 * [sql-performance-explained](http://sql-performance-explained.com)
+
+## Migrations
+* [2014-06-27-zero-downtime-database-migration](https://blog.rainforestqa.com/2014-06-27-zero-downtime-database-migrations/)
+* [3174-taking-the-pain-out-of-mysql-schema-changes](https://signalvnoise.com/posts/3174-taking-the-pain-out-of-mysql-schema-changes)
