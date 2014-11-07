@@ -47,6 +47,9 @@
 ### SSE
 * [Stream Updates with Server-Sent Events](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
 
+### Test
+* [testling](https://ci.testling.com/guide/quick_start)
+
 ### Libs
 * [Mori - A library for using ClojureScript's persistent data structures](http://swannodette.github.io/mori/)
 * [Mousetrap - A simple library for handling keyboard shortcuts in Javascript](http://craig.is/killing/mice)
