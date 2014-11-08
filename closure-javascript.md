@@ -1,3 +1,4 @@
+* [Google javascriptguide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 * [mywiki/wiki/Closure](https://github.com/unders/mywiki/wiki/Closure)
 * [closureplease](http://closureplease.com/)
 * [closure](https://developers.google.com/closure/)
