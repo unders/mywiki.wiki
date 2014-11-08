@@ -28,3 +28,6 @@
 * [ac-js2](https://github.com/ScottyB/ac-js2)
 * [closure-emacs](https://github.com/joeheyming/closure-emacs)
 * [google/tern-closure](https://github.com/google/tern-closure)
+
+### Videos
+* [Google I/O 2010 - Opening up Closure Library](https://www.youtube.com/watch?v=yp_9q3tgDnQ)
