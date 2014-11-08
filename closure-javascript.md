@@ -19,3 +19,4 @@
 * [closure linter with emacs](http://cortyuming.hateblo.jp/entry/20120817/p1)
 * [closure-lint-mode](https://github.com/r0man/closure-lint-mode)
 * [closure-snippets](https://code.google.com/p/closure-snippets/)
+* [2012/03/15/js2-mode-setup-recommendation](http://yoo2080.wordpress.com/2012/03/15/js2-mode-setup-recommendation/)
