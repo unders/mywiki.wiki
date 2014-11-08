@@ -10,3 +10,6 @@
 
 ### Ajax
 * [xhrio](https://developers.google.com/closure/library/docs/xhrio)
+
+### emacs
+* [JavaScript with Google Closure on emacs](https://gist.github.com/alfredo/1226378)
