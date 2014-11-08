@@ -12,5 +12,6 @@
 * [xhrio](https://developers.google.com/closure/library/docs/xhrio)
 
 ### emacs
+* [mooz/js2-mode](https://github.com/mooz/js2-mode)
 * [Js2Mode with Google Closure](http://www.emacswiki.org/Js2Mode)
 * [JavaScript with Google Closure on emacs](https://gist.github.com/alfredo/1226378)
