@@ -13,6 +13,7 @@
 
 ### emacs
 * [mooz/js2-mode](https://github.com/mooz/js2-mode)
+* [js2-closure](https://github.com/jart/js2-closure)
 * [Js2Mode with Google Closure](http://www.emacswiki.org/Js2Mode)
 * [JavaScript with Google Closure on emacs](https://gist.github.com/alfredo/1226378)
 * [closure linter with emacs](http://cortyuming.hateblo.jp/entry/20120817/p1)
