@@ -23,3 +23,4 @@
 * [set-up-javascript-development-environment-in-emacs](http://truongtx.me/2014/02/23/set-up-javascript-development-environment-in-emacs/)
 * [ac-js2](https://github.com/ScottyB/ac-js2)
 * [closure-emacs](https://github.com/joeheyming/closure-emacs)
+* [google/tern-closure](https://github.com/google/tern-closure)
