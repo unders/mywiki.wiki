@@ -22,3 +22,4 @@
 * [2012/03/15/js2-mode-setup-recommendation](http://yoo2080.wordpress.com/2012/03/15/js2-mode-setup-recommendation/)
 * [set-up-javascript-development-environment-in-emacs](http://truongtx.me/2014/02/23/set-up-javascript-development-environment-in-emacs/)
 * [ac-js2](https://github.com/ScottyB/ac-js2)
+* [closure-emacs](https://github.com/joeheyming/closure-emacs)
