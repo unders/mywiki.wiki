@@ -11,3 +11,4 @@
 ### Architecture
 * Datastore (db)
 * Cloud storage (Files)
+* Cloud endpoints (?)
