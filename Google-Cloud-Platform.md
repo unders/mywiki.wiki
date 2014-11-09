@@ -1,0 +1,1 @@
+* [googlecloudplatform](http://googlecloudplatform.blogspot.se/)
