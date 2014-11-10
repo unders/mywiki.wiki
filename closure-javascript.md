@@ -4,6 +4,7 @@
 * [closuretools.blogspot](http://closuretools.blogspot.se/)
 * [closure](https://developers.google.com/closure/)
 * [Closure Library API documentation](http://docs.closure-library.googlecode.com/git/index.html)
+* [closure/goog/demos/](http://closure-library.googlecode.com/git-history/0148f7ecaa1be5b645fabe7338b9579ed2f951c8/closure/goog/demos/index.html)
 
 ### Github
 * [Github closure demos](https://github.com/google/closure-library/tree/master/closure/goog/demos)
