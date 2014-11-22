@@ -13,3 +13,4 @@
 
 ### Articles
 * [dissecting-message-queues](http://www.bravenewgeek.com/dissecting-message-queues/)
+* [How Continuum ended up being written in Go](http://blog.gopheracademy.com/birthday-bash-2014/apcera/)
