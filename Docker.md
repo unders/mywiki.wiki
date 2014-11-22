@@ -3,6 +3,9 @@
 * Automatic builds (from Github to Docker)
 * Web hooks - automatic deploys
 
+### Continuum
+* [Continuum](Continuum)
+
 ### Monitoring
 * https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/
 * Docker restart policies (instead of monit, upstart and systemd)
@@ -38,3 +41,4 @@
 ### Books
 * [dockerbook](http://dockerbook.com/)
 * [docker-guidebook](https://github.com/kencochrane/docker-guidebook/blob/master/docker-guidebook.rst)
+* [Docker in Action](http://manning.com/nickoloff/)
