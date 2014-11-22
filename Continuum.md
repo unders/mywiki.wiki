@@ -8,6 +8,7 @@
 
 ### Open source
 * [apcera/gnatsd](https://github.com/apcera/gnatsd)
+* [nats.io](https://nats.io/)
 
 
 ### Articles
