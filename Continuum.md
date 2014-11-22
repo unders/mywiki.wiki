@@ -5,3 +5,6 @@
 ### Ericsson
 * [ericsson-buys-majority-stake-apcera](http://talkincloud.com/telco-hub/092614/ericsson-buys-majority-stake-apcera)
 * [Apcera press](https://www.apcera.com/press/)
+
+### Open source
+* [apcera/gnatsd](https://github.com/apcera/gnatsd)
