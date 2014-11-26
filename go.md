@@ -19,6 +19,7 @@
 
 
 ### Tutorials
+* [howistart Go](http://howistart.org/posts/go/1)
 * [learnxinyminutes - Go](http://learnxinyminutes.com/docs/go/)
 * [gobyexample](https://gobyexample.com/)
 * [golang-book](http://www.golang-book.com/)
