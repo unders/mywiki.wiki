@@ -58,6 +58,7 @@
 * [go-database-sql](http://go-database-sql.org/)
 
 ### Emacs
+* [dominikh/go-mode.el](https://github.com/dominikh/go-mode.el)
 * [configure-emacs-as-a-go-editor-from-scratch](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)
 
 ### IDE
