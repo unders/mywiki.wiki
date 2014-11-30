@@ -24,6 +24,9 @@
 * http://robots.thoughtbot.com/foolproof-i18n-setup-in-rails
 * https://github.com/rails/rails/pull/10576/files
 
+### Cache
+* [introduction-to-conditional-http-caching-with-rails](http://robots.thoughtbot.com/introduction-to-conditional-http-caching-with-rails)
+
 ### Testing
 * [page object](https://github.com/natritmeyer/site_prism/blob/master/README.md)
 
