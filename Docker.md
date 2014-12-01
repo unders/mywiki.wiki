@@ -6,6 +6,9 @@
 ### Continuum
 * [Continuum](Continuum)
 
+### Fig
+* [an-introduction-to-fig](http://geoffrey.io/an-introduction-to-fig.html)
+
 ### Monitoring
 * https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/
 * Docker restart policies (instead of monit, upstart and systemd)
