@@ -9,6 +9,7 @@
 ### Fig
 * [an-introduction-to-fig](http://geoffrey.io/an-introduction-to-fig.html)
 * [docker fig 1](http://blog.docker.com/tag/fig/)
+* [blog/fig](https://www.orchardup.com/blog/fig)
 
 ### Monitoring
 * https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/
