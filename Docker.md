@@ -26,7 +26,7 @@
 * [zero-downtime-deploy-with-dokku](https://labnotes.org/zero-downtime-deploy-with-dokku/)
 
 ### Nginx
-* [docker-library/nginx](https://github.com/docker-library/nginx)
+* [docker-library/nginx](https://github.com/nginxinc/docker-nginx)
 * [nginx-proxy](https://registry.hub.docker.com/u/jwilder/nginx-proxy/)
 
 ### Rails
