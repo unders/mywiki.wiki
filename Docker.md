@@ -12,6 +12,9 @@
 * [blog/fig](https://www.orchardup.com/blog/fig)
 * [a-rails-development-environment-using-docker-through-fig](http://www.whitesmith.co/blog/a-rails-development-environment-using-docker-through-fig/)
 
+### Restart policies
+ * [setting-and-re-setting-the-restart-behaviour-of-a-docker-container](http://www.brandpending.nl/blog/2014/11/21/setting-and-re-setting-the-restart-behaviour-of-a-docker-container)
+
 ### Monitoring
 * https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/
 * Docker restart policies (instead of monit, upstart and systemd)
