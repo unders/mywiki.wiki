@@ -1,0 +1,1 @@
+* [how-i-fully-automated-os-x-with-ansible](http://il.luminat.us/blog/2014/04/19/how-i-fully-automated-os-x-with-ansible/)
