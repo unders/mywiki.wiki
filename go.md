@@ -14,8 +14,9 @@
 * [effective_go](http://golang.org/doc/effective_go.html)
 * [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
 
-### dependencies
+### Libs
 * [tools/godep](https://github.com/tools/godep)
+* [an_incomplete_list_of_go_tools](http://dominik.honnef.co/posts/2014/12/an_incomplete_list_of_go_tools/)
 
 
 ### Tutorials
