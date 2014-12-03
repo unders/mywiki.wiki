@@ -14,6 +14,9 @@
 ### Typhography
 * [typography](http://www.google.com/design/spec/style/typography.html#)
 
+### resources
+* [material-design-resources](http://designmodo.com/material-design-resources/)
+
 ### Sass
 * [materializecss](http://materializecss.com/components.html)
 * [bootstrap-material-design](https://github.com/FezVrasta/bootstrap-material-design)
