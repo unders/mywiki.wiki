@@ -4,3 +4,9 @@
 #### Icons
 * [material-design-icons](https://github.com/google/material-design-icons)
 * [material-design-icons preview](http://google.github.io/material-design-icons/)
+
+### Colors
+* [color-color-palette](http://www.google.com/design/spec/style/color.html#color-color-palette)
+
+### Typhography
+* [typography](http://www.google.com/design/spec/style/typography.html#)
