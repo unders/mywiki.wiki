@@ -49,6 +49,7 @@
 * [qbs orm](https://github.com/coocood/qbs)
 * [Cayley - A Graph database](https://github.com/google/cayley)
 * [Bleve - modern text indexing for Go](http://www.blevesearch.com/)
+* [influxdb - distributed time series database](http://influxdb.com/)
 
 ### database/sql
 * [gos-database-sql](http://jmoiron.net/blog/gos-database-sql/)
