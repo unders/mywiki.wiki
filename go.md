@@ -17,7 +17,7 @@
 ### Libs
 * [tools/godep](https://github.com/tools/godep)
 * [an_incomplete_list_of_go_tools](http://dominik.honnef.co/posts/2014/12/an_incomplete_list_of_go_tools/)
-
+* [logsend - This like Logstash but more tiny and written by Golang](https://github.com/ezotrank/logsend)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
