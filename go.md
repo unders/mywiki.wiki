@@ -48,6 +48,7 @@
 * [upper.io/db](https://upper.io/db)
 * [qbs orm](https://github.com/coocood/qbs)
 * [Cayley - A Graph database](https://github.com/google/cayley)
+* [Bleve - modern text indexing for Go](http://www.blevesearch.com/)
 
 ### database/sql
 * [gos-database-sql](http://jmoiron.net/blog/gos-database-sql/)
