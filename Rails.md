@@ -24,6 +24,10 @@
 * http://robots.thoughtbot.com/foolproof-i18n-setup-in-rails
 * https://github.com/rails/rails/pull/10576/files
 
+### Jobs
+* [QueueAdapters](http://edgeapi.rubyonrails.org/classes/ActiveJob/QueueAdapters.html)
+* [active_job_basics](http://edgeguides.rubyonrails.org/active_job_basics.html)
+
 ### Cache
 * [introduction-to-conditional-http-caching-with-rails](http://robots.thoughtbot.com/introduction-to-conditional-http-caching-with-rails)
 
