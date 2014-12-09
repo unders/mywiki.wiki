@@ -8,6 +8,9 @@
 * [Google Cloud Platform Live Keynote](https://www.youtube.com/watch?v=VSIb_PDotTw)
 * [docs/videos](https://cloud.google.com/docs/videos)
 
+### Go
+* [go/gettingstarted/introduction](https://cloud.google.com/appengine/docs/go/gettingstarted/introduction)
+
 ### Architecture
 * Datastore (db)
 * Cloud storage (Files)
