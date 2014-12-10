@@ -2,6 +2,14 @@
 * [jsonapi](http://jsonapi.org/)
 * [json-schema](http://json-schema.org/)
 
+### Heroku
+* [heroku-http-api-toolchain](https://blog.heroku.com/archives/2014/5/20/heroku-http-api-toolchain)
+* [HTTP response code spec](https://tools.ietf.org/html/rfc7231#section-6)
+* [http-api-design](https://github.com/interagent/http-api-design)
+* [articles/platform-api-reference](https://devcenter.heroku.com/articles/platform-api-reference)
+* [understanding-json-schema](http://spacetelescope.github.io/understanding-json-schema/)
+* [prmd - JSON Schema tooling](https://github.com/interagent/prmd)
+
 ### Specs
 * [HAL - Hypertext Application Language](http://stateless.co/hal_specification.html)
 * [A JSON-based Serialization for Linked Data](http://www.w3.org/TR/json-ld/)
