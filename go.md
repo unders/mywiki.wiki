@@ -2,6 +2,9 @@
 * [golangweekly](http://www.golangweekly.com/archive/)
 * [Subreddit Golang](http://www.reddit.com/r/golang)
 
+### Blogs
+* [blog.gopheracademy](http://blog.gopheracademy.com/)
+
 ### spec
 * [spec](http://golang.org/ref/spec)
 * [gos-declaration-syntax](http://blog.golang.org/gos-declaration-syntax)
