@@ -28,6 +28,9 @@
 * [QueueAdapters](http://edgeapi.rubyonrails.org/classes/ActiveJob/QueueAdapters.html)
 * [active_job_basics](http://edgeguides.rubyonrails.org/active_job_basics.html)
 
+### Amazon SQS
+* [sqs-to-the-rescue](http://www.pablocantero.com/blog/2014/11/29/sqs-to-the-rescue/)
+
 ### Cache
 * [introduction-to-conditional-http-caching-with-rails](http://robots.thoughtbot.com/introduction-to-conditional-http-caching-with-rails)
 
