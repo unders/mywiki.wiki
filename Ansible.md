@@ -1,2 +1,3 @@
 * [how-i-fully-automated-os-x-with-ansible](http://il.luminat.us/blog/2014/04/19/how-i-fully-automated-os-x-with-ansible/)
 * [Ansible Galaxy is your hub for finding, reusing, and sharing the best Ansible content.](https://galaxy.ansible.com/)
+* [getting-started-with-ansible](https://serversforhackers.com/getting-started-with-ansible/)
