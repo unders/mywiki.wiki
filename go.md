@@ -54,6 +54,7 @@
 * [Cayley - A Graph database](https://github.com/google/cayley)
 * [Bleve - modern text indexing for Go](http://www.blevesearch.com/)
 * [influxdb - distributed time series database](http://influxdb.com/)
+* [boltdb/bolt](https://github.com/boltdb/bolt)
 
 ### database/sql
 * [gos-database-sql](http://jmoiron.net/blog/gos-database-sql/)
