@@ -7,8 +7,10 @@
 * [Continuum](Continuum)
 
 ### Machine
+* [docker/machine](https://github.com/docker/machine)
 
 ### Swarm
+* [docker/swarm](https://github.com/docker/swarm)
 
 ### Compose
 * [Proposal: Docker Compose #9694](https://github.com/docker/docker/issues/9694)
