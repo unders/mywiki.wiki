@@ -6,6 +6,13 @@
 ### Continuum
 * [Continuum](Continuum)
 
+### Machine
+
+### Swarm
+
+### Compose
+* [Proposal: Docker Compose #9694](https://github.com/docker/docker/issues/9694)
+
 ### Fig
 * [an-introduction-to-fig](http://geoffrey.io/an-introduction-to-fig.html)
 * [docker fig 1](http://blog.docker.com/tag/fig/)
