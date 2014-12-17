@@ -47,6 +47,7 @@
 
 ### Videos
 * [4615-e4e2014-doing-cool-things-with-docker](http://confreaks.com/videos/4615-e4e2014-doing-cool-things-with-docker)
+* [dockercon-eu-keynote-on-orchestration](https://blog.docker.com/2014/12/dockercon-eu-keynote-on-orchestration/)
 
 ### Books
 * [dockerbook](http://dockerbook.com/)
