@@ -21,3 +21,4 @@
 ### Articles
 * [api-versioning](http://pivotallabs.com/api-versioning/)
 * [inter-service-authentication-with-ssl](http://collectiveidea.com/blog/archives/2012/12/17/inter-service-authentication-with-ssl/)
+* [best-practices-for-a-pragmatic-restful-api](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#restful)
