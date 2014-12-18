@@ -58,6 +58,9 @@
 * [4615-e4e2014-doing-cool-things-with-docker](http://confreaks.com/videos/4615-e4e2014-doing-cool-things-with-docker)
 * [dockercon-eu-keynote-on-orchestration](https://blog.docker.com/2014/12/dockercon-eu-keynote-on-orchestration/)
 
+### Articles
+* [a-simple-way-to-dockerize-applications](http://jasonwilder.com/blog/2014/10/13/a-simple-way-to-dockerize-applications/)
+
 ### Books
 * [dockerbook](http://dockerbook.com/)
 * [docker-guidebook](https://github.com/kencochrane/docker-guidebook/blob/master/docker-guidebook.rst)
