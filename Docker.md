@@ -1,3 +1,6 @@
+### News
+* [jasonwilder.com/blog](http://jasonwilder.com/blog/archives/)
+
 ### Reading
 * Docker restart policies (instead of monit, upstart and systemd)
 * Automatic builds (from Github to Docker)
