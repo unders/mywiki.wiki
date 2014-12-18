@@ -8,7 +8,14 @@
 
 ### Configurations
 * [understanding-the-nginx-configuration-file-structure-and-configuration-contexts](https://www.digitalocean.com/community/tutorials/understanding-the-nginx-configuration-file-structure-and-configuration-contexts)
+* [understanding-nginx-http-proxying-load-balancing-buffering-and-caching](https://www.digitalocean.com/community/tutorials/understanding-nginx-http-proxying-load-balancing-buffering-and-caching)
 
+### Docker
+* [deploying-nginx-nginx-plus-docker](http://nginx.com/blog/deploying-nginx-nginx-plus-docker/)
+* [docker-explained-how-to-containerize-and-use-nginx-as-a-proxy](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
+
+### Benchmark
+* [Benchmarking Nginx with Go](https://gist.github.com/hgfischer/7965620)
 
 ### Security
 * [naxsi](http://www.proteansec.com/linux/naxsi/)
