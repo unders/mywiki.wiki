@@ -13,6 +13,7 @@
 ### Docker
 * [deploying-nginx-nginx-plus-docker](http://nginx.com/blog/deploying-nginx-nginx-plus-docker/)
 * [docker-explained-how-to-containerize-and-use-nginx-as-a-proxy](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
+* [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy)
 
 ### Benchmark
 * [Benchmarking Nginx with Go](https://gist.github.com/hgfischer/7965620)
