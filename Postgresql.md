@@ -5,6 +5,9 @@
 ### Tutorials
 * [Thoughtbots Postgres links](https://learn.thoughtbot.com/sql)
 
+### Documentation
+* [auth-pg-hba-conf](http://www.postgresql.org/docs/9.0/static/auth-pg-hba-conf.html)
+
 #### Commands
 
     psql -l -U root # list all databases
