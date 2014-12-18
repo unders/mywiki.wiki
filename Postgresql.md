@@ -7,6 +7,7 @@
 
 ### Documentation
 * [auth-pg-hba-conf](http://www.postgresql.org/docs/9.0/static/auth-pg-hba-conf.html)
+* [Secure TCP/IP Connections with SSL](http://www.postgresql.org/docs/9.0/static/ssl-tcp.html)
 
 #### Commands
 
