@@ -22,3 +22,4 @@
 * [api-versioning](http://pivotallabs.com/api-versioning/)
 * [inter-service-authentication-with-ssl](http://collectiveidea.com/blog/archives/2012/12/17/inter-service-authentication-with-ssl/)
 * [best-practices-for-a-pragmatic-restful-api](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#restful)
+* [http-status-code-symbols-for-rails](http://futureshock-ed.com/2011/03/04/http-status-code-symbols-for-rails/)
