@@ -2,6 +2,9 @@
 * [golangweekly](http://www.golangweekly.com/archive/)
 * [Subreddit Golang](http://www.reddit.com/r/golang)
 
+### Browse code
+* [Go Tools - It lets you view the source code of any Go package](http://gotools.org/)
+
 ### Blogs
 * [blog.gopheracademy](http://blog.gopheracademy.com/)
 
