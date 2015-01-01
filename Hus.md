@@ -12,3 +12,6 @@
 * [ONV Arkitektens-val ArkitektensVal4](http://www.willanordic.se/Arkitektens-val/ArkitektensVal4/)
 * [Startsidan / Min Ekonomi 2013-06-28
 Tänk på detta när du köper hus](http://www.aftonbladet.se/minekonomi/article16989719.ab)
+
+### Hus att köpa
+* [Anebygruppen 140m2](http://anebygruppen.se/vara-hus/anebyhus/hus/algoritm/)
