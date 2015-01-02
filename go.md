@@ -107,3 +107,4 @@
 
 ### Books
 * [golang-book](http://www.golang-book.com/)
+* [building-web-apps-with-go](http://codegangsta.gitbooks.io/building-web-apps-with-go/content/)
