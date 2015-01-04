@@ -13,6 +13,7 @@
 ### Configurations
 * [understanding-the-nginx-configuration-file-structure-and-configuration-contexts](https://www.digitalocean.com/community/tutorials/understanding-the-nginx-configuration-file-structure-and-configuration-contexts)
 * [understanding-nginx-http-proxying-load-balancing-buffering-and-caching](https://www.digitalocean.com/community/tutorials/understanding-nginx-http-proxying-load-balancing-buffering-and-caching)
+* [devops-tutorial-nginx-reverse-proxy](https://www.codementor.io/php/tutorial/devops-tutorial-nginx-reverse-proxy)
 
 ### Docker
 * [deploying-nginx-nginx-plus-docker](http://nginx.com/blog/deploying-nginx-nginx-plus-docker/)
