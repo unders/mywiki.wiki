@@ -1,0 +1,5 @@
+* [yosemite-upgrade-homebrew-tip](https://jimlindley.com/blog/yosemite-upgrade-homebrew-tips/)
+* [Yosemite upgrade notes](https://gist.github.com/henrik/f2c9413f01cb9ef4b5d2)
+* [Upgrading from Mavericks to Yosemite for Rails Devs](https://gist.github.com/poteto/ab76e45150061cb8c007)
+* [make-os-x-yosemite-boot-install-drive](http://osxdaily.com/2014/10/16/make-os-x-yosemite-boot-install-drive/)
+* [how-to-setup-ruby-on-rails-environment-on-osx-yosemite.html](http://aenain.github.io/2014/11/16/how-to-setup-ruby-on-rails-environment-on-osx-yosemite.html)
