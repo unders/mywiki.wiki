@@ -8,6 +8,7 @@
 
 ### Performance
 * [how-to-improve-nginx-performance-quick-tips](http://atulhost.com/how-to-improve-nginx-performance-quick-tips)
+* [optimizing-https-nginx](https://bjornjohansen.no/optimizing-https-nginx)
 
 ### Configurations
 * [understanding-the-nginx-configuration-file-structure-and-configuration-contexts](https://www.digitalocean.com/community/tutorials/understanding-the-nginx-configuration-file-structure-and-configuration-contexts)
