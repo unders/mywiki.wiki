@@ -6,6 +6,7 @@
 * [Closure Library API documentation](http://docs.closure-library.googlecode.com/git/index.html)
 * [closure/goog/demos/](http://closure-library.googlecode.com/git-history/0148f7ecaa1be5b645fabe7338b9579ed2f951c8/closure/goog/demos/index.html)
 * [closure-tutorials/cheatsheet.html](http://anton.shevchuk.name/wp-demo/closure-tutorials/cheatsheet.html)
+* [closurecheatsheet](http://www.closurecheatsheet.com/)
 
 ### Github
 * [Github closure demos](https://github.com/google/closure-library/tree/master/closure/goog/demos)
