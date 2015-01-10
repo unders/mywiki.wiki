@@ -11,6 +11,9 @@
 ### Go
 * [go/gettingstarted/introduction](https://cloud.google.com/appengine/docs/go/gettingstarted/introduction)
 
+### Images
+* [Serving and re-sizing images from the Blobstore](https://cloud.google.com/appengine/docs/go/images/)
+
 ### Architecture
 * Datastore (db)
 * Cloud storage (Files)
