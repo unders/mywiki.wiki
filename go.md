@@ -95,6 +95,7 @@
 * [2013/bestpractices.slide](http://talks.golang.org/2013/bestpractices.slide)
 
 ### Videos
+* [gothamgo videos](http://blog.golang.org/gothamgo)
 * [ Things I learned teaching Go](https://www.youtube.com/watch?v=B-r3Wf_I2Lk)
 * [+golang/videos](https://plus.google.com/+golang/videos)
 * [concurrency-is-not-parallelism](http://blog.golang.org/concurrency-is-not-parallelism)
