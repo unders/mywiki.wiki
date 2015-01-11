@@ -2,11 +2,11 @@
 * [golangweekly](http://www.golangweekly.com/archive/)
 * [Subreddit Golang](http://www.reddit.com/r/golang)
 
-### Browse code
-* [Go Tools: Command -R ](http://gotools.org/)
-
 ### Blogs
 * [blog.gopheracademy](http://blog.gopheracademy.com/)
+
+### Browse code
+* [Go Tools: Command -R ](http://gotools.org/)
 
 ### spec
 * [spec](http://golang.org/ref/spec)
