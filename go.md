@@ -86,6 +86,9 @@
 #### Testing
 * [writing-table-driven-tests-in-go](http://dave.cheney.net/2013/06/09/writing-table-driven-tests-in-go)
 
+### html/template
+* [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
+
 ### Articles
 * [introduction-to-go-golang-part-1](http://www.zhubert.com/blog/2014/01/12/introduction-to-go-golang-part-1/)
 * [Go at Google: Language Design in the Service of Software Engineering](http://talks.golang.org/2012/splash.article)
