@@ -94,6 +94,7 @@
 * [not-another-go-net-http-tutorial](http://soryy.com/blog/2014/not-another-go-net-http-tutorial/)
 * [2013/bestpractices.slide](http://talks.golang.org/2013/bestpractices.slide)
 * [reading env variables in Go](http://blog.gopheracademy.com/advent-2013/day-03-building-a-twelve-factor-app-in-go/)
+* [day-06-service-discovery-with-etcd](http://blog.gopheracademy.com/advent-2013/day-06-service-discovery-with-etcd/)
 
 ### Videos
 * [gothamgo videos](http://blog.golang.org/gothamgo)
