@@ -1,3 +1,6 @@
+### Generate closure app
+* [generator-closure](https://github.com/thanpolas/generator-closure)
+
 * [Google javascriptguide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 * [mywiki/wiki/Closure](https://github.com/unders/mywiki/wiki/Closure)
 * [closureplease](http://closureplease.com/)
