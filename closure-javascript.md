@@ -1,5 +1,6 @@
 ### Generate closure app
 * [generator-closure](https://github.com/thanpolas/generator-closure)
+* [soheilhy/glosure](https://github.com/soheilhy/glosure)
 
 ### Links
 * [Google javascriptguide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
