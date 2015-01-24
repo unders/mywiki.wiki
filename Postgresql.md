@@ -19,6 +19,9 @@
 * [pgcharts](https://github.com/dimitri/pgcharts)
 * [pghero](https://github.com/ankane/pghero)
 
+### Caching
+* [caching-expensive-queries-with-materialized-views-in-postgresql](http://www.csinaction.com/2014/07/21/caching-expensive-queries-with-materialized-views-in-postgresql/)
+
 ### Amazon
 * [rds-postgres-read-replicas](https://aws.amazon.com/blogs/aws/rds-postgres-read-replicas)
 * [3-2-1-backup-of-postgres-on-aws-to-s3-and-offsite-server](http://engineroom.trackmaven.com/blog/3-2-1-backup-of-postgres-on-aws-to-s3-and-offsite-server)
