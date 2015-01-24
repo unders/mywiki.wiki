@@ -5,6 +5,10 @@
 ### Tutorials
 * [Thoughtbots Postgres links](https://learn.thoughtbot.com/sql)
 * [postgresql-command-line-cheat-sheet](http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet)
+* [postgresql-awesomeness-for-rails-developers](https://www.amberbit.com/blog/2014/2/4/postgresql-awesomeness-for-rails-developers/)
+* [smarter-synchronization-of-your-postgresql-development-and-production-dbs](http://www.csinaction.com/2015/01/17/smarter-synchronization-of-your-postgresql-development-and-production-dbs/)
+* [dear-postgresql-where-are-my-logs.html](http://blog.endpoint.com/2014/11/dear-postgresql-where-are-my-logs.html)
+* [fast postgresql-pagination](http://chrisdone.com/posts/postgresql-pagination)
 
 ### Postgres documentation
 * [auth-pg-hba-conf](http://www.postgresql.org/docs/9.0/static/auth-pg-hba-conf.html)
