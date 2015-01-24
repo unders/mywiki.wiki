@@ -9,6 +9,12 @@
 * [smarter-synchronization-of-your-postgresql-development-and-production-dbs](http://www.csinaction.com/2015/01/17/smarter-synchronization-of-your-postgresql-development-and-production-dbs/)
 * [dear-postgresql-where-are-my-logs.html](http://blog.endpoint.com/2014/11/dear-postgresql-where-are-my-logs.html)
 * [fast postgresql-pagination](http://chrisdone.com/posts/postgresql-pagination)
+* [discovering-the-computer-science-behind-postgres-indexes](http://patshaughnessy.net/2014/11/11/discovering-the-computer-science-behind-postgres-indexes)
+* [configuring - optimizing-your-psql.html](https://www.periscope.io/blog/optimizing-your-psql.html)
+
+### Amazon
+* [rds-postgres-read-replicas](https://aws.amazon.com/blogs/aws/rds-postgres-read-replicas)
+* [3-2-1-backup-of-postgres-on-aws-to-s3-and-offsite-server](http://engineroom.trackmaven.com/blog/3-2-1-backup-of-postgres-on-aws-to-s3-and-offsite-server)
 
 ### Postgres documentation
 * [auth-pg-hba-conf](http://www.postgresql.org/docs/9.0/static/auth-pg-hba-conf.html)
