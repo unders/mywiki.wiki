@@ -12,8 +12,11 @@
 * [discovering-the-computer-science-behind-postgres-indexes](http://patshaughnessy.net/2014/11/11/discovering-the-computer-science-behind-postgres-indexes)
 * [configuring - optimizing-your-psql.html](https://www.periscope.io/blog/optimizing-your-psql.html)
 
-### Hstore
+### HStore
 * [how-to-persist-hashes-in-rails-applications-with-postgresql](http://blog.arkency.com/2014/10/how-to-persist-hashes-in-rails-applications-with-postgresql)
+
+### Charts
+* [pgcharts](https://github.com/dimitri/pgcharts)
 
 ### Amazon
 * [rds-postgres-read-replicas](https://aws.amazon.com/blogs/aws/rds-postgres-read-replicas)
