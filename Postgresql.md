@@ -24,6 +24,9 @@
 ### Connections (Pooling)
 * [connection_limit_guidance](https://blog.heroku.com/archives/2013/11/22/connection_limit_guidance)
 
+### Transactions
+* [PostgreSQL's transaction system is a three-layer system](https://github.com/postgres/postgres/blob/master/src/backend/access/transam/README)
+
 ### Charts
 * [pgcharts](https://github.com/dimitri/pgcharts)
 * [pghero](https://github.com/ankane/pghero)
