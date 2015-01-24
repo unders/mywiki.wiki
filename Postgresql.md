@@ -34,6 +34,7 @@
 
 ### Client
 * [pgweb](https://github.com/sosedoff/pgweb)
+* [pgcommander](https://eggerapps.at/pgcommander/)
 
 ### Postgres documentation
 * [auth-pg-hba-conf](http://www.postgresql.org/docs/9.0/static/auth-pg-hba-conf.html)
