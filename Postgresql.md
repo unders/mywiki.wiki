@@ -4,8 +4,9 @@
 * [postgresql-awesomeness-for-rails-developers](http://www.amberbit.com/blog/2014/2/4/postgresql-awesomeness-for-rails-developers)
 ### Tutorials
 * [Thoughtbots Postgres links](https://learn.thoughtbot.com/sql)
+* [postgresql-command-line-cheat-sheet](http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet)
 
-### Documentation
+### Postgres documentation
 * [auth-pg-hba-conf](http://www.postgresql.org/docs/9.0/static/auth-pg-hba-conf.html)
 * [Secure TCP/IP Connections with SSL](http://www.postgresql.org/docs/9.0/static/ssl-tcp.html)
 
