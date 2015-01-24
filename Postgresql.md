@@ -17,6 +17,7 @@
 
 ### Charts
 * [pgcharts](https://github.com/dimitri/pgcharts)
+* [pghero](https://github.com/ankane/pghero)
 
 ### Amazon
 * [rds-postgres-read-replicas](https://aws.amazon.com/blogs/aws/rds-postgres-read-replicas)
