@@ -15,6 +15,9 @@
 ### HStore
 * [how-to-persist-hashes-in-rails-applications-with-postgresql](http://blog.arkency.com/2014/10/how-to-persist-hashes-in-rails-applications-with-postgresql)
 
+### Connections (Pooling)
+* [connection_limit_guidance](https://blog.heroku.com/archives/2013/11/22/connection_limit_guidance)
+
 ### Charts
 * [pgcharts](https://github.com/dimitri/pgcharts)
 * [pghero](https://github.com/ankane/pghero)
