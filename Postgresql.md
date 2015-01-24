@@ -16,6 +16,9 @@
 * [rds-postgres-read-replicas](https://aws.amazon.com/blogs/aws/rds-postgres-read-replicas)
 * [3-2-1-backup-of-postgres-on-aws-to-s3-and-offsite-server](http://engineroom.trackmaven.com/blog/3-2-1-backup-of-postgres-on-aws-to-s3-and-offsite-server)
 
+### Client
+* [pgweb](https://github.com/sosedoff/pgweb)
+
 ### Postgres documentation
 * [auth-pg-hba-conf](http://www.postgresql.org/docs/9.0/static/auth-pg-hba-conf.html)
 * [Secure TCP/IP Connections with SSL](http://www.postgresql.org/docs/9.0/static/ssl-tcp.html)
