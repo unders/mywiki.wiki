@@ -60,6 +60,7 @@
 * [airbrake](https://addons.heroku.com/airbrake)
 * [cloudassault - performance testing](https://addons.heroku.com/cloudassault)
 * [blitz - Load Testing from the Cloud](https://addons.heroku.com/blitz)
+* [expeditedssl](https://addons.heroku.com/expeditedssl)
 
 
 ### Postgres
