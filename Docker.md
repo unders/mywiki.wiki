@@ -28,6 +28,9 @@
 ### Restart policies
  * [setting-and-re-setting-the-restart-behaviour-of-a-docker-container](http://www.brandpending.nl/blog/2014/11/21/setting-and-re-setting-the-restart-behaviour-of-a-docker-container)
 
+### ENV variables
+* [setting-environment-variables with Fig](http://java.dzone.com/articles/setting-environment-variables)
+
 ### Monitoring
 * https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/
 * Docker restart policies (instead of monit, upstart and systemd)
