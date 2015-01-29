@@ -1,0 +1,1 @@
+* [direnv - load or unload environment variables depending on your current directory](http://direnv.net)
