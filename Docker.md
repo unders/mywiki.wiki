@@ -48,6 +48,7 @@
 ### Postgres
 * [docker-postgres](https://github.com/cpuguy83/docker-postgres)
 * [docker-library/postgres](https://github.com/docker-library/postgres)
+* [customizing-postgres-in-docker](https://osxdominion.wordpress.com/2015/01/25/customizing-postgres-in-docker/)
 
 ### OSX
 * [how-to-use-docker-on-os-x-the-missing-guide](http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide)
