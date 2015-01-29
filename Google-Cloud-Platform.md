@@ -3,6 +3,8 @@
 #### App engine
 * [appengine/docs](https://cloud.google.com/appengine/docs)
 
+### Containers
+* [Docker machine and Google Cloud](https://www.youtube.com/watch?v=rzu4twDvXXs)
 
 ### Videos
 * [Google Cloud Platform Live Keynote](https://www.youtube.com/watch?v=VSIb_PDotTw)
