@@ -4,7 +4,7 @@
 * [homebrew-brewdler](https://github.com/Homebrew/homebrew-brewdler)
 * [homebrew-cask](https://github.com/caskroom/homebrew-cask)
 * [ohmyz](http://ohmyz.sh)
-
+* [oh-my-zsh/wiki/Plugins-Overview](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins-Overview)
 
 ```
 $ sudo mv /usr/local ~/local
