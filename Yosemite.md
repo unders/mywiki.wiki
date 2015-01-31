@@ -1,3 +1,7 @@
+### Ruby
+* [ruby-install](https://github.com/postmodern/ruby-install)
+* [direnv](http://direnv.net)
+
 ```
 $ sudo mv /usr/local ~/local
 $ sudo mv ~/local /usr
