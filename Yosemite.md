@@ -3,6 +3,7 @@
 * [direnv](http://direnv.net)
 * [homebrew-brewdler](https://github.com/Homebrew/homebrew-brewdler)
 * [homebrew-cask](https://github.com/caskroom/homebrew-cask)
+* [ohmyz](http://ohmyz.sh)
 
 ```
 $ sudo mv /usr/local ~/local
@@ -14,3 +15,4 @@ $ sudo mv ~/local /usr
 * [make-os-x-yosemite-boot-install-drive](http://osxdaily.com/2014/10/16/make-os-x-yosemite-boot-install-drive/)
 * [how-to-setup-ruby-on-rails-environment-on-osx-yosemite.html](http://aenain.github.io/2014/11/16/how-to-setup-ruby-on-rails-environment-on-osx-yosemite.html)
 * [upgrading-homebrew-for-mac-os-x-yosemite](http://thepolymathlab.com/upgrading-homebrew-for-mac-os-x-yosemite)
+* [mavericks-brew-cask](http://blog.bmannconsulting.com/mavericks-brew-cask)
