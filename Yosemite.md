@@ -4,6 +4,7 @@
 * [homebrew-brewdler](https://github.com/Homebrew/homebrew-brewdler)
 * [homebrew-cask](https://github.com/caskroom/homebrew-cask)
 * [ohmyz](http://ohmyz.sh)
+* [mydotfiles - Copy this](https://github.com/lengarvey/mydotfiles)
 
 ```
 $ sudo mv /usr/local ~/local
