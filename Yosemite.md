@@ -10,6 +10,7 @@
 $ sudo mv /usr/local ~/local
 $ sudo mv ~/local /usr
 ````
+* [fresh-install-yosemite](http://twnsnd.co/beta-site/journal/fresh-install-yosemite/)
 * [mydotfiles - Copy this](https://github.com/lengarvey/mydotfiles)
 * [Setup Mac OS X](https://gist.github.com/zenorocha/7159780#file-osx-setup-md)
 * [Setup Mac OS X Mountain Lion or Mavericks](https://gist.github.com/millermedeiros/6615994)
