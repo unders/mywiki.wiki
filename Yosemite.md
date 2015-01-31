@@ -4,12 +4,17 @@
 * [homebrew-brewdler](https://github.com/Homebrew/homebrew-brewdler)
 * [homebrew-cask](https://github.com/caskroom/homebrew-cask)
 * [ohmyz](http://ohmyz.sh)
-* [mydotfiles - Copy this](https://github.com/lengarvey/mydotfiles)
+
 
 ```
 $ sudo mv /usr/local ~/local
 $ sudo mv ~/local /usr
 ````
+* [mydotfiles - Copy this](https://github.com/lengarvey/mydotfiles)
+* [Setup Mac OS X](https://gist.github.com/zenorocha/7159780#file-osx-setup-md)
+* [Setup Mac OS X Mountain Lion or Mavericks](https://gist.github.com/millermedeiros/6615994)
+* [dracula-theme/iterm](http://zenorocha.github.io/dracula-theme/iterm/)
+* [thoughtbot/laptop](https://github.com/thoughtbot/laptop)
 * [Setup Mac OS X](https://gist.github.com/zenorocha/7159780#file-osx-setup-md)
 * [Setup Mac OS X Mountain Lion or Mavericks](https://gist.github.com/millermedeiros/6615994)
 * [dracula-theme/iterm](http://zenorocha.github.io/dracula-theme/iterm/)
