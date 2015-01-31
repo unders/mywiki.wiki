@@ -67,6 +67,7 @@
 
 ### Articles
 * [a-simple-way-to-dockerize-applications](http://jasonwilder.com/blog/2014/10/13/a-simple-way-to-dockerize-applications/)
+* [Docker: Using Linux Containers to Support Portable Application Deployment](http://www.infoq.com/articles/docker-containers)
 
 ### Books
 * [dockerbook](http://dockerbook.com/)
