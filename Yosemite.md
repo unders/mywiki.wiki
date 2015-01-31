@@ -1,6 +1,7 @@
 ### Ruby
 * [ruby-install](https://github.com/postmodern/ruby-install)
 * [direnv](http://direnv.net)
+* [homebrew-brewdler](https://github.com/Homebrew/homebrew-brewdler)
 
 ```
 $ sudo mv /usr/local ~/local
