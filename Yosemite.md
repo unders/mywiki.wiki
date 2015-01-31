@@ -10,6 +10,7 @@
 $ sudo mv /usr/local ~/local
 $ sudo mv ~/local /usr
 ````
+* [hacker-guide-to-setting-up-your-mac](http://lapwinglabs.com/blog/hacker-guide-to-setting-up-your-mac)
 * [developing_on_yosemite.html](http://fredkelly.net/articles/2014/10/19/developing_on_yosemite.html)
 * [fresh-install-yosemite](http://twnsnd.co/beta-site/journal/fresh-install-yosemite/)
 * [mydotfiles - Copy this](https://github.com/lengarvey/mydotfiles)
