@@ -5,6 +5,7 @@
 * [homebrew-cask](https://github.com/caskroom/homebrew-cask)
 * [ohmyz](http://ohmyz.sh)
 * [oh-my-zsh/wiki/Plugins-Overview](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins-Overview)
+* [lra/mackup - backup settings](https://github.com/lra/mackup)
 
 ```
 $ sudo mv /usr/local ~/local
