@@ -2,6 +2,7 @@
 * [ruby-install](https://github.com/postmodern/ruby-install)
 * [direnv](http://direnv.net)
 * [homebrew-brewdler](https://github.com/Homebrew/homebrew-brewdler)
+* [homebrew-cask](https://github.com/caskroom/homebrew-cask)
 
 ```
 $ sudo mv /usr/local ~/local
