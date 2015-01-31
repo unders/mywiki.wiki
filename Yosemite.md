@@ -11,6 +11,7 @@ $ sudo mv /usr/local ~/local
 $ sudo mv ~/local /usr
 ````
 
+* [osx-10-10-yosemite-post-install](http://hdoria.me/osx-10-10-yosemite-post-install/)
 * [yosemite-ruby-dev-setup](http://bottledup.net/2014/10/18/yosemite-ruby-dev-setup/)
 * [yosemite-upgrade-homebrew-tip](https://jimlindley.com/blog/yosemite-upgrade-homebrew-tips/)
 * [Yosemite upgrade notes](https://gist.github.com/henrik/f2c9413f01cb9ef4b5d2)
