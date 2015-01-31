@@ -10,7 +10,9 @@
 $ sudo mv /usr/local ~/local
 $ sudo mv ~/local /usr
 ````
-
+* [Setup Mac OS X](https://gist.github.com/zenorocha/7159780#file-osx-setup-md)
+* [Setup Mac OS X Mountain Lion or Mavericks](https://gist.github.com/millermedeiros/6615994)
+* [dracula-theme/iterm](http://zenorocha.github.io/dracula-theme/iterm/)
 * [osx-10-10-yosemite-post-install](http://hdoria.me/osx-10-10-yosemite-post-install/)
 * [yosemite-ruby-dev-setup](http://bottledup.net/2014/10/18/yosemite-ruby-dev-setup/)
 * [yosemite-upgrade-homebrew-tip](https://jimlindley.com/blog/yosemite-upgrade-homebrew-tips/)
@@ -20,3 +22,9 @@ $ sudo mv ~/local /usr
 * [how-to-setup-ruby-on-rails-environment-on-osx-yosemite.html](http://aenain.github.io/2014/11/16/how-to-setup-ruby-on-rails-environment-on-osx-yosemite.html)
 * [upgrading-homebrew-for-mac-os-x-yosemite](http://thepolymathlab.com/upgrading-homebrew-for-mac-os-x-yosemite)
 * [mavericks-brew-cask](http://blog.bmannconsulting.com/mavericks-brew-cask)
+
+### Apps
+* [kaleidoscopeapp](http://www.kaleidoscopeapp.com)
+
+### VPN
+* [hsselite](https://www.hsselite.com/how-it-works)
