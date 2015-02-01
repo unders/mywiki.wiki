@@ -32,6 +32,7 @@ $ sudo mv ~/local /usr
 
 
 ````
+* [Mac OS X 10.10 Yosemite](https://gist.github.com/kevinelliott/0726211d17020a6abc1f)
 * [my-web-development-environment-ac1fa38e9e7b](https://medium.com/@henvic/my-web-development-environment-ac1fa38e9e7b)
 * [revans/bash-it](https://github.com/revans/bash-it)
 * [hacker-guide-to-setting-up-your-mac](http://lapwinglabs.com/blog/hacker-guide-to-setting-up-your-mac)
