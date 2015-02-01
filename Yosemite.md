@@ -7,9 +7,23 @@
 * [oh-my-zsh/wiki/Plugins-Overview](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins-Overview)
 * [lra/mackup - backup settings](https://github.com/lra/mackup)
 
+
+### Dotfiles
+* [dotfiles.github.io](https://dotfiles.github.io)
+
+### Prezto
+* [zsh](http://www.zsh.org)
+* [bash2zsh refcard](http://www.bash2zsh.com/zsh_refcard/refcard.pdf)
+* [http://mikebuss.com/2014/04/07/customizing-prezto/](http://mikebuss.com/2014/04/07/customizing-prezto/)
+
+### Fish
+* [fishshell](http://fishshell.com)
+
 ```
 $ sudo mv /usr/local ~/local
 $ sudo mv ~/local /usr
+
+
 ````
 * [revans/bash-it](https://github.com/revans/bash-it)
 * [hacker-guide-to-setting-up-your-mac](http://lapwinglabs.com/blog/hacker-guide-to-setting-up-your-mac)
