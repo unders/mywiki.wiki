@@ -55,6 +55,13 @@ $ sudo mv ~/local /usr
 ### Apps
 * [kaleidoscopeapp](http://www.kaleidoscopeapp.com)
 * [asciinema](https://asciinema.org)
+* [sequelpro](http://www.sequelpro.com)
+* [wireshark](https://www.wireshark.org)
+* [charlesproxy](http://www.charlesproxy.com)
+* [Dash](http://kapeli.com/dash)
 
 ### VPN
 * [hsselite](https://www.hsselite.com/how-it-works)
+
+### Web
+* [devdocs](http://devdocs.io/)
