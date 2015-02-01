@@ -22,6 +22,9 @@
 * [a-journey-into-fish-9acf8c505796](https://medium.com/@iltempo/a-journey-into-fish-9acf8c505796)
 * [oh-my-fish](https://github.com/bpinto/oh-my-fish)
 * [Friendly_interactive_shell#bash.2Ffish_Translation_table](http://en.wikipedia.org/wiki/Friendly_interactive_shell#bash.2Ffish_Translation_table)
+* [current/faq.html](http://fishshell.com/docs/current/faq.html)
+* [tutorial.html](http://fishshell.com/docs/current/tutorial.html)
+* [Introduction](http://fishshell.com/docs/current/index.html)
 
 ```
 $ sudo mv /usr/local ~/local
