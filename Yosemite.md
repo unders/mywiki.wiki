@@ -32,6 +32,7 @@ $ sudo mv ~/local /usr
 
 
 ````
+* [my-web-development-environment-ac1fa38e9e7b](https://medium.com/@henvic/my-web-development-environment-ac1fa38e9e7b)
 * [revans/bash-it](https://github.com/revans/bash-it)
 * [hacker-guide-to-setting-up-your-mac](http://lapwinglabs.com/blog/hacker-guide-to-setting-up-your-mac)
 * [developing_on_yosemite.html](http://fredkelly.net/articles/2014/10/19/developing_on_yosemite.html)
@@ -53,6 +54,7 @@ $ sudo mv ~/local /usr
 
 ### Apps
 * [kaleidoscopeapp](http://www.kaleidoscopeapp.com)
+* [asciinema](https://asciinema.org)
 
 ### VPN
 * [hsselite](https://www.hsselite.com/how-it-works)
