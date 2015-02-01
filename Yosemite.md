@@ -18,6 +18,7 @@
 
 ### Fish
 * [fishshell](http://fishshell.com)
+* [a-journey-into-fish-9acf8c505796](https://medium.com/@iltempo/a-journey-into-fish-9acf8c505796)
 
 ```
 $ sudo mv /usr/local ~/local
