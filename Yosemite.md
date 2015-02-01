@@ -17,8 +17,10 @@
 * [http://mikebuss.com/2014/04/07/customizing-prezto/](http://mikebuss.com/2014/04/07/customizing-prezto/)
 
 ### Fish
+* [my-command-line-setup-with-fish](http://bleibinha.us/blog/2014/08/my-command-line-setup-with-fish)
 * [fishshell](http://fishshell.com)
 * [a-journey-into-fish-9acf8c505796](https://medium.com/@iltempo/a-journey-into-fish-9acf8c505796)
+* [oh-my-fish](https://github.com/bpinto/oh-my-fish)
 
 ```
 $ sudo mv /usr/local ~/local
