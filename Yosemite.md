@@ -59,6 +59,7 @@ $ sudo mv ~/local /usr
 * [wireshark](https://www.wireshark.org)
 * [charlesproxy](http://www.charlesproxy.com)
 * [Dash](http://kapeli.com/dash)
+* [getcloudapp](https://www.getcloudapp.com)
 
 ### VPN
 * [hsselite](https://www.hsselite.com/how-it-works)
