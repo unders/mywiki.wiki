@@ -55,6 +55,9 @@ $ sudo mv ~/local /usr
 * [upgrading-homebrew-for-mac-os-x-yosemite](http://thepolymathlab.com/upgrading-homebrew-for-mac-os-x-yosemite)
 * [mavericks-brew-cask](http://blog.bmannconsulting.com/mavericks-brew-cask)
 
+## Git
+* [setting-up-git-and-github-on-your-mac](http://burnedpixel.com/blog/setting-up-git-and-github-on-your-mac/)
+
 ### Apps
 * [kaleidoscopeapp](http://www.kaleidoscopeapp.com)
 * [asciinema](https://asciinema.org)
