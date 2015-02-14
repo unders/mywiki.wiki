@@ -2,6 +2,9 @@
 * [generator-closure](https://github.com/thanpolas/generator-closure)
 * [soheilhy/glosure](https://github.com/soheilhy/glosure)
 
+### React
+* [react-externs](https://github.com/steida/react-externs)
+
 ### Links
 * [Google javascriptguide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 * [mywiki/wiki/Closure](https://github.com/unders/mywiki/wiki/Closure)
