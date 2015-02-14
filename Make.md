@@ -4,3 +4,5 @@
 
 ### Watchers
 * [fswatch - brew install fswatch](https://github.com/emcrisostomo/fswatch)
+  * fswatch -0 -l 0.1 -e '\.git' . | xargs -0 -n 1
+* [watchman - brew install watchman](https://facebook.github.io/watchman/)
