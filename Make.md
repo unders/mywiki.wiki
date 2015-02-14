@@ -6,4 +6,5 @@
 * [fswatch - brew install fswatch](https://github.com/emcrisostomo/fswatch)
   * `fswatch -0 -l 0.1 -e '\.git' . | xargs -0 -n 1`
   * `fswatch -0 -l 0.1 app/assets/ app/sass | xargs -0 -n 1`
+  * `fswatch -0 -l 0.1 app/assets/ app/sass | xargs -0 -n 1 | ./watcher`
 * [watchman - brew install watchman](https://facebook.github.io/watchman/)
