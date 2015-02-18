@@ -1,5 +1,6 @@
 ### News
 * [jasonwilder.com/blog](http://jasonwilder.com/blog/archives/)
+* [docker-news](http://blog.getcrane.com/docker-news)
 
 ### Overview
 * [docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet)
