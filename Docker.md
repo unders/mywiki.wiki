@@ -14,6 +14,7 @@
 
 ### Swarm
 * [docker/swarm](https://github.com/docker/swarm)
+* [docker-swarm-with-tls-authentication](http://www.blackfinsecurity.com/docker-swarm-with-tls-authentication/)
 
 ### Compose
 * [Proposal: Docker Compose #9694](https://github.com/docker/docker/issues/9694)
@@ -53,6 +54,9 @@
 * [docker-library/postgres](https://github.com/docker-library/postgres)
 * [customizing-postgres-in-docker](https://osxdominion.wordpress.com/2015/01/25/customizing-postgres-in-docker/)
 
+### Amazon
+* [EC2 Container Service](http://aws.amazon.com/ecs/)
+
 ### OSX
 * [how-to-use-docker-on-os-x-the-missing-guide](http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide)
 * [boot2docker/osx-installer](https://github.com/boot2docker/osx-installer/releases)
@@ -64,6 +68,7 @@
 ### Videos
 * [4615-e4e2014-doing-cool-things-with-docker](http://confreaks.com/videos/4615-e4e2014-doing-cool-things-with-docker)
 * [dockercon-eu-keynote-on-orchestration](https://blog.docker.com/2014/12/dockercon-eu-keynote-on-orchestration/)
+* [Docker for Amazon EC2 - Amazon EC2 Container Service](https://vimeo.com/119002806)
 
 ### Articles
 * [a-simple-way-to-dockerize-applications](http://jasonwilder.com/blog/2014/10/13/a-simple-way-to-dockerize-applications/)
