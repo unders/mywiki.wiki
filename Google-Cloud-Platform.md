@@ -1,3 +1,4 @@
+* [status](https://status.cloud.google.com/summary)
 * [googlecloudplatform](http://googlecloudplatform.blogspot.se/)
 
 #### App engine
