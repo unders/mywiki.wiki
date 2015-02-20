@@ -4,3 +4,4 @@
 * [Closure API Reference](http://docs.closure-library.googlecode.com/git/index.html)
 * [Closure UI demos](http://closure-library.googlecode.com/git/closure/goog/demos/index.html)
 * [Closure tools](http://closureplease.com/tools/)
+* [plovr all closure lib class](http://plovr.com/jsdoc/index.html)
