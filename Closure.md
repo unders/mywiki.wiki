@@ -5,3 +5,4 @@
 * [Closure UI demos](http://closure-library.googlecode.com/git/closure/goog/demos/index.html)
 * [Closure tools](http://closureplease.com/tools/)
 * [plovr all closure lib class](http://plovr.com/jsdoc/index.html)
+* [plovr tool](http://plovr.com/docs.html)
