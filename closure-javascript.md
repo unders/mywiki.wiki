@@ -1,7 +1,9 @@
 ### es6 - es3
 ```
-To transpile ES6 to ES3, add --language_in=ECMASCRIPT6_STRICT (or --language_in=ECMASCRIPT6 if you 
-need to use strict-mode-incompatible code) and --language_out=ECMASCRIPT3 to your compiler commandline.
+To transpile ES6 to ES3, add --language_in=ECMASCRIPT6_STRICT 
+(or --language_in=ECMASCRIPT6 if you need to use 
+strict-mode-incompatible code) and 
+--language_out=ECMASCRIPT3 to your compiler commandline.
 ```
 * [closure-compiler/wiki/ECMAScript6](https://github.com/google/closure-compiler/wiki/ECMAScript6)
 * [Experimental ES6-to-ES3 transpilation](https://groups.google.com/forum/#!topic/closure-compiler-discuss/d4qg3oax1LY)
