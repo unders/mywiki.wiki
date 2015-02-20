@@ -1,5 +1,6 @@
 ### es6 - es3
 * [closure-compiler/wiki/ECMAScript6](https://github.com/google/closure-compiler/wiki/ECMAScript6)
+* [Experimental ES6-to-ES3 transpilation](https://groups.google.com/forum/#!topic/closure-compiler-discuss/d4qg3oax1LY)
 
 ### Generate closure app
 * [generator-closure](https://github.com/thanpolas/generator-closure)
