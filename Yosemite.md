@@ -54,6 +54,7 @@ $ sudo mv ~/local /usr
 * [how-to-setup-ruby-on-rails-environment-on-osx-yosemite.html](http://aenain.github.io/2014/11/16/how-to-setup-ruby-on-rails-environment-on-osx-yosemite.html)
 * [upgrading-homebrew-for-mac-os-x-yosemite](http://thepolymathlab.com/upgrading-homebrew-for-mac-os-x-yosemite)
 * [mavericks-brew-cask](http://blog.bmannconsulting.com/mavericks-brew-cask)
+* [How to set up stress-free SSL on an OS X development machine](https://gist.github.com//jed/6147872)
 
 ## Git
 * [setting-up-git-and-github-on-your-mac](http://burnedpixel.com/blog/setting-up-git-and-github-on-your-mac/)
