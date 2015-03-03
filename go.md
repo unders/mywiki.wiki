@@ -42,6 +42,7 @@
 
 ### REPL
 * [gosh](https://github.com/mkouhei/gosh)
+* [gore](https://github.com/motemen/gore)
 
 ### Web framework
 * [gin web framework](https://github.com/gin-gonic/gin)
