@@ -21,6 +21,7 @@
 * [docker/swarm](https://github.com/docker/swarm)
 * [docker-swarm-with-tls-authentication](http://www.blackfinsecurity.com/docker-swarm-with-tls-authentication/)
 * [swarm/doc](https://docs.docker.com/swarm/)
+* [swarm/discovery](https://docs.docker.com/swarm/discovery/)
 
 ### Compose
 * [Proposal: Docker Compose #9694](https://github.com/docker/docker/issues/9694)
