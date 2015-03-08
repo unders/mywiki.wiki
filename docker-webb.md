@@ -8,7 +8,7 @@
 * [socketplane](https://github.com/socketplane/socketplane)
 
 ### Open vSwitch
-[docker-ovs](https://github.com/socketplane/docker-ovs)
+* [docker-ovs](https://github.com/socketplane/docker-ovs)
 
 
 ### Articles
