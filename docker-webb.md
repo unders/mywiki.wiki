@@ -16,3 +16,4 @@
 * [Native Docker Multi-Host Networking](https://github.com/docker/docker/issues/8951)
 * [orchestrating-docker-with-machine-swarm-and-compose](http://blog.docker.com/2015/02/orchestrating-docker-with-machine-swarm-and-compose/)
 * [Proposal: Network Drivers](https://github.com/docker/docker/issues/9983)
+* [Distributed systems book](http://book.mixu.net/distsys/single-page.html)
