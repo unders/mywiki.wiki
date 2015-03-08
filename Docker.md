@@ -15,13 +15,16 @@
 
 ### Machine
 * [docker/machine](https://github.com/docker/machine)
+* [machine/doc](https://docs.docker.com/machine/)
 
 ### Swarm
 * [docker/swarm](https://github.com/docker/swarm)
 * [docker-swarm-with-tls-authentication](http://www.blackfinsecurity.com/docker-swarm-with-tls-authentication/)
+* [swarm/doc](https://docs.docker.com/swarm/)
 
 ### Compose
 * [Proposal: Docker Compose #9694](https://github.com/docker/docker/issues/9694)
+* [compose/doc](https://docs.docker.com/compose/)
 
 ### Fig
 * [an-introduction-to-fig](http://geoffrey.io/an-introduction-to-fig.html)
