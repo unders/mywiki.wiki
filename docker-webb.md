@@ -7,6 +7,9 @@
 ### Socketplane
 * [socketplane](https://github.com/socketplane/socketplane)
 
+### Open vSwitch
+[docker-ovs](https://github.com/socketplane/docker-ovs)
+
 
 ### Articles
 * [Native Docker Multi-Host Networking](https://github.com/docker/docker/issues/8951)
