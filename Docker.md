@@ -56,6 +56,7 @@
 ### Rails
 * [docker-rails-dev-demo](https://github.com/cpuguy83/docker-rails-dev-demo)
 * [Rails Dockerfile on Docker Hub](https://registry.hub.docker.com/_/rails/)
+* [thoughtbot.com/rails-on-docker](https://robots.thoughtbot.com/rails-on-docker)
 
 ### Postgres
 * [docker-postgres](https://github.com/cpuguy83/docker-postgres)
