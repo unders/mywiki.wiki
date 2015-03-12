@@ -80,6 +80,7 @@
 * [Docker for Amazon EC2 - Amazon EC2 Container Service](https://vimeo.com/119002806)
 
 ### Articles
+* [valuable-docker-links.html](http://www.nkode.io/2014/08/24/valuable-docker-links.html)
 * [a-simple-way-to-dockerize-applications](http://jasonwilder.com/blog/2014/10/13/a-simple-way-to-dockerize-applications/)
 * [Docker: Using Linux Containers to Support Portable Application Deployment](http://www.infoq.com/articles/docker-containers)
 
