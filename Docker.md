@@ -6,6 +6,7 @@
 * [docker-resources](https://github.com/hangyan/docker-resources)
 * [awesome-docker](https://github.com/veggiemonk/awesome-docker)
 * [valuable-docker-links.html](http://www.nkode.io/2014/08/24/valuable-docker-links.html)
+* [docker-ecosystem](https://www.mindmeister.com/389671722/docker-ecosystem)
 
 ### Overview
 * [docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet)
