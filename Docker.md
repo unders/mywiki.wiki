@@ -4,6 +4,7 @@
 
 ### Resources
 * [docker-resources](https://github.com/hangyan/docker-resources)
+* [awesome-docker](https://github.com/veggiemonk/awesome-docker)
 
 ### Overview
 * [docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet)
