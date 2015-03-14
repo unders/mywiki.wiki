@@ -46,6 +46,7 @@
 
 ### Security
 * [GDSSecurity/Docker-Secure-Deployment-Guidelines](https://github.com/GDSSecurity/Docker-Secure-Deployment-Guidelines)
+* [Protecting the Docker daemon Socket with HTTPS](https://docs.docker.com/articles/https/)
 
 ### ENV variables
 * [setting-environment-variables with Fig](http://java.dzone.com/articles/setting-environment-variables)
