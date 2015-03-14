@@ -51,6 +51,9 @@
 ### ENV variables
 * [setting-environment-variables with Fig](http://java.dzone.com/articles/setting-environment-variables)
 
+### Networking
+* [multi-host-docker-network](http://wiredcraft.com/blog/multi-host-docker-network/)
+
 ### Monitoring
 * https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/
 * Docker restart policies (instead of monit, upstart and systemd)
