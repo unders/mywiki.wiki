@@ -74,6 +74,10 @@
 ### Amazon
 * [EC2 Container Service](http://aws.amazon.com/ecs/)
 
+## Init
+* [phusion/baseimage-docker](https://github.com/phusion/baseimage-docker)
+* (docker-and-the-pid-1-zombie-reaping-problem)[https://blog.phusion.nl/2015/01/20/docker-and-the-pid-1-zombie-reaping-problem/)
+
 ### OSX
 * [how-to-use-docker-on-os-x-the-missing-guide](http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide)
 * [boot2docker/osx-installer](https://github.com/boot2docker/osx-installer/releases)
