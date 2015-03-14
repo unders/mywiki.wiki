@@ -6,6 +6,9 @@
 * [docker-consul](https://github.com/progrium/docker-consul)
 * [consul-with-docker (template and registator)](https://github.com/foostan/consul-with-docker)
 
+### Registrar
+* [gliderlabs/registrator](https://github.com/gliderlabs/registrator)
+
 ### Socketplane
 * [socketplane](https://github.com/socketplane/socketplane)
 
