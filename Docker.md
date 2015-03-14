@@ -1,6 +1,7 @@
 ### News
 * [jasonwilder.com/blog](http://jasonwilder.com/blog/archives/)
 * [docker-news](http://blog.getcrane.com/docker-news)
+* [docker-weekly-archives](http://blog.docker.com/docker-weekly-archives/)
 
 ### Resources
 * [docker-resources](https://github.com/hangyan/docker-resources)
