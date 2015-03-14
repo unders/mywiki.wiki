@@ -2,6 +2,9 @@
 * [jasonwilder.com/blog](http://jasonwilder.com/blog/archives/)
 * [docker-news](http://blog.getcrane.com/docker-news)
 
+### Resources
+* [docker-resources](https://github.com/hangyan/docker-resources)
+
 ### Overview
 * [docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet)
 
