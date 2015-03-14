@@ -59,6 +59,7 @@
 ### Nginx
 * [docker-library/nginx](https://github.com/nginxinc/docker-nginx)
 * [nginx-proxy](https://registry.hub.docker.com/u/jwilder/nginx-proxy/)
+* [deploying-nginx-nginx-plus-docker](http://nginx.com/blog/deploying-nginx-nginx-plus-docker/)
 
 ### Rails
 * [docker-rails-dev-demo](https://github.com/cpuguy83/docker-rails-dev-demo)
