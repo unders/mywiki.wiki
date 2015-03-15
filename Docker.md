@@ -53,6 +53,7 @@
 
 ### Networking
 * [multi-host-docker-network](http://wiredcraft.com/blog/multi-host-docker-network/)
+* [Proposal: Native Docker Multi-Host Networking](https://github.com/docker/docker/issues/8951)
 
 ### Monitoring
 * https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/
