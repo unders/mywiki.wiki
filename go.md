@@ -39,6 +39,9 @@
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
 * [CodeReviewComments](https://code.google.com/p/go-wiki/wiki/CodeReviewComments)
 
+## Installation
+* [installing-go-1-4-2-on-ubuntu-trusty](http://www.jeffduckett.com/blog/55096fe3c6b86364cef12da5/installing-go-1-4-2-on-ubuntu-%28trusty%29-14-04.html)
+
 
 ### REPL
 * [gosh](https://github.com/mkouhei/gosh)
