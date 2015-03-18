@@ -54,6 +54,9 @@
 * [beego](http://beego.me/)
 * [a-restful-micro-framework-in-go](http://dougblack.io/words/a-restful-micro-framework-in-go.html)
 
+### HTML FORMS
+* [html-forms-and-go]http://blog.saush.com/2015/03/18/html-forms-and-go/)
+
 ### Go code
 * [A list of Go projects.](https://code.google.com/p/go-wiki/wiki/Projects)
 
