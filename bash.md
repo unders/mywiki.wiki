@@ -1,4 +1,5 @@
 * [bashstyle](https://github.com/progrium/bashstyle)
+* [unders/bashlibs](https://github.com/unders/bashlibs)
 * [elegant-locking-of-bash-program](http://www.kfirlavi.com/blog/2012/11/06/elegant-locking-of-bash-program/)
 * [defensive-bash-programming](http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/)
 * [the-fundamentals-of-bash-scripting](http://net.tutsplus.com/tutorials/other/the-fundamentals-of-bash-scripting/)
