@@ -111,6 +111,9 @@
 * [how-to-use-your-own-registry](https://blog.docker.com/2013/07/how-to-use-your-own-registry/)
 * [docker/docker-registry](https://github.com/docker/docker-registry)
 
+### Volumes
+* [userguide/dockervolumes](http://docs.docker.com/userguide/dockervolumes/)
+
 ### Books
 * [dockerbook](http://dockerbook.com/)
 * [docker-guidebook](https://github.com/kencochrane/docker-guidebook/blob/master/docker-guidebook.rst)
