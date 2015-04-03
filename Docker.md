@@ -109,6 +109,7 @@
 ### Private registry
 * [running-your-own-docker-registry-with-apache-and-basic-authentication](http://www.gonzalomarcote.com/2015/running-your-own-docker-registry-with-apache-and-basic-authentication/)
 * [how-to-use-your-own-registry](https://blog.docker.com/2013/07/how-to-use-your-own-registry/)
+* [docker/docker-registry](https://github.com/docker/docker-registry)
 
 ### Books
 * [dockerbook](http://dockerbook.com/)
