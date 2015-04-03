@@ -106,6 +106,9 @@
 * [Docker: Using Linux Containers to Support Portable Application Deployment](http://www.infoq.com/articles/docker-containers)
 * [shrinking-docker-images](http://matthewkwilliams.com/index.php/2015/03/23/shrinking-docker-images/)
 
+### Private registry
+* [running-your-own-docker-registry-with-apache-and-basic-authentication](http://www.gonzalomarcote.com/2015/running-your-own-docker-registry-with-apache-and-basic-authentication/)
+
 ### Books
 * [dockerbook](http://dockerbook.com/)
 * [docker-guidebook](https://github.com/kencochrane/docker-guidebook/blob/master/docker-guidebook.rst)
