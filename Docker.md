@@ -104,6 +104,7 @@
 * [valuable-docker-links.html](http://www.nkode.io/2014/08/24/valuable-docker-links.html)
 * [a-simple-way-to-dockerize-applications](http://jasonwilder.com/blog/2014/10/13/a-simple-way-to-dockerize-applications/)
 * [Docker: Using Linux Containers to Support Portable Application Deployment](http://www.infoq.com/articles/docker-containers)
+* [shrinking-docker-images](http://matthewkwilliams.com/index.php/2015/03/23/shrinking-docker-images/)
 
 ### Books
 * [dockerbook](http://dockerbook.com/)
