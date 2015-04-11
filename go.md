@@ -27,6 +27,7 @@
 * [an_incomplete_list_of_go_tools](http://dominik.honnef.co/posts/2014/12/an_incomplete_list_of_go_tools/)
 * [logsend - This like Logstash but more tiny and written by Golang](https://github.com/ezotrank/logsend)
 * [jcla1/gisp - Lisp](https://github.com/jcla1/gisp)
+* [Active Open Source Go Projects](http://pansop.com/1008/)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
