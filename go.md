@@ -126,3 +126,4 @@
 * [gobyexample](https://gobyexample.com/)
 * [golang-book](http://www.golang-book.com/)
 * [building-web-apps-with-go](http://codegangsta.gitbooks.io/building-web-apps-with-go/content/)
+* [Learning Go](http://miek.nl/go/)
