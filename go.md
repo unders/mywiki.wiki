@@ -4,6 +4,9 @@
 * [golangweekly](http://www.golangweekly.com/archive/)
 * [Subreddit Golang](http://www.reddit.com/r/golang)
 
+## Go docs
+* [pkg/builtin/](http://golang.org/pkg/builtin/)
+
 ### Blogs
 * [blog.gopheracademy](http://blog.gopheracademy.com/)
 
