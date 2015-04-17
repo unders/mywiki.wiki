@@ -130,3 +130,4 @@
 * [golang-book](http://www.golang-book.com/)
 * [building-web-apps-with-go](http://codegangsta.gitbooks.io/building-web-apps-with-go/content/)
 * [Learning Go](http://miek.nl/go/)
+* [build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang/blob/master/en/SUMMARY.md)
