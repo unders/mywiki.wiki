@@ -126,6 +126,8 @@
 * [Go Lexer](https://www.youtube.com/watch?v=HxaD_trXwRE)
 * [Airospike](https://vimeo.com/116215450)
 * [go-wiki/wiki/GoTalks](https://code.google.com/p/go-wiki/wiki/GoTalks)
+* [events/gophercon2014](http://confreaks.tv/events/gophercon2014)
+* [GothamGo Conference](https://vimeo.com/channels/852217)
 
 ### Books
 * [gobyexample](https://gobyexample.com/)
