@@ -125,6 +125,7 @@
 * [Google I/O 2013 - Advanced Go Concurrency Patterns](https://www.youtube.com/watch?v=QDDwwePbDtw)
 * [Go Lexer](https://www.youtube.com/watch?v=HxaD_trXwRE)
 * [Airospike](https://vimeo.com/116215450)
+* [go-wiki/wiki/GoTalks](https://code.google.com/p/go-wiki/wiki/GoTalks)
 
 ### Books
 * [gobyexample](https://gobyexample.com/)
