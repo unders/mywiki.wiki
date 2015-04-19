@@ -32,6 +32,7 @@
 * [logsend - This like Logstash but more tiny and written by Golang](https://github.com/ezotrank/logsend)
 * [jcla1/gisp - Lisp](https://github.com/jcla1/gisp)
 * [Active Open Source Go Projects](http://pansop.com/1008/)
+* [hypersleep/easyssh](https://github.com/hypersleep/easyssh)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
