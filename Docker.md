@@ -66,6 +66,7 @@
 * [zero-downtime-deploy-with-dokku](https://labnotes.org/zero-downtime-deploy-with-dokku/)
 
 ### Nginx
+* [2015/04/tips-for-deploying-nginx-official-image-with-docker](https://blog.docker.com/2015/04/tips-for-deploying-nginx-official-image-with-docker/)
 * [docker-library/nginx](https://github.com/nginxinc/docker-nginx)
 * [nginx-proxy](https://registry.hub.docker.com/u/jwilder/nginx-proxy/)
 * [deploying-nginx-nginx-plus-docker](http://nginx.com/blog/deploying-nginx-nginx-plus-docker/)
