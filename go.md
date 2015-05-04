@@ -106,6 +106,9 @@
 * [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
 * [approximating-html-template-inheritance](https://elithrar.github.io/article/approximating-html-template-inheritance/)
 * [build-web-application-with-golang - templates](https://github.com/astaxie/build-web-application-with-golang/blob/master/en/07.4.md)
+* [template-and-associated-templates](http://golang-examples.tumblr.com/post/87553422434/template-and-associated-templates)
+* [2011/06/go-templates.html](http://golangtutorials.blogspot.se/2011/06/go-templates.html)
+* [golang-samples/template](https://github.com/golang-samples/template)
 
 ### Articles
 * [the-http-handlerfunc-wrapper-technique-in-golang-c60bf76e6124](https://medium.com/@matryer/the-http-handlerfunc-wrapper-technique-in-golang-c60bf76e6124)
