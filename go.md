@@ -101,6 +101,8 @@
 
 #### Testing
 * [writing-table-driven-tests-in-go](http://dave.cheney.net/2013/06/09/writing-table-driven-tests-in-go)
+* [pkg/testing/](http://golang.org/pkg/testing/)
+* [Testable Examples in Go](http://blog.golang.org/examples)
 
 ### html/template
 * [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
