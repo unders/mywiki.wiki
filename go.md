@@ -52,6 +52,7 @@
 ### REPL
 * [gosh](https://github.com/mkouhei/gosh)
 * [gore](https://github.com/motemen/gore)
+* [go-pry](https://github.com/d4l3k/go-pry)
 
 ### Web framework
 * [gin web framework](https://github.com/gin-gonic/gin)
