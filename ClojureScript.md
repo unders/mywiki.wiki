@@ -1,5 +1,6 @@
-### Tutorials
+### Read
 * [clojurescript/wiki/Quick-Start](https://github.com/clojure/clojurescript/wiki/Quick-Start)
+* [external javascript libs](http://cljsjs.github.io/)
 
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
