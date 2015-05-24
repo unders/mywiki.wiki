@@ -1,5 +1,7 @@
 ### Read
 * [clojurescript/wiki/Quick-Start](https://github.com/clojure/clojurescript/wiki/Quick-Start)
+* [clojurescript/wiki/Dependencies](https://github.com/clojure/clojurescript/wiki/Dependencies)
+* [clojurescript/wiki/Compiler-Options](https://github.com/clojure/clojurescript/wiki/Compiler-Options)
 * [external javascript libs](http://cljsjs.github.io/)
 
 ### Related
