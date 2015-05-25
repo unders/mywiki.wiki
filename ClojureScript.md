@@ -7,6 +7,7 @@
 * [cljs-workshop](http://www.niwi.nz/cljs-workshop/)
 * [ClojureScript-Syntax-in-15-minutes](https://github.com/shaunlebron/ClojureScript-Syntax-in-15-minutes)
 * [clojurescript-unraveled](http://funcool.github.io/clojurescript-unraveled/)
+* [ClojureSheet#clojurescript-stuff](https://github.com/shaunlebron/ClojureSheet#clojurescript-stuff)
 
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
