@@ -9,6 +9,7 @@
 * [clojurescript-unraveled](http://funcool.github.io/clojurescript-unraveled/)
 * [ClojureSheet#clojurescript-stuff](https://github.com/shaunlebron/ClojureSheet#clojurescript-stuff)
 * [clojurescript/web/synonym.html](http://kanaka.github.io/clojurescript/web/synonym.html)
+* [bbatsov/clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
 
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
