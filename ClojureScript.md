@@ -3,6 +3,8 @@
 * [clojurescript/wiki/Dependencies](https://github.com/clojure/clojurescript/wiki/Dependencies)
 * [clojurescript/wiki/Compiler-Options](https://github.com/clojure/clojurescript/wiki/Compiler-Options)
 * [external javascript libs](http://cljsjs.github.io/)
+* [cljs-workshop](http://www.niwi.nz/cljs-workshop/)
+* [ClojureScript-Syntax-in-15-minutes](https://github.com/shaunlebron/ClojureScript-Syntax-in-15-minutes)
 
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
