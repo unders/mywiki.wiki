@@ -8,6 +8,7 @@
 * [ClojureScript-Syntax-in-15-minutes](https://github.com/shaunlebron/ClojureScript-Syntax-in-15-minutes)
 * [clojurescript-unraveled](http://funcool.github.io/clojurescript-unraveled/)
 * [ClojureSheet#clojurescript-stuff](https://github.com/shaunlebron/ClojureSheet#clojurescript-stuff)
+* [clojurescript/web/synonym.html](http://kanaka.github.io/clojurescript/web/synonym.html)
 
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
