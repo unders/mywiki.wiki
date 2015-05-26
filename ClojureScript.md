@@ -11,6 +11,7 @@
 * [clojurescript/web/synonym.html](http://kanaka.github.io/clojurescript/web/synonym.html)
 * [bbatsov/clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
 * [google/jsaction](https://github.com/google/jsaction)
+* [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
 
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
