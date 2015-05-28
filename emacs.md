@@ -25,6 +25,9 @@
 * [emergency-elisp](http://steve-yegge.blogspot.se/2008/01/emergency-elisp.html)
 * [an-introduction-to-elisp](http://cjohansen.no/an-introduction-to-elisp)
 
+## Libs
+* [emacs.zeef.com/ehartc](https://emacs.zeef.com/ehartc)
+
 
 ## Web 
 * [skeeto/skewer-mode](https://github.com/skeeto/skewer-mode/blob/master/README.md)
