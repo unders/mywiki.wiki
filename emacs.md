@@ -27,6 +27,7 @@
 
 ## Libs
 * [emacs.zeef.com/ehartc](https://emacs.zeef.com/ehartc)
+* [wasamasa/firestarter](https://github.com/wasamasa/firestarter/blob/master/README.rst)
 
 
 ## Web 
