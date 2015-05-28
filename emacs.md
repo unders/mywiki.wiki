@@ -142,6 +142,7 @@
 ### Emacs.d
 * [Jell/.emacs.d](https://github.com/Jell/.emacs.d)
 * [bodil/emacs.d](https://github.com/bodil/emacs.d)
+* [DotEmacs/blob/master/.emacs](https://github.com/ejmr/DotEmacs/blob/master/.emacs)
 
 
 ### ParEdit
