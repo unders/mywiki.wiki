@@ -76,6 +76,9 @@
 * [package-management-in-emacs-the-good-the-bad-and-the-ugly](http://batsov.com/articles/2012/02/19/package-management-in-emacs-the-good-the-bad-and-the-ugly/)
 * [emacs_package_system](http://ergoemacs.org/emacs/emacs_package_system.html)
 
+## Ruby
+* [how-i-ve-convinced-emacs-to-dance-with-ruby](http://mixandgo.com/blog/how-i-ve-convinced-emacs-to-dance-with-ruby)
+
 ### Plugins - Rails
 * [ruby plugins - Robe, bundler, RSpec-mode](https://github.com/asok/projectile-rails#miscellaneous)
 * [skewer-mode](https://github.com/skeeto/skewer-mode)
