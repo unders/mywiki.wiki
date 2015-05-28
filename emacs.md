@@ -26,6 +26,8 @@
 * [an-introduction-to-elisp](http://cjohansen.no/an-introduction-to-elisp)
 
 
+## Web 
+* [skeeto/skewer-mode](https://github.com/skeeto/skewer-mode/blob/master/README.md)
 
 ### Testing
 * [various-testing-tools-in-emacs](http://tuxicity.se/emacs/cask/ert/ert-runner/ert-async/ecukes/testing/travis/2014/01/09/various-testing-tools-in-emacs.html)
@@ -185,4 +187,3 @@
 
 ### Videos
 * [ido mode](http://vimeo.com/1013263)
-
