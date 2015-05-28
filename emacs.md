@@ -177,6 +177,7 @@
 * [emacsredux](http://emacsredux.com/)
 
 ### Articles
+* [help_with_hooks](http://www.reddit.com/r/emacs/comments/2tglsl/help_with_hooks/)
 * [simple-window-configuration-management](http://emacs.wordpress.com/2007/01/28/simple-window-configuration-management/)
 * [emacs-strip-tease](http://bzg.fr/emacs-strip-tease.html)
 * [effective-emacs](https://sites.google.com/site/steveyegge2/effective-emacs)
