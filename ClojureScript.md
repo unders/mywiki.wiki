@@ -1,5 +1,6 @@
 ### Read
 * [cljs.info/cheatsheet](http://cljs.info/cheatsheet/)
+* [cljsinfo/api-refs](https://github.com/cljsinfo/api-refs/blob/catalog/README.md)
 * [clojurescript/wiki/Quick-Start](https://github.com/clojure/clojurescript/wiki/Quick-Start)
 * [clojurescript/wiki/Dependencies](https://github.com/clojure/clojurescript/wiki/Dependencies)
 * [clojurescript/wiki/Compiler-Options](https://github.com/clojure/clojurescript/wiki/Compiler-Options)
