@@ -13,6 +13,7 @@
 * [bbatsov/clojure-style-guide](https://github.com/bbatsov/clojure-style-guide)
 * [google/jsaction](https://github.com/google/jsaction)
 * [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
+* [clojurescript-awesome](https://github.com/emrehan/clojurescript-awesome)
 
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
