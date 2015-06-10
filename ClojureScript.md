@@ -16,6 +16,9 @@
 * [clojurescript/wiki](https://github.com/clojure/clojurescript/wiki)
 * [clojurescript-awesome](https://github.com/emrehan/clojurescript-awesome)
 
+## Test
+* [clojurescript/wiki/Testing](https://github.com/clojure/clojurescript/wiki/Testing)
+
 ### Related
 * [Closure](https://github.com/unders/mywiki/wiki/Closure)
 
