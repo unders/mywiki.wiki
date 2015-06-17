@@ -1,5 +1,6 @@
 ### Read
 * [mneise.github.io](http://mneise.github.io/)
+* [clojurescriptmadeeasy blog](http://clojurescriptmadeeasy.com/)
 * [cljs.info/cheatsheet](http://cljs.info/cheatsheet/)
 * [cljsinfo/api-refs](https://github.com/cljsinfo/api-refs/blob/catalog/README.md)
 * [clojurescript/wiki/Quick-Start](https://github.com/clojure/clojurescript/wiki/Quick-Start)
