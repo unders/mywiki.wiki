@@ -56,6 +56,9 @@
 * [gore](https://github.com/motemen/gore)
 * [go-pry](https://github.com/d4l3k/go-pry)
 
+### Lisp
+* [jcla1/gisp](https://github.com/jcla1/gisp)
+
 ### Web framework
 * [gin web framework](https://github.com/gin-gonic/gin)
 * [net/http](http://golang.org/pkg/net/http/)
