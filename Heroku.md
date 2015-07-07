@@ -1,3 +1,6 @@
+## Go
+* [getting-started-with-go](https://devcenter.heroku.com/articles/getting-started-with-go#set-up)
+
 ####
 * [the-hot-and-heavy-list-of-heroku-development-resources](https://www.expeditedssl.com/pages/the-hot-and-heavy-list-of-heroku-development-resources)
 
