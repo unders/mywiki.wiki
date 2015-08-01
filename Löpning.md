@@ -10,6 +10,7 @@
 * [midnattsloppet](http://midnattsloppet.com/goteborg/)
 * [finalloppet](http://www.finalloppet.com/)
 * [savedalsloppet](http://savedalsloppet.se/)
+* [goteborgsjubileumslopp](http://goteborgsjubileumslopp.se/)
 
 ## Klocka
 * [GARMIN - Forerunner 210 HRM - webbhallen](http://www.webhallen.com/se-sv/hemelektronik/156897-garmin_forerunner_210_hrm)
