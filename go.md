@@ -10,6 +10,9 @@
 ## Go docs
 * [pkg/builtin/](http://golang.org/pkg/builtin/)
 
+## Conferences
+* [gophercon2015 slides and videos](https://blog.golang.org/gophercon2015)
+
 ### Blogs
 * [blog.gopheracademy](http://blog.gopheracademy.com/)
 
