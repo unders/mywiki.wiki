@@ -3,6 +3,10 @@
 * [Pressa dig själv och slå nya rekord - för män som springer milen på 45 min]()
 * [10 tips till bättre löpning](http://www.runnersworld.se/artiklar/10-tips-sa-klarar-du-milen.htm)
 
+## Lopp
+* [tjurruset - 10 km](http://www.tjurruset.se/start/index.cfm?Lan_ID=1)
+* [stockholmhalvmarathon](http://www.stockholmhalvmarathon.se/start/)
+
 ## Klocka
 * [GARMIN - Forerunner 210 HRM - webbhallen](http://www.webhallen.com/se-sv/hemelektronik/156897-garmin_forerunner_210_hrm)
 * [GARMIN - Forerunner 210 HR](http://www.electroworld.se/product/mobil-tele-gps/gps-traningsklocka/GARFOR210HR/garmin-forerunner-210-hr-gps-traningsklocka?scid=PRICECOMP_PRISJAKT)
