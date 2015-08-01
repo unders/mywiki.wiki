@@ -7,6 +7,7 @@
 * [tjurruset (sthlm) - 10 km](http://www.tjurruset.se/start/index.cfm?Lan_ID=1)
 * [stockholmhalvmarathon](http://www.stockholmhalvmarathon.se/start/)
 * [sylvesterloppet - 10 km - göteborg](http://sylvesterloppet.se/)
+* [midnattsloppet](http://midnattsloppet.com/goteborg/)
 
 ## Klocka
 * [GARMIN - Forerunner 210 HRM - webbhallen](http://www.webhallen.com/se-sv/hemelektronik/156897-garmin_forerunner_210_hrm)
