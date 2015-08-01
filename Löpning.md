@@ -8,6 +8,7 @@
 * [stockholmhalvmarathon](http://www.stockholmhalvmarathon.se/start/)
 * [sylvesterloppet - 10 km - göteborg](http://sylvesterloppet.se/)
 * [midnattsloppet](http://midnattsloppet.com/goteborg/)
+* [finalloppet](http://www.finalloppet.com/)
 
 ## Klocka
 * [GARMIN - Forerunner 210 HRM - webbhallen](http://www.webhallen.com/se-sv/hemelektronik/156897-garmin_forerunner_210_hrm)
