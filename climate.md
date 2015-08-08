@@ -1,0 +1,1 @@
+* [newclimateeconomy](http://2014.newclimateeconomy.report/misc/working-papers/)
