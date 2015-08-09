@@ -3,6 +3,9 @@
 * [Ruby](http://www.reddit.com/r/ruby)
 * [Rust](http://www.reddit.com/r/rust)
 
+### Politiks
+* [chomsky](http://www.reddit.com/r/chomsky)
+
 ### Server
 * [devops](http://www.reddit.com/r/devops)
 * [Ansible](http://www.reddit.com/r/ansible)
