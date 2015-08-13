@@ -1,1 +1,2 @@
 * [a go docker workflow](http://blog.crowdpatent.com/a-go-docker-workflow/)
+* [osx-static-golang-binaries-with-docker](https://developer.atlassian.com/blog/2015/07/osx-static-golang-binaries-with-docker/)
