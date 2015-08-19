@@ -8,5 +8,6 @@
 * [mini-containers/base](https://github.com/mini-containers/base)
 
 ## Golang
+* [smaller-docker-containers-for-go-apps](https://joeshaw.org/smaller-docker-containers-for-go-apps/)
 * [optimizing-docker-images-for-static-binaries-b5696e26eb07](https://medium.com/@kelseyhightower/optimizing-docker-images-for-static-binaries-b5696e26eb07)
 * [create-the-smallest-possible-docker-container](http://blog.xebia.com/2014/07/04/create-the-smallest-possible-docker-container/)
