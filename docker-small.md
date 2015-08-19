@@ -8,6 +8,7 @@
 * [mini-containers/base](https://github.com/mini-containers/base)
 
 ## Golang
+* [statically_compiled_go_programs__always__even_with_cgo__using_musl/](http://dominik.honnef.co/posts/2015/06/statically_compiled_go_programs__always__even_with_cgo__using_musl/)
 * [smaller-docker-containers-for-go-apps](https://joeshaw.org/smaller-docker-containers-for-go-apps/)
 * [optimizing-docker-images-for-static-binaries-b5696e26eb07](https://medium.com/@kelseyhightower/optimizing-docker-images-for-static-binaries-b5696e26eb07)
 * [create-the-smallest-possible-docker-container](http://blog.xebia.com/2014/07/04/create-the-smallest-possible-docker-container/)
