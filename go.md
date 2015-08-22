@@ -9,6 +9,7 @@
 
 ## Go docs
 * [pkg/builtin/](http://golang.org/pkg/builtin/)
+* [gotools.org - net/http](http://gotools.org/net/http)
 
 ## Conferences
 * [gophercon2015 slides and videos](https://blog.golang.org/gophercon2015)
@@ -113,6 +114,7 @@
 * [pkg/testing/](http://golang.org/pkg/testing/)
 * [Testable Examples in Go](http://blog.golang.org/examples)
 * [testing-web-apps-in-golang](http://www.markjberger.com/testing-web-apps-in-golang/)
+* [Learning_Golang_with_Testing](http://jordenlowe.com/title/Learning_Golang_with_Testing)
 
 ### html/template
 * [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
