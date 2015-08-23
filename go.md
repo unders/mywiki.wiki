@@ -124,6 +124,9 @@
 * [2011/06/go-templates.html](http://golangtutorials.blogspot.se/2011/06/go-templates.html)
 * [golang-samples/template](https://github.com/golang-samples/template)
 
+### Travis
+[easy-peasy-github-releases-for-go-projects-using-travis](http://loads.pickle.me.uk/2015/08/22/easy-peasy-github-releases-for-go-projects-using-travis/)
+
 ### Articles
 * [Go-action-responses](http://openmymind.net/Go-action-responses/)
 * [the-http-handlerfunc-wrapper-technique-in-golang-c60bf76e6124](https://medium.com/@matryer/the-http-handlerfunc-wrapper-technique-in-golang-c60bf76e6124)
