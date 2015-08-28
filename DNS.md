@@ -2,6 +2,7 @@
 * [DNS basics](https://support.google.com/a/answer/48090?hl=en)
 * [create-a-backup-website-using-route-53-dns-failover-and-s3-website-hosting.html](http://aws.typepad.com/aws/2013/02/create-a-backup-website-using-route-53-dns-failover-and-s3-website-hosting.html)
 * [dns-the-good-parts](http://www.petekeen.net/dns-the-good-parts)
+* [DNS for Rocket Scientists](http://www.zytrax.com/books/dns/)
 
 ### IP
-* [wiki/Internet_protocol_suite]*https://en.wikipedia.org/wiki/Internet_protocol_suite)
+* [wiki/Internet_protocol_suite]https://en.wikipedia.org/wiki/Internet_protocol_suite)
