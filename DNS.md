@@ -4,5 +4,8 @@
 * [dns-the-good-parts](http://www.petekeen.net/dns-the-good-parts)
 * [DNS for Rocket Scientists](http://www.zytrax.com/books/dns/)
 
+## Tutorial
+* [an-introduction-to-dns-terminology-components-and-concepts](https://www.digitalocean.com/community/tutorials/an-introduction-to-dns-terminology-components-and-concepts)
+
 ### IP
 * [wiki/Internet_protocol_suite](https://en.wikipedia.org/wiki/Internet_protocol_suite)
