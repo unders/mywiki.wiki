@@ -2,6 +2,10 @@
 * [Automatically start containers](https://docs.docker.com/articles/host_integration/)
 * [systemd-docker](https://github.com/ibuildthecloud/systemd-docker)
 * [Propose better way to run docker from a unit file](https://github.com/docker/docker/issues/6791)
+* [running-docker-containers-with-systemd](http://container-solutions.com/running-docker-containers-with-systemd/)
+
+### systemd integration
+* [Option to configure cgroup manager (adds --exec-opt)](https://github.com/docker/docker/pull/10427)
 
 ## Docker wihout Docker
 * [docker-without-docker](https://chimeracoder.github.io/docker-without-docker)
