@@ -4,8 +4,11 @@
 * [Propose better way to run docker from a unit file](https://github.com/docker/docker/issues/6791)
 * [running-docker-containers-with-systemd](http://container-solutions.com/running-docker-containers-with-systemd/)
 
-### systemd integration
+### systemd docker integration
 * [Option to configure cgroup manager (adds --exec-opt)](https://github.com/docker/docker/pull/10427)
+
+### Systemd
+* [getting-started-with-systemd](https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/)
 
 ## Docker wihout Docker
 * [docker-without-docker](https://chimeracoder.github.io/docker-without-docker)
