@@ -5,6 +5,9 @@
 * [clojurescript-unraveled](http://funcool.github.io/clojurescript-unraveled/)
 * [cljs-workshop](https://www.niwi.nz/cljs-workshop/)
 
+### figwheel
+* [Running figwheel with Emacs Inferior Clojure Interaction Mode](https://github.com/bhauman/lein-figwheel/wiki/Running-figwheel-with-Emacs-Inferior-Clojure-Interaction-Mode)
+
 ### Read
 * [mneise.github.io](http://mneise.github.io/)
 * [clojurescriptmadeeasy blog](http://clojurescriptmadeeasy.com/)
