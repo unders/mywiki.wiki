@@ -1,6 +1,9 @@
 ### Doc
 [cheatsheet](http://cljs.info/cheatsheet/)
 
+### Books
+[cljs-workshop](https://www.niwi.nz/cljs-workshop/)
+
 ### Read
 * [mneise.github.io](http://mneise.github.io/)
 * [clojurescriptmadeeasy blog](http://clojurescriptmadeeasy.com/)
