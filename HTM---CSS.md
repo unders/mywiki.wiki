@@ -102,6 +102,9 @@
 ### SASS
 * [chrome-developer-tools/docs/css-preprocessors](https://developers.google.com/chrome-developer-tools/docs/css-preprocessors)
 
+### Floating
+* [2015/how-floating-works](http://bitsofco.de/2015/how-floating-works/)
+
 ### Articles
 * [text-align-justify-and-rwd](http://www.barrelny.com/blog/text-align-justify-and-rwd)
 
