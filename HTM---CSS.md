@@ -52,6 +52,7 @@
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
 
 ### Flexbox
+* [solved-by-flexbox](http://philipwalton.github.io/solved-by-flexbox/)
 * [flexbox-examples](http://callmenick.com/post/flexbox-examples)
 * [demos/visual-guide-to-css3-flexbox-flexbox-playground](https://scotch.io/demos/visual-guide-to-css3-flexbox-flexbox-playground)
 * [a-visual-guide-to-css3-flexbox-properties](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
