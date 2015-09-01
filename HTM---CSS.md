@@ -52,6 +52,7 @@
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
 
 ### Flexbox
+* [a-guide-to-flexbox AUGUST 17, 2015](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 * [flexible-future-for-web-design-with-flexbox 2015/08](http://www.smashingmagazine.com/2015/08/flexible-future-for-web-design-with-flexbox/)
 * [old-flexbox-and-new-flexbox](http://css-tricks.com/old-flexbox-and-new-flexbox/)
 * [samplechapter](http://www.sketchingwithcss.com/samplechapter/)
