@@ -1,4 +1,5 @@
 ### Online book
+*  [SICP Distilled Clojure - Online](http://www.sicpdistilled.com/section/1-distilled) 
 * [SICP Book - Online](http://sarabander.github.io/sicp/)
 * [SICP Book - Curren Page - Foreword](http://sarabander.github.io/sicp/html/Foreword.xhtml#Foreword)
 
