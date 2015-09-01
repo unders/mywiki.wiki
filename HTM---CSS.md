@@ -52,6 +52,7 @@
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
 
 ### Flexbox
+* [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox)
 * [flexbox-website](https://leanpub.com/flexbox-website)
 * [unravelingflexbox](https://unravelingflexbox.com/)
 * [solved-by-flexbox](http://philipwalton.github.io/solved-by-flexbox/)
