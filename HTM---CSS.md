@@ -41,6 +41,7 @@
 * [understanding-css-timing-functions](http://www.smashingmagazine.com/2014/04/15/understanding-css-timing-functions/)
 
 ### CSS Animations
+* [css_transitions_cheatsheet](http://www.kirupa.com/html5/css_transitions_cheatsheet.htm)
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
 * [controlling-css-animations-transitions-javascript](http://css-tricks.com/controlling-css-animations-transitions-javascript)
 * [css3-transition-tutorials-libraries](http://bashooka.com/coding/css3-transition-tutorials-libraries/)
