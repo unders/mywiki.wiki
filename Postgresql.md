@@ -1,4 +1,7 @@
 ### Articles
+* [10-How-does-CLUSTER-ON-improve-index-performance.html](http://www.postgresonline.com/journal/archives/10-How-does-CLUSTER-ON-improve-index-performance.html)
+* [10-beginner-postgresql-tasks-you-should-know](https://eye.raze.mx/10-beginner-postgresql-tasks-you-should-know)
+* [sql-vs-nosql-ko-postgres-vs-mongo](https://www.airpair.com/postgresql/posts/sql-vs-nosql-ko-postgres-vs-mongo)
 * [postgresguide](http://postgresguide.com/)
 * [more-out-of-psql](http://www.craigkerstiens.com/2013/02/21/more-out-of-psql/)
 * [postgresql-awesomeness-for-rails-developers](http://www.amberbit.com/blog/2014/2/4/postgresql-awesomeness-for-rails-developers)
