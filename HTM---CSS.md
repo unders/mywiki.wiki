@@ -12,6 +12,8 @@
 * [Learn to Code Advanced HTML & CSS](http://learn.shayhowe.com/advanced-html-css/)
 * [CSS Tutorials](https://developer.mozilla.org/en-US/docs/Web/CSS/Tutorials)
 
+### TOP HTML
+* [HTML standard](https://html.spec.whatwg.org/multipage/)
 
 ### Design
 * [Google: material-design](http://www.google.com/design/spec/material-design/introduction.html)
