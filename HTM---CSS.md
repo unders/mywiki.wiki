@@ -53,6 +53,9 @@
 * [css3-transition-tutorials-libraries](http://bashooka.com/coding/css3-transition-tutorials-libraries/)
 * [css3-animation-demystified](http://blog.teamtreehouse.com/css3-animation-demystified)
 
+### Grid
+* [The future of layout with CSS: Grid Layouts](https://medium.com/@patrickbrosset/css-grid-layout-6c9cba6e8a5a)
+
 ### Flexbox
 * [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox)
 * [flexbox-website](https://leanpub.com/flexbox-website)
