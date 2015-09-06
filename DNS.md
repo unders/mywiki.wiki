@@ -1,5 +1,6 @@
 * [DNS eBook.pdf ](http://pages.catchpoint.com/rs/005-RHC-551/images/DNS%20eBook.pdf)
 * [DNS basics](https://support.google.com/a/answer/48090?hl=en)
+* [DNS articles](https://www.petekeen.net/dns)
 * [create-a-backup-website-using-route-53-dns-failover-and-s3-website-hosting.html](http://aws.typepad.com/aws/2013/02/create-a-backup-website-using-route-53-dns-failover-and-s3-website-hosting.html)
 * [dns-the-good-parts](http://www.petekeen.net/dns-the-good-parts)
 * [DNS for Rocket Scientists](http://www.zytrax.com/books/dns/)
