@@ -57,6 +57,7 @@
 * [The future of layout with CSS: Grid Layouts](https://medium.com/@patrickbrosset/css-grid-layout-6c9cba6e8a5a)
 
 ### Flexbox
+* [flexboxin5](http://flexboxin5.com/)
 * [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox)
 * [flexbox-website](https://leanpub.com/flexbox-website)
 * [unravelingflexbox](https://unravelingflexbox.com/)
