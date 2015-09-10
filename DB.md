@@ -1,3 +1,7 @@
 * [cap-twelve-years-later-how-the-rules-have-changed](http://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed)
 * [foundationdb](https://foundationdb.com)
 * [cassandra-vs-mongodb-vs-couchdb-vs-redis](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
+
+### Browser
+* [lovefield](https://google.github.io/lovefield/#)
+* [codelabs/lovefield](https://io2015codelabs.appspot.com/codelabs/lovefield#1)
