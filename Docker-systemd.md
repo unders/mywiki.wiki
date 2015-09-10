@@ -7,6 +7,9 @@
 ### systemd docker integration
 * [Option to configure cgroup manager (adds --exec-opt)](https://github.com/docker/docker/pull/10427)
 
+### Videos
+* [process-monitoring-with-systemd](https://serversforhackers.com/video/process-monitoring-with-systemd)
+
 ### Systemd
 * [getting-started-with-systemd](https://coreos.com/docs/launching-containers/launching/getting-started-with-systemd/)
 
