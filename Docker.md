@@ -9,6 +9,9 @@
 * [valuable-docker-links.html](http://www.nkode.io/2014/08/24/valuable-docker-links.html)
 * [docker-ecosystem](https://www.mindmeister.com/389671722/docker-ecosystem)
 
+### Articles
+* [moving-docker-container-images-around](https://blog.giantswarm.io/moving-docker-container-images-around/)
+
 ### Overview
 * [docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet)
 
