@@ -35,6 +35,7 @@
 * [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
 
 ### Libs
+* [Package raw enables reading and writing data at the device driver level for a network interface.](https://github.com/mdlayher/raw)
 * [tools/godep](https://github.com/tools/godep)
 * [an_incomplete_list_of_go_tools](http://dominik.honnef.co/posts/2014/12/an_incomplete_list_of_go_tools/)
 * [logsend - This like Logstash but more tiny and written by Golang](https://github.com/ezotrank/logsend)
