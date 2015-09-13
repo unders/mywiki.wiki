@@ -10,6 +10,7 @@
 * [Subreddit Golang](http://www.reddit.com/r/golang)
 
 ### Talks
+* [talks 2015](https://talks.golang.org/2015/)
 * [Stupid Gopher Tricks / 2015-08-21](https://talks.golang.org/2015/tricks.slide#1)
 * [Stupid Gopher Tricks / slide#37 / subprocess tests](https://talks.golang.org/2015/tricks.slide#37)
 
