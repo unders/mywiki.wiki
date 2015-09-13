@@ -11,6 +11,7 @@
 
 ### Talks
 * [Stupid Gopher Tricks / 2015-08-21](https://talks.golang.org/2015/tricks.slide#1)
+* [Stupid Gopher Tricks / slide#37 / subprocess tests](https://talks.golang.org/2015/tricks.slide#37)
 
 ### Developer Tools
 * [Quality pipeline for Go projects](https://medium.com/@jgautheron/quality-pipeline-for-go-projects-497e34d6567)
