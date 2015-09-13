@@ -9,6 +9,10 @@
 * [golangweekly](http://www.golangweekly.com/archive/)
 * [Subreddit Golang](http://www.reddit.com/r/golang)
 
+## Developer Tools
+* [Quality pipeline for Go projects](https://medium.com/@jgautheron/quality-pipeline-for-go-projects-497e34d6567)
+* [golang-tools-comprehension](http://blog.ralch.com/tutorial/golang-tools-comprehension/)
+
 ## Go docs
 * [pkg/builtin/](http://golang.org/pkg/builtin/)
 * [gotools.org - net/http](http://gotools.org/net/http)
