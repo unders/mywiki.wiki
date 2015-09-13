@@ -1,4 +1,4 @@
-## Chat
+### Chat
 * [gophers.slack](https://gophers.slack.com/messages/general/)
 * [go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet)
 * [awesome-go](http://awesome-go.com/)
@@ -9,15 +9,15 @@
 * [golangweekly](http://www.golangweekly.com/archive/)
 * [Subreddit Golang](http://www.reddit.com/r/golang)
 
-## Developer Tools
+### Developer Tools
 * [Quality pipeline for Go projects](https://medium.com/@jgautheron/quality-pipeline-for-go-projects-497e34d6567)
 * [golang-tools-comprehension](http://blog.ralch.com/tutorial/golang-tools-comprehension/)
 
-## Go docs
+### Go docs
 * [pkg/builtin/](http://golang.org/pkg/builtin/)
 * [gotools.org - net/http](http://gotools.org/net/http)
 
-## Conferences
+### Conferences
 * [gophercon2015 slides and videos](https://blog.golang.org/gophercon2015)
 
 ### Blogs
