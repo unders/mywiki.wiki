@@ -5,6 +5,9 @@
 ### Makefiles
 * [algorithms/Makefile](https://github.com/rdio/algorithms/blob/master/Makefile)
 
+### Real examples
+* [cockroachdb/Makefile](https://github.com/cockroachdb/cockroach/blob/master/Makefile)
+
 ### Watchers
 * [fswatch - brew install fswatch](https://github.com/emcrisostomo/fswatch)
   * `fswatch -0 -l 0.1 -e '\.git' . | xargs -0 -n 1`
