@@ -8,6 +8,9 @@
 ### sassc
 * [makefile for sassc](https://gist.github.com/unders/42c985af2b0388e2c0f3)
 
+### 
+[Entr - Run arbitrary commands when files change](http://entrproject.org)
+
 ### Real examples
 * [cockroachdb/Makefile](https://github.com/cockroachdb/cockroach/blob/master/Makefile)
 
