@@ -5,6 +5,9 @@
 ### Makefiles
 * [algorithms/Makefile](https://github.com/rdio/algorithms/blob/master/Makefile)
 
+### sassc
+* [makefile for sassc](https://gist.github.com/unders/42c985af2b0388e2c0f3)
+
 ### Real examples
 * [cockroachdb/Makefile](https://github.com/cockroachdb/cockroach/blob/master/Makefile)
 
