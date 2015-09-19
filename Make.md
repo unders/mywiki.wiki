@@ -8,7 +8,7 @@
 ### sassc
 * [makefile for sassc](https://gist.github.com/unders/42c985af2b0388e2c0f3)
 
-### 
+### Entr
 [Entr - Run arbitrary commands when files change](http://entrproject.org)
 
 ### Real examples
