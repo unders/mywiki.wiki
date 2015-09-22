@@ -2,6 +2,7 @@
 ### Linux
 * [how-to-install-linux-on-a-chromebook-and-unlock-its-ful](http://lifehacker.com/how-to-install-linux-on-a-chromebook-and-unlock-its-ful-509039343)
 * [Crouton Installation Guide: Updated for Broadwell Core i5/i7 Chromebooks (Pixel / Chromebook 15 / C910)](http://www.voltron00x.com/?p=1091)
+* [state-of-developing-on-a-chromebook](http://matthewphillips.info/posts/state-of-developing-on-a-chromebook.html)
 
 ### Web apps
 * [pixlr editor](https://pixlr.com/editor/)
