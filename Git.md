@@ -10,3 +10,8 @@
 * [Thoughtbots Git links](https://learn.thoughtbot.com/git)
 * [git-tip-beautiful-colored-and-readable-output](http://www.leaseweblabs.com/2013/08/git-tip-beautiful-colored-and-readable-output/)
 * [resources-for-learning-git](http://speckyboy.com/2013/06/03/resources-for-learning-git/)
+
+
+```
+git log --oneline --decorate --graph --all
+```
