@@ -1,5 +1,6 @@
 ### Articles
 * [postgresql-magic](http://goto.project-a.com/postgresql-magic/)
+* [in-postgresql-as-in-life-dont-wait-too-long-to-commit](http://blog.lerner.co.il/in-postgresql-as-in-life-dont-wait-too-long-to-commit)
 
 * [10-How-does-CLUSTER-ON-improve-index-performance.html](http://www.postgresonline.com/journal/archives/10-How-does-CLUSTER-ON-improve-index-performance.html)
 * [10-beginner-postgresql-tasks-you-should-know](https://eye.raze.mx/10-beginner-postgresql-tasks-you-should-know)
