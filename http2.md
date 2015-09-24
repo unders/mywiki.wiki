@@ -1,1 +1,1 @@
-* [NGINX_HTTP2_White_Paper_v4  2015/09](https://www.nginx.com/wp-content/uploads/2015/09/NGINX_HTTP2_White_Paper_v4.pdf)
+* [NGINX_HTTP2_White_Paper_v4  - 2015/09](https://www.nginx.com/wp-content/uploads/2015/09/NGINX_HTTP2_White_Paper_v4.pdf)
