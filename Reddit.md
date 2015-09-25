@@ -13,3 +13,7 @@
 
 ### Frameworks
 * [Rails](http://www.reddit.com/r/rails)
+
+
+### News sites
+[lobste.rs](https://lobste.rs/)
