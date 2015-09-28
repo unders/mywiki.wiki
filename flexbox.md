@@ -5,6 +5,7 @@
 * [samplechapter/cheatsheet.html](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
 * [Mozilla - CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes)
 * [Flexbox playground](http://the-echoplex.net/flexyboxes/)
+* [visual-guide-to-css3-flexbox-flexbox-playground](https://scotch.io/demos/visual-guide-to-css3-flexbox-flexbox-playground)
 * [flexplorer](http://bennettfeely.com/flexplorer/)
 * [a-guide-to-flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 * [2015/08/flexible-future-for-web-design-with-flexbox](http://www.smashingmagazine.com/2015/08/flexible-future-for-web-design-with-flexbox/)
