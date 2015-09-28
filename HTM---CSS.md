@@ -28,6 +28,11 @@
 * [Web starter kit ](https://github.com/google/web-starter-kit)
 * [Web Starter Kit](https://developers.google.com/web/starter-kit/)
 
+
+### Icons
+* [glyphicons](http://glyphicons.com/)
+* [entypo](http://entypo.com/)
+
 ### HTML5 
 * [HTML5 resources on Mozilla](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
 * [http://platform.html5.org/](http://platform.html5.org/)
