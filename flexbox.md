@@ -7,3 +7,4 @@
 * [Flexbox playground](http://the-echoplex.net/flexyboxes/)
 * [flexplorer](http://bennettfeely.com/flexplorer/)
 * [a-guide-to-flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [2015/08/flexible-future-for-web-design-with-flexbox](http://www.smashingmagazine.com/2015/08/flexible-future-for-web-design-with-flexbox/)
