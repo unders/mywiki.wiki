@@ -8,3 +8,4 @@
 * [flexplorer](http://bennettfeely.com/flexplorer/)
 * [a-guide-to-flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 * [2015/08/flexible-future-for-web-design-with-flexbox](http://www.smashingmagazine.com/2015/08/flexible-future-for-web-design-with-flexbox/)
+* [a-visual-guide-to-css3-flexbox-properties](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
