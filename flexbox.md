@@ -14,6 +14,7 @@
 * [2015/08/flexible-future-for-web-design-with-flexbox](http://www.smashingmagazine.com/2015/08/flexible-future-for-web-design-with-flexbox/)
 * [a-visual-guide-to-css3-flexbox-properties](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
 * [Building with flexbox](http://callmenick.com/post/flexbox-examples)
+* [using-flexbox-today](http://chriswrightdesign.com/experiments/using-flexbox-today)
 
 ### Books
 * [leanpub.com/flexbox-website](https://leanpub.com/flexbox-website)
