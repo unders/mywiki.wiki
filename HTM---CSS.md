@@ -5,6 +5,8 @@
 * [pleeease.io](http://pleeease.io/)
 * []()
 
+### Templates
+*[U.S. Web Design Standards](https://playbook.cio.gov/designstandards/getting-started/)
 
 ### Themes
 * [setbootstrap](http://setbootstrap.com/)
