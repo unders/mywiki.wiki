@@ -1,5 +1,5 @@
 ## El Capitan
-*[El Capitan](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/El_Capitan_and_Homebrew.md#if-usrlocal-does-not-exist)
+* [El Capitan](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/El_Capitan_and_Homebrew.md#if-usrlocal-does-not-exist)
 
 
 * [Yosemite Installation Guide](https://gist.github.com/unders/8e8b1f7943029c54f318)
