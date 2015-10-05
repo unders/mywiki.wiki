@@ -1,3 +1,6 @@
+### Other
+* [2015/09/28/web-design-standards](https://18f.gsa.gov/2015/09/28/web-design-standards/)
+
 ### Templates
 * [material-design-lite](https://github.com/google/material-design-lite)
 
