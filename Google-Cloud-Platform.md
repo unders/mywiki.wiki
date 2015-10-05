@@ -2,6 +2,7 @@
 * [googlecloudplatform](http://googlecloudplatform.blogspot.se/)
 
 #### App engine
+* [Managed VMs vs app engine ??](https://cloud.google.com/appengine/docs/go/managed-vms/)
 * [appengine/docs](https://cloud.google.com/appengine/docs)
 * [appengine/fetures](https://cloud.google.com/appengine/features/)
 
