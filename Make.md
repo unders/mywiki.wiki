@@ -2,6 +2,9 @@
 * [building-javascript-projects-with-make](https://blog.jcoglan.com/2014/02/05/building-javascript-projects-with-make/)
 * [Automatic-Variables](http://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html)
 
+### GO
+* [a-makefile-for-golang-cli-tools](https://ariejan.net/2015/10/03/a-makefile-for-golang-cli-tools/)
+
 ### Makefiles
 * [algorithms/Makefile](https://github.com/rdio/algorithms/blob/master/Makefile)
 
