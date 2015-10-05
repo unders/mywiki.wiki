@@ -3,6 +3,7 @@
 
 #### App engine
 * [appengine/docs](https://cloud.google.com/appengine/docs)
+* [appengine/fetures](https://cloud.google.com/appengine/features/)
 
 ### Containers
 * [Docker machine and Google Cloud](https://www.youtube.com/watch?v=rzu4twDvXXs)
