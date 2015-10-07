@@ -1,3 +1,5 @@
+* [golangprojects](http://golangprojects.com/)
+
 ### Chat
 * [gophers.slack](https://gophers.slack.com/messages/general/)
 * [go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet)
