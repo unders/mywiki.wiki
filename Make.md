@@ -5,6 +5,7 @@
 * [Functions.html](https://www.gnu.org/software/make/manual/html_node/Functions.html)
 * [Special-Targets.html](https://www.gnu.org/software/make/manual/html_node/Special-Targets.html)
 * [The ultimate frontend tool](https://algorithms.rdio.com/post/make/)
+* [using-gnu-make-front-end-development-build-tool](http://www.sitepoint.com/using-gnu-make-front-end-development-build-tool/)
 
 ### GO
 * [a-makefile-for-golang-cli-tools](https://ariejan.net/2015/10/03/a-makefile-for-golang-cli-tools/)
