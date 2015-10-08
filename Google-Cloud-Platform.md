@@ -14,7 +14,7 @@
 * [docs/videos](https://cloud.google.com/docs/videos)
 
 ### Go
-* [Go helo world and bookshelf](https://cloud.google.com/go/)
+* [Get up and running with Go on Google Cloud Platform](https://cloud.google.com/go/)
 * [go/gettingstarted/introduction](https://cloud.google.com/appengine/docs/go/gettingstarted/introduction)
 
 ### Images
