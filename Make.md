@@ -14,6 +14,7 @@
 
 ### Makefiles
 * [algorithms/Makefile](https://github.com/rdio/algorithms/blob/master/Makefile)
+* [An Gist of using Make instead of Grunt for fast, simple and maintainable front-end asset compilation.](https://gist.github.com/toolmantim/6200029)
 
 ### sassc
 * [makefile for sassc](https://gist.github.com/unders/42c985af2b0388e2c0f3)
