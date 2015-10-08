@@ -8,6 +8,7 @@
 * [Special-Targets.html](https://www.gnu.org/software/make/manual/html_node/Special-Targets.html)
 * [The ultimate frontend tool](https://algorithms.rdio.com/post/make/)
 * [using-gnu-make-front-end-development-build-tool](http://www.sitepoint.com/using-gnu-make-front-end-development-build-tool/)
+* [2015/04/11-frontend-builds-with-makefiles](http://west.io/post/2015/04/11-frontend-builds-with-makefiles/)
 
 ### GO
 * [a-makefile-for-golang-cli-tools](https://ariejan.net/2015/10/03/a-makefile-for-golang-cli-tools/)
