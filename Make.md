@@ -23,6 +23,9 @@
 ### Entr
 * [Entr - Run arbitrary commands when files change](http://entrproject.org)
 
+### Browsersync
+* [browsersync](http://www.browsersync.io/docs/command-line/)
+
 ### Real examples
 * [cockroachdb/Makefile](https://github.com/cockroachdb/cockroach/blob/master/Makefile)
 
