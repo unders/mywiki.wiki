@@ -3,6 +3,7 @@
 * [The Design and Implementation of Open vSwitch](http://benpfaff.org/papers/ovs.pdf)
 * [sdn-nfv-introduction](http://www.slideshare.net/ThomasGraf5/sdn-nfv-introduction)
 * [tree/master/tutorial](https://github.com/openvswitch/ovs/tree/master/tutorial)
+* [blob/master/FAQ.md](https://github.com/openvswitch/ovs/blob/master/FAQ.md)
 
 ### Keywords
 - megaflow
