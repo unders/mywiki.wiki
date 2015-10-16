@@ -17,3 +17,6 @@
 
 ### News sites
 [lobste.rs](https://lobste.rs/)
+
+### CLone
+* [ovs-discuss-open-vswitch-performance-with-udp-traffic](http://discuss.openvswitch.narkive.com/UPsuZAh5/ovs-discuss-open-vswitch-performance-with-udp-traffic)
