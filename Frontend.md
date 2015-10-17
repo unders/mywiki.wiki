@@ -24,6 +24,12 @@
 ### Extend components with modifier classes
 * When an existing component needs to look slightly different in a certain context, create a modifier class to extend it.
 
+### Organize Your CSS Into a Logical Structure
+* **Base** consists of reset rules and element defaults. 
+* **Layout** is for positioning of site-wide elements as well as generic layout helpers like grid systems.
+* **Modules** are reusable visual elements, and 
+* **state** refers to styling that can be toggled on or off via JavaScript.
+
 ### Books
 * [frontendhandbook](http://www.frontendhandbook.com/)
 
