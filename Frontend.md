@@ -80,6 +80,26 @@ Example
 * Never use a mixin if you’re not passing an argument. Mixins without arguments are much better used as templates which can be extended.
 * Never use @extend on a selector that isn’t a single class. It doesn’t make sense from a design perspective and it bloats the compiled CSS.
 * Never use @extend for UI components in component modifier rules because you lose the inheritance chain (more on this in a bit).
+* As a general rule, I never extend UI components or anything that I might want to know the type of later. This is what templates are for and another way to help distinguish between templates and components. A template is something you wouldn’t ever need to target in your application logic, and therefore can be safely extended with a preprocessor.
+
+````
+.modal {
+  @extend %dialog;
+  @extend %drop-shadow;
+  @extend %statically-centered;
+  /* other modal styles */
+}
+
+.modal__close {
+  @extend %dialog__close;
+  /* other close button styles */
+}
+
+.modal__header {
+  @extend %background-gradient;
+  /* other modal header styles */
+}
+```
 
 ## Component vs template
 To provide a concrete example, a component might be a modal dialog box. The modal might have the site’s signature background gradient in the header, it might have a drop shadow around it, it might have a close button in the top right corner, and it might be positioned fixed and centered vertically and horizontally. Each of these four patterns might be used again and again all over the site, so you wouldn’t want to have to recode those patterns each time. As such they’re all templates, and together they comprise the modal component.
