@@ -18,6 +18,9 @@
 * In general, components should define how they look, but not their layout or position.
 * Layout and position should be handled by either a separate layout class or a separate container element.
 
+### Namespace your classes
+* Namespacing your classes keeps your components self-contained and modular.
+
 ### Books
 * [frontendhandbook](http://www.frontendhandbook.com/)
 
