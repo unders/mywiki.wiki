@@ -32,7 +32,8 @@
 * **state** refers to styling that can be toggled on or off via JavaScript.
 
 ### Use Classes For Styling And Styling Only
-* My recommendation is to give all non-styled classes a prefix. I use .js- for JavaScript 
+* My recommendation is to give all non-styled classes a prefix. I use `.js-` for JavaScript.
+* All classes without a prefix are for styling and styling only.
 
 
 ## Component vs template
