@@ -5,6 +5,7 @@
 ### Guidelines
 * The best approach that I’ve found is for the CSS to assume as little HTML structure as possible.
 * The CSS should define how a set of visual elements look and (in order to minimize coupling with the HTML) those elements should look as they’re defined regardless of where they appear in the HTML
+* If a certain component needs to look different in a different scenario, it should be called something different and it’s the HTML’s responsibility to call it that.
 
 ### Books
 * [frontendhandbook](http://www.frontendhandbook.com/)
