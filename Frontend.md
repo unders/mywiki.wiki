@@ -35,6 +35,32 @@
 * My recommendation is to give all non-styled classes a prefix. I use `.js-` for JavaScript.
 * All classes without a prefix are for styling and styling only.
 
+### Name your classes with a logical structure
+
+````
+# Templates Rules (using Sass placeholders)
+%template-name { }
+%template-name--modifier-name { }
+%template-name__sub-object { }
+%template-name__sub-object--modifier-name { }
+
+# Component Rules
+.component-name { }
+.component-name--modifier-name { }
+.component-name__sub-object { }
+.component-name__sub-object--modifier-name { }
+
+# Layout Rules
+.l-layout-method { }
+.grid { }
+
+# State Rules
+.is-state-type { }
+
+# Non-styled JavaScript Hooks
+.js-action-name { }
+```
+
 
 ## Component vs template
 To provide a concrete example, a component might be a modal dialog box. The modal might have the site’s signature background gradient in the header, it might have a drop shadow around it, it might have a close button in the top right corner, and it might be positioned fixed and centered vertically and horizontally. Each of these four patterns might be used again and again all over the site, so you wouldn’t want to have to recode those patterns each time. As such they’re all templates, and together they comprise the modal component.
