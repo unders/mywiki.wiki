@@ -7,6 +7,7 @@
 * The CSS should define how a set of visual elements look and (in order to minimize coupling with the HTML) those elements should look as they’re defined regardless of where they appear in the HTML
 * If a certain component needs to look different in a different scenario, it should be called something different and it’s the HTML’s responsibility to call it that.
 * The CSS defines what your components look like, and the HTML assigns those looks to the elements on the page. The less the CSS needs to know about the HTML structure the better.
+* In general, components should define how they look, but not their layout or position. Be careful when you see properties like background, color, and font in the same rule as position, width, height, and margin.
 
 ### Books
 * [frontendhandbook](http://www.frontendhandbook.com/)
