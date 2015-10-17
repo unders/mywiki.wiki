@@ -31,6 +31,9 @@
 * **Templates** don’t stand on their own and rarely describe look and feel. Instead, they’re single, repeatable patterns that can be put together to form a component.
 * **state** refers to styling that can be toggled on or off via JavaScript.
 
+### Use Classes For Styling And Styling Only
+* My recommendation is to give all non-styled classes a prefix. I use .js- for JavaScript 
+
 
 ## Component vs template
 To provide a concrete example, a component might be a modal dialog box. The modal might have the site’s signature background gradient in the header, it might have a drop shadow around it, it might have a close button in the top right corner, and it might be positioned fixed and centered vertically and horizontally. Each of these four patterns might be used again and again all over the site, so you wouldn’t want to have to recode those patterns each time. As such they’re all templates, and together they comprise the modal component.
