@@ -8,6 +8,7 @@
 * If a certain component needs to look different in a different scenario, it should be called something different and it’s the HTML’s responsibility to call it that.
 * The CSS defines what your components look like, and the HTML assigns those looks to the elements on the page. The less the CSS needs to know about the HTML structure the better.
 * In general, components should define how they look, but not their layout or position. Be careful when you see properties like background, color, and font in the same rule as position, width, height, and margin.
+* Layout and position should be handled by either a **separate layout class or a separate container element**. (Remember that to effectively separate content from presentation it’s often essential to separate content from its container.)
 
 ### Books
 * [frontendhandbook](http://www.frontendhandbook.com/)
