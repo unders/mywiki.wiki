@@ -11,6 +11,9 @@
 * Layout and position should be handled by either a **separate layout class or a separate container element**. (Remember that to effectively separate content from presentation it’s often essential to separate content from its container.)
 
 ## Best practices
+### Be intentional
+* Applying classes directly to the elements you want to style is the best way to keep your CSS predictable
+
 ### Separate your concerns
 * In general, components should define how they look, but not their layout or position.
 * Layout and position should be handled by either a separate layout class or a separate container element.
