@@ -10,6 +10,11 @@
 * In general, components should define how they look, but not their layout or position. Be careful when you see properties like background, color, and font in the same rule as position, width, height, and margin.
 * Layout and position should be handled by either a **separate layout class or a separate container element**. (Remember that to effectively separate content from presentation it’s often essential to separate content from its container.)
 
+## Best practives
+### Separate your concerns
+* In general, components should define how they look, but not their layout or position.
+* Layout and position should be handled by either a separate layout class or a separate container element.
+
 ### Books
 * [frontendhandbook](http://www.frontendhandbook.com/)
 
