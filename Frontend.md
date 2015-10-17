@@ -27,9 +27,9 @@
 ### Organize Your CSS Into a Logical Structure
 * **Base** consists of reset rules and element defaults. 
 * **Layout** is for positioning of site-wide elements as well as generic layout helpers like grid systems.
-* **Modules** (components) are reusable visual elements, and 
+* **Components** (often called modules) are reusable standalone visual elements.
+* **Templates** don’t stand on their own and rarely describe look and feel. Instead, they’re single, repeatable patterns that can be put together to form a component.
 * **state** refers to styling that can be toggled on or off via JavaScript.
 
 ### Books
 * [frontendhandbook](http://www.frontendhandbook.com/)
-
