@@ -21,6 +21,9 @@
 ### Namespace your classes
 * Namespacing your classes keeps your components self-contained and modular.
 
+### Extend components with modifier classes
+* When an existing component needs to look slightly different in a certain context, create a modifier class to extend it.
+
 ### Books
 * [frontendhandbook](http://www.frontendhandbook.com/)
 
