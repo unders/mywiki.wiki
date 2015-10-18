@@ -1,0 +1,1 @@
+* [friends](http://moose-team.github.io/friends/)
