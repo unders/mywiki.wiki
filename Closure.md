@@ -7,3 +7,4 @@
 * [Closure tools](http://closureplease.com/tools/)
 * [plovr all closure lib class](http://plovr.com/jsdoc/index.html)
 * [plovr tool](http://plovr.com/docs.html)
+* [google-closure-and-jquery-side-by-side](http://engineering.monetate.com/2012/05/15/google-closure-and-jquery-side-by-side/)
