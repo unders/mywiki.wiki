@@ -5,14 +5,17 @@
 * [material-design-lite](https://github.com/google/material-design-lite)
 * [materialize](http://dogfalo.github.io/materialize/index.html)
 
+### Spec
+* [Material-design components](http://www.google.com/design/spec/components/text-fields.html#text-fields-multi-line-text-field)
+* [material-design/introduction.html](http://www.google.com/design/spec/material-design/introduction.html)
+
+
 ### starter kit
 * [Github google/web-starter-kit](https://github.com/google/web-starter-kit)
 * [web/starter-kit](https://developers.google.com/web/starter-kit/)
 * [web-starter-kit-extras](https://github.com/google/web-starter-kit-extras)
 * [web/fundamentals/](https://developers.google.com/web/fundamentals/)
 
-### Spec
-* [material-design/introduction.html](http://www.google.com/design/spec/material-design/introduction.html)
 
 #### Icons
 * [material-design-icons](https://github.com/google/material-design-icons)
