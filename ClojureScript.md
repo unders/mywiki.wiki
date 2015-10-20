@@ -1,5 +1,6 @@
 ### Doc
 * [cheatsheet](http://cljs.info/cheatsheet/)
+* [clojurescript/web/synonym.html](https://kanaka.github.io/clojurescript/web/synonym.html)
 
 ### Books
 * [clojurescript-unraveled](http://funcool.github.io/clojurescript-unraveled/)
