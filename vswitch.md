@@ -6,6 +6,7 @@
 * [blob/master/FAQ.md](https://github.com/openvswitch/ovs/blob/master/FAQ.md)
 * [I ran "ovs-ofctl add-flow br0 nw_dst=192.168.0.1,actions=drop"](https://github.com/openvswitch/ovs/blob/master/FAQ.md#q-i-ran-ovs-ofctl-add-flow-br0-nw_dst19216801actionsdrop)
 * [ovn-architecture.7.html](http://openvswitch.org/support/dist-docs/ovn-architecture.7.html)
+* [OpenStack-131107.pdf](http://openvswitch.org/slides/OpenStack-131107.pdf)
 
 ### Keywords
 - megaflow
