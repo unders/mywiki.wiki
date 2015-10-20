@@ -3,6 +3,7 @@
 
 ### Templates
 * [material-design-lite](https://github.com/google/material-design-lite)
+* [materialize](http://dogfalo.github.io/materialize/index.html)
 
 ### starter kit
 * [Github google/web-starter-kit](https://github.com/google/web-starter-kit)
