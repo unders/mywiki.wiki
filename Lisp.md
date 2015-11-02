@@ -17,3 +17,8 @@
 * [The Reasoned Schemer](http://mitpress.mit.edu/books/reasoned-schemer)
 * [online pdf: essentials_of_programming_languages_friedman](http://dl.taq.ir/computer/essentials_of_programming_languages_friedman.pdf)
 * [Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/)
+
+
+### Go
+[gisp](https://github.com/jcla1/gisp)
+[lexical scanning in Go](http://cuddle.googlecode.com/hg/talk/lex.html#title-slide)
