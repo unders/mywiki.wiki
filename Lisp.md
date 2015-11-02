@@ -20,5 +20,5 @@
 
 
 ### Go
-[gisp](https://github.com/jcla1/gisp)
-[lexical scanning in Go](http://cuddle.googlecode.com/hg/talk/lex.html#title-slide)
+* [gisp](https://github.com/jcla1/gisp)
+* [lexical scanning in Go](http://cuddle.googlecode.com/hg/talk/lex.html#title-slide)
