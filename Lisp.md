@@ -25,3 +25,4 @@
 * [text/template/parse/lex.go](https://github.com/golang/go/blob/master/src/text/template/parse/lex.go)
 * [Lexical Scanning in Go - Rob Pike](https://www.youtube.com/watch?v=HxaD_trXwRE)
 * [Notes on How Parsers and Compilers Work](http://parsingintro.sourceforge.net/)
+* [Mal is a Clojure inspired Lisp interpreter.](https://github.com/kanaka/mal)
