@@ -17,6 +17,7 @@
 * [The Reasoned Schemer](http://mitpress.mit.edu/books/reasoned-schemer)
 * [online pdf: essentials_of_programming_languages_friedman](http://dl.taq.ir/computer/essentials_of_programming_languages_friedman.pdf)
 * [Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/)
+* [Lisp in Small Pieces](http://www.amazon.com/Lisp-Small-Pieces-Christian-Queinnec/dp/0521545668)
 
 
 ### Go
