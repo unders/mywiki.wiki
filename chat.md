@@ -7,3 +7,8 @@
 
 ## Go
 * http://talks.golang.org/2012/chat.slide#32
+
+
+### Tools
+* [electron.atom](http://electron.atom.io/)
+* [flutter.io](http://flutter.io/faq/)
