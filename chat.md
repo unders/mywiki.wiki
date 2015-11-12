@@ -1,6 +1,8 @@
 ### chat
 * [friends](http://moose-team.github.io/friends/)
 * [mattermost](https://github.com/mattermost/platform)
+* [groupme](https://groupme.com/)
+* [Cord Voice instead of Text](https://cord.im/)
 
 ## IRC
 * https://github.com/42wim/matterbridge
@@ -18,4 +20,5 @@
 
 ### Links
 * [Building Cord with Go](https://medium.com/google-cloud/more-development-less-operations-1ec4ab2d6cff)
-* [Cord Voice instead of Text](https://cord.im/)
+
+* [50-free-apps-to-make-you-an-incredibly-productive-person](http://www.fastcompany.com/3052243/app-economy/50-free-apps-to-make-you-an-incredibly-productive-person)
