@@ -18,3 +18,4 @@
 
 ### Links
 * [Building Cord with Go](https://medium.com/google-cloud/more-development-less-operations-1ec4ab2d6cff)
+* [Cord Voice instead of Text](https://cord.im/)
