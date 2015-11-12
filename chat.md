@@ -15,3 +15,6 @@
 
 ### Features
 * [Paper - dropbox-paper-team-collaboration-tools](http://www.engadget.com/2015/10/15/dropbox-paper-team-collaboration-tools/)
+
+### Links
+* [Building Cord with Go](https://medium.com/google-cloud/more-development-less-operations-1ec4ab2d6cff)
