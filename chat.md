@@ -3,6 +3,7 @@
 * [mattermost](https://github.com/mattermost/platform)
 * [groupme](https://groupme.com/)
 * [Cord Voice instead of Text](https://cord.im/)
+* [rocket.chat](https://rocket.chat/)
 
 ## IRC
 * https://github.com/42wim/matterbridge
