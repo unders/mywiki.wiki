@@ -5,9 +5,6 @@
 * [Cord Voice instead of Text](https://cord.im/)
 * [rocket.chat](https://rocket.chat/)
 
-## IRC
-* https://github.com/42wim/matterbridge
-
 ## Go
 * http://talks.golang.org/2012/chat.slide#32
 
@@ -25,3 +22,4 @@
 ### Links
 * [Building Cord with Go](https://medium.com/google-cloud/more-development-less-operations-1ec4ab2d6cff)
 * [50-free-apps-to-make-you-an-incredibly-productive-person](http://www.fastcompany.com/3052243/app-economy/50-free-apps-to-make-you-an-incredibly-productive-person)
+* https://github.com/42wim/matterbridge
