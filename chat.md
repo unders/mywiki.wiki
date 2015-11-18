@@ -19,6 +19,10 @@
 ### Inspiration
 * [Google inbox](inbox.google.com)
 
+### Web
+* [instant-loading-web-apps-with-an-application-shell-architecture-7c0c2f10c73](https://medium.com/@addyosmani/instant-loading-web-apps-with-an-application-shell-architecture-7c0c2f10c73)
+* [2015/06/progressive-apps-escaping-tabs-without-losing-our-soul](https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/)
+
 ### Links
 * [Building Cord with Go](https://medium.com/google-cloud/more-development-less-operations-1ec4ab2d6cff)
 * [50-free-apps-to-make-you-an-incredibly-productive-person](http://www.fastcompany.com/3052243/app-economy/50-free-apps-to-make-you-an-incredibly-productive-person)
