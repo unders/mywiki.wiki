@@ -19,6 +19,9 @@
 * [Stupid Gopher Tricks / slide#37 / subprocess tests](https://talks.golang.org/2015/tricks.slide#37)
 * [gRPC Go](https://talks.golang.org/2015/gotham-grpc.slide#1)
 
+### Idioms
+* [sorting by implement sort.Interface](https://golang.org/src/sort/sort.go?s=5371:5390#L223)
+
 ### Developer Tools
 * [Quality pipeline for Go projects](https://medium.com/@jgautheron/quality-pipeline-for-go-projects-497e34d6567)
 * [golang-tools-comprehension](http://blog.ralch.com/tutorial/golang-tools-comprehension/)
