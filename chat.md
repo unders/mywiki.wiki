@@ -4,6 +4,7 @@
 * [groupme](https://groupme.com/)
 * [Cord Voice instead of Text](https://cord.im/)
 * [rocket.chat](https://rocket.chat/)
+* [software/hipchat](https://www.atlassian.com/software/hipchat)
 
 ### Go
 * http://talks.golang.org/2012/chat.slide#32
