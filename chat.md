@@ -25,6 +25,7 @@
 * [2015/06/progressive-apps-escaping-tabs-without-losing-our-soul](https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/)
 
 ### Links
+ * [The Many Ways of WeChat techcrunch.com](https://news.ycombinator.com/item?id=10634178)
 * [the-many-ways-of-wechat-how-messaging-is-eating-the-world](http://techcrunch.com/2015/11/26/the-many-ways-of-wechat-how-messaging-is-eating-the-world/)
 * [Building Cord with Go](https://medium.com/google-cloud/more-development-less-operations-1ec4ab2d6cff)
 * [50-free-apps-to-make-you-an-incredibly-productive-person](http://www.fastcompany.com/3052243/app-economy/50-free-apps-to-make-you-an-incredibly-productive-person)
