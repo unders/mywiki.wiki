@@ -25,6 +25,9 @@
 * [emergency-elisp](http://steve-yegge.blogspot.se/2008/01/emergency-elisp.html)
 * [an-introduction-to-elisp](http://cjohansen.no/an-introduction-to-elisp)
 
+## Docks
+* [getting-started-with-emacs](http://codingquark.com/getting-started-with-emacs/)
+
 ## Libs
 * [emacs.zeef.com/ehartc](https://emacs.zeef.com/ehartc)
 * [wasamasa/firestarter](https://github.com/wasamasa/firestarter/blob/master/README.rst)
