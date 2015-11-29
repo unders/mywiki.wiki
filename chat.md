@@ -13,6 +13,7 @@
 ### Tools
 * [electron.atom](http://electron.atom.io/)
 * [flutter.io](http://flutter.io/faq/)
+* [pixate](http://www.pixate.com/)
 
 ### Features
 * [Paper - dropbox-paper-team-collaboration-tools](http://www.engadget.com/2015/10/15/dropbox-paper-team-collaboration-tools/)
