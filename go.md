@@ -21,6 +21,7 @@
 
 ### Idioms
 * [sorting by implement sort.Interface](https://golang.org/src/sort/sort.go?s=5371:5390#L223)
+* [bufferpool/bufpool.go](https://github.com/spf13/hugo/blob/master/bufferpool/bufpool.go)
 
 ### Developer Tools
 * [Quality pipeline for Go projects](https://medium.com/@jgautheron/quality-pipeline-for-go-projects-497e34d6567)
