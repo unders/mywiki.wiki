@@ -3,3 +3,4 @@
 * [Building a simple web app in Go Dart and Angular 2]
 (http://www.sanarias.com/blog/615BuildingasimplewebappinGoDartandAngular2)
 * [the-ultimate-guide-to-forms-in-angular-2](http://blog.ng-book.com/the-ultimate-guide-to-forms-in-angular-2/)
+* [2015/10/angular-connect-london](http://juristr.com/blog/2015/10/angular-connect-london/)
