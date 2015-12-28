@@ -9,4 +9,5 @@
 * [nex3/dart-mode](https://github.com/nex3/dart-mode)
 
 ### Videos
- [Videos](https://www.dartlang.org/slides/)
+* [Videos](https://www.dartlang.org/slides/)
+* [Webstorm and Dartlang](https://www.youtube.com/watch?v=v_Ved27E0p0)
