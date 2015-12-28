@@ -1,0 +1,1 @@
+[angular-2-for-react-developers](https://angularclass.com/angular-2-for-react-developers/)
