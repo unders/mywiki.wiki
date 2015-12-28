@@ -1,2 +1,4 @@
 * [angular-2-for-react-developers](https://angularclass.com/angular-2-for-react-developers/)
-* [Building a simple web app in Go Dart and Angular 2](http://www.sanarias.com/blog/615BuildingasimplewebappinGoDartandAngular2)
+* [Building a simple web app in Go Dart and Angular 2]
+(http://www.sanarias.com/blog/615BuildingasimplewebappinGoDartandAngular2)
+* [the-ultimate-guide-to-forms-in-angular-2](http://blog.ng-book.com/the-ultimate-guide-to-forms-in-angular-2/)
