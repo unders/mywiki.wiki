@@ -1,5 +1,6 @@
 * [dartbyexample](http://johnpryan.github.io/dartbyexample/)
 * [tools/pub/package-layout](https://www.dartlang.org/tools/pub/package-layout.html)
+* [real-time-chat-with-dart-and-firebase](https://dart.academy/real-time-chat-with-dart-and-firebase/)
 
 ### Test
 * [dart-lang/test](https://github.com/dart-lang/test)
