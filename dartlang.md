@@ -6,3 +6,6 @@
 
 ### emacs
 * [nex3/dart-mode](https://github.com/nex3/dart-mode)
+
+### Videos
+ [Videos](https://www.dartlang.org/slides/)
