@@ -4,3 +4,6 @@
 (http://www.sanarias.com/blog/615BuildingasimplewebappinGoDartandAngular2)
 * [the-ultimate-guide-to-forms-in-angular-2](http://blog.ng-book.com/the-ultimate-guide-to-forms-in-angular-2/)
 * [2015/10/angular-connect-london](http://juristr.com/blog/2015/10/angular-connect-london/)
+
+### Book
+* [ng-book 2](https://www.ng-book.com/2/)
