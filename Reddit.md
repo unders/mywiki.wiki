@@ -7,7 +7,11 @@
 
 ### Frameworks
 * [angular2](https://www.reddit.com/r/angular2)
+* [angularjs2](https://www.reddit.com/r/angularjs2)
 * [Rails](http://www.reddit.com/r/rails)
+
+### Tools
+* [emacs](https://www.reddit.com/r/emacs)
 
 ### Server
 * [devops](http://www.reddit.com/r/devops)
