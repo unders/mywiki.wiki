@@ -15,6 +15,9 @@
 ### emacs
 * [nex3/dart-mode](https://github.com/nex3/dart-mode)
 
+### Books
+* [dart-example](https://www.packtpub.com/web-development/dart-example)
+
 ### Videos
 * [Videos](https://www.dartlang.org/slides/)
 * [Webstorm and Dartlang](https://www.youtube.com/watch?v=v_Ved27E0p0)
