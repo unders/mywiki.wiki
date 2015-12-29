@@ -1,5 +1,6 @@
 ### Start
 * [latest/guide/](https://angular.io/docs/dart/latest/guide/)
+* [Gittter Chat angular](https://gitter.im/angular/angular)
 
 ### Angular2 / Dartlang
 * [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
