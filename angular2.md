@@ -4,6 +4,11 @@
 ### Angular2 / Dartlang
 * [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
 
+### Testing
+* [Protractor e2e testing](http://angular.github.io/protractor/#/)
+* [protractor-styleguide](https://github.com/CarmenPopoviciu/protractor-styleguide)
+* [angularConnect-protractor-styleguide](https://github.com/CarmenPopoviciu/angularConnect-protractor-styleguide/blob/master/styleguide.md)
+
 ### Doc
 * [docs/dart/latest](https://angular.io/docs/dart/latest/)
 
