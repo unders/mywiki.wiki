@@ -1,9 +1,10 @@
 ### Languages
 * [Golang](http://www.reddit.com/r/golang)
+* [dartlang](https://www.reddit.com/r/dartlang)
 * [Ruby](http://www.reddit.com/r/ruby)
 * [Rust](http://www.reddit.com/r/rust)
 
-### Politiks
+### Politik
 * [chomsky](http://www.reddit.com/r/chomsky)
 
 ### Server
@@ -12,6 +13,7 @@
 * [Docker](http://www.reddit.com/r/docker)
 
 ### Frameworks
+* [angular2](https://www.reddit.com/r/angular2)
 * [Rails](http://www.reddit.com/r/rails)
 
 
