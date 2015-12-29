@@ -9,6 +9,9 @@
 * [protractor-styleguide](https://github.com/CarmenPopoviciu/protractor-styleguide)
 * [angularConnect-protractor-styleguide](https://github.com/CarmenPopoviciu/angularConnect-protractor-styleguide/blob/master/styleguide.md)
 
+### unit testing
+* [ng2-test-seed](https://github.com/juliemr/ng2-test-seed)
+
 ### Doc
 * [docs/dart/latest](https://angular.io/docs/dart/latest/)
 
