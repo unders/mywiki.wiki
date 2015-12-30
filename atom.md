@@ -1,0 +1,1 @@
+* [atom editor](https://atom.io/)
