@@ -2,6 +2,7 @@
 
 ### Golang
 * [supercharging-atom-editor-for-go-development](http://marcio.io/2015/07/supercharging-atom-editor-for-go-development/)
+* [atom-golang-support](http://brianpfeil.com/atom-golang-support/)
 * [packages/go-plus](https://atom.io/packages/go-plus)
 * [packages/autocomplete-go](https://atom.io/packages/autocomplete-go)
 
