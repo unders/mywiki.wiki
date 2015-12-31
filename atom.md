@@ -6,6 +6,9 @@
 * [packages/go-plus](https://atom.io/packages/go-plus)
 * [packages/autocomplete-go](https://atom.io/packages/autocomplete-go)
 
+### Dartlang
+* [dart-atom](http://dart-atom.github.io/dartlang/)
+
 ### Configure
 * [best-atom-text-editor-packages-2015](http://basvdijk.com/best-atom-text-editor-packages-2015/)
 * [15-useful-atom-packages-for-developers](https://codegeekz.com/15-useful-atom-packages-for-developers/)
