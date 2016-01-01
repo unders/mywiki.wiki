@@ -1,6 +1,6 @@
 ### Start
 * [latest/guide/](https://angular.io/docs/dart/latest/guide/)
-* [Gittter Chat angular](https://gitter.im/angular/angular)
+* [Gitter Chat angular](https://gitter.im/angular/angular)
 
 ### Angular2 / Dartlang
 * [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
@@ -17,6 +17,7 @@
 * [docs/dart/latest](https://angular.io/docs/dart/latest/)
 
 ### Articles
+* [Best Resources for Learning Angular2 from Scratch](http://whatpixel.com/learn-angular2-from-scratch/)
 * [quickstart.html](https://angular.io/docs/dart/latest/quickstart.html)
 * [angular-2-for-react-developers](https://angularclass.com/angular-2-for-react-developers/)
 * [Building a simple web app in Go Dart and Angular 2]
