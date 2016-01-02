@@ -1,6 +1,7 @@
 ## Start
 * [tutorials/get-started](https://www.dartlang.org/docs/tutorials/get-started/)
 * [Stagehand](http://stagehand.pub/)
+* [Programmer’s Guide](https://www.dartlang.org/docs/)
 
 ### community
 * [Dartisan - Google+](https://plus.google.com/communities/114566943291919232850)
