@@ -22,5 +22,11 @@
 * [a-modern-guide-to-keynesian-macroeconomics-and-economic-policies](http://www.bokus.com/bok/9780857931597/a-modern-guide-to-keynesian-macroeconomics-and-economic-policies/)
 * [Klarspråk om skatter (Häftad) av Eva-Lena Ahlqvist](http://www.adlibris.com/se/product.aspx?isbn=9186203630)
 
+### Vegetariskt
+* [hjalp-veganer-pa-middag](http://varuhuset.etc.se/product.html/hjalp-veganer-pa-middag?category_id=150)
+* [new-vegan](http://varuhuset.etc.se/product.html/new-vegan?category_id=150)
+* [den-bla-maten](http://varuhuset.etc.se/product.html/den-bla-maten?category_id=150)
+* [mera-vego](http://varuhuset.etc.se/product.html/mera-vego?category_id=150)
+
 ### Kamera
 * [The-Camera-Ansel-Adams-Photography-Book](http://www.amazon.com/Camera-Ansel-Adams-Photography-Book/dp/0821221841)
