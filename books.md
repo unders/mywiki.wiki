@@ -9,6 +9,7 @@
 (http://www.goodreads.com/list/show/264.Books_That_Everyone_Should_Read_At_Least_Once#52036)
 * [Best_Historical_Fiction](http://www.goodreads.com/list/show/15.Best_Historical_Fiction)
 * [A very short introduction to](http://www.fritankesmedja.se/kort-om-serien)
+* [gatesnotes.com/Books](https://www.gatesnotes.com/Books)
 
 ### Books
 
