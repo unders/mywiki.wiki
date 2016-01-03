@@ -5,6 +5,9 @@
 ### Angular2 / Dartlang
 * [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
 
+### Material
+* [ng2-material](https://justindujardin.github.io/ng2-material/)
+
 ### Testing
 * [Protractor e2e testing](http://angular.github.io/protractor/#/)
 * [protractor-styleguide](https://github.com/CarmenPopoviciu/protractor-styleguide)
