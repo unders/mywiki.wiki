@@ -2,6 +2,7 @@
 * [tutorials/get-started](https://www.dartlang.org/docs/tutorials/get-started/)
 * [Stagehand](http://stagehand.pub/)
 * [Programmer’s Guide](https://www.dartlang.org/docs/)
+* [Dart API Reference](https://api.dartlang.org/1.13.1/index.html)
 
 ### community
 * [Dartisan - Google+](https://plus.google.com/communities/114566943291919232850)
