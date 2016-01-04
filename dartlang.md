@@ -4,13 +4,14 @@
 * [Programmer’s Guide](https://www.dartlang.org/docs/)
 * [Dart API Reference](https://api.dartlang.org/1.13.1/index.html)
 
-### community
-* [Dartisan - Google+](https://plus.google.com/communities/114566943291919232850)
-
 ### Tutorial
-* [dartbyexample](http://johnpryan.github.io/dartbyexample/)
+* [github.io/dartbyexample](http://johnpryan.github.io/dartbyexample/)
+* [dartlang.org/dart-by-exampl](https://www.dartlang.org/dart-by-example/)
 * [tools/pub/package-layout](https://www.dartlang.org/tools/pub/package-layout.html)
 * [real-time-chat-with-dart-and-firebase](https://dart.academy/real-time-chat-with-dart-and-firebase/)
+
+### community
+* [Dartisan - Google+](https://plus.google.com/communities/114566943291919232850)
 
 ### Test
 * [dart-lang/test](https://github.com/dart-lang/test)
