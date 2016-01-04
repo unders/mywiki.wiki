@@ -7,8 +7,15 @@
 ### Tutorial
 * [github.io/dartbyexample](http://johnpryan.github.io/dartbyexample/)
 * [dartlang.org/dart-by-exampl](https://www.dartlang.org/dart-by-example/)
+* [dart-lang/dart-samples](https://github.com/dart-lang/dart-samples)
 * [tools/pub/package-layout](https://www.dartlang.org/tools/pub/package-layout.html)
 * [real-time-chat-with-dart-and-firebase](https://dart.academy/real-time-chat-with-dart-and-firebase/)
+
+### Effective Dart
+* [effective-dart/style/](https://www.dartlang.org/effective-dart/style/)
+* [effective-dart/documentation/](https://www.dartlang.org/effective-dart/documentation/)
+* [effective-dart/usage/](https://www.dartlang.org/effective-dart/usage/)
+* [effective-dart/design/](https://www.dartlang.org/effective-dart/design/)
 
 ### community
 * [Dartisan - Google+](https://plus.google.com/communities/114566943291919232850)
