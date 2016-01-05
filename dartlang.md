@@ -4,6 +4,9 @@
 * [Programmer’s Guide](https://www.dartlang.org/docs/)
 * [Dart API Reference](https://api.dartlang.org/1.13.1/index.html)
 
+### Pub
+[pub/package-layout.html](https://www.dartlang.org/tools/pub/package-layout.html)
+
 ### Tutorial
 * [github.io/dartbyexample](http://johnpryan.github.io/dartbyexample/)
 * [dartlang.org/dart-by-exampl](https://www.dartlang.org/dart-by-example/)
