@@ -7,6 +7,7 @@
 ### Pub
 * [Pub Package Layout Conventions](https://www.dartlang.org/tools/pub/package-layout.html)
 * [Pubspec Format](https://www.dartlang.org/tools/pub/pubspec.html)
+* [Glossary of Pub Terms](https://www.dartlang.org/tools/pub/glossary.html)
 
 ### Tutorial
 * [github.io/dartbyexample](http://johnpryan.github.io/dartbyexample/)
