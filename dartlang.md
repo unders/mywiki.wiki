@@ -5,7 +5,7 @@
 * [Dart API Reference](https://api.dartlang.org/1.13.1/index.html)
 
 ### Pub
-[pub/package-layout.html](https://www.dartlang.org/tools/pub/package-layout.html)
+* [pub/package-layout.html](https://www.dartlang.org/tools/pub/package-layout.html)
 
 ### Tutorial
 * [github.io/dartbyexample](http://johnpryan.github.io/dartbyexample/)
