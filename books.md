@@ -1,3 +1,7 @@
+### Programming
+* [The Go Programming Language](http://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing-ebook/dp/B0184N7WWS/)
+
+
 ### A Buddhist Reading List
 * [A_Buddhist_Reading_List](http://www.goodreads.com/list/show/26.A_Buddhist_Reading_List#209574)
 
