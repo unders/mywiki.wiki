@@ -4,3 +4,4 @@
 
 ### Google Cloud Storage
 * [How to Host a Static Website](https://cloud.google.com/storage/docs/website-configuration)
+
