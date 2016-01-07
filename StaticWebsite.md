@@ -4,4 +4,5 @@
 
 ### Google Cloud Storage
 * [How to Host a Static Website](https://cloud.google.com/storage/docs/website-configuration)
+* [JavaScript Example](https://cloud.google.com/storage/docs/json_api/v1/json-api-javascript-samples)
 
