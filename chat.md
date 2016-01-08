@@ -24,6 +24,7 @@
 
 ### Features
 * [Paper - dropbox-paper-team-collaboration-tools](http://www.engadget.com/2015/10/15/dropbox-paper-team-collaboration-tools/)
+* [snapchat-vs-whatsapp - feature comparison](http://versus.com/en/snapchat-vs-whatsapp)
 
 ### Inspiration
 * [Google inbox](inbox.google.com)
