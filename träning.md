@@ -1,0 +1,1 @@
+* [traningsprogram-bas-styrka](http://xn--trnartt-6wad.nu/traningsprogram-bas-styrka/)
