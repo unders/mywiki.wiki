@@ -28,6 +28,9 @@
 ### Inspiration
 * [Google inbox](inbox.google.com)
 
+### Google Cloud Platform
+* [mobile-app-backend-on-cloud-platform](https://cloud.google.com/solutions/mobile/mobile-app-backend-on-cloud-platform)
+
 ### Web
 * [instant-loading-web-apps-with-an-application-shell-architecture-7c0c2f10c73](https://medium.com/@addyosmani/instant-loading-web-apps-with-an-application-shell-architecture-7c0c2f10c73)
 * [2015/06/progressive-apps-escaping-tabs-without-losing-our-soul](https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/)
