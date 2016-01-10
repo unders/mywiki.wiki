@@ -44,6 +44,7 @@
 
 ## Sajter
 * [Börsdata](http://borsdata.se/)
+* [rikatillsammans](https://rikatillsammans.se/blogg/)
 * [Investerarna - Länksamling](http://www.investeraren.se/lankar.shtm)
 * [Placera.nu](http://Placera.nu)
 * [Morningstar](http://morningstar.se/)
