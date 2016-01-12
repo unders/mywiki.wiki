@@ -2,3 +2,5 @@
 * [dwolla](https://www.dwolla.com/)
 * [wealthfront](https://www.wealthfront.com/)
 * [brayola](http://brayola.com/)
+* [rounds](https://www.rounds.com/about/)
+* [soundcloud](https://soundcloud.com/)
