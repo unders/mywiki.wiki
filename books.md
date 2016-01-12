@@ -2,6 +2,10 @@
 * [The Go Programming Language](http://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing-ebook/dp/B0184N7WWS/)
 * [Dart-Programming-Language-Gilad-Bracha](http://www.amazon.com/Dart-Programming-Language-Gilad-Bracha/dp/0321927702/)
 
+### Famous people
+* [david-bowies-list-of-top-100-books](http://www.openculture.com/2013/10/david-bowies-list-of-top-100-books.html)
+* [brian-eno-book-lists](http://www.openculture.com/2015/08/brian-eno-book-lists.html)
+
 ### A Buddhist Reading List
 * [A_Buddhist_Reading_List](http://www.goodreads.com/list/show/26.A_Buddhist_Reading_List#209574)
 
