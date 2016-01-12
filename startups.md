@@ -4,3 +4,4 @@
 * [brayola](http://brayola.com/)
 * [rounds](https://www.rounds.com/about/)
 * [soundcloud](https://soundcloud.com/)
+* [research-unicorn-companies](https://www.cbinsights.com/research-unicorn-companies)
