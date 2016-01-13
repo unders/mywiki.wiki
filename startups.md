@@ -7,3 +7,6 @@
 * [research-unicorn-companies](https://www.cbinsights.com/research-unicorn-companies)
 * [london-startups](https://foundersgrid.com/london-startups)
 * [osper](https://osper.com/)
+
+### Intressant
+* [industrifonden-swedish-tech-funding-report](http://www.slideshare.net/Industrifonden/industrifonden-swedish-tech-funding-report-2015-56916309)
