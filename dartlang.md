@@ -23,6 +23,9 @@
 * [effective-dart/usage/](https://www.dartlang.org/effective-dart/usage/)
 * [effective-dart/design/](https://www.dartlang.org/effective-dart/design/)
 
+### Articles
+* [improving-the-dom](https://www.dartlang.org/articles/improving-the-dom/)
+
 ### community
 * [Dartisan - Google+](https://plus.google.com/communities/114566943291919232850)
 
