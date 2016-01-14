@@ -1,6 +1,7 @@
 ### Programming
 * [The Go Programming Language](http://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing-ebook/dp/B0184N7WWS/)
 * [Dart-Programming-Language-Gilad-Bracha](http://www.amazon.com/Dart-Programming-Language-Gilad-Bracha/dp/0321927702/)
+* [CSS-Secrets-Solutions-Everyday-Problems-ebook](http://www.amazon.com/CSS-Secrets-Solutions-Everyday-Problems-ebook/dp/B0131MQ1NS)
 
 ### Famous people
 * [david-bowies-list-of-top-100-books](http://www.openculture.com/2013/10/david-bowies-list-of-top-100-books.html)
