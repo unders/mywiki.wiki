@@ -42,6 +42,7 @@
 * [autoprefixer_transformer](https://pub.dartlang.org/packages/autoprefixer_transformer)
 * [postcss_transformer](https://pub.dartlang.org/packages/postcss_transformer)
 * [grinder.dart](https://github.com/google/grinder.dart)
+* [sass](https://pub.dartlang.org/packages/sass)
 
 ### Videos
 * [Videos](https://www.dartlang.org/slides/)
