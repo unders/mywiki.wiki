@@ -4,6 +4,9 @@
 * [Making-Sense-CSS-Box-Model](http://www.lynda.com/CSS-tutorials/Making-Sense-CSS-Box-Model/372544-2.html)
 * [thecssworkshop](https://thecssworkshop.com/)
 
+### References
+* [a-guide-to-flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
 ### TOP
 * [w3C -CSS Flexible Box Layout Module Level 1](https://drafts.csswg.org/css-flexbox/)
 * [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox)
