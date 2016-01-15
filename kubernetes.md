@@ -3,6 +3,7 @@
 * [everything-you-wanted-to-know-about-Kubernetes-but-were-afraid-to-ask.html](http://googlecloudplatform.blogspot.se/2015/01/everything-you-wanted-to-know-about-Kubernetes-but-were-afraid-to-ask.html)
 * [what-makes-a-container-cluster.html](http://googlecloudplatform.blogspot.se/2015/01/what-makes-a-container-cluster.html)
 * [kubernetes/docs/roadmap.md](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/roadmap.md)
+* [guestbook-all-in-one.yaml](https://github.com/kubernetes/kubernetes/blob/master/examples/guestbook/all-in-one/guestbook-all-in-one.yaml)
 
 
 ### Books
