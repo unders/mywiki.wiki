@@ -1,4 +1,5 @@
 * [cheat sheet](http://k8s.info/cs.html)
+* [learn-the-kubernetes-key-concepts-in-10-minutes](http://omerio.com/2015/12/18/learn-the-kubernetes-key-concepts-in-10-minutes/)
 * [everything-you-wanted-to-know-about-Kubernetes-but-were-afraid-to-ask.html](http://googlecloudplatform.blogspot.se/2015/01/everything-you-wanted-to-know-about-Kubernetes-but-were-afraid-to-ask.html)
 * [what-makes-a-container-cluster.html](http://googlecloudplatform.blogspot.se/2015/01/what-makes-a-container-cluster.html)
 * [kubernetes/docs/roadmap.md](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/roadmap.md)
