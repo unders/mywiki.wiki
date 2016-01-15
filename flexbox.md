@@ -27,9 +27,10 @@
 
 ### Presentations
 * [2015/12/rachel-andrew-the-new-css-layout](http://www.thedotpost.com/2015/12/rachel-andrew-the-new-css-layout)
-
+* [Content Driven Layouts with Flexbox](https://www.youtube.com/watch?index=3&list=PLfWvsMtBxHo1WqPrBwxq3zc2RDo5HkYwy&utm_campaign=CSS%2BLayout%2BNews&utm_medium=email&utm_source=CSS_Layout_News_24&v=R53ehAOaVpk)
 ### Books
 * [leanpub.com/flexbox-website](https://leanpub.com/flexbox-website)
+
 
 ### Grid
 * [gridbyexample](http://gridbyexample.com/)
