@@ -5,6 +5,7 @@
 * [thecssworkshop](https://thecssworkshop.com/)
 
 ### References
+* [cheatsheet.html](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
 * [a-guide-to-flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 ### TOP
