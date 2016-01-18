@@ -19,8 +19,9 @@
 
 #### Icons
 * [material-design-icons](https://github.com/google/material-design-icons)
+* [material-design-icons](http://google.github.io/material-design-icons/)
 * [material-design-icons preview](http://google.github.io/material-design-icons/)
-
+* [Material icons](https://design.google.com/icons/)
 ### Colors
 * [color-color-palette](http://www.google.com/design/spec/style/color.html#color-color-palette)
 
