@@ -21,6 +21,7 @@
 * [figma](https://www.figma.com/)
 * [pixate](http://www.pixate.com/)
 * [sketchapp](http://www.sketchapp.com/)
+* [Adobe project-comet](http://www.subtraction.com/2015/10/05/project-comet/)
 
 ### Prototype Tools
 * [firebase](https://www.firebase.com/)
