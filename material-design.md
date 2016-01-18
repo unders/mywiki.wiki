@@ -22,6 +22,8 @@
 * [material-design-icons](http://google.github.io/material-design-icons/)
 * [material-design-icons preview](http://google.github.io/material-design-icons/)
 * [Material icons](https://design.google.com/icons/)
+* [System Icons](https://www.google.com/design/spec/style/icons.html#icons-system-icons)
+
 
 ### Colors
 * [color-color-palette](http://www.google.com/design/spec/style/color.html#color-color-palette)
