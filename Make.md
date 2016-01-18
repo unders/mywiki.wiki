@@ -24,6 +24,7 @@
 * [make-frontend-not-war](http://pitak.net/blog/2015/03/15/make-frontend-not-war/)
 * [Replaced Grunt/Gulp with a Makefile](https://gist.github.com/lox/8910898)
 * [building-javascript-projects-with-make](https://blog.jcoglan.com/2014/02/05/building-javascript-projects-with-make/)
+* [makefile-to-minify-js-and-css](http://www.egeek.me/2013/05/04/makefile-to-minify-js-and-css/)
 
 ### Entr
 * [Entr - Run arbitrary commands when files change](http://entrproject.org)
