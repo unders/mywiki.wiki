@@ -25,6 +25,7 @@
 * [Replaced Grunt/Gulp with a Makefile](https://gist.github.com/lox/8910898)
 * [building-javascript-projects-with-make](https://blog.jcoglan.com/2014/02/05/building-javascript-projects-with-make/)
 * [makefile-to-minify-js-and-css](http://www.egeek.me/2013/05/04/makefile-to-minify-js-and-css/)
+* [using-gnu-make-front-end-development-build-tool](http://www.sitepoint.com/using-gnu-make-front-end-development-build-tool/)
 
 ### Entr
 * [Entr - Run arbitrary commands when files change](http://entrproject.org)
