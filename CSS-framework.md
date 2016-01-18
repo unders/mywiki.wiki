@@ -8,4 +8,5 @@
 
 
 ### Themes
-[Dashboard theme](http://themes.getbootstrap.com/products/dashboard)
+* [Dashboard theme](http://themes.getbootstrap.com/products/dashboard)
+* [Marketing theme](http://themes.getbootstrap.com/products/marketing)
