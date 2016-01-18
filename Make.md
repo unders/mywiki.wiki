@@ -22,6 +22,7 @@
 ### sassc
 * [makefile for sassc](https://gist.github.com/unders/42c985af2b0388e2c0f3)
 * [make-frontend-not-war](http://pitak.net/blog/2015/03/15/make-frontend-not-war/)
+* [Replaced Grunt/Gulp with a Makefile](https://gist.github.com/lox/8910898)
 
 ### Entr
 * [Entr - Run arbitrary commands when files change](http://entrproject.org)
