@@ -4,6 +4,7 @@
 * [thenewdefaults colors](http://dudleystorey.github.io/thenewdefaults/)
 * [sass-guidelin.se](http://sass-guidelin.es/)
 * [getting-started-with-sass](https://scotch.io/tutorials/getting-started-with-sass?__s=g6vdrfjvfoqpys7nzgvx)
+* [thesassway](http://www.thesassway.com/)
 
 ### xxx
 * [2015/06/HTML5-Mega-Cheat-Sheet-A4-Print-ready.pdf](http://makeawebsitehub.com/wp-content/uploads/2015/06/HTML5-Mega-Cheat-Sheet-A4-Print-ready.pdf)
