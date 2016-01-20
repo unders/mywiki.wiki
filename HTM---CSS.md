@@ -2,6 +2,7 @@
 * [variables-in-css-architecture](https://www.smashingmagazine.com/2016/01/variables-in-css-architecture)
 * [The-New-Defaults-A-Sass-Color-Thesaurus](http://thenewcode.com/927/The-New-Defaults-A-Sass-Color-Thesaurus)
 * [thenewdefaults colors](http://dudleystorey.github.io/thenewdefaults/)
+* [sass-guidelin.se](http://sass-guidelin.es/)
 
 ### xxx
 * [2015/06/HTML5-Mega-Cheat-Sheet-A4-Print-ready.pdf](http://makeawebsitehub.com/wp-content/uploads/2015/06/HTML5-Mega-Cheat-Sheet-A4-Print-ready.pdf)
