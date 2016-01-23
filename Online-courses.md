@@ -13,6 +13,7 @@
 ### Udacity - startup
 * [how-to-build-a-startup - free](https://www.udacity.com/course/how-to-build-a-startup--ep245)
 * [app-marketing - free](https://www.udacity.com/course/app-marketing--ud719)
+* [tech-entrepreneur-nanodegree - $200 / month](https://www.udacity.com/course/tech-entrepreneur-nanodegree--nd007)
 
 
 ## Cloud Academy
