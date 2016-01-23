@@ -13,7 +13,7 @@
 * [front-end-web-developer-nanodegree - $200 / month](https://www.udacity.com//course/front-end-web-developer-nanodegree--nd001)
 * [Senior Web Developer Nanodegree - $200 / month](https://www.udacity.com//course/senior-web-developer-nanodegree--nd802)
 
-### Udacity Statistics
+### Udacity Data science
 * [Intro to Statistics](https://www.udacity.com/courses/st101)
 
 ### Udacity Computer Networking
