@@ -15,6 +15,7 @@
 
 ### Udacity Computer Networking
 * [Intro to Computer Science](https://www.udacity.com/courses/cs101)
+* [Intro to Algorithms](https://www.udacity.com/courses/cs215)
 * [Computer Networking](https://www.udacity.com/courses/ud436)
 
 ### Udacity - startup
