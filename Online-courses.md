@@ -14,6 +14,7 @@
 * [Senior Web Developer Nanodegree - $200 / month](https://www.udacity.com//course/senior-web-developer-nanodegree--nd802)
 
 ### Udacity Computer Networking
+* [Intro to Computer Science](https://www.udacity.com/courses/cs101)
 * [Computer Networking](https://www.udacity.com/courses/ud436)
 
 ### Udacity - startup
