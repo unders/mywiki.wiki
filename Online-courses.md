@@ -17,6 +17,7 @@
 * [Intro to Computer Science](https://www.udacity.com/courses/cs101)
 * [Intro to Algorithms](https://www.udacity.com/courses/cs215)
 * [Intro to Theoretical Computer Science](https://www.udacity.com/courses/cs313)
+* [Building a Web Browser](https://www.udacity.com/courses/cs262)
 * [Computer Networking](https://www.udacity.com/courses/ud436)
 
 ### Udacity - startup
