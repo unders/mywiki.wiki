@@ -5,6 +5,7 @@
 * [responsive-images, Intermediate - free](https://www.udacity.com/course/responsive-images--ud882)
 * [building-high-conversion-web-forms - free](https://www.udacity.com/course/building-high-conversion-web-forms--ud890)
 * [Browser Rendering Optimization, Advanced, free](https://www.udacity.com/courses/ud860)
+* [Website Performance Optimization, Intermediate - free](https://www.udacity.com/courses/ud884)
 * [Readiness Assessment](https://www.udacity.com/course/viewer#!/c-none/l-3054868886/m-3070388827)
 * [front-end-web-developer-nanodegree - $200 / month](https://www.udacity.com//course/front-end-web-developer-nanodegree--nd001)
 * [Senior Web Developer Nanodegree - $200 / month](https://www.udacity.com//course/senior-web-developer-nanodegree--nd802)
