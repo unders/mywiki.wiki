@@ -5,6 +5,7 @@
 
 ### Tools
 * [placehold.it](http://placehold.it/)
+* [google.com/fonts](https://www.google.com/fonts)
 
 ## 5star
 * [variables-in-css-architecture](https://www.smashingmagazine.com/2016/01/variables-in-css-architecture)
