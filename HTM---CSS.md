@@ -1,5 +1,6 @@
 ### CSS reference
 * [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
+* [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 
 ## 5star
 * [variables-in-css-architecture](https://www.smashingmagazine.com/2016/01/variables-in-css-architecture)
