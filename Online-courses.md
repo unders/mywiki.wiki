@@ -1,3 +1,6 @@
+### Udacity Forum
+* [Forum list](https://discussions.udacity.com/categories)
+
 ### Udacity - webb
 
 * [intro-to-html-and-css, beginner - free](https://www.udacity.com/course/intro-to-html-and-css--ud304)
