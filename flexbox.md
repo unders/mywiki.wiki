@@ -25,6 +25,7 @@
 * [a-visual-guide-to-css3-flexbox-properties](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
 * [Building with flexbox](http://callmenick.com/post/flexbox-examples)
 * [using-flexbox-today](http://chriswrightdesign.com/experiments/using-flexbox-today)
+* [using-modern-css-to-build-a-responsive-image-grid](http://www.sitepoint.com/using-modern-css-to-build-a-responsive-image-grid)
 
 ### Presentations
 * [2015/12/rachel-andrew-the-new-css-layout](http://www.thedotpost.com/2015/12/rachel-andrew-the-new-css-layout)
