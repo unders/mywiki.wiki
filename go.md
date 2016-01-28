@@ -53,6 +53,7 @@
 * [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
 
 ### Libs
+* [httpcheck](https://github.com/ivpusic/httpcheck)
 * [oxtoacart/bpool](https://github.com/oxtoacart/bpool)
 * [Package raw enables reading and writing data at the device driver level for a network interface.](https://github.com/mdlayher/raw)
 * [tools/godep](https://github.com/tools/godep)
