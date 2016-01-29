@@ -44,6 +44,7 @@
 ### Lynda
 * [Web-Design-training-tutorials](http://www.lynda.com/Web-Design-training-tutorials/1376-0.html)
 * [Advanced-Responsive-Layouts-CSS-Flexbox](http://www.lynda.com/CSS-tutorials/Advanced-Responsive-Layouts-CSS-Flexbox/383780-2.html)
+* [Design-Web-Creating-CSS-Only-Navigation-Menus](http://www.lynda.com/CSS-tutorials/Design-Web-Creating-CSS-Only-Navigation-Menus/424044-2.html)
 
 
 ## Cloud Academy
