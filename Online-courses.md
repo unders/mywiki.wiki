@@ -32,6 +32,9 @@
 * [app-marketing - free](https://www.udacity.com/course/app-marketing--ud719)
 * [tech-entrepreneur-nanodegree - $200 / month](https://www.udacity.com/course/tech-entrepreneur-nanodegree--nd007)
 
+### Code Academy
+* [learn/web](https://www.codecademy.com/learn/web)
+
 
 ## Cloud Academy
 * [getting-started-with-docker](https://cloudacademy.com/cloud-computing/courses/getting-started-with-docker)
