@@ -41,6 +41,9 @@
 ### Khan Academy
 * [html-css](https://www.khanacademy.org/computing/computer-programming/html-css)
 
+### Lynda
+* [Web-Design-training-tutorials](http://www.lynda.com/Web-Design-training-tutorials/1376-0.html)
+
 
 ## Cloud Academy
 * [getting-started-with-docker](https://cloudacademy.com/cloud-computing/courses/getting-started-with-docker)
