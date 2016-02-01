@@ -20,6 +20,7 @@
 * [thesassway](http://www.thesassway.com/)
 * [how-css-selectors-work](https://css-tricks.com/how-css-selectors-work/)
 * [Web fundamentals Google](https://developers.google.com/web/fundamentals/?hl=en)
+* [extend-sass-with-postcss](http://ashleynolan.co.uk/blog/extend-sass-with-postcss)
 
 ### xxx
 * [2015/06/HTML5-Mega-Cheat-Sheet-A4-Print-ready.pdf](http://makeawebsitehub.com/wp-content/uploads/2015/06/HTML5-Mega-Cheat-Sheet-A4-Print-ready.pdf)
