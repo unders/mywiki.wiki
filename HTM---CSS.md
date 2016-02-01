@@ -6,6 +6,7 @@
 ### Tools
 * [placehold.it](http://placehold.it/)
 * [google.com/fonts](https://www.google.com/fonts)
+* [zoommyapp](http://zoommyapp.com/)
 
 ## Dev Tools
 * [ios-webkit-debug-proxy](https://github.com/google/ios-webkit-debug-proxy)
