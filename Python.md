@@ -3,6 +3,11 @@
 * [videotutorials/python](http://showmedo.com/videotutorials/python)
 
 
+
+### IDE
+* [rodeo](http://www.yhat.com/products/rodeo))
+
+
 ### Flask
 * [debugging-a-flask-app-running-in-gunicorn](http://stackoverflow.com/questions/8950674/debugging-a-flask-app-running-in-gunicorn)
 * [flask-assets](http://elsdoerfer.name/docs/flask-assets/)
