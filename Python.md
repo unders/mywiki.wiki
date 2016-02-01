@@ -5,7 +5,7 @@
 
 
 ### IDE
-* [rodeo](http://www.yhat.com/products/rodeo))
+* [rodeo](http://www.yhat.com/products/rodeo)
 
 
 ### Flask
