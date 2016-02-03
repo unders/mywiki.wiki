@@ -4,8 +4,8 @@
 ### Udacity - webb
 
 * [intro-to-html-and-css, beginner - DONE](https://www.udacity.com/course/intro-to-html-and-css--ud304)
-* [responsive-web-design-fundamentals, Intermediate - Current](https://www.udacity.com/course/responsive-web-design-fundamentals--ud893)
-* [responsive-images, Intermediate - free](https://www.udacity.com/course/responsive-images--ud882)
+* [responsive-web-design-fundamentals, Intermediate - DONE](https://www.udacity.com/course/responsive-web-design-fundamentals--ud893)
+* [responsive-images, Intermediate - CURRENT](https://www.udacity.com/course/responsive-images--ud882)
 * [building-high-conversion-web-forms - free](https://www.udacity.com/course/building-high-conversion-web-forms--ud890)
 * [Mobile Web Development - free](https://www.udacity.com/course/cs256)
 * [Browser Rendering Optimization, Advanced, free](https://www.udacity.com/courses/ud860)
