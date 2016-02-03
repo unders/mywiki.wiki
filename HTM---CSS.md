@@ -52,6 +52,8 @@
 * [Lear to Code HTML & CSS](http://learn.shayhowe.com/html-css/)
 * [Learn to Code Advanced HTML & CSS](http://learn.shayhowe.com/advanced-html-css/)
 * [CSS Tutorials](https://developer.mozilla.org/en-US/docs/Web/CSS/Tutorials)
+* [truncate-string-with-ellipsis](https://css-tricks.com/snippets/css/truncate-string-with-ellipsis/)
+* [multiple-line-ellipsis-css](http://joelsaupe.com/programming/multiple-line-ellipsis-css/)
 
 ### TOP HTML
 * [HTML standard](https://html.spec.whatwg.org/multipage/)
