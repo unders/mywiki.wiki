@@ -1,4 +1,5 @@
 ### News
+* [webinar-qa-docker-networking](http://blog.docker.com/2016/01/webinar-qa-docker-networking)
 * [jasonwilder.com/blog](http://jasonwilder.com/blog/archives/)
 * [docker-news](http://blog.getcrane.com/docker-news)
 * [docker-weekly-archives](http://blog.docker.com/docker-weekly-archives/)
