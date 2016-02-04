@@ -163,6 +163,9 @@
 * [css-alignment-and-sizing-snippets](http://flippinawesome.org/2013/11/25/css-alignment-and-sizing-snippets/)
 * [imitating-calc-fallback-fixed-width-sidebar-in-responsive-layout](http://osvaldas.info/imitating-calc-fallback-fixed-width-sidebar-in-responsive-layout)
 
+### Pictures
+* [png-gif-or-jpeg-which-ones-should-you-use-in-email](https://litmus.com/blog/png-gif-or-jpeg-which-ones-should-you-use-in-email)
+
 ### CSS REM
 * [font-size-with-rem](http://snook.ca/archives/html_and_css/font-size-with-rem)
 * [using-the-golden-ratio-and-rems](http://gregrickaby.com/using-the-golden-ratio-and-rems/)
