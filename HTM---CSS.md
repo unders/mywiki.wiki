@@ -5,6 +5,7 @@
 
 ### Tools
 * [placehold.it](http://placehold.it/)
+* [lorempixel](http://lorempixel.com/)
 * [google.com/fonts](https://www.google.com/fonts)
 * [zoommyapp](http://zoommyapp.com/)
 
