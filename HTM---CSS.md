@@ -10,7 +10,7 @@
 
 ## Dev Tools
 * [ios-webkit-debug-proxy](https://github.com/google/ios-webkit-debug-proxy)
-* [Chrome devtools](https://developer.chrome.com/devtools)
+* [Chrome devtools](https://developers.google.com/web/tools/chrome-devtools/)
 
 ## 5star
 * [variables-in-css-architecture](https://www.smashingmagazine.com/2016/01/variables-in-css-architecture)
