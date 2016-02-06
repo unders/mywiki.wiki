@@ -13,6 +13,7 @@
 * [ios-webkit-debug-proxy](https://github.com/google/ios-webkit-debug-proxy)
 * [Chrome devtools](https://developers.google.com/web/tools/chrome-devtools/)
 * [imagemagick](http://www.imagemagick.org/script/index.php)
+* [imagemagick installer for OSX](http://cactuslab.com/imagemagick/)
 
 ## 5star
 * [variables-in-css-architecture](https://www.smashingmagazine.com/2016/01/variables-in-css-architecture)
