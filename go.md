@@ -107,11 +107,13 @@
 * [influxdb - distributed time series database](http://influxdb.com/)
 * [boltdb/bolt](https://github.com/boltdb/bolt)
 
+
 ### database/sql
 * [gos-database-sql](http://jmoiron.net/blog/gos-database-sql/)
 * [built-in-interfaces](http://jmoiron.net/blog/built-in-interfaces/)
 
 ### Postgres
+* [x0 - reade db schema and generate code](https://github.com/knq/xo)
 * [github.com/lib/pq](http://godoc.org/github.com/lib/pq)
 * [database/sql](http://golang.org/pkg/database/sql/)
 * [go-database-sql](http://go-database-sql.org/)
