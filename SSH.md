@@ -1,6 +1,9 @@
 * [how-to-configure-ssh-and-scp-without-prompting-password](http://www.linuxpathfinder.com/how-to-configure-ssh-and-scp-without-prompting-password/#.UpOYIZHbxSU)
 * [How to set up stress-free SSL on an OS X development machine](https://gist.github.com//jed/6147872)
 
+### Letsencrypt
+* [Generate Free SSL Certs in Go](http://goroutines.com/ssl)
+
 ## Golang
 * [golang-ssh-connection](http://blog.ralch.com/tutorial/golang-ssh-connection/)
 * [ssh-commands-execution-on-hundreds-of-servers-via-go](http://kukuruku.co/hub/golang/ssh-commands-execution-on-hundreds-of-servers-via-go)
