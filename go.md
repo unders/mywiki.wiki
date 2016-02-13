@@ -40,6 +40,9 @@
 ### Browse code
 * [Go Tools: Command -R ](http://gotools.org/)
 
+### CMD
+* [golang-command-line-pipes](http://blog.ralch.com/tutorial/golang-command-line-pipes/)
+
 ### spec
 * [spec](http://golang.org/ref/spec)
 * [gos-declaration-syntax](http://blog.golang.org/gos-declaration-syntax)
