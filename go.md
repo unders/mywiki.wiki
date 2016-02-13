@@ -154,6 +154,7 @@
 [easy-peasy-github-releases-for-go-projects-using-travis](http://loads.pickle.me.uk/2015/08/22/easy-peasy-github-releases-for-go-projects-using-travis/)
 
 ### Articles
+* [Write Shell Scripts in Go](http://goroutines.com/shell)
 * [Go-action-responses](http://openmymind.net/Go-action-responses/)
 * [the-http-handlerfunc-wrapper-technique-in-golang-c60bf76e6124](https://medium.com/@matryer/the-http-handlerfunc-wrapper-technique-in-golang-c60bf76e6124)
 * [introduction-to-go-golang-part-1](http://www.zhubert.com/blog/2014/01/12/introduction-to-go-golang-part-1/)
