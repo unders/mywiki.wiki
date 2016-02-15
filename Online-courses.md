@@ -32,6 +32,9 @@
 * [app-marketing - free](https://www.udacity.com/course/app-marketing--ud719)
 * [tech-entrepreneur-nanodegree - $200 / month](https://www.udacity.com/course/tech-entrepreneur-nanodegree--nd007)
 
+### Udemy
+* [the-complete-guide-to-angular-2](https://www.udemy.com/the-complete-guide-to-angular-2/?couponCode=YOUTUBE_EARLY)
+
 ### Team Treehouse
 * [](https://teamtreehouse.com/tracks/web-design)
 
