@@ -5,5 +5,8 @@
 * [Lever](https://www.lever.co/)
 * [toptal](http://www.toptal.com/)
 
+### Inspiration
+* [lever.co/close.io](https://jobs.lever.co/close.io)
+
 ### Intersting companies
 * [startup/mattermost-spinpunch-inc](https://triplebyte.com/startup/mattermost-spinpunch-inc)
