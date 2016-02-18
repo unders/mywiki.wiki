@@ -4,6 +4,7 @@
 ### Job bords
 * [Lever](https://www.lever.co/)
 * [toptal](http://www.toptal.com/)
+* [Hired](https://hired.com)
 
 ### Inspiration
 * [lever.co/close.io](https://jobs.lever.co/close.io)
