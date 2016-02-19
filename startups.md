@@ -11,5 +11,6 @@
 ### Intressant
 * [startupdocs](http://startupdocs.se/)
 * [STING](http://www.stockholminnovation.com/en/)
-* [](http://www.va.se/nyheter/2014/11/10/maskinerna-tar-over/)
+* [maskinerna-tar-over](http://www.va.se/nyheter/2014/11/10/maskinerna-tar-over/)
 * [industrifonden-swedish-tech-funding-report](http://www.slideshare.net/Industrifonden/industrifonden-swedish-tech-funding-report-2015-56916309)
+* [bitly-shortens-its-business-plan](http://www.fastcompany.com/3033216/innovation-agents/bitly-shortens-its-business-plan)
