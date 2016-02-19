@@ -7,3 +7,4 @@
 * [Run rspec failures from history](https://gist.github.com/unders/6931763)
 * [customize-your-shell-command-prompt](http://blog.taylormcgann.com/2012/06/13/c/)
 * [bash-hackers](http://wiki.bash-hackers.org/doku.php)
+* [bash_cheat_sheet.pdf](http://cli.learncodethehardway.org/bash_cheat_sheet.pdf)
