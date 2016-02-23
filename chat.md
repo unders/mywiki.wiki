@@ -10,6 +10,7 @@
 * [telegram](https://telegram.org/)
 * [actor](https://actor.im/)
 * [whispersystems - Signal](https://whispersystems.org/)
+* [whatsapp](https://www.whatsapp.com/)
 
 ### Go
 * http://talks.golang.org/2012/chat.slide#32
