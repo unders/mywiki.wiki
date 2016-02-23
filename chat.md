@@ -8,6 +8,8 @@
 * [flowdock](https://www.flowdock.com/pricing)
 * [whatsapp-line-snapchat-kik-slack](http://tech.blorge.com/2015/05/26/whatsapp-line-snapchat-kik-slack/66621)
 * [telegram](https://telegram.org/)
+* [actor](https://actor.im/)
+* [whispersystems - Signal](https://whispersystems.org/)
 
 ### Go
 * http://talks.golang.org/2012/chat.slide#32
