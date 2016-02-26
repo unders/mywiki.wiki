@@ -8,3 +8,4 @@
 * [getting-started-gopherjs](https://www.hakkalabs.co/articles/getting-started-gopherjs)
 * [shurcooL/markdownfmt](https://github.com/shurcooL/markdownfmt)
 * [sourcegraph/syntaxhighlight](github.com/sourcegraph/syntaxhighlight)
+* [color-themes-for-google-code-prettify](http://jmblog.github.io/color-themes-for-google-code-prettify/)
