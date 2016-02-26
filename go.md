@@ -71,6 +71,7 @@
 * [jcla1/gisp - Lisp](https://github.com/jcla1/gisp)
 * [Active Open Source Go Projects](http://pansop.com/1008/)
 * [hypersleep/easyssh](https://github.com/hypersleep/easyssh)
+* [influx6/govfx](https://github.com/influx6/govfx)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
