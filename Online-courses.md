@@ -55,6 +55,9 @@
 ### One Month
 * [onemonth](https://onemonth.com)
 
+### Plurasight
+[angular-material-fundamentals](https://www.pluralsight.com/courses/angular-material-fundamentals)
+
 
 ## Cloud Academy
 * [getting-started-with-docker](https://cloudacademy.com/cloud-computing/courses/getting-started-with-docker)
