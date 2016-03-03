@@ -2,3 +2,4 @@
 * [Chapter 12. HTTP/2](http://chimera.labs.oreilly.com/books/1230000000545/ch12.html#HTTP2_PUSH)
 * [2016/02/17/http2-production](https://blog.newrelic.com/2016/02/17/http2-production/)
 * [2016/02/09/http2-best-practices-web-performance](https://blog.newrelic.com/2016/02/09/http2-best-practices-web-performance/)
+* [js-packaging-http2.htm](http://engineering.khanacademy.org/posts/js-packaging-http2.htm)
