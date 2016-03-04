@@ -1,1 +1,2 @@
-[Watch Nelson Mandela's answer to a question about his alliance with Gaddafi](https://www.youtube.com/watch?v=RwwxcVTjt3Q)
+* [Watch Nelson Mandela's answer to a question about his alliance with Gaddafi](https://www.youtube.com/watch?v=RwwxcVTjt3Q)
+* [Nelson Mandela destroys Ted Koppel Part 1](https://www.youtube.com/watch?v=ryO3En-zG68&ebc=ANyPxKq-6N9cQEUlsFl8h6yt_h2Z7Ccp7KFQUeeFyDHAQ4rDGap3WO181nWqpM6r3QBRC1Tk1yWWJy5_qiKhO4mk9pPJndGiLA)
