@@ -1,0 +1,1 @@
+[Watch Nelson Mandela's answer to a question about his alliance with Gaddafi](https://www.youtube.com/watch?v=RwwxcVTjt3Q)
