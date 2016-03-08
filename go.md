@@ -145,6 +145,7 @@
 * [effective_go.html#errors](http://golang.org/doc/effective_go.html#errors)
 
 #### Testing
+* [Property base testing](http://www.quii.co.uk/Property-based%20testing%20in%20Go)
 * [talk-yapc-asia-2015/blob/master/talk.md](https://github.com/bradfitz/talk-yapc-asia-2015/blob/master/talk.md)
 * [writing-table-driven-tests-in-go](http://dave.cheney.net/2013/06/09/writing-table-driven-tests-in-go)
 * [pkg/testing/](http://golang.org/pkg/testing/)
