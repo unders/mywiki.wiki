@@ -9,6 +9,9 @@
 * [google.com/fonts](https://www.google.com/fonts)
 * [zoommyapp](http://zoommyapp.com/)
 
+### Typography
+* [viewport-based-typograph](http://zellwk.com/blog/viewport-based-typography/)
+
 ## Dev Tools
 * [ios-webkit-debug-proxy](https://github.com/google/ios-webkit-debug-proxy)
 * [Chrome devtools](https://developers.google.com/web/tools/chrome-devtools/)
