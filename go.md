@@ -118,9 +118,11 @@
 * [boltdb/bolt](https://github.com/boltdb/bolt)
 
 
+
 ### database/sql
 * [gos-database-sql](http://jmoiron.net/blog/gos-database-sql/)
 * [built-in-interfaces](http://jmoiron.net/blog/built-in-interfaces/)
+* [gorm](http://jinzhu.me/gorm/)
 
 ### Postgres
 * [x0 - reade db schema and generate code](https://github.com/knq/xo)
