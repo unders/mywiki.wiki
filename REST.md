@@ -1,6 +1,7 @@
 ### Open API
 * [openapis.org](https://openapis.org/)
 * [OpenAPI-Specification v2.0](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md)
+* [open-source-integrations](http://swagger.io/open-source-integrations/)
 
 ### JSON
 * [jsonapi](http://jsonapi.org/)
