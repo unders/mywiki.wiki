@@ -34,6 +34,7 @@
 
 ### Udemy
 * [the-complete-guide-to-angular-2](https://www.udemy.com/the-complete-guide-to-angular-2/?couponCode=YOUTUBE_EARLY)
+* [angular-2-with-typescript-for-beginners_15](http://www.promocoupons24.com/2016/03/angular-2-with-typescript-for-beginners_15.html?utm_source=dlvr.it&utm_medium=facebook)
 
 ### Team Treehouse
 * [](https://teamtreehouse.com/tracks/web-design)
