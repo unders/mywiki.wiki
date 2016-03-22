@@ -2,6 +2,9 @@
 * [latest/guide/](https://angular.io/docs/dart/latest/guide/)
 * [Gitter Chat angular](https://gitter.im/angular/angular)
 
+### Polymer
+* [polymer-controls-in-an-angular-2-form-with-dart](https://dart.academy/polymer-controls-in-an-angular-2-form-with-dart/)
+
 ### Angular2 / Dartlang
 * [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
 
