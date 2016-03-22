@@ -3,6 +3,7 @@
 * [Gitter Chat angular](https://gitter.im/angular/angular)
 
 ### Polymer
+* [dart-angular-2-and-polymer-together](https://dart.academy/dart-angular-2-and-polymer-together/)
 * [polymer-controls-in-an-angular-2-form-with-dart](https://dart.academy/polymer-controls-in-an-angular-2-form-with-dart/)
 
 ### Angular2 / Dartlang
