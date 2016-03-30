@@ -2,3 +2,4 @@
 * [golang-database-step-by-step-guide-on.html](http://golang-basic.blogspot.se/2014/06/golang-database-step-by-step-guide-on.html)
 * [sqlitebrowser](http://sqlitebrowser.org/)
 * [five-reasons-you-should-use-sqlite-in-2016](http://charlesleifer.com/blog/five-reasons-you-should-use-sqlite-in-2016/)
+* [Avoid_SQLite_In_Your_Next_Firefox_Feature](https://wiki.mozilla.org/Performance/Avoid_SQLite_In_Your_Next_Firefox_Feature)
