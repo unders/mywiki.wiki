@@ -19,6 +19,9 @@
 * [Stupid Gopher Tricks / slide#37 / subprocess tests](https://talks.golang.org/2015/tricks.slide#37)
 * [gRPC Go](https://talks.golang.org/2015/gotham-grpc.slide#1)
 
+### Performance
+* [a-pattern-for-optimizing-go-2](https://signalfx.com/a-pattern-for-optimizing-go-2/)
+
 ### Idioms
 * [sorting by implement sort.Interface](https://golang.org/src/sort/sort.go?s=5371:5390#L223)
 * [bufferpool/bufpool.go](https://github.com/spf13/hugo/blob/master/bufferpool/bufpool.go)
