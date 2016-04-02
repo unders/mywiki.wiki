@@ -1,5 +1,10 @@
+
+
 * [status](https://status.cloud.google.com/summary)
 * [googlecloudplatform](http://googlecloudplatform.blogspot.se/)
+
+### Resilienance
+* [scalable-and-resilient-apps](https://cloud.google.com/solutions/scalable-and-resilient-apps)
 
 #### App engine
 * [Managed VMs vs app engine ??](https://cloud.google.com/appengine/docs/go/managed-vms/)
