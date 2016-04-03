@@ -1,4 +1,5 @@
-
+### Google hosted libraries
+* [Assets libraries](https://developers.google.com/speed/libraries/#libraries)
 
 * [status](https://status.cloud.google.com/summary)
 * [googlecloudplatform](http://googlecloudplatform.blogspot.se/)
