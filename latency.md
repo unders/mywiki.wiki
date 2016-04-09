@@ -1,0 +1,1 @@
+* [latency-numbers-everyone-should-know](http://softwareyoga.com/latency-numbers-everyone-should-know)
