@@ -102,6 +102,8 @@
 * [Active Open Source Go Projects](http://pansop.com/1008/)
 * [hypersleep/easyssh](https://github.com/hypersleep/easyssh)
 * [influx6/govfx](https://github.com/influx6/govfx)
+* [uitable](https://github.com/gosuri/uitable)
+* [uiprogress](https://github.com/gosuri/uiprogress)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
