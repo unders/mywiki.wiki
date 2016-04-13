@@ -1,5 +1,8 @@
 * [golangprojects](http://golangprojects.com/)
 
+### Deploy
+* [Super simple deployment tool](https://github.com/pressly/sup)
+
 ### Checks
 * [go-staticcheck](https://github.com/dominikh/go-staticcheck)
 * [interfacer](https://github.com/mvdan/interfacer)
