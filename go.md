@@ -12,6 +12,7 @@
 
 ### Performance
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
+* [Basic Hash Ring](https://github.com/gholt/ring/blob/master/BASIC_HASH_RING.md)
 
 ### Chat
 * [gophers.slack](https://gophers.slack.com/messages/general/)
