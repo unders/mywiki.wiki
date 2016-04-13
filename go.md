@@ -8,6 +8,7 @@
 * [goreportcard](https://github.com/gojp/goreportcard)
 * [gotests](https://github.com/tcnksm/gotests)
 * [Bench is a generic latency benchmarking library](https://github.com/tylertreat/bench)
+* [race-detector](http://blog.golang.org/race-detector)
 
 ### Web sockets
 * [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
