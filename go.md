@@ -7,6 +7,7 @@
 * [go-carpet](https://github.com/msoap/go-carpet)
 * [goreportcard](https://github.com/gojp/goreportcard)
 * [gotests](https://github.com/tcnksm/gotests)
+* [Bench is a generic latency benchmarking library](https://github.com/tylertreat/bench)
 
 ### Web sockets
 * [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
@@ -16,6 +17,7 @@
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
 * [Basic Hash Ring](https://github.com/gholt/ring/blob/master/BASIC_HASH_RING.md)
 * [how-to-optimize-garbage-collection-in-go](https://www.cockroachlabs.com/blog/how-to-optimize-garbage-collection-in-go)
+
 
 
 ### Idea
