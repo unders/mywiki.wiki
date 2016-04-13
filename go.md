@@ -2,6 +2,7 @@
 
 ### Checks
 * [go-staticcheck](https://github.com/dominikh/go-staticcheck)
+* [interfacer](https://github.com/mvdan/interfacer)
 
 ### Chat
 * [gophers.slack](https://gophers.slack.com/messages/general/)
