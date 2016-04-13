@@ -4,6 +4,9 @@
 * [go-staticcheck](https://github.com/dominikh/go-staticcheck)
 * [interfacer](https://github.com/mvdan/interfacer)
 
+### Web sockets
+* [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
+
 ### Chat
 * [gophers.slack](https://gophers.slack.com/messages/general/)
 * [go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet)
