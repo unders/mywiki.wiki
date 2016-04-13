@@ -4,6 +4,7 @@
 * [go-staticcheck](https://github.com/dominikh/go-staticcheck)
 * [interfacer](https://github.com/mvdan/interfacer)
 * [leftpad_and_go](https://divan.github.io/posts/leftpad_and_go/)
+* [go-carpet](https://github.com/msoap/go-carpet)
 
 ### Web sockets
 * [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
