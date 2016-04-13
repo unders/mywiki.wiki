@@ -7,6 +7,7 @@
 
 ### Web sockets
 * [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
+* [10M Concurrent Websockets](http://goroutines.com/10m)
 
 ### Chat
 * [gophers.slack](https://gophers.slack.com/messages/general/)
