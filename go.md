@@ -168,6 +168,7 @@
 * [Testable Examples in Go](http://blog.golang.org/examples)
 * [testing-web-apps-in-golang](http://www.markjberger.com/testing-web-apps-in-golang/)
 * [Learning_Golang_with_Testing](http://jordenlowe.com/title/Learning_Golang_with_Testing)
+* [advanced-testing-with-go](https://speakerdeck.com/mitchellh/advanced-testing-with-go)
 
 ### html/template
 * [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
