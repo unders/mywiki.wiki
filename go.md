@@ -87,6 +87,7 @@
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
 * [CodeReviewComments](https://code.google.com/p/go-wiki/wiki/CodeReviewComments)
 * [writing-fast-cache-service-in-go.html](http://allegro.tech/2016/03/writing-fast-cache-service-in-go.html)
+* [returning-stop-cancel-functions-in-golang](https://medium.com/@matryer/returning-stop-cancel-functions-in-golang-6385467658a6#.99iwysgt0)
 
 ## Installation
 * [installing-go-1-4-2-on-ubuntu-trusty](http://www.jeffduckett.com/blog/55096fe3c6b86364cef12da5/installing-go-1-4-2-on-ubuntu-%28trusty%29-14-04.html)
