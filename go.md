@@ -15,6 +15,10 @@
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
 * [Basic Hash Ring](https://github.com/gholt/ring/blob/master/BASIC_HASH_RING.md)
 
+
+### Idea
+* [setting-up-intellij-idea-for-your-first-golang-project](https://rootpd.com/2016/02/04/setting-up-intellij-idea-for-your-first-golang-project/)
+
 ### Chat
 * [gophers.slack](https://gophers.slack.com/messages/general/)
 * [go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet)
