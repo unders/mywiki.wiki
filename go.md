@@ -15,6 +15,7 @@
 * [race-detector](http://blog.golang.org/race-detector)
 * [go-torch - Stochastic flame graph profiler for Go programs](https://github.com/uber/go-torch)
 * [gochecklist](https://github.com/matttproud/gochecklist)
+* [visualising-the-go-garbage-collector](http://dave.cheney.net/2014/07/11/visualising-the-go-garbage-collector)
 
 ### Web sockets
 * [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
