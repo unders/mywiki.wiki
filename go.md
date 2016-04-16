@@ -117,6 +117,7 @@
 * [tools-for-working-with-go-code](https://speakerdeck.com/farslan/tools-for-working-with-go-code)
 * [rtop-monitor](http://www.rtop-monitor.org/)
 * [docker/libchan](https://github.com/docker/libchan)
+* [goquic](http://devsisters.github.io/goquic/)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
