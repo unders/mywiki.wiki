@@ -21,6 +21,7 @@
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
 * [Basic Hash Ring](https://github.com/gholt/ring/blob/master/BASIC_HASH_RING.md)
 * [how-to-optimize-garbage-collection-in-go](https://www.cockroachlabs.com/blog/how-to-optimize-garbage-collection-in-go)
+* [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures)
 
 
 ### Make
