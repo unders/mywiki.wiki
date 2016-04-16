@@ -109,6 +109,7 @@
 
 ### SSH
 * [golang-ssh-connection](http://blog.ralch.com/tutorial/golang-ssh-connection/)
+* [gopheracademy.com/go-and-ssh](https://blog.gopheracademy.com/go-and-ssh)
 
 ### Monitoring
 * [bosun](http://bosun.org/)
