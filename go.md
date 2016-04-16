@@ -230,6 +230,7 @@
 * [215TestingHTTPcachinginGo](http://www.sanarias.com/blog/215TestingHTTPcachinginGo)
 * [unrolled.ca/test-main](https://blog.unrolled.ca/test-main/)
 * [lesser-known-features-go-test](https://splice.com/blog/lesser-known-features-go-test/)
+* [structuring-tests-in-go](https://medium.com/@benbjohnson/structuring-tests-in-go-46ddee7a25c#.3tu59cs6x)
 
 ### html/template
 * [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
