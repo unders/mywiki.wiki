@@ -222,6 +222,7 @@
 * [Property-based testing in Go](http://www.quii.co.uk/Property-based%20testing%20in%20Go)
 * [testing/quick video](https://www.youtube.com/watch?v=P7EzIJZljhY)
 * [bradfitz/talk-yapc-asia-2015/blob/master/talk.md](https://github.com/bradfitz/talk-yapc-asia-2015/blob/master/talk.md)
+* [blog.golang.org/examples](http://blog.golang.org/examples)
 
 ### html/template
 * [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
