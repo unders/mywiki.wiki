@@ -24,6 +24,9 @@
 * [how-to-optimize-garbage-collection-in-go](https://www.cockroachlabs.com/blog/how-to-optimize-garbage-collection-in-go)
 * [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures)
 
+### Stats 
+* [stats](https://github.com/montanaflynn/stats)
+
 
 ### Make
 * [go.mk](https://github.com/albertoleal/features/blob/master/go.mk)
