@@ -16,6 +16,7 @@
 ### Web sockets
 * [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
 * [10M Concurrent Websockets](http://goroutines.com/10m)
+* [wsd - curl for websockets](https://github.com/alexanderGugel/wsd)
 
 ### Performance
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
@@ -99,6 +100,9 @@
 * [How to Write Go Code](http://golang.org/doc/code.html)
 * [effective_go](http://golang.org/doc/effective_go.html)
 * [resources-for-new-go-programmers](http://dave.cheney.net/resources-for-new-go-programmers)
+
+### SSH
+* [golang-ssh-connection](http://blog.ralch.com/tutorial/golang-ssh-connection/)
 
 ### Libs
 * [httpcheck](https://github.com/ivpusic/httpcheck)
