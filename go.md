@@ -115,6 +115,7 @@
 * [uiprogress](https://github.com/gosuri/uiprogress)
 * [xid is a globally unique id generator thought for the web](https://github.com/rs/xid)
 * [tools-for-working-with-go-code](https://speakerdeck.com/farslan/tools-for-working-with-go-code)
+* [rtop-monitor](http://www.rtop-monitor.org/)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
