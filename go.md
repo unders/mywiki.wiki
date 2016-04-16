@@ -108,6 +108,7 @@
 * [influx6/govfx](https://github.com/influx6/govfx)
 * [uitable](https://github.com/gosuri/uitable)
 * [uiprogress](https://github.com/gosuri/uiprogress)
+* [xid is a globally unique id generator thought for the web](https://github.com/rs/xid)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
