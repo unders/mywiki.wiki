@@ -104,6 +104,9 @@
 ### SSH
 * [golang-ssh-connection](http://blog.ralch.com/tutorial/golang-ssh-connection/)
 
+### Monitoring
+* [bosun](http://bosun.org/)
+
 ### Libs
 * [httpcheck](https://github.com/ivpusic/httpcheck)
 * [oxtoacart/bpool](https://github.com/oxtoacart/bpool)
