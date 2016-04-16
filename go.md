@@ -109,6 +109,7 @@
 * [uitable](https://github.com/gosuri/uitable)
 * [uiprogress](https://github.com/gosuri/uiprogress)
 * [xid is a globally unique id generator thought for the web](https://github.com/rs/xid)
+* [tools-for-working-with-go-code](https://speakerdeck.com/farslan/tools-for-working-with-go-code)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
