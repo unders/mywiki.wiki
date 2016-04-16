@@ -56,6 +56,7 @@
 * [Stupid Gopher Tricks / 2015-08-21](https://talks.golang.org/2015/tricks.slide#1)
 * [Stupid Gopher Tricks / slide#37 / subprocess tests](https://talks.golang.org/2015/tricks.slide#37)
 * [gRPC Go](https://talks.golang.org/2015/gotham-grpc.slide#1)
+* [10 things you (probably) don't know about Go](https://talks.golang.org/2012/10things.slide)
 
 ### Performance
 * [a-pattern-for-optimizing-go-2](https://signalfx.com/a-pattern-for-optimizing-go-2/)
