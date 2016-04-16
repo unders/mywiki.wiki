@@ -134,6 +134,7 @@
 * [gomphs - ping](https://github.com/42wim/gomphs)
 * [hashedpassword](https://github.com/jpillora/hashedpassword)
 * [freecache](https://github.com/coocood/freecache)
+* [tablewriter - Generate ASCII table on the fly](https://github.com/olekukonko/tablewriter)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
