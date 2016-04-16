@@ -8,5 +8,8 @@
 ## Tutorial
 * [an-introduction-to-dns-terminology-components-and-concepts](https://www.digitalocean.com/community/tutorials/an-introduction-to-dns-terminology-components-and-concepts)
 
+## Go
+* [golang-build-dynamic-dns-service-go](http://mkaczanowski.com/golang-build-dynamic-dns-service-go/)
+
 ### IP
 * [wiki/Internet_protocol_suite](https://en.wikipedia.org/wiki/Internet_protocol_suite)
