@@ -191,6 +191,7 @@
 * [Learning_Golang_with_Testing](http://jordenlowe.com/title/Learning_Golang_with_Testing)
 * [advanced-testing-with-go](https://speakerdeck.com/mitchellh/advanced-testing-with-go)
 * [Property-based testing in Go](http://www.quii.co.uk/Property-based%20testing%20in%20Go)
+* [testing/quick video](https://www.youtube.com/watch?v=P7EzIJZljhY)
 
 ### html/template
 * [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
