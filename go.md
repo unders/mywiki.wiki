@@ -118,6 +118,7 @@
 * [rtop-monitor](http://www.rtop-monitor.org/)
 * [docker/libchan](https://github.com/docker/libchan)
 * [goquic](http://devsisters.github.io/goquic/)
+* [packet-capture-injection-and-analysis-gopacket](http://devdungeon.com/content/packet-capture-injection-and-analysis-gopacket)
 
 ### Tutorials
 * [howistart Go](http://howistart.org/posts/go/1)
