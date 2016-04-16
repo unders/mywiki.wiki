@@ -20,6 +20,7 @@
 * [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
 * [10M Concurrent Websockets](http://goroutines.com/10m)
 * [wsd - curl for websockets](https://github.com/alexanderGugel/wsd)
+* [websocketd](http://websocketd.com/)
 
 ### Performance
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
