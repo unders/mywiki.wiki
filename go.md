@@ -23,6 +23,8 @@
 * [how-to-optimize-garbage-collection-in-go](https://www.cockroachlabs.com/blog/how-to-optimize-garbage-collection-in-go)
 
 
+### Make
+* [go.mk](https://github.com/albertoleal/features/blob/master/go.mk)
 
 ### Idea
 * [setting-up-intellij-idea-for-your-first-golang-project](https://rootpd.com/2016/02/04/setting-up-intellij-idea-for-your-first-golang-project/)
