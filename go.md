@@ -36,6 +36,7 @@
 ### Make
 * [go.mk](https://github.com/albertoleal/features/blob/master/go.mk)
 * [a-makefile-for-golang-cli-tools](https://ariejan.net/2015/10/03/a-makefile-for-golang-cli-tools)
+* [hgfischer/gomk](https://github.com/hgfischer/gomk)
 
 ### Idea
 * [setting-up-intellij-idea-for-your-first-golang-project](https://rootpd.com/2016/02/04/setting-up-intellij-idea-for-your-first-golang-project/)
