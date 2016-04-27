@@ -216,6 +216,7 @@
 * [effective_go.html#errors](http://golang.org/doc/effective_go.html#errors)
 
 #### Testing
+* [4 testing fucntions](https://github.com/benbjohnson/testing)
 * [2014/testing.slide#1](https://talks.golang.org/2014/testing.slide#1)
 * [Property base testing](http://www.quii.co.uk/Property-based%20testing%20in%20Go)
 * [talk-yapc-asia-2015/blob/master/talk.md](https://github.com/bradfitz/talk-yapc-asia-2015/blob/master/talk.md)
