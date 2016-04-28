@@ -31,8 +31,11 @@ to be redirected to the same Maglev. We use the **GRE** recursion control field 
 * [IPVS for Docker containers](https://www.dropbox.com/s/5fwfgsjeln6wvdl/IPVS%20DockerCon%20EU%202015.pdf?dl=0)
 * [ipvs-for-docker-containers](http://www.slideshare.net/kobolog/ipvs-for-docker-containers)
 
-## ECMP
+### ECMP
 * Network routers distribute packets evenly to the Maglev machines via Equal Cost Multipath (ECMP) 
+
+### Kernel bypass
+* [cloudflare.com/kernel-bypass](https://blog.cloudflare.com/kernel-bypass/)
 
 ### Vulcand 
 * [vulcand doc](http://vulcand.github.io/#documentation)
