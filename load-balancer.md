@@ -18,6 +18,7 @@ the results, the controller decides whether to announce or withdraw all the VIPs
 * The maximum number of packets that Maglev can buffer is the size of the packet pool; beyond that the packets will be dropped by the NIC
 * Assuming the packet pool size is 3000 and the forwarder can process 10Mpps, it takes about 300µs to process all buffered packets. Hence a maximum of 300µs delay may be added to each packet if Maglev is heavily overloaded.
 * For connection-oriented protocols such as TCP, it is critical to send all packets of a connection to the same backend.
+* With these considerations in mind, we developed a **new consistent hashing algorithm**, which we call **Maglev hashing**
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
