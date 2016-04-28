@@ -1,4 +1,7 @@
+### Maglev Google
 * [Maglev: A Fast and Reliable Software Network Load Balancer](http://static.googleusercontent.com/media/research.google.com/sv//pubs/archive/44824.pdf)
+*  Availability and reliability are enhanced as the system provides N+1 redundancy.
+* The system as a whole must also provide connection persistence: packets belonging to the same connection should always be directed to the same service endpoint.
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
