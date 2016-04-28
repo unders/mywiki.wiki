@@ -6,6 +6,7 @@
 * When the router receives a VIP packet, it forwards the packet to one of the Maglev machines in the cluster through **ECMP**, since all Maglev machines announce the VIP with the same cost.
 * When the Maglev machine receives the packet, it selects an endpoint from the set of service endpoints associated with the VIP, and encapsulates the packet using **Generic Routing Encapsulation (GRE)** with the outer IP header destined to the endpoint.
 * We use **Direct Server Return (DSR)** to send responses directly to the router so that Maglev does not need to handle returning packets, which are typically larger in size.
+* Each Maglev machine contains a controller and a forwarder.
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
