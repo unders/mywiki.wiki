@@ -11,7 +11,7 @@
 the results, the controller decides whether to announce or withdraw all the VIPs via BGP
 * The forwarder receives packets from the **NIC (Network Interface Card)**, rewrites them with proper
 **GRE/IP** headers and then sends them back to the NIC. The Linux kernel is not involved in this process
-* Weengineered it to forward packets at line rate – typically **10Gbps** in Google’s clusters today. This translates to 813Kpps (packets per second) for 1500-byte IP packets.
+* Weengineered it to forward packets at line rate – typically **10Gbps** in Google’s clusters today. This translates to 813Kpps (packets per second) for 1500-byte IP packets.  Assuming IP packet size is **100 bytes** on average, the forwarder must be able to process packets at **9.06Mpps**
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
