@@ -19,6 +19,8 @@ the results, the controller decides whether to announce or withdraw all the VIPs
 * Assuming the packet pool size is 3000 and the forwarder can process 10Mpps, it takes about 300µs to process all buffered packets. Hence a maximum of 300µs delay may be added to each packet if Maglev is heavily overloaded.
 * For connection-oriented protocols such as TCP, it is critical to send all packets of a connection to the same backend.
 * With these considerations in mind, we developed a **new consistent hashing algorithm**, which we call **Maglev hashing**
+*  For example, if a large datagram is split into two fragments, the first fragment will contain both L3 and L4 headers while the second will only contain the L3 header. Thus when Maglev receives a non-first
+fragment, it cannot make the correct forwarding decision based only on that packet’s headers.
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
