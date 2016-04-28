@@ -15,6 +15,7 @@ the results, the controller decides whether to announce or withdraw all the VIPs
 * When Maglev is started, it pre-allocates a packet pool that is shared between the NIC and the forwarder
 * We pin each packet thread to a dedicated CPU core to ensure best performance.
 *  Normally it takes the packet thread about 350ns to process each packet on our standard servers.
+* The maximum number of packets that Maglev can buffer is the size of the packet pool; beyond that the packets will be dropped by the NIC
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
