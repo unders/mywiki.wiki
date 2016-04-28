@@ -16,6 +16,7 @@ the results, the controller decides whether to announce or withdraw all the VIPs
 * We pin each packet thread to a dedicated CPU core to ensure best performance.
 *  Normally it takes the packet thread about 350ns to process each packet on our standard servers.
 * The maximum number of packets that Maglev can buffer is the size of the packet pool; beyond that the packets will be dropped by the NIC
+* Assuming the packet pool size is 3000 and the forwarder can process 10Mpps, it takes about 300µs to process all buffered packets. Hence a maximum of 300µs delay may be added to each packet if Maglev is heavily overloaded.
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
