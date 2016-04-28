@@ -6,3 +6,6 @@
 * [kernel-load-balancing-for-docker-containers-using-ipvs](https://blog.codeship.com/kernel-load-balancing-for-docker-containers-using-ipvs/)
 * [IPVS for Docker containers](https://www.dropbox.com/s/5fwfgsjeln6wvdl/IPVS%20DockerCon%20EU%202015.pdf?dl=0)
 * [ipvs-for-docker-containers](http://www.slideshare.net/kobolog/ipvs-for-docker-containers)
+
+### Vulcand 
+* [vulcand doc](http://vulcand.github.io/#documentation)
