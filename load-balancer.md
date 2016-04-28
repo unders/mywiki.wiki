@@ -2,6 +2,8 @@
 * [Maglev: A Fast and Reliable Software Network Load Balancer](http://static.googleusercontent.com/media/research.google.com/sv//pubs/archive/44824.pdf)
 *  Availability and reliability are enhanced as the system provides N+1 redundancy.
 * The system as a whole must also provide connection persistence: packets belonging to the same connection should always be directed to the same service endpoint.
+* Maglev associates each Virtual IP address (VIP) with a set of service endpoints and announces it to the router over BGP;
+* When the router receives a VIP packet, it forwards the packet to one of the Maglev machines in the cluster through ECMP, since all Maglev machines announce the VIP with the same cost.
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
