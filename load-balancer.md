@@ -9,6 +9,8 @@
 * Each Maglev machine contains a controller and a forwarder.
 * On each Maglev machine, the controller periodically checks the health status of the forwarder. Depending on
 the results, the controller decides whether to announce or withdraw all the VIPs via BGP
+* The forwarder receives packets from the **NIC (Network Interface Card)**, rewrites them with proper
+**GRE/IP** headers and then sends them back to the NIC. The Linux kernel is not involved in this process
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
