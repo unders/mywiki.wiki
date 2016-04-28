@@ -21,6 +21,8 @@ the results, the controller decides whether to announce or withdraw all the VIPs
 * With these considerations in mind, we developed a **new consistent hashing algorithm**, which we call **Maglev hashing**
 *  For example, if a large datagram is split into two fragments, the first fragment will contain both L3 and L4 headers while the second will only contain the L3 header. Thus when Maglev receives a non-first
 fragment, it cannot make the correct forwarding decision based only on that packet’s headers.
+* Since all fragments belonging to the same datagram contain the same 3-tuple, they are guaranteed
+to be redirected to the same Maglev. We use the **GRE** recursion control field to ensure that fragments are only redirected once.
 
 ### Gorb
 * [IPVS](http://www.linuxvirtualserver.org/software/ipvs.html)
