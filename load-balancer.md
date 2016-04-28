@@ -36,6 +36,7 @@ to be redirected to the same Maglev. We use the **GRE** recursion control field 
 
 ### Kernel bypass
 * [cloudflare.com/kernel-bypass](https://blog.cloudflare.com/kernel-bypass/)
+* [pfq - Functional Networking Framework for Multi-Core Architectures](https://github.com/pfq/PFQ)
 
 ### Vulcand 
 * [vulcand doc](http://vulcand.github.io/#documentation)
