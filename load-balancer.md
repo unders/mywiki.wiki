@@ -30,6 +30,7 @@ to be redirected to the same Maglev. We use the **GRE** recursion control field 
 * [kernel-load-balancing-for-docker-containers-using-ipvs](https://blog.codeship.com/kernel-load-balancing-for-docker-containers-using-ipvs/)
 * [IPVS for Docker containers](https://www.dropbox.com/s/5fwfgsjeln6wvdl/IPVS%20DockerCon%20EU%202015.pdf?dl=0)
 * [ipvs-for-docker-containers](http://www.slideshare.net/kobolog/ipvs-for-docker-containers)
+* [2009/05/balancing-traffic-across-data-centres-using-lvs](http://opensourceforu.com/2009/05/balancing-traffic-across-data-centres-using-lvs/)
 
 ### ECMP
 * Network routers distribute packets evenly to the Maglev machines via Equal Cost Multipath (ECMP) 
