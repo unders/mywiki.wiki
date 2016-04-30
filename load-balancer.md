@@ -1,5 +1,6 @@
 ### General
 * [load-balancing-methods](http://www.loadbalancer.org/blog/load-balancing-methods)
+* [What is Direct Server Return?](http://community.brocade.com/t5/vADC-Docs/Techniques-for-Direct-Server-Return-with-Stingray-Traffic/ta-p/73741)
 
 ### Maglev Google
 * [Maglev: A Fast and Reliable Software Network Load Balancer](http://static.googleusercontent.com/media/research.google.com/sv//pubs/archive/44824.pdf)
