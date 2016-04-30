@@ -36,6 +36,7 @@ to be redirected to the same Maglev. We use the **GRE** recursion control field 
 ## Seesaw
 * [2016/01/seesaw-scalable-and-robust-load](http://google-opensource.blogspot.se/2016/01/seesaw-scalable-and-robust-load.html)
 * [github - google/seesaw](https://github.com/google/seesaw)
+* [seesaw-101-scalable-and-robust-load-balancing](https://medium.com/@eric.ahn/seesaw-101-scalable-and-robust-load-balancing-1-36c1846b3b0c#.dyw9ocdzm)
 
 ### ECMP
 * Network routers distribute packets evenly to the Maglev machines via Equal Cost Multipath (ECMP) 
