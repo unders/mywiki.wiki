@@ -1,12 +1,12 @@
-### Reference
+Reference
 * https://cucumber.io/docs/reference
 
 
-### Golang
+Golang
 * http://data-dog.github.io/godog/
 * https://github.com/DATA-DOG/godog/tree/master/examples/api
 
-### Other
+Other
 * http://docs.behat.org/en/v2.5/guides/1.gherkin.html
 * http://blog.josephwilk.net/acceptance-testing/acceptance-testing-lifecycle.html
 * https://github.com/cucumber/cucumber/wiki/Scenario-Outlines
