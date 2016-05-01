@@ -8,3 +8,6 @@
 
 ### CockroachDB 
 * [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach)
+
+### Symas Lightning Memory-Mapped Database (LMDB)
+http://symas.com/mdb/
