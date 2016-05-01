@@ -12,5 +12,6 @@
 ### Symas Lightning Memory-Mapped Database (LMDB)
 * [LMDB](http://symas.com/mdb/)
 * [bmatsuo/lmdb-go](https://github.com/bmatsuo/lmdb-go)
+* [szferi/gomdb](https://godoc.org/github.com/szferi/gomdb)
 * [presentations/lmdb - 2015 mars](http://www.infoq.com/presentations/lmdb)
 * [mdb/microbench](http://symas.com/mdb/microbench/)
