@@ -217,6 +217,7 @@
 * [effective_go.html#errors](http://golang.org/doc/effective_go.html#errors)
 
 #### Testing
+* [Agouti - Acceptance testing framework](http://agouti.org/)
 * [4 testing fucntions](https://github.com/benbjohnson/testing)
 * [2014/testing.slide#1](https://talks.golang.org/2014/testing.slide#1)
 * [Property base testing](http://www.quii.co.uk/Property-based%20testing%20in%20Go)
