@@ -116,6 +116,7 @@
 * [bosun](http://bosun.org/)
 
 ### Libs
+* [websocketd](https://github.com/joewalnes/websocketd)
 * [golang/groupcache](https://godoc.org/github.com/golang/groupcache)
 * [netpewl is a lightweight tool for pooling net.Conn](https://github.com/philhofer/netpewl)
 * [httpcheck](https://github.com/ivpusic/httpcheck)
