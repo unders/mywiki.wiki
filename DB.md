@@ -8,6 +8,7 @@
 * [golang/groupcache](https://github.com/golang/groupcache)
 * [coocood/freecache](https://github.com/coocood/freecache)
 * [2016/03/writing-fast-cache-service-in-go.html](http://allegro.tech/2016/03/writing-fast-cache-service-in-go.html)
+* [allegro/bigcache](https://github.com/allegro/bigcache)
 
 ### Browser
 * [lovefield](https://google.github.io/lovefield/#)
