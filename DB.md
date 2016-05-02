@@ -2,6 +2,9 @@
 * [foundationdb](https://foundationdb.com)
 * [cassandra-vs-mongodb-vs-couchdb-vs-redis](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
 
+### In-memory DB
+* [hashicorp/go-memdb](https://github.com/hashicorp/go-memdb)
+
 ### Browser
 * [lovefield](https://google.github.io/lovefield/#)
 * [codelabs/lovefield](https://io2015codelabs.appspot.com/codelabs/lovefield#1)
