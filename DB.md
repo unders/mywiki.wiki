@@ -5,6 +5,9 @@
 ### In-memory DB
 * [hashicorp/go-memdb](https://github.com/hashicorp/go-memdb)
 * [zond/god](https://github.com/zond/god)
+* [golang/groupcache](https://github.com/golang/groupcache)
+* [coocood/freecache](https://github.com/coocood/freecache)
+* [2016/03/writing-fast-cache-service-in-go.html](http://allegro.tech/2016/03/writing-fast-cache-service-in-go.html)
 
 ### Browser
 * [lovefield](https://google.github.io/lovefield/#)
