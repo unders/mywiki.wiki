@@ -3,6 +3,7 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 ## LMAX
 * [disruptor](https://lmax-exchange.github.io/disruptor/)
 * [articles/lmax.html](http://martinfowler.com/articles/lmax.html)
+* [how-to-significantly-improve-java-performance](http://programmers.stackexchange.com/questions/96994/how-to-significantly-improve-java-performance)
 
 ### Little's law
 * [Little's law](https://en.wikipedia.org/wiki/Little%27s_law)
