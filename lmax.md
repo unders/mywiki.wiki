@@ -1,3 +1,5 @@
+The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem based Dell server with 32GB RAM.
+
 ## LMAX
 * [disruptor](https://lmax-exchange.github.io/disruptor/)
 * [articles/lmax.html](http://martinfowler.com/articles/lmax.html)
