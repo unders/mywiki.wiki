@@ -6,12 +6,16 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 * [how-to-significantly-improve-java-performance](http://programmers.stackexchange.com/questions/96994/how-to-significantly-improve-java-performance)
 
 ### Papers
-[Safe, Correct, and Fast Low-Level Networking](https://octarineparrot.com/assets/msci_paper.pdf)
+* [Safe, Correct, and Fast Low-Level Networking](https://octarineparrot.com/assets/msci_paper.pdf)
 
 
 ### ntop pf_ring
 * [pf_ring-dnalibzero-vs-intel-dpdk](http://www.ntop.org/pf_ring/pf_ring-dnalibzero-vs-intel-dpdk/)
 * [using-ntop-applications-with-docker-and-openstack](http://www.ntop.org/ntopng/using-ntop-applications-with-docker-and-openstack/)
+* [blog/tag/sysdig](https://sysdig.com/blog/tag/sysdig/)
+
+### Docker
+* [Measuring The Impact of Docker on Network I/O Performance](http://rp.delaat.net/2014-2015/p92/report.pdf)
 
 ### Gopacket
 * [gopacket/issues/17](https://github.com/google/gopacket/issues/17)
