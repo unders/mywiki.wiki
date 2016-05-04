@@ -8,6 +8,10 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 ### Papers
 [Safe, Correct, and Fast Low-Level Networking](https://octarineparrot.com/assets/msci_paper.pdf)
 
+
+### ntop pf_ring
+[pf_ring-dnalibzero-vs-intel-dpdk](http://www.ntop.org/pf_ring/pf_ring-dnalibzero-vs-intel-dpdk/)
+
 ### Gopacket
 * [gopacket/issues/17](https://github.com/google/gopacket/issues/17)
 * [Go-Packet-Sniffer](http://www.bisrael8191.com/Go-Packet-Sniffer/)
