@@ -10,7 +10,8 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 
 
 ### ntop pf_ring
-[pf_ring-dnalibzero-vs-intel-dpdk](http://www.ntop.org/pf_ring/pf_ring-dnalibzero-vs-intel-dpdk/)
+* [pf_ring-dnalibzero-vs-intel-dpdk](http://www.ntop.org/pf_ring/pf_ring-dnalibzero-vs-intel-dpdk/)
+* [using-ntop-applications-with-docker-and-openstack](http://www.ntop.org/ntopng/using-ntop-applications-with-docker-and-openstack/)
 
 ### Gopacket
 * [gopacket/issues/17](https://github.com/google/gopacket/issues/17)
