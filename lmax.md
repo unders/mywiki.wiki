@@ -11,6 +11,7 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 * [packetbeat/current/capturing-options.html](https://www.elastic.co/guide/en/beats/packetbeat/current/capturing-options.html)
 * [bisrael8191/sniffer](https://github.com/bisrael8191/sniffer)
 * [beats/tree/master/packetbeat](https://github.com/elastic/beats/tree/master/packetbeat)
+* [packet-capture-injection-and-analysis-gopacket](http://www.devdungeon.com/content/packet-capture-injection-and-analysis-gopacket)
 
 ### Cache
 * [Cache-oblivious_algorithm](https://en.wikipedia.org/wiki/Cache-oblivious_algorithm)
