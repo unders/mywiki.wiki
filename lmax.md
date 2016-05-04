@@ -5,6 +5,9 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 * [articles/lmax.html](http://martinfowler.com/articles/lmax.html)
 * [how-to-significantly-improve-java-performance](http://programmers.stackexchange.com/questions/96994/how-to-significantly-improve-java-performance)
 
+### Papers
+[Safe, Correct, and Fast Low-Level Networking](https://octarineparrot.com/assets/msci_paper.pdf)
+
 ### Gopacket
 * [gopacket/issues/17](https://github.com/google/gopacket/issues/17)
 * [Go-Packet-Sniffer](http://www.bisrael8191.com/Go-Packet-Sniffer/)
