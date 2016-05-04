@@ -10,6 +10,7 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 * [Go-Packet-Sniffer](http://www.bisrael8191.com/Go-Packet-Sniffer/)
 * [packetbeat/current/capturing-options.html](https://www.elastic.co/guide/en/beats/packetbeat/current/capturing-options.html)
 * [bisrael8191/sniffer](https://github.com/bisrael8191/sniffer)
+* [beats/tree/master/packetbeat](https://github.com/elastic/beats/tree/master/packetbeat)
 
 ### Cache
 * [Cache-oblivious_algorithm](https://en.wikipedia.org/wiki/Cache-oblivious_algorithm)
