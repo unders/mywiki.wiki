@@ -32,6 +32,9 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 ### netmap
 * [luigirizzo/netmap](https://github.com/luigirizzo/netmap)
 
+### openonload
+* [openonload-google-talk.pdf](http://www.openonload.org/openonload-google-talk.pdf)
+
 ### PFG
 * [pfq.io](http://www.pfq.io/)
 
