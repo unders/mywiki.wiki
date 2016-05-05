@@ -25,7 +25,8 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 * [netsniff-ng/netsniff-ng](https://github.com/netsniff-ng/netsniff-ng)
 
 ### Snabb
-https://github.com/snabbco/snabb
+* https://github.com/snabbco/snabb
+* [Snabb-Switch-for-Entrepreneurs](https://github.com/snabbco/snabb/wiki/Snabb-Switch-for-Entrepreneurs)
 
 ### netmap
 * [luigirizzo/netmap](https://github.com/luigirizzo/netmap)
