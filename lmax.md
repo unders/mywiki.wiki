@@ -15,11 +15,14 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 * [blog/tag/sysdig](https://sysdig.com/blog/tag/sysdig/)
 * [PF_RING README.hugepages](https://github.com/xtao/PF_RING/blob/master/README.hugepages)
 * [cloudflare.com/kernel-bypass](https://blog.cloudflare.com/kernel-bypass/)
+* [ntop.org/Ring.pdf](http://luca.ntop.org/Ring.pdf)
 
 ### mmap
 * [networking/packet_mmap.txt](https://www.kernel.org/doc/Documentation/networking/packet_mmap.txt)
 * [afpacket/afpacket.go](https://github.com/google/gopacket/blob/master/afpacket/afpacket.go)
 * [networking/packet_mmap.txt](http://lxr.free-electrons.com/source/Documentation/networking/packet_mmap.txt)
+* [paper/devconf_2013.pdf](http://pub.netsniff-ng.org/paper/devconf_2013.pdf)
+* [netsniff-ng/netsniff-ng](https://github.com/netsniff-ng/netsniff-ng)
 
 ### Docker
 * [Measuring The Impact of Docker on Network I/O Performance](http://rp.delaat.net/2014-2015/p92/report.pdf)
