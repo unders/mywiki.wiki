@@ -27,6 +27,9 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 ### netmap
 * [luigirizzo/netmap](https://github.com/luigirizzo/netmap)
 
+### PFG
+* [pfq.io](http://www.pfq.io/)
+
 ### Docker
 * [Measuring The Impact of Docker on Network I/O Performance](http://rp.delaat.net/2014-2015/p92/report.pdf)
 
