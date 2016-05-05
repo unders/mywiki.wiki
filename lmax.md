@@ -55,3 +55,7 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 
 ### Event sourcing
 * [EventSourcing.html](http://martinfowler.com/eaaDev/EventSourcing.html)
+
+
+### Discussions
+* [HAcker news discussion](https://news.ycombinator.com/item?id=10181042)
