@@ -16,6 +16,9 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 * [PF_RING README.hugepages](https://github.com/xtao/PF_RING/blob/master/README.hugepages)
 * [cloudflare.com/kernel-bypass](https://blog.cloudflare.com/kernel-bypass/)
 
+### mmap
+* [networking/packet_mmap.txt](https://www.kernel.org/doc/Documentation/networking/packet_mmap.txt)
+
 ### Docker
 * [Measuring The Impact of Docker on Network I/O Performance](http://rp.delaat.net/2014-2015/p92/report.pdf)
 
