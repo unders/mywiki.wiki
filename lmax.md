@@ -7,6 +7,7 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 
 ### Papers
 * [Safe, Correct, and Fast Low-Level Networking](https://octarineparrot.com/assets/msci_paper.pdf)
+* [net_stack_challenges_100G_1.pdf](http://events.linuxfoundation.org/sites/events/files/slides/net_stack_challenges_100G_1.pdf)
 
 
 ### ntop pf_ring
