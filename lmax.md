@@ -27,6 +27,7 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 ### Snabb
 * https://github.com/snabbco/snabb
 * [Snabb-Switch-for-Entrepreneurs](https://github.com/snabbco/snabb/wiki/Snabb-Switch-for-Entrepreneurs)
+* [snabb-switch-skip-the-os-and-get-40-million-requests-per-sec.html](http://highscalability.com/blog/2014/2/13/snabb-switch-skip-the-os-and-get-40-million-requests-per-sec.html)
 
 ### netmap
 * [luigirizzo/netmap](https://github.com/luigirizzo/netmap)
