@@ -13,6 +13,7 @@ The 6 million TPS benchmark was measured on a 3Ghz dual-socket quad-core Nehalem
 * [pf_ring-dnalibzero-vs-intel-dpdk](http://www.ntop.org/pf_ring/pf_ring-dnalibzero-vs-intel-dpdk/)
 * [using-ntop-applications-with-docker-and-openstack](http://www.ntop.org/ntopng/using-ntop-applications-with-docker-and-openstack/)
 * [blog/tag/sysdig](https://sysdig.com/blog/tag/sysdig/)
+* [PF_RING README.hugepages](https://github.com/xtao/PF_RING/blob/master/README.hugepages)
 
 ### Docker
 * [Measuring The Impact of Docker on Network I/O Performance](http://rp.delaat.net/2014-2015/p92/report.pdf)
