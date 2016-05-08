@@ -3,6 +3,7 @@
 * [archimatetool](http://www.archimatetool.com/)
 
 ### UML
+* [scruffy](https://github.com/aivarsk/scruffy)
 * [yuml - UML diagrams](http://yuml.me)
 * [yuml samples](http://yuml.me/diagram/scruffy/usecase/samples)
 * [umlet](http://www.umlet.com)
