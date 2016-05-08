@@ -3,7 +3,8 @@
 * [archimatetool](http://www.archimatetool.com/)
 
 ### UML
-* [UML diagrams](http://yuml.me)
+* [yuml - UML diagrams](http://yuml.me)
+* [yuml samples](http://yuml.me/diagram/scruffy/usecase/samples)
 
 ### Mockup
 * [balsamiq](https://balsamiq.com)
