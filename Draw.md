@@ -6,5 +6,9 @@
 * [yuml - UML diagrams](http://yuml.me)
 * [yuml samples](http://yuml.me/diagram/scruffy/usecase/samples)
 
+### Ascii
+* [ditaa](http://ditaa.sourceforge.net)
+* [asciiflow](http://asciiflow.com)
+
 ### Mockup
 * [balsamiq](https://balsamiq.com)
