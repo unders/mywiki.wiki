@@ -1,6 +1,7 @@
 ## Tools
 * [draw.io](https://www.draw.io/)
 * [archimatetool](http://www.archimatetool.com/)
+* [omnigraffle](https://www.omnigroup.com/omnigraffle/)
 
 ### Draw
 * [simplediagrams](http://www.simplediagrams.com)
