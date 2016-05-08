@@ -6,6 +6,7 @@
 * [yuml - UML diagrams](http://yuml.me)
 * [yuml samples](http://yuml.me/diagram/scruffy/usecase/samples)
 * [umlet](http://www.umlet.com)
+* [Quick Sequence Diagram Editor](http://sdedit.sourceforge.net/index.html)
 
 ### Ascii
 * [ditaa](http://ditaa.sourceforge.net)
