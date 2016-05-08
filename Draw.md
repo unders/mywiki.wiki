@@ -7,6 +7,9 @@
 * [simplediagrams](http://www.simplediagrams.com)
 * [sketchboard](https://sketchboard.io)
 
+### JS
+* [gojs](http://gojs.net/latest/samples/mindMap.html)
+
 ### UML
 * [scruffy](https://github.com/aivarsk/scruffy)
 * [yuml - UML diagrams](http://yuml.me)
