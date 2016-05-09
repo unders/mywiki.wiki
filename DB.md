@@ -10,6 +10,7 @@
 * [2016/03/writing-fast-cache-service-in-go.html](http://allegro.tech/2016/03/writing-fast-cache-service-in-go.html)
 * [allegro/bigcache](https://github.com/allegro/bigcache)
 * [fncodr/godbase](https://github.com/fncodr/godbase)
+* [glycerine/rbuf](https://github.com/glycerine/rbuf)
 
 ### Browser
 * [lovefield](https://google.github.io/lovefield/#)
