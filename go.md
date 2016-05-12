@@ -37,6 +37,9 @@
 ### Profiling
 * [profiling-go-programs](https://blog.golang.org/profiling-go-programs)
 
+### maps
+* [concurrent_map](https://github.com/streamrail/concurrent-map/blob/master/concurrent_map.go)
+
 ### Stats 
 * [stats](https://github.com/montanaflynn/stats)
 
