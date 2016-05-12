@@ -17,6 +17,8 @@
 * [gochecklist](https://github.com/matttproud/gochecklist)
 * [visualising-the-go-garbage-collector](http://dave.cheney.net/2014/07/11/visualising-the-go-garbage-collector)
 * [httpexpect](https://github.com/gavv/httpexpect)
+* [how-to-write-benchmarks-in-go](http://dave.cheney.net/2013/06/30/how-to-write-benchmarks-in-go)
+* [stress-test-your-go-packages](http://dave.cheney.net/2013/06/19/stress-test-your-go-packages)
 
 ### Web sockets
 * [tutorial-getting-started-websockets-go](http://www.meetspaceapp.com/2016/03/29/tutorial-getting-started-websockets-go.html)
