@@ -11,6 +11,7 @@
 * [allegro/bigcache](https://github.com/allegro/bigcache)
 * [fncodr/godbase](https://github.com/fncodr/godbase)
 * [glycerine/rbuf](https://github.com/glycerine/rbuf)
+* [glycerine/offheap](https://godoc.org/github.com/glycerine/offheap)
 
 ### Browser
 * [lovefield](https://google.github.io/lovefield/#)
