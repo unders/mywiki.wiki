@@ -25,6 +25,7 @@
 * [10M Concurrent Websockets](http://goroutines.com/10m)
 * [wsd - curl for websockets](https://github.com/alexanderGugel/wsd)
 * [websocketd](http://websocketd.com/)
+* [x/net/websocket](https://godoc.org/golang.org/x/net/websocket)
 
 ### Performance
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
