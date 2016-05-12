@@ -16,6 +16,9 @@
 * [lovefield](https://google.github.io/lovefield/#)
 * [codelabs/lovefield](https://io2015codelabs.appspot.com/codelabs/lovefield#1)
 
+### Key value
+* [go-shardedkv](https://github.com/dgryski/go-shardedkv)
+
 ### CockroachDB 
 * [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach)
 
