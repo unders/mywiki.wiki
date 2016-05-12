@@ -42,6 +42,7 @@
 
 ### Datastructures
 * [emirpasic/gods](https://github.com/emirpasic/gods)
+* [go-datastructures](https://github.com/Workiva/go-datastructures)
 
 ### Stats 
 * [stats](https://github.com/montanaflynn/stats)
