@@ -34,6 +34,9 @@
 * [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures)
 * [a-pattern-for-optimizing-go-2](https://signalfx.com/a-pattern-for-optimizing-go-2)
 
+### Profiling
+* [profiling-go-programs](https://blog.golang.org/profiling-go-programs)
+
 ### Stats 
 * [stats](https://github.com/montanaflynn/stats)
 
