@@ -117,6 +117,7 @@
 * [bosun](http://bosun.org/)
 
 ### Libs
+* [NetTop](https://github.com/cs8425/NetTop)
 * [x/exp/inotify](https://godoc.org/golang.org/x/exp/inotify)
 * [websocketd](https://github.com/joewalnes/websocketd)
 * [golang/groupcache](https://godoc.org/github.com/golang/groupcache)
