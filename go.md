@@ -40,6 +40,9 @@
 ### maps
 * [concurrent_map](https://github.com/streamrail/concurrent-map/blob/master/concurrent_map.go)
 
+### Datastructures
+* [emirpasic/gods](https://github.com/emirpasic/gods)
+
 ### Stats 
 * [stats](https://github.com/montanaflynn/stats)
 
