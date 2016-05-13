@@ -19,6 +19,7 @@
 
 ### Key value
 * [go-shardedkv](https://github.com/dgryski/go-shardedkv)
+* [go-shardedkv memory.go ](https://github.com/dgryski/go-shardedkv/blob/master/storage/memory/memory.go)
 
 ### CockroachDB 
 * [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach)
