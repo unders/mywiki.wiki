@@ -26,7 +26,7 @@
 * [wsd - curl for websockets](https://github.com/alexanderGugel/wsd)
 * [websocketd](http://websocketd.com/)
 * [x/net/websocket](https://godoc.org/golang.org/x/net/websocket)
-* [Go: code that grows with grace](https://talks.golang.org/2012/chat.slide#17)
+* [Web chat presentation](https://talks.golang.org/2012/chat.slide#27)
 
 ### Performance
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
