@@ -15,6 +15,9 @@
 ### Go
 * http://talks.golang.org/2012/chat.slide#32
 
+### Google Cloud Platform
+* [local-ssd IOPS](https://cloud.google.com/compute/docs/disks/local-ssd#formatmultiple)
+
 
 ### Tools
 * [electron.atom](http://electron.atom.io/)
