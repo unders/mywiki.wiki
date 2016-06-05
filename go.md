@@ -35,6 +35,7 @@
 * [how-to-optimize-garbage-collection-in-go](https://www.cockroachlabs.com/blog/how-to-optimize-garbage-collection-in-go)
 * [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures)
 * [a-pattern-for-optimizing-go-2](https://signalfx.com/a-pattern-for-optimizing-go-2)
+* [How to optimize Go for really high performance - by Björn Rabenstein](https://www.youtube.com/watch?v=ZuQcbqYK0BY)
 
 ### Profiling
 * [profiling-go-programs](https://blog.golang.org/profiling-go-programs)
