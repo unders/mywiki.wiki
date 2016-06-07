@@ -5,6 +5,7 @@
 * [golang/protobuf/](https://github.com/golang/protobuf/)
 * [tutorials/basic/go.html](http://www.grpc.io/docs/tutorials/basic/go.html)
 * [protocol-buffers/docs/proto3](https://developers.google.com/protocol-buffers/docs/proto3)
+* [gogo/protobuf](https://github.com/gogo/protobuf)
 
 ## Videos
 * [GothamGo 2015: gRPC: Google's high-performance, open-source RPC framework by Sameer Ajmani](https://www.youtube.com/watch?v=sZx3oZt7LVg&sns=em)
