@@ -7,6 +7,9 @@
 * [protocol-buffers/docs/proto3](https://developers.google.com/protocol-buffers/docs/proto3)
 * [gogo/protobuf](https://github.com/gogo/protobuf)
 
+## talks
+* [gotham-grpc](https://talks.golang.org/2015/gotham-grpc.slide#7)
+
 ## Videos
 * [GothamGo 2015: gRPC: Google's high-performance, open-source RPC framework by Sameer Ajmani](https://www.youtube.com/watch?v=sZx3oZt7LVg&sns=em)
 * [Building Scalable Microservices using Kubernetes, gRPC, and Containers](https://www.youtube.com/watch?v=UOIJNygDNlE)
