@@ -1,5 +1,6 @@
 ## Service discovery
 * [master/doc/naming.md](https://github.com/grpc/grpc/blob/master/doc/naming.md)
+* [master/doc/health-checking.md](https://github.com/grpc/grpc/blob/master/doc/health-checking.md)
 
 ## Tutorial
 * [master/examples](https://github.com/grpc/grpc-go/tree/master/examples)
