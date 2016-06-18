@@ -1,1 +1,2 @@
 * [docker-consul-dns-registrator](http://artplustech.com/docker-consul-dns-registrator/)
+* [service-discovery-zookeeper-vs-etcd-vs-consul](https://technologyconversations.com/2015/09/08/service-discovery-zookeeper-vs-etcd-vs-consul/)
