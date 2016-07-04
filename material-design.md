@@ -18,6 +18,7 @@
 
 
 #### Icons
+* [material-design-icons - download](http://google.github.io/material-design-icons/)
 * [material-design-icons](https://github.com/google/material-design-icons)
 * [material-design-icons](http://google.github.io/material-design-icons/)
 * [material-design-icons preview](http://google.github.io/material-design-icons/)
