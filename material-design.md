@@ -28,6 +28,7 @@
 
 ### Colors
 * [color-color-palette](http://www.google.com/design/spec/style/color.html#color-color-palette)
+* [materialpalette](http://www.materialpalette.com/indigo/blue)
 
 ### Typhography
 * [typography](http://www.google.com/design/spec/style/typography.html#)
