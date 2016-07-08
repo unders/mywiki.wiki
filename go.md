@@ -49,6 +49,7 @@
 
 ### Stats 
 * [stats](https://github.com/montanaflynn/stats)
+* [go-metrics](https://github.com/rcrowley/go-metrics)
 
 
 ### Make
