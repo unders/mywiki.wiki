@@ -2,6 +2,7 @@
 ### Tachyons
 * [Colors](http://clrs.cc/)
 * [raw tachyons](https://raw.githubusercontent.com/tachyons-css/tachyons/master/css/tachyons.css)
+* [tachyons-flexbox](https://github.com/tachyons-css/tachyons-flexbox)
 * [minimal start](http://mn-ml.cc/)
 * [pesticide](http://pesticide.io/)
 * [type.css](http://mrmrs.io/type.css/)
