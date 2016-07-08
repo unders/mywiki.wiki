@@ -2,6 +2,7 @@
 ### Tachyons
 * [Colors](http://clrs.cc/)
 * [raw tachyons](https://raw.githubusercontent.com/tachyons-css/tachyons/master/css/tachyons.css)
+* [keeping-your-css-dry-with-tachyons](https://medium.com/@dakotaleemartinez/keeping-your-css-dry-with-tachyons-bb1c0dc66dce#.3133ketj1)
 
 ### Frameworks
 * [tachyons](http://tachyons.io)
