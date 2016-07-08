@@ -1,6 +1,7 @@
 
 ### Tachyons
 * [mrmrs/html](https://github.com/mrmrs/html)
+* [docs](http://tachyons.io/docs/)
 * [Colors](http://clrs.cc/)
 * [raw tachyons](https://raw.githubusercontent.com/tachyons-css/tachyons/master/css/tachyons.css)
 * [tachyons-flexbox](https://github.com/tachyons-css/tachyons-flexbox)
