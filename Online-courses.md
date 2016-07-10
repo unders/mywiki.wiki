@@ -55,6 +55,7 @@
 
 ### One Month
 * [onemonth](https://onemonth.com)
+* [courses/responsive-design](https://onemonth.com/courses/responsive-design)
 
 ### Plurasight
 [angular-material-fundamentals](https://www.pluralsight.com/courses/angular-material-fundamentals)
