@@ -1,6 +1,5 @@
 ## Browse git
 * [cgit](https://git.zx2c4.com/cgit/about/)
-
 * [a-successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ### Books
