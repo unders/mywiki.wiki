@@ -1,6 +1,7 @@
 ## Browse git
 * [cgit](https://git.zx2c4.com/cgit/about/)
 * [docker-cgit](https://github.com/invokr/docker-cgit)
+* [h0tbird/docker-cgit](https://github.com/h0tbird/docker-cgit)
 * [a-successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ### Books
