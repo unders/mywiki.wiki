@@ -4,3 +4,4 @@
 * [BoltDB Performance example](https://github.com/boltdb/bolt/issues/511)
 * [Hacker news Bolt db](https://news.ycombinator.com/item?id=8735684)
 * [talks/go-nuts-and-bolts](http://eagain.net/talks/go-nuts-and-bolts/)
+* [BenJohnson-TheBurgerStack](http://go-talks.appspot.com/github.com/gophercon/2016-talks/BenJohnson-TheBurgerStack/main.slide#1)
