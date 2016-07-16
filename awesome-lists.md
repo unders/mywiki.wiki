@@ -7,6 +7,9 @@
 ##### Dart
 * [awesome-dart](https://github.com/yissachar/awesome-dart)
 
+##### GO
+* [awesome-go](https://github.com/avelino/awesome-go)
+
 ##### CSS
 * [awesome-postcss](https://github.com/jjaderg/awesome-postcss/blob/master/Readme.md)
 * [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox/blob/master/README.md)
