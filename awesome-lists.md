@@ -29,6 +29,9 @@
 ##### SSH
 * [awesome-ssh](https://github.com/moul/awesome-ssh)
 
+##### Git
+* [awesome-git-addons](https://github.com/stevemao/awesome-git-addons)
+
 
 #####  IPFS
 * [awesome-ipfs](https://github.com/ipfs/awesome-ipfs/blob/master/README.md)
