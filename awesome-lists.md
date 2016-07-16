@@ -6,3 +6,5 @@
 
 ##### CSS
 * [awesome-postcss](https://github.com/jjaderg/awesome-postcss/blob/master/Readme.md)
+* [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox/blob/master/README.md)
+* [awesome-svg](https://github.com/willianjusten/awesome-svg/blob/master/Readme.md)
