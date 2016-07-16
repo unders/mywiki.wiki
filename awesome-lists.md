@@ -22,3 +22,6 @@
 
 ##### JS
 * [awesome-angular2](https://github.com/AngularClass/awesome-angular2/blob/gh-pages/README.md)
+
+##### Heroku
+* [awesome-heroku](https://github.com/ianstormtaylor/awesome-heroku)
