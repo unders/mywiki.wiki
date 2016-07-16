@@ -5,6 +5,7 @@
 ### Politik
 * [chomsky](http://www.reddit.com/r/chomsky)
 * [occupywallstreet](https://www.reddit.com/r/occupywallstreet)
+* [jillstein](https://www.reddit.com/r/jillstein/)
 
 ### Frameworks
 * [angular2](https://www.reddit.com/r/angular2)
