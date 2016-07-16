@@ -11,3 +11,6 @@
 
 ##### HTML
 * [awesome-html5](https://github.com/diegocard/awesome-html5)
+
+##### JS
+* [awesome-angular2](https://github.com/AngularClass/awesome-angular2/blob/gh-pages/README.md)
