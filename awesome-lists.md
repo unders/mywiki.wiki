@@ -9,6 +9,7 @@
 * [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox/blob/master/README.md)
 * [awesome-svg](https://github.com/willianjusten/awesome-svg/blob/master/Readme.md)
 * [awesome-css](https://github.com/sotayamashita/awesome-css)
+* [css-protips](https://github.com/AllThingsSmitty/css-protips)
 
 ##### HTML
 * [awesome-html5](https://github.com/diegocard/awesome-html5)
