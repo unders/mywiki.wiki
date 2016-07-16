@@ -31,6 +31,7 @@
 
 ##### Git
 * [awesome-git-addons](https://github.com/stevemao/awesome-git-addons)
+* [git-tips](https://github.com/git-tips/tips)
 
 
 #####  IPFS
