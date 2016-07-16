@@ -4,6 +4,9 @@
 ### Picks
 * [awesome-microservices](https://github.com/mfornos/awesome-microservices/blob/master/README.md)
 
+##### Dart
+* [awesome-dart](https://github.com/yissachar/awesome-dart)
+
 ##### CSS
 * [awesome-postcss](https://github.com/jjaderg/awesome-postcss/blob/master/Readme.md)
 * [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox/blob/master/README.md)
