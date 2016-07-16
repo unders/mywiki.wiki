@@ -25,3 +25,7 @@
 
 ##### Heroku
 * [awesome-heroku](https://github.com/ianstormtaylor/awesome-heroku)
+
+
+#####  IPFS
+* [awesome-ipfs](https://github.com/ipfs/awesome-ipfs/blob/master/README.md)
