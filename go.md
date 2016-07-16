@@ -36,6 +36,7 @@
 * [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures)
 * [a-pattern-for-optimizing-go-2](https://signalfx.com/a-pattern-for-optimizing-go-2)
 * [How to optimize Go for really high performance - by Björn Rabenstein](https://www.youtube.com/watch?v=ZuQcbqYK0BY)
+* [Inside the Map Implementation - Gophercon](https://docs.google.com/presentation/d/1CxamWsvHReswNZc7N2HMV7WPFqS8pvlPVZcDegdC_T4/edit#slide=id.g14067a566a_1_0)
 
 ### Profiling
 * [profiling-go-programs](https://blog.golang.org/profiling-go-programs)
