@@ -8,3 +8,4 @@
 
 ### FanIn
 * [Multiplexing](https://talks.golang.org/2012/concurrency.slide#27)
+* [FanIn using select](https://talks.golang.org/2012/concurrency.slide#34)
