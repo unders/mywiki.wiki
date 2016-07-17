@@ -6,6 +6,9 @@
 * [talks/go-nuts-and-bolts](http://eagain.net/talks/go-nuts-and-bolts/)
 * [BenJohnson-TheBurgerStack](http://go-talks.appspot.com/github.com/gophercon/2016-talks/BenJohnson-TheBurgerStack/main.slide#1)
 
+### Usage
+* [hashicorp/raft-boltdb/bolt_store.go](https://github.com/hashicorp/consul/blob/ea62d297565a1fec78bfa66e43beeecb504d13d5/vendor/github.com/hashicorp/raft-boltdb/bolt_store.go)
+
 ### FanIn
 * [Multiplexing](https://talks.golang.org/2012/concurrency.slide#27)
 * [FanIn using select](https://talks.golang.org/2012/concurrency.slide#34)
