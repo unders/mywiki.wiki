@@ -1,3 +1,6 @@
+### Guideline
+* [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines/blob/master/Guidelines.md)
+
 ### Open API
 * [openapis.org](https://openapis.org/)
 * [OpenAPI-Specification v2.0](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md)
