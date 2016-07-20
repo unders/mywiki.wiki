@@ -1,4 +1,5 @@
 ### chat
+* [hibox](https://hibox.co/)
 * [friends](http://moose-team.github.io/friends/)
 * [mattermost](https://github.com/mattermost/platform)
 * [groupme](https://groupme.com/)
