@@ -1,3 +1,7 @@
+### Tools
+* [httpolice](https://github.com/vfaronov/httpolice)
+* [redbot.org](https://redbot.org/)
+
 ### Guideline
 * [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines/blob/master/Guidelines.md)
 
