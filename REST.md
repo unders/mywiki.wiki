@@ -1,6 +1,9 @@
 ### Tools
 * [httpolice](https://github.com/vfaronov/httpolice)
 * [redbot.org](https://redbot.org/)
+* [chrome-benchmarking-extension](http://www.chromium.org/developers/design-documents/extensions/how-the-extension-system-works/chrome-benchmarking-extension)
+* [webpagetest](http://www.webpagetest.org/)
+* [tools.pingdom](https://tools.pingdom.com/)
 
 ### Guideline
 * [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines/blob/master/Guidelines.md)
