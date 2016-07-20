@@ -272,6 +272,7 @@
 [easy-peasy-github-releases-for-go-projects-using-travis](http://loads.pickle.me.uk/2015/08/22/easy-peasy-github-releases-for-go-projects-using-travis/)
 
 ### Articles
+* [quick-security-wins-in-golang](https://blog.komand.com/quick-security-wins-in-golang)
 * [microonnats - Guest Post: Micro on NATS - Microservices with Messaging](http://nats.io/blog/microonnats/)
 * [centralized-logs-with-rsyslog-systemd-and-golang](https://indevwith.streamroot.io/centralized-logs-with-rsyslog-systemd-and-golang/)
 * [gRPC-protobufs-swagger](https://coreos.com/blog/gRPC-protobufs-swagger.html)
