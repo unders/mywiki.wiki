@@ -9,6 +9,7 @@
 * [The ultimate frontend tool](https://algorithms.rdio.com/post/make/)
 * [using-gnu-make-front-end-development-build-tool](http://www.sitepoint.com/using-gnu-make-front-end-development-build-tool/)
 * [2015/04/11-frontend-builds-with-makefiles](http://west.io/post/2015/04/11-frontend-builds-with-makefiles/)
+* [building-with-make](https://deviceready.net/building-with-make)
 
 ### GO
 * [2016/05/31/go-make.html](https://unwiredcouch.com/2016/05/31/go-make.html)
@@ -27,6 +28,7 @@
 * [building-javascript-projects-with-make](https://blog.jcoglan.com/2014/02/05/building-javascript-projects-with-make/)
 * [makefile-to-minify-js-and-css](http://www.egeek.me/2013/05/04/makefile-to-minify-js-and-css/)
 * [using-gnu-make-front-end-development-build-tool](http://www.sitepoint.com/using-gnu-make-front-end-development-build-tool/)
+
 
 ### Entr
 * [Entr - Run arbitrary commands when files change](http://entrproject.org)
