@@ -7,6 +7,10 @@
 * [Web Frameworks Benchmark](http://www.techempower.com/benchmarks/#section=data-r3)
 
 ### Tools
+* [Pingdom: Test the Load Time of a Web Page](http://tools.pingdom.com/fpt/)
+* [Webpagetest](http://www.webpagetest.org/)
+* [Redbot](http://redbot.org/)
+* [chrome-benchmarking-extension](http://www.chromium.org/developers/design-documents/extensions/how-the-extension-system-works/chrome-benchmarking-extension)
 * [WeigHTTP ](http://redmine.lighttpd.net/projects/weighttp/wiki)
 * [Google insights rules](https://developers.google.com/speed/docs/insights/rules)
 * [real-user-monitoring](https://docs.newrelic.com/docs/features/real-user-monitoring)
