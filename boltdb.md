@@ -8,6 +8,7 @@
 
 ### Usage
 * [hashicorp/raft-boltdb/bolt_store.go](https://github.com/hashicorp/consul/blob/ea62d297565a1fec78bfa66e43beeecb504d13d5/vendor/github.com/hashicorp/raft-boltdb/bolt_store.go)
+* [makkes/shorty](https://github.com/makkes/shorty)
 
 ### FanIn
 * [Multiplexing](https://talks.golang.org/2012/concurrency.slide#27)
