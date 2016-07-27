@@ -25,6 +25,7 @@
 * [docs/dart/latest](https://angular.io/docs/dart/latest/)
 
 ### Articles
+* [the-core-concepts-of-angular-2](https://vsavkin.com/the-core-concepts-of-angular-2-c3d6cbe04d04#.mgk8ujo65)
 * [Best Resources for Learning Angular2 from Scratch](http://whatpixel.com/learn-angular2-from-scratch/)
 * [quickstart.html](https://angular.io/docs/dart/latest/quickstart.html)
 * [angular-2-for-react-developers](https://angularclass.com/angular-2-for-react-developers/)
