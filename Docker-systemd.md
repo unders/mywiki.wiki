@@ -1,3 +1,5 @@
+
+* [manage-containers-with-systemd](https://opsnotice.xyz/manage-containers-with-systemd/)
 * [Control and configure Docker with systemd](https://docs.docker.com/articles/systemd/)
 * [Automatically start containers](https://docs.docker.com/articles/host_integration/)
 * [systemd-docker](https://github.com/ibuildthecloud/systemd-docker)
