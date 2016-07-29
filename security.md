@@ -1,3 +1,6 @@
+### Encryption
+* [Encrypt-And-Decrypt-Files-With-A-Password-Using-OpenSSL](http://www.shellhacks.com/en/Encrypt-And-Decrypt-Files-With-A-Password-Using-OpenSSL)
+
 ### Key store
 * [vaultproject](https://www.vaultproject.io/)
 
