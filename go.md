@@ -73,6 +73,7 @@
 
 ## Security
 * [crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
+* [achieving-perfect-ssl-labs-score-with-go](https://blog.bracelab.com/achieving-perfect-ssl-labs-score-with-go)
 
 ### Go News
 * [golangweekly](http://www.golangweekly.com/archive/)
