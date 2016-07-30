@@ -52,6 +52,9 @@
 * [stats](https://github.com/montanaflynn/stats)
 * [go-metrics](https://github.com/rcrowley/go-metrics)
 
+## Random
+* [generating-secure-random-numbers-crypto-rand](https://elithrar.github.io/article/generating-secure-random-numbers-crypto-rand/)
+
 
 ### Make
 * [go.mk](https://github.com/albertoleal/features/blob/master/go.mk)
