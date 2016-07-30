@@ -16,7 +16,6 @@
 * [a-makefile-for-golang-cli-tools](https://ariejan.net/2015/10/03/a-makefile-for-golang-cli-tools/)
 * [live-code-reloading-for-golang-web-projects-in-19-lines](https://medium.com/@olebedev/live-code-reloading-for-golang-web-projects-in-19-lines-8b2e8777b1ea)
 * [An opinionated Makefile for Go projects.](https://github.com/hgfischer/gomk)
-* [2016/05/31/go-make.html](https://unwiredcouch.com/2016/05/31/go-make.html)
 
 ### Makefiles
 * [algorithms/Makefile](https://github.com/rdio/algorithms/blob/master/Makefile)
