@@ -71,6 +71,9 @@
 * [getawesomeness.com/get/go](http://getawesomeness.com/get/go)
 * [goreportcard](http://goreportcard.com/)
 
+## Security
+* [crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
+
 ### Go News
 * [golangweekly](http://www.golangweekly.com/archive/)
 * [Subreddit Golang](http://www.reddit.com/r/golang)
