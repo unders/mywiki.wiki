@@ -171,6 +171,7 @@
 * [tablewriter - Generate ASCII table on the fly](https://github.com/olekukonko/tablewriter)
 
 ### Tutorials
+* [@benbjohnson/go-walkthrough-io-package](https://medium.com/@benbjohnson/go-walkthrough-io-package-8ac5e95a9fbd#.caoxvqc2s)
 * [howistart Go](http://howistart.org/posts/go/1)
 * [learnxinyminutes - Go](http://learnxinyminutes.com/docs/go/)
 * [gobyexample](https://gobyexample.com/)
