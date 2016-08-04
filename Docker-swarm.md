@@ -1,0 +1,1 @@
+* [docker-swarm-on-google-cloud-platform](https://medium.com/google-cloud/docker-swarm-on-google-cloud-platform-c9925bd7863c#.xvivu3mc5)
