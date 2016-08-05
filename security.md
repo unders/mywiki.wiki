@@ -4,6 +4,7 @@
 
 ### pgp
 * [pgpintro](http://www.pgpi.org/doc/pgpintro/)
+* [gnupg.org/gph/en/manual.html](https://www.gnupg.org/gph/en/manual.html)
 
 ### Key store
 * [vaultproject](https://www.vaultproject.io/)
