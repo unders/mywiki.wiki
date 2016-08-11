@@ -9,6 +9,7 @@
 * [key-based-encryption-using-openssl](https://bigthinkingapplied.com/key-based-encryption-using-openssl/)
 
 ### JWT
+* [json-web-tokens-and-go](http://dghubble.com/blog/posts/json-web-tokens-and-go/)
 * [jwt.io/introduction](https://jwt.io/introduction/)
 * [authentication-in-golang](https://auth0.com/blog/authentication-in-golang/)
 
