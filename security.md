@@ -9,6 +9,8 @@
 * [key-based-encryption-using-openssl](https://bigthinkingapplied.com/key-based-encryption-using-openssl/)
 
 ### JWT
+* [golang/oauth2/blob/master/jwt/jwt.go](https://github.com/golang/oauth2/blob/master/jwt/jwt.go)
+* [Using JSON Web Token within Go web applications](https://www.youtube.com/watch?v=eVlxuST7dCA)
 * [draft-ietf-oauth-json-web-token.html](http://self-issued.info/docs/draft-ietf-oauth-json-web-token.html)
 * [json-web-tokens-and-go](http://dghubble.com/blog/posts/json-web-tokens-and-go/)
 * [jwt.io/introduction](https://jwt.io/introduction/)
