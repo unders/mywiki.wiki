@@ -1,6 +1,8 @@
 ### Go
 * [leanpub.com/gocrypto](https://leanpub.com/gocrypto/read)
 * [leanpub.com/gocrypto, code: github.com/kisom/gocrypto](https://github.com/kisom/gocrypto/)
+* [gtank/crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
+* [Code: gtank/cryptopasta](https://github.com/gtank/cryptopasta)
 
 ### Encryption
 * [Encrypt-And-Decrypt-Files-With-A-Password-Using-OpenSSL](http://www.shellhacks.com/en/Encrypt-And-Decrypt-Files-With-A-Password-Using-OpenSSL)
