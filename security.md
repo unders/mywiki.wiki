@@ -10,6 +10,7 @@
 
 ### JWT
 * [jwt.io/introduction](https://jwt.io/introduction/)
+* [authentication-in-golang](https://auth0.com/blog/authentication-in-golang/)
 
 ### pgp
 * [pgpintro](http://www.pgpi.org/doc/pgpintro/)
