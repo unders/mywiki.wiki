@@ -8,6 +8,9 @@
 * [Encrypt-And-Decrypt-Files-With-A-Password-Using-OpenSSL](http://www.shellhacks.com/en/Encrypt-And-Decrypt-Files-With-A-Password-Using-OpenSSL)
 * [key-based-encryption-using-openssl](https://bigthinkingapplied.com/key-based-encryption-using-openssl/)
 
+### JWT
+* [jwt.io/introduction](https://jwt.io/introduction/)
+
 ### pgp
 * [pgpintro](http://www.pgpi.org/doc/pgpintro/)
 * [gnupg.org/gph/en/manual.html](https://www.gnupg.org/gph/en/manual.html)
