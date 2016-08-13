@@ -13,6 +13,7 @@
 * [keeping-your-css-dry-with-tachyons](https://medium.com/@dakotaleemartinez/keeping-your-css-dry-with-tachyons-bb1c0dc66dce#.3133ketj1)
 * [why-you-should-use-tachyons-to-make-css-easier](https://iamsteve.me/blog/entry/why-you-should-use-tachyons-to-make-css-easier)
 * [techspiration-ideas-making-it-happen/future-css](https://medium.com/techspiration-ideas-making-it-happen/future-css-dbc2cb8f1baf#.czyzw5qki)
+* [Tachyons Components: Full-bleed with Vertical and Horizontal ](https://vimeo.com/174813041)
 
 ### Frameworks
 * [tachyons](http://tachyons.io)
