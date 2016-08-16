@@ -40,6 +40,7 @@
 
 ### Middlewares
 * [pressly/chi](https://github.com/pressly/chi)
+* [carbocation/interpose](https://github.com/carbocation/interpose)
 
 ### Profiling
 * [profiling-go-programs](https://blog.golang.org/profiling-go-programs)
