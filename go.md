@@ -27,6 +27,7 @@
 * [websocketd](http://websocketd.com/)
 * [x/net/websocket](https://godoc.org/golang.org/x/net/websocket)
 * [Web chat presentation](https://talks.golang.org/2012/chat.slide#27)
+* [https://hashrocket.com/blog/posts/websocket-shootout](https://hashrocket.com/blog/posts/websocket-shootout)
 
 ### Performance
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
