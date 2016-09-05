@@ -303,6 +303,7 @@
 * [day-06-service-discovery-with-etcd](http://blog.gopheracademy.com/advent-2013/day-06-service-discovery-with-etcd/)
 
 ### Videos
+* [2016-gophercon-2016-videos-online](http://tqdev.com/2016-gophercon-2016-videos-online)
 * [Golang UK Conference](https://www.youtube.com/channel/UC9ZNrGdT2aAdrNbX78lbNlQ/?app=desktop)
 * [gothamgo videos](http://blog.golang.org/gothamgo)
 * [ Things I learned teaching Go](https://www.youtube.com/watch?v=B-r3Wf_I2Lk)
