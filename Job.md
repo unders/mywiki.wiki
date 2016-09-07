@@ -11,3 +11,6 @@
 
 ### Intersting companies
 * [startup/mattermost-spinpunch-inc](https://triplebyte.com/startup/mattermost-spinpunch-inc)
+
+### Ads
+* [Distributed Systems TLS/API Engineer - Fastly, Golang](https://news.ycombinator.com/item?id=12405995)
