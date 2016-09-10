@@ -10,6 +10,7 @@
 * [Glossary of Pub Terms](https://www.dartlang.org/tools/pub/glossary.html)
 
 ### Tutorial
+* [build-a-real-time-chat-web-app-with-dart-angular-2-and-firebase-3](https://dart.academy/build-a-real-time-chat-web-app-with-dart-angular-2-and-firebase-3/)
 * [dart-angular-2-and-polymer-together](https://dart.academy/dart-angular-2-and-polymer-together/)
 * [github.io/dartbyexample](http://johnpryan.github.io/dartbyexample/)
 * [dartlang.org/dart-by-exampl](https://www.dartlang.org/dart-by-example/)
