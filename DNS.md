@@ -5,6 +5,9 @@
 * [dns-the-good-parts](http://www.petekeen.net/dns-the-good-parts)
 * [DNS for Rocket Scientists](http://www.zytrax.com/books/dns/)
 
+### Google
+* [public-dns/docs/dns-over-https](https://developers.google.com/speed/public-dns/docs/dns-over-https)
+
 ## Tutorial
 * [an-introduction-to-dns-terminology-components-and-concepts](https://www.digitalocean.com/community/tutorials/an-introduction-to-dns-terminology-components-and-concepts)
 
