@@ -1,3 +1,5 @@
+
+
 ## Browse git
 * [cgit](https://git.zx2c4.com/cgit/about/)
 * [docker-cgit](https://github.com/invokr/docker-cgit)
@@ -7,6 +9,9 @@
 ### Books
 * [Pro Git 2nd edition 2014 by Scott Chacon](http://git-scm.com/book/en/v2)
 * [Free online: Pro Git by Scott Chacon](http://git-scm.com/book)
+
+## Tools
+* [gitless](http://gitless.com/)
 
 ### Articles
 * [git-radar](https://github.com/michaeldfallen/git-radar)
