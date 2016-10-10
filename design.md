@@ -10,3 +10,4 @@
 
 ### Inspiration
 * [inspirationui](http://inspirationui.com/)
+* [theintercept blog](https://theintercept.com/liveblogs/seconddebate/donald-trump-will-have-no-political-legacy-except-proving-the-weaknesses-of-political-media/)
