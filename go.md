@@ -110,6 +110,7 @@
 ### Developer Tools
 * [Quality pipeline for Go projects](https://medium.com/@jgautheron/quality-pipeline-for-go-projects-497e34d6567)
 * [golang-tools-comprehension](http://blog.ralch.com/tutorial/golang-tools-comprehension/)
+* [realize build system](https://github.com/tockins/realize/tree/v1.1)
 
 ### Go docs
 * [pkg/builtin/](http://golang.org/pkg/builtin/)
