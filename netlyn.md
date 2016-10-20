@@ -7,3 +7,6 @@
 
 ### Go and Dart
 * [google/election-au-2016](https://github.com/google/election-au-2016)
+
+### GCP
+* [Cloud storage](https://cloudplatform.googleblog.com/2016/10/introducing-Coldline-and-a-unified-platform-for-data-storage.html)
