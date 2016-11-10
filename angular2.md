@@ -1,3 +1,9 @@
+### Angular2 / Dartlang
+* [angular2_components](https://pub.dartlang.org/packages/angular2_components)
+* [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
+
+
+
 ### Start
 * [styleguide](https://angular.io/styleguide)
 * [latest/guide/](https://angular.io/docs/dart/latest/guide/)
@@ -6,9 +12,6 @@
 ### Polymer
 * [dart-angular-2-and-polymer-together](https://dart.academy/dart-angular-2-and-polymer-together/)
 * [polymer-controls-in-an-angular-2-form-with-dart](https://dart.academy/polymer-controls-in-an-angular-2-form-with-dart/)
-
-### Angular2 / Dartlang
-* [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
 
 ### Material
 * [ng2-material](https://justindujardin.github.io/ng2-material/)
