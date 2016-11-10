@@ -1,5 +1,6 @@
 ### Angular2 / Dartlang
 * [angular2_components](https://pub.dartlang.org/packages/angular2_components)
+* [angular.io/dart](https://angular.io/dart)
 * [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
 
 
