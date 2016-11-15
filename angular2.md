@@ -1,5 +1,6 @@
 ### Angular2 / Dartlang
 * [angular2_components](https://pub.dartlang.org/packages/angular2_components)
+* [codelabs/angular2_components](https://webdev.dartlang.org/codelabs/angular2_components)
 * [Angular Components Dart Developer Summit 2016](https://www.youtube.com/watch?v=vAUUOwBJetg&index=6&list=PLOU2XLYxmsILKY-A1kq4eHMcku3GMAyp2)
 * [angular.io/dart](https://angular.io/dart)
 * [ng2-dart-samples repos](https://github.com/ng2-dart-samples)
