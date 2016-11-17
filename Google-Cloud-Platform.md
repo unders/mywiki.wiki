@@ -1,3 +1,6 @@
+## APIs
+* [cloud.google.com/apis/](https://cloud.google.com/apis/)
+
 ### Google hosted libraries
 * [Assets libraries](https://developers.google.com/speed/libraries/#libraries)
 
