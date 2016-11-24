@@ -3,6 +3,9 @@
 * [osx-mavericks-setting-up-a-fresh-development-environment](http://empire5.com/development/osx-mavericks-setting-up-a-fresh-development-environment/)
 * [Gist: Setup Mac OS X](https://gist.github.com/zenorocha/7159780)
 
+### Security
+* [macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide)
+
 ### Emacs
 * [2013-09-26-setting-up-emacs-as-development-environment-on-osx](http://crypt.codemancers.com/posts/2013-09-26-setting-up-emacs-as-development-environment-on-osx)
 * [basic-emacs](http://www.braveclojure.com/basic-emacs/)
