@@ -158,6 +158,7 @@
 * [bosun](http://bosun.org/)
 
 ### Libs
+* [goreleaser/releaser](https://github.com/goreleaser/releaser)
 * [x/sync/errgroup](https://godoc.org/golang.org/x/sync/errgroup)
 * [NetTop](https://github.com/cs8425/NetTop)
 * [x/exp/inotify](https://godoc.org/golang.org/x/exp/inotify)
