@@ -7,6 +7,7 @@
 ### Deploy
 * [Super simple deployment tool](https://github.com/pressly/sup)
 * [bom-d-van/harp](https://github.com/bom-d-van/harp)
+* [goreleaser/releaser](https://github.com/goreleaser/releaser)
 
 ### Checks
 * [go-staticcheck](https://github.com/dominikh/go-staticcheck)
