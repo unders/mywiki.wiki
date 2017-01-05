@@ -11,6 +11,8 @@
 * [Browser Rendering Optimization, Advanced, free](https://www.udacity.com/courses/ud860)
 * [Website Performance Optimization, Intermediate - free](https://www.udacity.com/courses/ud884)
 * [web-accessibility--ud891](https://www.udacity.com/course/web-accessibility--ud891)
+* [front-end-frameworks--ud894 Angular](https://www.udacity.com/course/front-end-frameworks--ud894)
+* [offline-web-applications--ud899](https://www.udacity.com/course/offline-web-applications--ud899)
 * [html5-game-development, Intermediate - free](https://www.udacity.com/course/html5-game-development--cs255)
 * [Readiness Assessment](https://www.udacity.com/course/viewer#!/c-none/l-3054868886/m-3070388827)
 * [front-end-web-developer-nanodegree - $200 / month](https://www.udacity.com//course/front-end-web-developer-nanodegree--nd001)
