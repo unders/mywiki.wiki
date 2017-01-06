@@ -44,6 +44,9 @@
 * [How to optimize Go for really high performance - by Björn Rabenstein](https://www.youtube.com/watch?v=ZuQcbqYK0BY)
 * [Inside the Map Implementation - Gophercon](https://docs.google.com/presentation/d/1CxamWsvHReswNZc7N2HMV7WPFqS8pvlPVZcDegdC_T4/edit#slide=id.g14067a566a_1_0)
 
+### Frameworks
+* [buffalo packages](https://github.com/gobuffalo/buffalo/blob/master/SHOULDERS.md)
+
 ### Desktop
 * [alexflint/gallium](https://github.com/alexflint/gallium)
 
