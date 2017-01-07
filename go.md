@@ -162,6 +162,7 @@
 * [bosun](http://bosun.org/)
 
 ### Libs
+* [hasit/bolter ](https://github.com/hasit/bolter)
 * [goreleaser/releaser](https://github.com/goreleaser/releaser)
 * [x/sync/errgroup](https://godoc.org/golang.org/x/sync/errgroup)
 * [NetTop](https://github.com/cs8425/NetTop)
