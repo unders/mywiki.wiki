@@ -1,3 +1,6 @@
+### Videos
+* [Kelsey Hightower - Self Deploying Go Applications](https://www.youtube.com/watch?v=nhmAyZNlECw)
+
 ## APIs
 * [cloud.google.com/apis/](https://cloud.google.com/apis/)
 
