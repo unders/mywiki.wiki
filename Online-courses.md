@@ -2,7 +2,7 @@
 * [Forum list](https://discussions.udacity.com/categories)
 
 ### Google Codelabs
-* [](https://codelabs.developers.google.com/)
+* [Welcome to Codelabs!](https://codelabs.developers.google.com/)
 
 ### Udacity - webb
 
