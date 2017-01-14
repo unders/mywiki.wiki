@@ -4,6 +4,7 @@
 ## Projects
 * [golangprojects](http://golangprojects.com/)
 * [echo](https://echo.labstack.com/guide)
+* [caddyhttp/staticfiles/fileserver.go](https://github.com/mholt/caddy/blob/master/caddyhttp/staticfiles/fileserver.go)
 
 ### Deploy
 * [Super simple deployment tool](https://github.com/pressly/sup)
