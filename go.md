@@ -11,6 +11,11 @@
 * [bom-d-van/harp](https://github.com/bom-d-van/harp)
 * [goreleaser/releaser](https://github.com/goreleaser/releaser)
 
+### Static files
+* [go-bindata](https://github.com/jteeuwen/go-bindata)
+* [go-bindata-assetfs](https://github.com/elazarl/go-bindata-assetfs#readme)
+* [underscore in otto](https://github.com/robertkrimen/otto/blob/master/underscore/Makefile)
+
 ### Checks
 * [go-staticcheck](https://github.com/dominikh/go-staticcheck)
 * [interfacer](https://github.com/mvdan/interfacer)
