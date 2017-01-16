@@ -15,6 +15,7 @@
 * [go-bindata](https://github.com/jteeuwen/go-bindata)
 * [go-bindata-assetfs](https://github.com/elazarl/go-bindata-assetfs#readme)
 * [underscore in otto](https://github.com/robertkrimen/otto/blob/master/underscore/Makefile)
+* [master/cmd/hero.go](https://github.com/shiyanhui/hero/blob/master/cmd/hero.go)
 
 ### Checks
 * [go-staticcheck](https://github.com/dominikh/go-staticcheck)
