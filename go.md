@@ -303,6 +303,7 @@
 * [structuring-tests-in-go](https://medium.com/@benbjohnson/structuring-tests-in-go-46ddee7a25c#.3tu59cs6x)
 
 ### html/template
+* [learning-golang-templates](https://rockfloat.com/post/learning-golang-templates.html)
 * [the-go-templates-post](http://andlabs.lostsig.com/blog/2014/05/26/8/the-go-templates-post)
 * [approximating-html-template-inheritance](https://elithrar.github.io/article/approximating-html-template-inheritance/)
 * [build-web-application-with-golang - templates](https://github.com/astaxie/build-web-application-with-golang/blob/master/en/07.4.md)
