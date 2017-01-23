@@ -42,6 +42,9 @@
 * [Web chat presentation](https://talks.golang.org/2012/chat.slide#27)
 * [https://hashrocket.com/blog/posts/websocket-shootout](https://hashrocket.com/blog/posts/websocket-shootout)
 
+### http-server
+* [exposing-go-on-the-internet](https://blog.gopheracademy.com/advent-2016/exposing-go-on-the-internet/)
+
 ### Performance
 * [so-you-wanna-go-fast](http://bravenewgeek.com/so-you-wanna-go-fast)
 * [breaking-and-entering-lose-the-lock-while-embracing-concurrency](http://bravenewgeek.com/breaking-and-entering-lose-the-lock-while-embracing-concurrency/)
