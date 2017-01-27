@@ -176,6 +176,7 @@
 * [bosun](http://bosun.org/)
 
 ### Libs
+* [sass wellington](https://github.com/wellington/wellington)
 * [minify](https://github.com/tdewolff/minify)
 * [color go-colortext](https://github.com/daviddengcn/go-colortext)
 * [go-highlight](https://github.com/d4l3k/go-highlight)
