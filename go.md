@@ -176,6 +176,7 @@
 * [bosun](http://bosun.org/)
 
 ### Libs
+* [go-highlight](https://github.com/d4l3k/go-highlight)
 * [hasit/bolter ](https://github.com/hasit/bolter)
 * [goreleaser/releaser](https://github.com/goreleaser/releaser)
 * [x/sync/errgroup](https://godoc.org/golang.org/x/sync/errgroup)
