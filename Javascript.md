@@ -1,6 +1,7 @@
 #### Latest
 * [youmightnotneedjquery](http://youmightnotneedjquery.com/)
 * [Web/JavaScript/Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+* [gordux-js-the-redux-pattern-in-vanilla-js](https://k94n.com/gordux-js-the-redux-pattern-in-vanilla-js)
 * [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 
 ### Stuff
