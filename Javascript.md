@@ -1,5 +1,6 @@
 #### Latest
 * [youmightnotneedjquery](http://youmightnotneedjquery.com/)
+* [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 
 ### Stuff
 * [Mozilla - A_re-introduction_to_JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
