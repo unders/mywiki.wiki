@@ -4,6 +4,7 @@
 * [gordux-js-the-redux-pattern-in-vanilla-js](https://k94n.com/gordux-js-the-redux-pattern-in-vanilla-js)
 * [redux.js](http://redux.js.org/)
 * [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
+* [vanilla redux](https://github.com/reactjs/redux/blob/master/examples/counter-vanilla/index.html)
 
 ### Stuff
 * [Mozilla - A_re-introduction_to_JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
