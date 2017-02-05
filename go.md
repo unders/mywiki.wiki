@@ -1,6 +1,9 @@
 ## Free gophers
 * [Free gophers](https://github.com/egonelbre/gophers)
 
+## Go 1.8
+* [state-of-go.slide](https://talks.golang.org/2017/state-of-go.slide#64)
+
 ## Projects
 * [golangprojects](http://golangprojects.com/)
 * [echo](https://echo.labstack.com/guide)
