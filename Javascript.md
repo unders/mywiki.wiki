@@ -6,6 +6,7 @@
 * [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 * [vanilla redux](https://github.com/reactjs/redux/blob/master/examples/counter-vanilla/index.html)
 * [proper-error-handling-javascript](https://www.sitepoint.com/proper-error-handling-javascript/)
+* [Copy to clipboard for modern browsers in less than 1kb.](https://github.com/callmecavs/gotem)
 
 ### Stuff
 * [Mozilla - A_re-introduction_to_JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
