@@ -2,6 +2,9 @@
 * [Golang](http://www.reddit.com/r/golang)
 * [dartlang](https://www.reddit.com/r/dartlang)
 
+### Bitcoin
+* [Bitcoin](https://www.reddit.com/r/Bitcoin/)
+
 ### Politik
 * [chomsky](http://www.reddit.com/r/chomsky)
 * [occupywallstreet](https://www.reddit.com/r/occupywallstreet)
