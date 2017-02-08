@@ -183,6 +183,7 @@
 * [bosun](http://bosun.org/)
 
 ### Libs
+* [pixterm](https://github.com/eliukblau/pixterm)
 * [sass wellington](https://github.com/wellington/wellington)
 * [minify](https://github.com/tdewolff/minify)
 * [color go-colortext](https://github.com/daviddengcn/go-colortext)
