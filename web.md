@@ -1,1 +1,0 @@
-* [progressive-web-app-from-scratch](https://14islands.com/blog/2017/01/19/progressive-web-app-from-scratch)
