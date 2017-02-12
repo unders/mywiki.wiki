@@ -5,6 +5,7 @@
 * [state-of-go.slide](https://talks.golang.org/2017/state-of-go.slide#64)
 
 ## Projects
+* [Package to build multiplatform apps with Go, HTML and CSS.](https://github.com/murlokswarm/app/wiki)
 * [golangprojects](http://golangprojects.com/)
 * [echo](https://echo.labstack.com/guide)
 * [caddyhttp/staticfiles/fileserver.go](https://github.com/mholt/caddy/blob/master/caddyhttp/staticfiles/fileserver.go)
