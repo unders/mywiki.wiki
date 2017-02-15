@@ -1,0 +1,1 @@
+* [sharelatex](https://www.sharelatex.com/templates)
