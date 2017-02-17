@@ -5,6 +5,7 @@
 ### Bitcoin
 * [Bitcoin](https://www.reddit.com/r/Bitcoin/)
 * [BitcoinTV](https://www.reddit.com/r/BitcoinTV/)
+* [BitcoinWiki/wiki/videos](https://www.reddit.com/r/BitcoinWiki/wiki/videos)
 
 
 ### Politik
