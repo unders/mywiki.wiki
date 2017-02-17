@@ -4,6 +4,8 @@
 
 ### Bitcoin
 * [Bitcoin](https://www.reddit.com/r/Bitcoin/)
+* [BitcoinTV](https://www.reddit.com/r/BitcoinTV/)
+
 
 ### Politik
 * [chomsky](http://www.reddit.com/r/chomsky)
