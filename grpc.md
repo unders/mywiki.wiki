@@ -1,3 +1,6 @@
+### API guidelines
+* [google.com/apis/design](https://cloud.google.com/apis/design/)
+
 ## Service discovery
 * [master/doc/naming.md](https://github.com/grpc/grpc/blob/master/doc/naming.md)
 * [master/doc/health-checking.md](https://github.com/grpc/grpc/blob/master/doc/health-checking.md)
