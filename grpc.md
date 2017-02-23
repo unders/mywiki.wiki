@@ -1,5 +1,6 @@
 ### API guidelines
 * [google.com/apis/design](https://cloud.google.com/apis/design/)
+* [Stripe article on idempotency](https://stripe.com/blog/idempotency)
 
 ## Service discovery
 * [master/doc/naming.md](https://github.com/grpc/grpc/blob/master/doc/naming.md)
