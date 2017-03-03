@@ -5,6 +5,9 @@
 * [go-jump](https://github.com/dgryski/go-jump/blob/master/jump.go)
 * [benbjohnson/jmphash](https://github.com/benbjohnson/jmphash)
 
+### Article
+* [consistent-hash-rings-theory-and-implementation](https://akshatm.svbtle.com/consistent-hash-rings-theory-and-implementation)
+
 ### Text
 * On the other hand, jump consistent hash does not
 support arbitrary server names, but only returns a shard number; it is thus primarily suitable for
