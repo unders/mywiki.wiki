@@ -4,6 +4,9 @@
 ### Web services
 * [all microservices in a monorepo](https://github.com/staffjoy/v2)
 
+### CI
+* [Google Cloud Container Builder](https://news.ycombinator.com/item?id=13805864)
+
 
 ### Hosting
 * [bluehost - wordpress hosting](https://www.bluehost.com/)
