@@ -1,6 +1,9 @@
 ### Wordpress
 * [how-to-set-up-a-wordpress-blog](http://www.theminimalists.com/how-to-set-up-a-wordpress-blog/)
 
+### Web services
+* [all microservices in a monorepo](https://github.com/staffjoy/v2)
+
 
 ### Hosting
 * [bluehost - wordpress hosting](https://www.bluehost.com/)
