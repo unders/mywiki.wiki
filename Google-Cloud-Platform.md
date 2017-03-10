@@ -1,3 +1,6 @@
+### Free
+* [cloud.google free](https://cloud.google.com/free/)
+
 ### Videos
 * [Kelsey Hightower - Self Deploying Go Applications](https://www.youtube.com/watch?v=nhmAyZNlECw)
 
