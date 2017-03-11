@@ -1,6 +1,7 @@
 ### Documentation
 * [apis/design/](https://cloud.google.com/apis/design/)
 * [operations](https://github.com/googleapis/googleapis/blob/master/google/longrunning/operations.proto)
+* [Google Cloud APIs](https://cloud.google.com/apis/docs/overview)
 
 ### Free
 * [cloud.google free](https://cloud.google.com/free/)
