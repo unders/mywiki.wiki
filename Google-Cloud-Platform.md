@@ -1,6 +1,7 @@
 ### Documentation
 * [apis/design/](https://cloud.google.com/apis/design/)
 * [operations](https://github.com/googleapis/googleapis/blob/master/google/longrunning/operations.proto)
+* [googleapis/rpc/status/status.pb.go](https://github.com/google/go-genproto/blob/master/googleapis/rpc/status/status.pb.go)
 * [Google Cloud APIs](https://cloud.google.com/apis/docs/overview)
 
 ### Free
