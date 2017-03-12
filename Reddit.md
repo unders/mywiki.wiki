@@ -4,6 +4,7 @@
 
 ### Bitcoin
 * [Bitcoin](https://www.reddit.com/r/Bitcoin/)
+* [BitcoinBeginners](https://www.reddit.com/r/BitcoinBeginners/)
 * [BitcoinTV](https://www.reddit.com/r/BitcoinTV/)
 * [BitcoinWiki/wiki/videos](https://www.reddit.com/r/BitcoinWiki/wiki/videos)
 
