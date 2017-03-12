@@ -1,6 +1,9 @@
 ## Free gophers
 * [Free gophers](https://github.com/egonelbre/gophers)
 
+### Hardware
+* [go-hardware](https://github.com/rakyll/go-hardware)
+
 ## Go 1.8
 * [state-of-go.slide](https://talks.golang.org/2017/state-of-go.slide#64)
 
