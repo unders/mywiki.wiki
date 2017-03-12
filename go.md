@@ -3,6 +3,7 @@
 
 ### Hardware
 * [go-hardware](https://github.com/rakyll/go-hardware)
+* [gobot](https://gobot.io/)
 
 ## Go 1.8
 * [state-of-go.slide](https://talks.golang.org/2017/state-of-go.slide#64)
