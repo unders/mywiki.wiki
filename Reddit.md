@@ -2,6 +2,9 @@
 * [Golang](http://www.reddit.com/r/golang)
 * [dartlang](https://www.reddit.com/r/dartlang)
 
+### Dash
+* [dashpay/](https://www.reddit.com/r/dashpay/)
+
 ### Bitcoin
 * [Bitcoin](https://www.reddit.com/r/Bitcoin/)
 * [BitcoinBeginners](https://www.reddit.com/r/BitcoinBeginners/)
