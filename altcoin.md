@@ -8,5 +8,6 @@
 * [wiki Decret](https://wiki.decred.org/Main_Page)
 * [Forum](https://forum.decred.org/)
 * [forums/proof-of-stake-mining](https://forum.decred.org/forums/proof-of-stake-mining/)
+* [btcd-a-bitcoind-alternative-written-in-go](https://blog.conformal.com/btcd-a-bitcoind-alternative-written-in-go/)
 
 ### Dash
