@@ -1,4 +1,5 @@
 ### Decret
+* [slack](https://decred.slack.com/messages/pos-mining/)
 * [obtaining-dcr](https://docs.decred.org/getting-started/obtaining-dcr/)
 * [mining/overview](https://docs.decred.org/mining/overview/)
 * [Blog](https://blog.decred.org/)
