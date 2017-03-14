@@ -3,5 +3,6 @@
 * [mining/overview](https://docs.decred.org/mining/overview/)
 * [Blog](https://blog.decred.org/)
 * [companyzero](https://www.companyzero.com/)
+* [blog.companyzero](https://blog.companyzero.com/)
 
 ### Dash
