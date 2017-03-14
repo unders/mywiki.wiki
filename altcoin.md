@@ -5,5 +5,6 @@
 * [DTB001: Decred Technical Brief](https://decred.org/dtb001.pdf)
 * [companyzero](https://www.companyzero.com/)
 * [blog.companyzero](https://blog.companyzero.com/)
+* [wiki Decret](https://wiki.decred.org/Main_Page)
 
 ### Dash
