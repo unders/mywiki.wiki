@@ -6,5 +6,6 @@
 * [companyzero](https://www.companyzero.com/)
 * [blog.companyzero](https://blog.companyzero.com/)
 * [wiki Decret](https://wiki.decred.org/Main_Page)
+* [Forum](https://forum.decred.org/)
 
 ### Dash
