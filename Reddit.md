@@ -2,11 +2,10 @@
 * [Golang](http://www.reddit.com/r/golang)
 * [dartlang](https://www.reddit.com/r/dartlang)
 
-### Decret
+### Altcoins
+* [CryptoCurrency](https://www.reddit.com/r/CryptoCurrency/)
 * [Decret](https://www.reddit.com/r/decred/)
-
-### Dash
-* [dashpay/](https://www.reddit.com/r/dashpay/)
+* [Dash](https://www.reddit.com/r/dashpay/)
 
 ### Bitcoin
 * [Bitcoin](https://www.reddit.com/r/Bitcoin/)
