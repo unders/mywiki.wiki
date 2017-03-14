@@ -2,6 +2,9 @@
 * [Golang](http://www.reddit.com/r/golang)
 * [dartlang](https://www.reddit.com/r/dartlang)
 
+### Decret
+* [Decret](https://www.reddit.com/r/decred/)
+
 ### Dash
 * [dashpay/](https://www.reddit.com/r/dashpay/)
 
