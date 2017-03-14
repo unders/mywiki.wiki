@@ -2,6 +2,7 @@
 * [obtaining-dcr](https://docs.decred.org/getting-started/obtaining-dcr/)
 * [mining/overview](https://docs.decred.org/mining/overview/)
 * [Blog](https://blog.decred.org/)
+* [DTB001: Decred Technical Brief](https://decred.org/dtb001.pdf)
 * [companyzero](https://www.companyzero.com/)
 * [blog.companyzero](https://blog.companyzero.com/)
 
