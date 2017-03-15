@@ -1,6 +1,9 @@
 ## Free gophers
 * [Free gophers](https://github.com/egonelbre/gophers)
 
+### Profiling
+* [profiling-and-optimizing-go-web-applications- 2017/03/13](http://artem.krylysov.com/blog/2017/03/13/profiling-and-optimizing-go-web-applications/)
+
 ### Hardware
 * [go-hardware](https://github.com/rakyll/go-hardware)
 * [gobot](https://gobot.io/)
