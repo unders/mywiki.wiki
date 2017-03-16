@@ -191,6 +191,7 @@
 * [bosun](http://bosun.org/)
 
 ### Libs
+* [Visualize call graph of your Go program using dot format.](https://github.com/TrueFurby/go-callvis)
 * [pixterm](https://github.com/eliukblau/pixterm)
 * [sass wellington](https://github.com/wellington/wellington)
 * [minify](https://github.com/tdewolff/minify)
