@@ -2,6 +2,9 @@
 * [documentation/v2/](https://developers.digitalocean.com/documentation/v2/)
 * [godo - Go client](https://github.com/digitalocean/godo)
 
+### SSL
+* [how-to-configure-ssl-passthrough-on-digitalocean-load-balancers](https://www.digitalocean.com/community/tutorials/how-to-configure-ssl-passthrough-on-digitalocean-load-balancers)
+
 ### SSH
 * [how-to-connect-to-your-droplet-with-ssh](https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh)
 
