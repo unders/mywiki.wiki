@@ -2,6 +2,7 @@
 * [security](https://www.digitalocean.com/community/tags/security)
 * [how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)
 * [how-to-set-up-a-firewall-with-ufw-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-16-04)
+* [ufw-essentials-common-firewall-rules-and-commands](https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands)
 * [how-to-protect-ssh-with-fail2ban-on-ubuntu-12-04](https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-12-04)
 * [how_secure_is_a_default_droplet_on_digitalocean](https://www.reddit.com/r/webdev/comments/2rmbxv/how_secure_is_a_default_droplet_on_digitalocean/)
 
