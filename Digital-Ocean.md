@@ -1,3 +1,6 @@
+### Security
+* [how_secure_is_a_default_droplet_on_digitalocean](https://www.reddit.com/r/webdev/comments/2rmbxv/how_secure_is_a_default_droplet_on_digitalocean/)
+
 ### Load balancer
 * [how-to-configure-ssl-termination-on-digitalocean-load-balancers](https://www.digitalocean.com/community/tutorials/how-to-configure-ssl-termination-on-digitalocean-load-balancers)
 
