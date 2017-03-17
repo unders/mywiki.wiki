@@ -1,3 +1,6 @@
+### Go
+* [godo - Go client](https://github.com/digitalocean/godo)
+
 ### SSH
 * [how-to-connect-to-your-droplet-with-ssh](https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh)
 
