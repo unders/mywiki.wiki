@@ -1,4 +1,5 @@
-
+### Load balancer
+* [how-to-configure-ssl-termination-on-digitalocean-load-balancers](https://www.digitalocean.com/community/tutorials/how-to-configure-ssl-termination-on-digitalocean-load-balancers)
 
 ## Congfigure
 * [how-to-set-up-zero-downtime-rails-deploys-using-puma-and-foreman](https://www.digitalocean.com/community/articles/how-to-set-up-zero-downtime-rails-deploys-using-puma-and-foreman) 
