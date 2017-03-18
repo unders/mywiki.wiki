@@ -7,6 +7,10 @@
 ### SSL
 * [go-letsencrypt](https://ericchiang.github.io/post/go-letsencrypt/)
 
+### Chrome
+* [godet - Remote client for Chrome DevTools](https://github.com/raff/godet)
+* [chromedp - Package chromedp is a faster, simpler way to drive browsers](https://github.com/knq/chromedp)
+
 ### Hardware
 * [go-hardware](https://github.com/rakyll/go-hardware)
 * [gobot](https://gobot.io/)
