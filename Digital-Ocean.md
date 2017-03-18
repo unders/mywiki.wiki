@@ -1,3 +1,6 @@
+### High Availablility
+* [how-to-use-floating-ips-on-digitalocean](https://www.digitalocean.com/community/tutorials/how-to-use-floating-ips-on-digitalocean)
+
 ### API
 * [documentation/v2/](https://developers.digitalocean.com/documentation/v2/)
 * [godo - Go client](https://github.com/digitalocean/godo)
