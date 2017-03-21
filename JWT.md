@@ -1,3 +1,5 @@
+### Code
+* [etcd auth jwt](https://github.com/coreos/etcd/blob/master/auth/jwt.go)
 
 ### Against
 * [2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid](https://paragonie.com/blog/2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid)
