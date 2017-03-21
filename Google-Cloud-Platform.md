@@ -1,5 +1,6 @@
 ### Tutorial
 * [All Community Tutorials](https://cloud.google.com/community/tutorials/)
+* [How to Use Google Cloud Platform](https://cloud.google.com/docs/tutorials)
 
 ### Documentation
 * [apis/design/](https://cloud.google.com/apis/design/)
