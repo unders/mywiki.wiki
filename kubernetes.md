@@ -1,3 +1,4 @@
+* [awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes)
 * [cheat sheet](http://k8s.info/cs.html)
 * [learn-the-kubernetes-key-concepts-in-10-minutes](http://omerio.com/2015/12/18/learn-the-kubernetes-key-concepts-in-10-minutes/)
 * [getting-started-with-kubernetes-on-google-container-engine](http://omerio.com/2016/01/02/getting-started-with-kubernetes-on-google-container-engine/)
