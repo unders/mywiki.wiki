@@ -1,6 +1,9 @@
 ### Podcasts
 * [Google Cloud Platform Podcast](https://www.gcppodcast.com/)
 
+### Blogs
+* [Cloud Platform blog](https://cloudplatform.googleblog.com/)
+
 ### Tutorial
 * [All Community Tutorials](https://cloud.google.com/community/tutorials/)
 * [How to Use Google Cloud Platform](https://cloud.google.com/docs/tutorials)
