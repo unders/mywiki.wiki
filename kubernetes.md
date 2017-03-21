@@ -1,5 +1,6 @@
 ### Courses 
 * [kubernetes-bootcamp](https://kubernetesbootcamp.github.io/kubernetes-bootcamp/)
+* [courses/kubernetes](https://www.katacoda.com/courses/kubernetes)
 
 ### links
 * [awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes)
