@@ -1,5 +1,6 @@
 ### Traefik
 * [GitHub](https://github.com/containous/traefik)
+* [using-traefik-with-tls-on-kubernetes](https://medium.com/@patrickeasters/using-traefik-with-tls-on-kubernetes-cb67fb43a948#.q501sa7dk)
 * [benchmarks](http://docs.traefik.io/benchmarks/)
 
 ### General
