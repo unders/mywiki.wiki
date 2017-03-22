@@ -1,5 +1,6 @@
 ### Docs
 * [tutorials/http-balancer](https://cloud.google.com/container-engine/docs/tutorials/http-balancer)
+* [load-balancing/http/backend-service](https://cloud.google.com/compute/docs/load-balancing/http/backend-service)
 
 ### Courses 
 * [kubernetes-bootcamp](https://kubernetesbootcamp.github.io/kubernetes-bootcamp/)
