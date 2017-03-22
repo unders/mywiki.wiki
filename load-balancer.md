@@ -1,5 +1,6 @@
 ### Traefik
 * [GitHub](https://github.com/containous/traefik)
+* [benchmarks](http://docs.traefik.io/benchmarks/)
 
 ### General
 * [load-balancing-methods](http://www.loadbalancer.org/blog/load-balancing-methods)
