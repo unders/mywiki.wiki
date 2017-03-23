@@ -1,6 +1,9 @@
 ### Podcasts
 * [Google Cloud Platform Podcast](https://www.gcppodcast.com/)
 
+### Container Engine
+* [deploying-docker-apps-on-google-container-engine-gke](http://www.tonytruong.net/deploying-docker-apps-on-google-container-engine-gke/)
+
 ### Blogs
 * [Cloud Platform blog](https://cloudplatform.googleblog.com/)
 
