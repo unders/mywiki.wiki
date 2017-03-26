@@ -1,3 +1,6 @@
+### CA - certificate-authorities
+* [will-certificate-authorities-become-targets-for-dmca-takedowns](https://medium.com/@mattholt/will-certificate-authorities-become-targets-for-dmca-takedowns-7d111275897a#.z08edd40b)
+
 ### Go
 * [leanpub.com/gocrypto](https://leanpub.com/gocrypto/read)
 * [leanpub.com/gocrypto, code: github.com/kisom/gocrypto](https://github.com/kisom/gocrypto/)
