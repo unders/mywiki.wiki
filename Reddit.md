@@ -14,6 +14,9 @@
 * [BitcoinWiki/wiki/videos](https://www.reddit.com/r/BitcoinWiki/wiki/videos)
 
 
+### Platforms
+* [googlecloud](https://www.reddit.com/r/googlecloud/)
+
 ### Politik
 * [chomsky](http://www.reddit.com/r/chomsky)
 * [occupywallstreet](https://www.reddit.com/r/occupywallstreet)
