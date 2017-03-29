@@ -3,6 +3,9 @@
 * [building-themes-with-css4-color-features](https://cloudfour.com/thinks/building-themes-with-css4-color-features)
 * [youmightnotneedjs](http://youmightnotneedjs.com/)
 
+### Learn
+* [presentation/modern-layouts-getting-out-our-ruts](http://jensimmons.com/presentation/modern-layouts-getting-out-our-ruts)
+
 ### Grid
 * [a-complete-guide-css-grid-layout/](http://chris.house/blog/a-complete-guide-css-grid-layout/)
 * [css/complete-guide-grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
