@@ -4,6 +4,7 @@
 * [youmightnotneedjs](http://youmightnotneedjs.com/)
 
 ### Grid
+* [a-complete-guide-css-grid-layout/](http://chris.house/blog/a-complete-guide-css-grid-layout/)
 * [css/complete-guide-grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [gridbyexample](http://gridbyexample.com/)
 * [CSS Grid - Table layout is back](https://developers.google.com/web/updates/2017/01/css-grid)
