@@ -1,3 +1,6 @@
+### EU
+* [Google-App-Engine-flexible-environment-now-available-from-Europe-west-regionnt](https://cloudplatform.googleblog.com/2017/03/Google-App-Engine-flexible-environment-now-available-from-Europe-west-regionnt.html)
+
 ### Podcasts
 * [Google Cloud Platform Podcast](https://www.gcppodcast.com/)
 
