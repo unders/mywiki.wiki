@@ -1,6 +1,10 @@
 ### Course
 * [thecssworkshop.com/css-basics](https://thecssworkshop.com/toc)
 
+
+### Codepen
+* [Start using CSS Grid Layout today](http://codepen.io/collection/XQKoYq/)
+
 * [simpl.info - simplest possible examples of HTML, CSS and JavaScript](http://simpl.info/)
 * [text-spinners](http://tawian.io/text-spinners/)
 * [building-themes-with-css4-color-features](https://cloudfour.com/thinks/building-themes-with-css4-color-features)
