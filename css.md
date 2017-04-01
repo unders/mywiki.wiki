@@ -1,5 +1,6 @@
 ### Course
 * [thecssworkshop.com/css-basics](https://thecssworkshop.com/toc)
+* [Layout lab](http://labs.jensimmons.com/2016/)
 
 
 ### Codepen
