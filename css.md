@@ -23,7 +23,10 @@
 * [flexbugs](https://github.com/philipwalton/flexbugs)
 
 ### Grid
+* [developer/css-grid/](https://www.mozilla.org/en-US/developer/css-grid/)
+* [Web/CSS/CSS_Grid_Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
 * [css-grid-layout](http://igalia.github.io/css-grid-layout/)
+* [Intro to CSS Grid](http://labs.jensimmons.com/)
 * [a-complete-guide-css-grid-layout/](http://chris.house/blog/a-complete-guide-css-grid-layout/)
 * [css/complete-guide-grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [gridbyexample](http://gridbyexample.com/)
