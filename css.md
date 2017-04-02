@@ -19,6 +19,9 @@
 ### Learn
 * [presentation/modern-layouts-getting-out-our-ruts](http://jensimmons.com/presentation/modern-layouts-getting-out-our-ruts)
 
+### Flexbox
+* [flexbugs](https://github.com/philipwalton/flexbugs)
+
 ### Grid
 * [a-complete-guide-css-grid-layout/](http://chris.house/blog/a-complete-guide-css-grid-layout/)
 * [css/complete-guide-grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
