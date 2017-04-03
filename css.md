@@ -36,5 +36,8 @@
 * [feb-27-2017/learn-css-grid](http://jensimmons.com/post/feb-27-2017/learn-css-grid)
 * [CSS Grid - Table layout is back](https://developers.google.com/web/updates/2017/01/css-grid)
 
+### Custom variables
+* [difference-between-types-of-css-variables](https://css-tricks.com/difference-between-types-of-css-variables/)
+
 ### Inspiration
 * [a-redesign-with-css-shapes](https://aneventapart.com/news/post/a-redesign-with-css-shapes)
