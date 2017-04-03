@@ -44,3 +44,4 @@
 
 ### Inspiration
 * [a-redesign-with-css-shapes](https://aneventapart.com/news/post/a-redesign-with-css-shapes)
+* [8-awesome-examples-of-mobile-navigation-on-responsive-websites](http://justuxdesign.com/blog/8-awesome-examples-of-mobile-navigation-on-responsive-websites)
