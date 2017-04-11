@@ -1,3 +1,6 @@
+### Web
+* [go-web-development](https://kev.inburke.com/kevin/go-web-development/)
+
 ## Free gophers
 * [Free gophers](https://github.com/egonelbre/gophers)
 
