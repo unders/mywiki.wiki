@@ -10,6 +10,9 @@
 ### Container Engine
 * [deploying-docker-apps-on-google-container-engine-gke](http://www.tonytruong.net/deploying-docker-apps-on-google-container-engine-gke/)
 
+### Cloud builder
+* [using-google-cloud-storage-for-my-blog](https://ahmetalpbalkan.com/blog/using-google-cloud-storage-for-my-blog/)
+
 ### Blogs
 * [Cloud Platform blog](https://cloudplatform.googleblog.com/)
 
