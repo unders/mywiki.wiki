@@ -1,6 +1,9 @@
 ### Container OS
 * [container-optimized-os/create-configure-instance](https://cloud.google.com/container-optimized-os/docs/how-to/create-configure-instance)
 
+### Fastly
+* [community/tutorials/cdn-fastly](https://cloud.google.com/community/tutorials/cdn-fastly)
+
 ### EU
 * [Google-App-Engine-flexible-environment-now-available-from-Europe-west-regionnt](https://cloudplatform.googleblog.com/2017/03/Google-App-Engine-flexible-environment-now-available-from-Europe-west-regionnt.html)
 
