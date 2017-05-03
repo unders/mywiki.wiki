@@ -12,6 +12,11 @@
 * [Lea Verou - CSS Variables: var(--subtitle);](https://www.youtube.com/watch?v=2an6-WVPuJU&t=1210s)
 
 
+## CSS variables
+* [postcss-css-variables](https://github.com/MadLittleMods/postcss-css-variables)
+* [start-using-css-custom-properties](https://www.smashingmagazine.com/2017/04/start-using-css-custom-properties/)
+
+
 ### Codepen
 * [Start using CSS Grid Layout today](http://codepen.io/collection/XQKoYq/)
 
