@@ -1,3 +1,5 @@
 * [http-security-headers](https://blog.appcanary.com/2017/http-security-headers.html)
+* [securityheaders](https://securityheaders.io/)
+* [observatory.mozilla](https://observatory.mozilla.org/)
 * [ssltest](https://www.ssllabs.com/ssltest/index.html)
 * [istlsfastyet](https://istlsfastyet.com/)
