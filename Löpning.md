@@ -4,7 +4,8 @@
 * [traningsprogram-10-km-prestera](http://springlfa.se/traningsprogram-10-km-prestera/)
 * [5-ovningar-som-gor-din-lopning-lattare](http://springlfa.se/5-ovningar-som-gor-din-lopning-lattare/)
 * [plankan-forbattrar-din-lopning-4-superovningar](http://springlfa.se/plankan-forbattrar-din-lopning-4-superovningar/)
-* [Utrustning](http://springlfa.se/kategori/artiklar/utrustning/
+* [pulsklocka](http://www.xn--bst-i-test-q5a.se/pulsklocka)
+* [Utrustning](http://springlfa.se/kategori/artiklar/utrustning/)
 * [Effektivt löpsteg med Robert Kronberg - Atletisk hållning](https://www.youtube.com/watch?v=5Di9VsvXIHY)
 * [bli-en-battre-lopare-med-hjalp-av-pulstraning](http://springlfa.se/bli-en-battre-lopare-med-hjalp-av-pulstraning/)
 * [Träningsresor](http://taudientraining.se/)
