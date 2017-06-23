@@ -1,5 +1,8 @@
 ### Ny program
 * [traningsprogram-10-km-nyborjare](http://springlfa.se/traningsprogram-10-km-nyborjare/)
+* [5-ovningar-som-gor-din-lopning-lattare](http://springlfa.se/5-ovningar-som-gor-din-lopning-lattare/)
+* [plankan-forbattrar-din-lopning-4-superovningar](http://springlfa.se/plankan-forbattrar-din-lopning-4-superovningar/)
+* [Effektivt löpsteg med Robert Kronberg - Atletisk hållning](https://www.youtube.com/watch?v=5Di9VsvXIHY)
 
 ### Program
 * [bli-snabbare-pa-10-kilometer- 12 veckor inför midnattsloppet](http://aktivtraning.se/lopning/lopprogram/bli-snabbare-pa-10-kilometer-1)
