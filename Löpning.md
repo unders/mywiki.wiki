@@ -3,6 +3,7 @@
 * [5-ovningar-som-gor-din-lopning-lattare](http://springlfa.se/5-ovningar-som-gor-din-lopning-lattare/)
 * [plankan-forbattrar-din-lopning-4-superovningar](http://springlfa.se/plankan-forbattrar-din-lopning-4-superovningar/)
 * [Effektivt löpsteg med Robert Kronberg - Atletisk hållning](https://www.youtube.com/watch?v=5Di9VsvXIHY)
+* [bli-en-battre-lopare-med-hjalp-av-pulstraning](http://springlfa.se/bli-en-battre-lopare-med-hjalp-av-pulstraning/)
 * [Träningsresor](http://taudientraining.se/)
 
 ### Program
