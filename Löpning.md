@@ -5,6 +5,7 @@
 * [5-ovningar-som-gor-din-lopning-lattare](http://springlfa.se/5-ovningar-som-gor-din-lopning-lattare/)
 * [plankan-forbattrar-din-lopning-4-superovningar](http://springlfa.se/plankan-forbattrar-din-lopning-4-superovningar/)
 * [pulsklocka](http://www.xn--bst-i-test-q5a.se/pulsklocka)
+* [garmin/forerunner-230](http://pulsklockaguiden.nu/garmin/forerunner-230/)
 * [Utrustning](http://springlfa.se/kategori/artiklar/utrustning/)
 * [Effektivt löpsteg med Robert Kronberg - Atletisk hållning](https://www.youtube.com/watch?v=5Di9VsvXIHY)
 * [bli-en-battre-lopare-med-hjalp-av-pulstraning](http://springlfa.se/bli-en-battre-lopare-med-hjalp-av-pulstraning/)
