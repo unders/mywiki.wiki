@@ -3,6 +3,7 @@
 * [rss-finder](https://rss-finder.com/)
 * [github.com/barthr/newsapi](https://github.com/barthr/newsapi)
 * [Are-there-any-APIs-for-news-headlines](https://www.quora.com/Are-there-any-APIs-for-news-headlines)
+* [Programmable Web News Services](https://www.programmableweb.com/category/News%20Services/apis?category=20250)
 
 ## URL shortner
 * [bitly](https://bitly.com/)
