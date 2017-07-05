@@ -1,7 +1,7 @@
 ## News
-* https://newsapi.org/entertainment-weekly-api
-* https://rss-finder.com/
-* https://github.com/barthr/newsapi
+* [newsapi.org](https://newsapi.org)
+* [rss-finder](https://rss-finder.com/)
+* [github.com/barthr/newsapi](https://github.com/barthr/newsapi)
 
 ## URL shortner
 * [bitly](https://bitly.com/)
