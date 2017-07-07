@@ -1,4 +1,5 @@
 ## News
+* [Layout like Hacker news](https://news.ycombinator.com/)
 * [newsapi.org](https://newsapi.org)
 * [rss-finder](https://rss-finder.com/)
 * [github.com/barthr/newsapi](https://github.com/barthr/newsapi)
