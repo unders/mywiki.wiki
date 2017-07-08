@@ -1,6 +1,7 @@
 ## News
 * [Layout like Hacker news](https://news.ycombinator.com/)
-* [Topics like Middle East Eye](http://www.middleeasteye.net/topics/insideiraq)
+* [Topics like Middle East Eye - front page](http://www.middleeasteye.net/topics/insideiraq)
+* [Topics like MArcus curtis -topics page](http://markcurtis.info/articles/)
 * [newsapi.org](https://newsapi.org)
 * [rss-finder](https://rss-finder.com/)
 * [github.com/barthr/newsapi](https://github.com/barthr/newsapi)
