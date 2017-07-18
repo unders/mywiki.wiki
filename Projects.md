@@ -8,6 +8,7 @@
 * [Are-there-any-APIs-for-news-headlines](https://www.quora.com/Are-there-any-APIs-for-news-headlines)
 * [Programmable Web News Services](https://www.programmableweb.com/category/News%20Services/apis?category=20250)
 * [News top sites](http://www.alexa.com/topsites/category/News)
+* [world-news list](http://www.world-newspapers.com/world-news.html)
 
 ## URL shortner
 * [bitly](https://bitly.com/)
