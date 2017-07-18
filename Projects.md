@@ -10,6 +10,7 @@
 * [News top sites](http://www.alexa.com/topsites/category/News)
 * [world-news list](http://www.world-newspapers.com/world-news.html)
 * [news-magazines](http://www.world-newspapers.com/news-magazine.html)
+* [alternativenews list](http://alternativenews.net/)
 
 ## URL shortner
 * [bitly](https://bitly.com/)
