@@ -46,6 +46,9 @@
 * [feb-27-2017/learn-css-grid](http://jensimmons.com/post/feb-27-2017/learn-css-grid)
 * [CSS Grid - Table layout is back](https://developers.google.com/web/updates/2017/01/css-grid)
 
+### Progressive enhancement
+* [2017/07/enhancing-css-layout-floats-flexbox-grid](https://www.smashingmagazine.com/2017/07/enhancing-css-layout-floats-flexbox-grid/)
+
 ### Box Alignment
 * [Box Alignment Cheatsheet](https://rachelandrew.co.uk/css/cheatsheets/box-alignment)
 
