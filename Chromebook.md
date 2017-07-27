@@ -8,6 +8,10 @@
 * [using-a-chromebook-for-web-development](https://divshot.com/blog/tips/using-a-chromebook-for-web-development/)
 
 ### Web apps
+* [caret](http://thomaswilburn.net/caret/)
+* [zed-code-editor](http://zedapp.org/)
+* [mosh-chrome](https://github.com/rpwoodbu/mosh-chrome/wiki)
+* [dom-distiller-reading-mod](https://chrome.google.com/webstore/detail/dom-distiller-reading-mod/oiembdaoobijmdmeobkalaehgifealpl?hl=en)
 * [pixlr editor](https://pixlr.com/editor/)
 * [the-best-chrome-apps-youre-probably-not-using](http://lifehacker.com/the-best-chrome-apps-youre-probably-not-using-494408658?)
 * [Secure Shell](https://chromium.googlesource.com/apps/libapps/+/master/nassh/doc/faq.txt)
