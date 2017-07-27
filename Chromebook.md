@@ -1,5 +1,6 @@
 
 ### Linux
+* [building-a-more-secure-development-chromebook](https://blog.lessonslearned.org/building-a-more-secure-development-chromebook/)
 * [ultimate-guide-for-web-development-on-chromebook-part-1-crouton ](https://medium.com/@martinmalinda/ultimate-guide-for-web-development-on-chromebook-part-1-crouton-2ec2e6bb2a2d)
 * [how-to-install-linux-on-a-chromebook-and-unlock-its-ful](http://lifehacker.com/how-to-install-linux-on-a-chromebook-and-unlock-its-ful-509039343)
 * [Crouton Installation Guide: Updated for Broadwell Core i5/i7 Chromebooks (Pixel / Chromebook 15 / C910)](http://www.voltron00x.com/?p=1091)
