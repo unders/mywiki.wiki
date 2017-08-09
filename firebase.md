@@ -3,3 +3,4 @@
 
 ## Static hosting
 * [doc hosting](https://firebase.google.com/docs/hosting/)
+* [url-redirects-rewrites](https://firebase.google.com/docs/hosting/url-redirects-rewrites)
