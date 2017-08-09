@@ -1,0 +1,5 @@
+## Payment
+* [payments with strip](https://firebase.google.com/docs/use-cases/payments)
+
+## Static hosting
+* [doc hosting](https://firebase.google.com/docs/hosting/)
