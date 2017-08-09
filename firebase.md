@@ -4,3 +4,4 @@
 ## Static hosting
 * [doc hosting](https://firebase.google.com/docs/hosting/)
 * [url-redirects-rewrites](https://firebase.google.com/docs/hosting/url-redirects-rewrites)
+* [hugo and firebase](https://gohugo.io/hosting-and-deployment/hosting-on-firebase/)
