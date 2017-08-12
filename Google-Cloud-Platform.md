@@ -5,6 +5,9 @@
 * [community/tutorials/cdn-fastly](https://cloud.google.com/community/tutorials/cdn-fastly)
 
 ### KMS
+* [secret-management](https://cloud.google.com/kms/docs/secret-management)
+* [creating-keys](https://cloud.google.com/kms/docs/creating-keys#kms-create-keyring-cli)
+* [encrypt-decrypt](https://cloud.google.com/kms/docs/encrypt-decrypt)
 * [kms example](https://github.com/GoogleCloudPlatform/golang-samples/blob/master/kms/crypter/crypter.go)
 
 ### EU
