@@ -5,6 +5,7 @@
 * [community/tutorials/cdn-fastly](https://cloud.google.com/community/tutorials/cdn-fastly)
 
 ### KMS
+* [quickstart](https://cloud.google.com/kms/docs/quickstart)
 * [secret-management](https://cloud.google.com/kms/docs/secret-management)
 * [creating-keys](https://cloud.google.com/kms/docs/creating-keys#kms-create-keyring-cli)
 * [encrypt-decrypt](https://cloud.google.com/kms/docs/encrypt-decrypt)
