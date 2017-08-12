@@ -8,6 +8,7 @@
 * [secret-management](https://cloud.google.com/kms/docs/secret-management)
 * [creating-keys](https://cloud.google.com/kms/docs/creating-keys#kms-create-keyring-cli)
 * [encrypt-decrypt](https://cloud.google.com/kms/docs/encrypt-decrypt)
+* [store-secrets](https://cloud.google.com/kms/docs/store-secrets)
 * [kms example](https://github.com/GoogleCloudPlatform/golang-samples/blob/master/kms/crypter/crypter.go)
 
 ### EU
