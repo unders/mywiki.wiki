@@ -6,6 +6,7 @@
 
 ### KMS
 * [quickstart](https://cloud.google.com/kms/docs/quickstart)
+* [accessing-the-api](https://cloud.google.com/kms/docs/accessing-the-api)
 * [secret-management](https://cloud.google.com/kms/docs/secret-management)
 * [creating-keys](https://cloud.google.com/kms/docs/creating-keys#kms-create-keyring-cli)
 * [encrypt-decrypt](https://cloud.google.com/kms/docs/encrypt-decrypt)
