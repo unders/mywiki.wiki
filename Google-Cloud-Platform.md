@@ -4,6 +4,9 @@
 ### Fastly
 * [community/tutorials/cdn-fastly](https://cloud.google.com/community/tutorials/cdn-fastly)
 
+### KMS
+* [kms example](https://github.com/GoogleCloudPlatform/golang-samples/blob/master/kms/crypter/crypter.go)
+
 ### EU
 * [Google-App-Engine-flexible-environment-now-available-from-Europe-west-regionnt](https://cloudplatform.googleblog.com/2017/03/Google-App-Engine-flexible-environment-now-available-from-Europe-west-regionnt.html)
 
