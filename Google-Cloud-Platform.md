@@ -34,6 +34,7 @@
 * [How to Use Google Cloud Platform](https://cloud.google.com/docs/tutorials)
 * [Content Delivery with Fastly and Google Cloud Storage](https://cloud.google.com/community/tutorials/cdn-fastly)
 * [Automated Static Website Publishing with Cloud Container Builder](https://cloud.google.com/community/tutorials/automated-publishing-container-builder)
+* [cloud-functions-github-auto-deployer](https://cloud.google.com/community/tutorials/cloud-functions-github-auto-deployer)
 
 ### Documentation
 * [apis/design/](https://cloud.google.com/apis/design/)
