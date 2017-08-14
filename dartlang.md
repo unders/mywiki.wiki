@@ -3,6 +3,7 @@
 
 ### Packages
 * [test](https://pub.dartlang.org/packages/test)
+* [transform-sass](https://github.com/halverneus/transform-sass)
 * [protoc_plugin](https://pub.dartlang.org/packages/protoc_plugin)
 * [charted](https://pub.dartlang.org/packages/charted)
 * [googleapis](https://pub.dartlang.org/packages/googleapis)
