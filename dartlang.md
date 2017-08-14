@@ -4,6 +4,7 @@
 ### Packages
 * [test](https://pub.dartlang.org/packages/test)
 * [transform-sass](https://github.com/halverneus/transform-sass)
+* [dart_dev](https://pub.dartlang.org/packages/dart_dev)
 * [protoc_plugin](https://pub.dartlang.org/packages/protoc_plugin)
 * [charted](https://pub.dartlang.org/packages/charted)
 * [googleapis](https://pub.dartlang.org/packages/googleapis)
