@@ -1,6 +1,12 @@
 ### Example apps
 * [gwt_mail_sample](https://github.com/isoos/gwt_mail_sample)
 
+### Packages
+* [test](https://pub.dartlang.org/packages/test)
+* [protoc_plugin](https://pub.dartlang.org/packages/protoc_plugin)
+* [charted](https://pub.dartlang.org/packages/charted)
+* [googleapis](https://pub.dartlang.org/packages/googleapis)
+
 ## PWA
 * [2017/03/making-dart-web-app-offline-capable-3](http://news.dartlang.org/2017/03/making-dart-web-app-offline-capable-3.html)
 
