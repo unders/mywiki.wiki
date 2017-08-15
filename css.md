@@ -30,6 +30,8 @@
 
 ## Colors
 * [2016/04/web-developer-guide-color](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/)
+* [colourlovers color palette tool](http://www.colourlovers.com/)
+
 
 ### Flexbox
 * [flexbugs](https://github.com/philipwalton/flexbugs)
