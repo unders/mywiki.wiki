@@ -28,6 +28,9 @@
 ### Learn
 * [presentation/modern-layouts-getting-out-our-ruts](http://jensimmons.com/presentation/modern-layouts-getting-out-our-ruts)
 
+## Colors
+* [2016/04/web-developer-guide-color](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/)
+
 ### Flexbox
 * [flexbugs](https://github.com/philipwalton/flexbugs)
 
