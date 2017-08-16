@@ -1,5 +1,6 @@
 ### Presentation
-* [SVG presentation](http://slides.com/sarasoueidan/building-better-interfaces-with-svg#/41)
+* [building-better-interfaces-with-svg](http://slides.com/sarasoueidan/building-better-interfaces-with-svg#/41)
+* [svg-can-do-that](http://slides.com/sdrasner/svg-can-do-that#)
 
 ### Books
 * [SVG Animations](http://shop.oreilly.com/product/0636920045335.do)
