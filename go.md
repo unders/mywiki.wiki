@@ -1,7 +1,11 @@
 ### Web
 * [go-web-development](https://kev.inburke.com/kevin/go-web-development/)
 
-## Free gophers
+### Desktop
+* [webview](https://github.com/zserge/webview)
+* [go-astilectron](https://github.com/asticode/go-astilectron)
+
+### Free gophers
 * [Free gophers](https://github.com/egonelbre/gophers)
 
 ### Profiling
