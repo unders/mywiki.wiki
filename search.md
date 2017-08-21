@@ -5,6 +5,8 @@
 * [creativecommons](https://ccsearch.creativecommons.org/)
 * [yippy](https://yippy.com/)
 * [wolframalpha](https://www.wolframalpha.com/)
+* [scholar.google](https://scholar.google.ca/)
+* [webopedia](http://www.webopedia.com/)
 
 
 ### Articles
