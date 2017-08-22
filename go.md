@@ -4,6 +4,8 @@
 ### Desktop
 * [webview](https://github.com/zserge/webview)
 * [go-astilectron](https://github.com/asticode/go-astilectron)
+* [alexflint/gallium](https://github.com/alexflint/gallium)
+
 
 ### Free gophers
 * [Free gophers](https://github.com/egonelbre/gophers)
@@ -90,8 +92,6 @@
 ### Frameworks
 * [buffalo packages](https://github.com/gobuffalo/buffalo/blob/master/SHOULDERS.md)
 
-### Desktop
-* [alexflint/gallium](https://github.com/alexflint/gallium)
 
 ### Context
 * [Context presentation](http://go-talks.appspot.com/github.com/dkondratovych/golang-ua-meetup/go-context/ctx.slide)
