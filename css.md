@@ -39,6 +39,7 @@
 * [flexbugs](https://github.com/philipwalton/flexbugs)
 
 ### Grid
+* [aug-15-2017/heres-super-quick-way-try-out-css-grid](http://jensimmons.com/post/aug-15-2017/heres-super-quick-way-try-out-css-grid)
 * [Griddy](http://griddy.io/)
 * [CSS Grid Template Builder](http://codepen.io/anthonydugois/pen/RpYBmy)
 * [grid-fallbacks](https://rachelandrew.co.uk/css/cheatsheets/grid-fallbacks)
