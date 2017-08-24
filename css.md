@@ -9,6 +9,9 @@
 * [gridsetapp ](https://gridsetapp.com/)
 * [animate.css](https://daneden.github.io/animate.css/)
 
+### SSL
+* [serving-https](https://pocketgophers.com/serving-https/)
+
 ### Video
 * [Making Sense of the New CSS Layout](https://www.youtube.com/watch?v=MXEzJ-IncX0)
 * [Lea Verou - CSS Variables: var(--subtitle);](https://www.youtube.com/watch?v=2an6-WVPuJU&t=1210s)
