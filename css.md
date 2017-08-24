@@ -9,8 +9,6 @@
 * [gridsetapp ](https://gridsetapp.com/)
 * [animate.css](https://daneden.github.io/animate.css/)
 
-### SSL
-* [serving-https](https://pocketgophers.com/serving-https/)
 
 ### Video
 * [Making Sense of the New CSS Layout](https://www.youtube.com/watch?v=MXEzJ-IncX0)
