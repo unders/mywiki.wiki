@@ -7,5 +7,8 @@
 * [svg/svgo - optimizing SVG vector graphics](https://github.com/svg/svgo)
 * [blog/svgo-tools](https://www.sarasoueidan.com/blog/svgo-tools/)
 
+### Codepens
+* [lbebber/](https://codepen.io/lbebber/)
+
 ### Books
 * [SVG Animations](http://shop.oreilly.com/product/0636920045335.do)
