@@ -1,6 +1,7 @@
 ### Presentation
 * [building-better-interfaces-with-svg](http://slides.com/sarasoueidan/building-better-interfaces-with-svg#/41)
 * [svg-can-do-that](http://slides.com/sdrasner/svg-can-do-that#)
+* [SVG for Complex Responsive Animation](http://slides.com/sdrasner/sfhtml5-17#/)
 
 ### Tools
 * [svg/svgo - optimizing SVG vector graphics](https://github.com/svg/svgo)
