@@ -4,6 +4,7 @@
 
 ### Tools
 * [svg/svgo - optimizing SVG vector graphics](https://github.com/svg/svgo)
+* [blog/svgo-tools](https://www.sarasoueidan.com/blog/svgo-tools/)
 
 ### Books
 * [SVG Animations](http://shop.oreilly.com/product/0636920045335.do)
