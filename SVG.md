@@ -11,6 +11,9 @@
 ### Fonts
 * [icon-fonts-vs-svg](https://css-tricks.com/icon-fonts-vs-svg/)
 
+### Resources
+* [awesome-svg](https://github.com/willianjusten/awesome-svg)
+
 ### Codepens
 * [lbebber/](https://codepen.io/lbebber/)
 
