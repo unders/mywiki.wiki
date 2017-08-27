@@ -15,4 +15,5 @@
 * [lbebber/](https://codepen.io/lbebber/)
 
 ### Books
+* [svgpocketguide - free online](http://svgpocketguide.com/book/)
 * [SVG Animations](http://shop.oreilly.com/product/0636920045335.do)
