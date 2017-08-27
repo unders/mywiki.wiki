@@ -13,11 +13,15 @@
 ### Fonts
 * [icon-fonts-vs-svg](https://css-tricks.com/icon-fonts-vs-svg/)
 
+
 ### Resources
 * [awesome-svg](https://github.com/willianjusten/awesome-svg)
 
 ### Codepens
 * [lbebber/](https://codepen.io/lbebber/)
+
+### Articles
+* [my-first-svg-banner-ad](https://codepen.io/chrisgannon/post/my-first-svg-banner-ad)
 
 ### Books
 * [svgpocketguide - free online](http://svgpocketguide.com/book/)
