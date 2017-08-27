@@ -6,6 +6,7 @@
 ### Tools
 * [svg/svgo - optimizing SVG vector graphics](https://github.com/svg/svgo)
 * [blog/svgo-tools](https://www.sarasoueidan.com/blog/svgo-tools/)
+* [grunt-svgstore](https://github.com/FWeinb/grunt-svgstore)
 
 ### Fonts
 * [icon-fonts-vs-svg](https://css-tricks.com/icon-fonts-vs-svg/)
