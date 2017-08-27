@@ -7,6 +7,7 @@
 * [svg/svgo - optimizing SVG vector graphics](https://github.com/svg/svgo)
 * [blog/svgo-tools](https://www.sarasoueidan.com/blog/svgo-tools/)
 * [grunt-svgstore](https://github.com/FWeinb/grunt-svgstore)
+* [sass-svg](https://github.com/davidkpiano/sass-svg)
 * [postcss-write-svg](https://github.com/jonathantneal/postcss-write-svg)
 
 ### Fonts
