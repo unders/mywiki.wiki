@@ -1,6 +1,7 @@
 ### Macbook programs
 * [Mac os Apps](https://github.com/nikitavoloboev/my-mac-os/)
 * [awesome-mac](https://jaywcjlove.github.io/awesome-mac/)
+* [phmullins/awesome-macos](https://github.com/phmullins/awesome-macos)
 
 ### Installation
 * [unders Yosemite Installation Guide.md](https://gist.github.com/unders/8e8b1f7943029c54f318)
