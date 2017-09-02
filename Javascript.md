@@ -1,6 +1,9 @@
 #### Testing
 * [facebook jest](https://facebook.github.io/jest/)
 
+#### Babel
+* [babeljs](https://babeljs.io/)
+
 #### Latest
 * [youmightnotneedjquery](http://youmightnotneedjquery.com/)
 * [Web/JavaScript/Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
