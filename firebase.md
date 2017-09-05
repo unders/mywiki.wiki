@@ -1,6 +1,9 @@
 ### Dart
 * [packages/firebase](https://pub.dartlang.org/packages/firebase)
 
+### Flutter
+* [FlutterFire](https://github.com/flutter/plugins/blob/master/FlutterFire.md)
+
 ### Code
 [firebase-tic-tac-toe](https://github.com/CodingDoug/firebase-tic-tac-toe)
 
