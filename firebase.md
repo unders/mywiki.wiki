@@ -3,6 +3,7 @@
 
 ### Flutter
 * [FlutterFire](https://github.com/flutter/plugins/blob/master/FlutterFire.md)
+* [codelabs/flutter-firebase](https://codelabs.developers.google.com/codelabs/flutter-firebase/index.html#0)
 
 ### Code
 [firebase-tic-tac-toe](https://github.com/CodingDoug/firebase-tic-tac-toe)
