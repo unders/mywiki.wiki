@@ -1,5 +1,6 @@
 ### Tutorials
 * [codelabs](https://webdev.dartlang.org/codelabs)
+* [Guide Testing](https://webdev.dartlang.org/angular/guide/testing)
 
 ### Docs
 * [API](https://webdev.dartlang.org/api)
