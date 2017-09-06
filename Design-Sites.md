@@ -7,7 +7,7 @@
 #### Blog
 * [Hugo Creative Portfolio Theme](https://themes.gohugo.io/theme/hugo-creative-portfolio-theme)
 
-### Small Company
+#### Small Company
 * [Border Left](https://borderleft.com/)
 
 #### Company
