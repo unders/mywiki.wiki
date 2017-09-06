@@ -1,6 +1,9 @@
 ### Tutorials
 * [codelabs](https://webdev.dartlang.org/codelabs)
 
+### Docs
+* [cheatsheet](https://webdev.dartlang.org/angular/cheatsheet)
+
 ### Code Repos
 * [angular_components_example - shows how to structure code](https://github.com/dart-lang/angular_components_example)
 * [sample-pop_pop_win](https://github.com/dart-lang/sample-pop_pop_win)
