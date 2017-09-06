@@ -35,6 +35,7 @@
 * [orbitkey](https://www.orbitkey.com/)
 
 #### Store
+* [Galapagos Squarespace](https://galapagos-demo.squarespace.com/)
 
 #### Other
 * [Coffee Cortes](https://coffee.cortes.us/)
