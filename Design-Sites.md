@@ -6,10 +6,10 @@
 
 ### Magazine
 
-### Newspage
+### News site
 
 ### App
 
 ### Campaign
 
-### Store
+### Store / Shop
