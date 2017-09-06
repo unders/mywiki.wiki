@@ -36,6 +36,7 @@
 
 #### Store
 * [Galapagos Squarespace](https://galapagos-demo.squarespace.com/)
+* [Adirondack Squarespace](https://adirondack-demo.squarespace.com/)
 
 #### Other
 * [Coffee Cortes](https://coffee.cortes.us/)
