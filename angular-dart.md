@@ -2,6 +2,7 @@
 * [codelabs](https://webdev.dartlang.org/codelabs)
 
 ### Docs
+* [API](https://webdev.dartlang.org/api)
 * [cheatsheet](https://webdev.dartlang.org/angular/cheatsheet)
 
 ### Code Repos
