@@ -41,5 +41,10 @@
 
 # App
 
+# Colors
+* [material design palette](https://www.materialpalette.com/)
+* [material design color tool](https://material.io/color/#!/?view.left=0&view.right=0)
+* [Dribble Colors](https://dribbble.com/colors/e83a30)
+
 # Photos
 * [Unsplash - Beautiful, free photos](https://unsplash.com/)
