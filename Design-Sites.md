@@ -14,6 +14,7 @@
 #### Company
 
 #### Magazine
+* [Aeon](https://aeon.co/)
 * [FiveThirtyEight](https://fivethirtyeight.com/science/)
 
 #### News site
