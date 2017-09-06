@@ -5,7 +5,7 @@
 * [Mark Curtis](http://markcurtis.info/)
 
 #### Blog
-* [theme/hugo-creative-portfolio-theme](https://themes.gohugo.io/theme/hugo-creative-portfolio-theme)
+* [Hugo Creative Portfolio Theme](https://themes.gohugo.io/theme/hugo-creative-portfolio-theme)
 
 ### Small Company
 * [Border Left](https://borderleft.com/)
