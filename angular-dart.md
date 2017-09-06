@@ -3,6 +3,7 @@
 
 ### Code Repos
 * [angular_components_example - shows how to structure code](https://github.com/dart-lang/angular_components_example)
+* [sample-pop_pop_win](https://github.com/dart-lang/sample-pop_pop_win)
 
 #### Tools
 * [dartdevc](https://webdev.dartlang.org/tools/dartdevc)
