@@ -1,6 +1,9 @@
 ### Tutorials
 * [codelabs](https://webdev.dartlang.org/codelabs)
 
+### Code Repos
+* [angular_components_example - shows how to structure code](https://github.com/dart-lang/angular_components_example)
+
 #### Tools
 * [dartdevc](https://webdev.dartlang.org/tools/dartdevc)
 
