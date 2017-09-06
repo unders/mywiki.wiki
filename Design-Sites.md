@@ -6,6 +6,7 @@
 #### Company
 
 #### Magazine
+* [FiveThirtyEight](https://fivethirtyeight.com/science/)
 
 #### News site
 
