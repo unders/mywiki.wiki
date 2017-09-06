@@ -11,6 +11,7 @@
 #### News site
 * [New York Post](http://nypost.com/)
 * [New Republic](https://newrepublic.com/)
+* [Vox](https://www.vox.com/)
 
 #### Campaign
 
