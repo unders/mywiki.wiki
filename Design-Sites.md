@@ -24,7 +24,7 @@
 #### Campaign
 
 #### Small Store
-* [Orbit Key](https://www.orbitkey.com/)
+* [orbitkey](https://www.orbitkey.com/)
 
 #### Store
 
