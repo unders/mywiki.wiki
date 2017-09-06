@@ -1,5 +1,5 @@
 # Browse
-* [designspiration](https://www.designspiration.net/)
+* [Designspiration](https://www.designspiration.net/)
 
 # Web
 #### One pages
