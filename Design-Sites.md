@@ -46,5 +46,8 @@
 * [material design color tool](https://material.io/color/#!/?view.left=0&view.right=0)
 * [Dribble Colors](https://dribbble.com/colors/e83a30)
 
+# Animations
+* [Animista](http://animista.net/)
+
 # Photos
 * [Unsplash - Beautiful, free photos](https://unsplash.com/)
