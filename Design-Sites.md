@@ -52,5 +52,8 @@
 # Animations
 * [Animista](http://animista.net/)
 
+# Design Templates
+* [html5up](https://html5up.net)
+
 # Photos
 * [Unsplash - Beautiful, free photos](https://unsplash.com/)
