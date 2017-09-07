@@ -10,7 +10,8 @@
 * [codelabs/flutter-firebase](https://codelabs.developers.google.com/codelabs/flutter-firebase/index.html#0)
 
 ### Code
-[firebase-tic-tac-toe](https://github.com/CodingDoug/firebase-tic-tac-toe)
+* [functions-samples](https://github.com/firebase/functions-samples)
+* [firebase-tic-tac-toe](https://github.com/CodingDoug/firebase-tic-tac-toe)
 
 ## Payment
 * [payments with strip](https://firebase.google.com/docs/use-cases/payments)
