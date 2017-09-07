@@ -4,6 +4,7 @@
 ### Tutorials
 * [Guides Get Started](https://webdev.dartlang.org/guides/get-started)
 * [codelabs](https://webdev.dartlang.org/codelabs)
+* [Dart By Example](https://www.dartlang.org/dart-vm/dart-by-example)
 * [Guides Testing](https://webdev.dartlang.org/angular/guide/testing)
 * [Guides Libraries](https://www.dartlang.org/guides/libraries)
 * [SDK Library Tour](https://www.dartlang.org/guides/libraries/library-tour)
@@ -18,6 +19,7 @@
 ### Code Repos
 * [angular_components_example - shows how to structure code](https://github.com/dart-lang/angular_components_example)
 * [sample-pop_pop_win](https://github.com/dart-lang/sample-pop_pop_win)
+* [HTML5 WEB](https://github.com/dart-lang/dart-samples/tree/master/html5/web)
 
 ### Guidelines
 * [Pub Package Layout](https://www.dartlang.org/tools/pub/package-layout)
@@ -26,4 +28,5 @@
 * [dartdevc](https://webdev.dartlang.org/tools/dartdevc)
 
 ### Dart
+
 * [Sound Dart](https://www.dartlang.org/guides/language/sound-dart)
