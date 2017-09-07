@@ -6,6 +6,8 @@
 * [codelabs](https://webdev.dartlang.org/codelabs)
 * [Guides Testing](https://webdev.dartlang.org/angular/guide/testing)
 * [Guides Libraries](https://www.dartlang.org/guides/libraries)
+* [SDK Library Tour](https://www.dartlang.org/guides/libraries/library-tour)
+* [Useful Libraries](https://www.dartlang.org/guides/libraries/useful-libraries)
 
 ### Docs
 * [API](https://webdev.dartlang.org/api)
