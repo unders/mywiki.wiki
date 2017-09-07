@@ -4,6 +4,7 @@
 ### Tutorials
 * [Guides Get Started](https://webdev.dartlang.org/guides/get-started)
 * [codelabs](https://webdev.dartlang.org/codelabs)
+* [Dart language](https://www.dartlang.org/guides/language)
 * [Dart By Example](https://www.dartlang.org/dart-vm/dart-by-example)
 * [Dart Futures](https://www.dartlang.org/tutorials/language/futures)
 * [Dart Streams](https://www.dartlang.org/tutorials/language/streams)
@@ -32,5 +33,4 @@
 * [dartdevc](https://webdev.dartlang.org/tools/dartdevc)
 
 ### Dart
-
 * [Sound Dart](https://www.dartlang.org/guides/language/sound-dart)
