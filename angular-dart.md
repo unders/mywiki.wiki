@@ -5,6 +5,7 @@
 * [Guides Get Started](https://webdev.dartlang.org/guides/get-started)
 * [codelabs](https://webdev.dartlang.org/codelabs)
 * [Guides Testing](https://webdev.dartlang.org/angular/guide/testing)
+* [Guides Libraries](https://www.dartlang.org/guides/libraries)
 
 ### Docs
 * [API](https://webdev.dartlang.org/api)
