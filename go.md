@@ -1,3 +1,6 @@
+### Auth
+* [firebase-admin-go](https://github.com/firebase/firebase-admin-go)
+
 ### Web
 * [go-web-development](https://kev.inburke.com/kevin/go-web-development/)
 
