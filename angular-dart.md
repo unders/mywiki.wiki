@@ -8,6 +8,7 @@
 * [Dart Futures](https://www.dartlang.org/tutorials/language/futures)
 * [Dart Streams](https://www.dartlang.org/tutorials/language/streams)
 * [Dart Command Line Apps](https://www.dartlang.org/tutorials/dart-vm/cmdline)
+* [Dart HTTP Server](https://www.dartlang.org/tutorials/dart-vm/httpserver)
 * [Guides Testing](https://webdev.dartlang.org/angular/guide/testing)
 * [Guides Libraries](https://www.dartlang.org/guides/libraries)
 * [SDK Library Tour](https://www.dartlang.org/guides/libraries/library-tour)
