@@ -6,6 +6,7 @@
 ### Docs
 * [API](https://webdev.dartlang.org/api)
 * [cheatsheet](https://webdev.dartlang.org/angular/cheatsheet)
+* [Liter](http://dart-lang.github.io/linter/lints)
 
 ### Code Repos
 * [angular_components_example - shows how to structure code](https://github.com/dart-lang/angular_components_example)
