@@ -1,6 +1,10 @@
 ### WIP
 * [get-started - ang-simple](https://webdev.dartlang.org/guides/get-started)
 
+### Chat
+* [Angular](https://gitter.im/dart-lang/angular)
+* [dev_compiler](https://gitter.im/dart-lang/dev_compiler)
+
 ### Tutorials
 * [Guides Get Started](https://webdev.dartlang.org/guides/get-started)
 * [codelabs](https://webdev.dartlang.org/codelabs)
