@@ -1,5 +1,6 @@
 ### Links
 * [DuckDuckGo](https://duckduckgo.com/)
+* [ecosia](https://www.ecosia.org/)
 * [dogpile](http://www.dogpile.com/)
 * [startpage](https://www.startpage.com/)
 * [creativecommons](https://ccsearch.creativecommons.org/)
