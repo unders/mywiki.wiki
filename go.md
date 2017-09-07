@@ -1,6 +1,7 @@
 ### Auth
 * [firebase-admin-go](https://github.com/firebase/firebase-admin-go)
 * [create-custom-tokens](https://firebase.google.com/docs/auth/admin/create-custom-tokens)
+* [web/custom-auth](https://firebase.google.com/docs/auth/web/custom-auth)
 
 ### Web
 * [go-web-development](https://kev.inburke.com/kevin/go-web-development/)
