@@ -10,6 +10,7 @@
 * [Useful Libraries](https://www.dartlang.org/guides/libraries/useful-libraries)
 
 ### Docs
+* [Dart SDK](https://api.dartlang.org/stable/1.24.2/index.html)
 * [API](https://webdev.dartlang.org/api)
 * [cheatsheet](https://webdev.dartlang.org/angular/cheatsheet)
 * [Liter](http://dart-lang.github.io/linter/lints)
