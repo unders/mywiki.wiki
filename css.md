@@ -9,6 +9,9 @@
 * [gridsetapp ](https://gridsetapp.com/)
 * [animate.css](https://daneden.github.io/animate.css/)
 
+## Animate
+* [8-simple-css3-transitions-that-will-wow-your-users](https://www.webdesignerdepot.com/2014/05/8-simple-css3-transitions-that-will-wow-your-users/)
+
 
 ### Video
 * [Making Sense of the New CSS Layout](https://www.youtube.com/watch?v=MXEzJ-IncX0)
