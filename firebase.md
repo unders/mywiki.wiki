@@ -1,4 +1,4 @@
-### Redux server rendering
+### Redux / React
 * [Redux server rendering](http://redux.js.org/docs/recipes/ServerRendering.html)
 
 ### Dart
