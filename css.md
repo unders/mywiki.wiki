@@ -5,6 +5,9 @@
 * [Layout lab](http://labs.jensimmons.com/2016/)
 * [learn-design](https://hellowebbooks.com/learn-design/)
 
+### Forms
+* [form-validation-with-javascript](https://medium.com/the-ui-files/form-validation-with-javascript-4fcf4dd32846)
+
 ### Tools
 * [gridsetapp ](https://gridsetapp.com/)
 * [animate.css](https://daneden.github.io/animate.css/)
