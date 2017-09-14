@@ -15,6 +15,7 @@
 ### Templates
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
 * [hyperhtml/documentation/](https://viperhtml.js.org/hyperhtml/documentation/)
+* [hyperhtml vs react](https://viperhtml.js.org/hyperhtml/examples/#!fw=React&example=Basic%20Component)
 
 ### React
 * [handbook/react-&-webpack](https://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
