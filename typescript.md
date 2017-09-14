@@ -15,3 +15,4 @@
 ### React
 * [handbook/react-&-webpack](https://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
 * [typescript-react-starter](https://github.com/Microsoft/TypeScript-React-Starter#typescript-react-starter)
+* [react/docs/forms.html](https://facebook.github.io/react/docs/forms.html)
