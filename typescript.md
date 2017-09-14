@@ -3,6 +3,7 @@
 ](https://www.typescriptlang.org/docs/home.html)
 
 ### Configure
+* [handbook/compiler-options](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
 * [configuring-typescript-compiler](https://blog.angularindepth.com/configuring-typescript-compiler-a84ed8f87e3)
 
 ### React
