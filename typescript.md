@@ -14,6 +14,7 @@
 
 ### Templates
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
+* [hyperhtml/documentation/](https://viperhtml.js.org/hyperhtml/documentation/)
 
 ### React
 * [handbook/react-&-webpack](https://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
