@@ -2,6 +2,9 @@
 * [Documentation
 ](https://www.typescriptlang.org/docs/home.html)
 
+### Firebase
+* [firebase-cloud-functions-with-typescript-and-webpack](https://medium.com/netscape/firebase-cloud-functions-with-typescript-and-webpack-7781c882a05b)
+
 ### Configure
 * [handbook/compiler-options](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
 * [configuring-typescript-compiler](https://blog.angularindepth.com/configuring-typescript-compiler-a84ed8f87e3)
