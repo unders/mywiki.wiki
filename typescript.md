@@ -2,5 +2,8 @@
 * [Documentation
 ](https://www.typescriptlang.org/docs/home.html)
 
+### Configure
+* [configuring-typescript-compiler](https://blog.angularindepth.com/configuring-typescript-compiler-a84ed8f87e3)
+
 ### React
 * [typescript-react-starter](https://github.com/Microsoft/TypeScript-React-Starter#typescript-react-starter)
