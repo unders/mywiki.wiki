@@ -12,6 +12,9 @@
 * [handbook/compiler-options](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
 * [configuring-typescript-compiler](https://blog.angularindepth.com/configuring-typescript-compiler-a84ed8f87e3)
 
+### Templates
+* [hyperHTML](https://github.com/WebReflection/hyperHTML)
+
 ### React
 * [handbook/react-&-webpack](https://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
 * [typescript-react-starter](https://github.com/Microsoft/TypeScript-React-Starter#typescript-react-starter)
