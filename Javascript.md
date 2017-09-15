@@ -1,3 +1,6 @@
+### Cheat sheet
+* [youmightnotneedjquery](http://youmightnotneedjquery.com/)
+
 #### Testing
 * [facebook jest](https://facebook.github.io/jest/)
 
