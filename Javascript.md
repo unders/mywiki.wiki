@@ -14,6 +14,10 @@
 * [proper-error-handling-javascript](https://www.sitepoint.com/proper-error-handling-javascript/)
 * [Copy to clipboard for modern browsers in less than 1kb.](https://github.com/callmecavs/gotem)
 
+### Code
+* [Hacker News readers as Progressive Web Apps](https://hnpwa.com/)
+
+
 ### Stuff
 * [Mozilla - A_re-introduction_to_JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 * [JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference?redirectlocale=en-US&redirectslug=JavaScript%2FReference)
