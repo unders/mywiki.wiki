@@ -12,10 +12,11 @@
 * [handbook/compiler-options](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
 * [configuring-typescript-compiler](https://blog.angularindepth.com/configuring-typescript-compiler-a84ed8f87e3)
 
-### Templates
+### Templates / HyperHTML
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
 * [hyperhtml/documentation/](https://viperhtml.js.org/hyperhtml/documentation/)
 * [hyperhtml vs react](https://viperhtml.js.org/hyperhtml/examples/#!fw=React&example=Basic%20Component)
+* [viperHTML is used on the server](https://github.com/WebReflection/viperHTML)
 
 ### React
 * [handbook/react-&-webpack](https://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
