@@ -2,6 +2,7 @@
 * [Documentation](https://www.typescriptlang.org/docs/home.html)
 
 ### Test
+* [Jest](https://facebook.github.io/jest/)
 * [ts-jest](https://github.com/kulshekhar/ts-jest)
 
 ### Firebase
