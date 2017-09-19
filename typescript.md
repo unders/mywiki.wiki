@@ -21,6 +21,7 @@
 * [hyperhtml vs react](https://viperhtml.js.org/hyperhtml/examples/#!fw=React&example=Basic%20Component)
 * [viperHTML is used on the server](https://github.com/WebReflection/viperHTML)
 * [hypermvc](https://github.com/WebReflection/hypermvc)
+* [hyperHTML vs lit-html](https://gist.github.com/WebReflection/fadcc419f5ccaae92bc167d8ff5c611b)
 
 ### React
 * [handbook/react-&-webpack](https://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
