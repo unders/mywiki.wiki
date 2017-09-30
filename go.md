@@ -3,6 +3,9 @@
 * [create-custom-tokens](https://firebase.google.com/docs/auth/admin/create-custom-tokens)
 * [web/custom-auth](https://firebase.google.com/docs/auth/web/custom-auth)
 
+### Mage (Make)
+* [mage.go](https://github.com/gnormal/gnorm/blob/master/mage.go)
+
 ### Web
 * [go-web-development](https://kev.inburke.com/kevin/go-web-development/)
 
