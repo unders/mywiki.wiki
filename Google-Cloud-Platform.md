@@ -11,6 +11,7 @@
 * [community/tutorials/cdn-fastly](https://cloud.google.com/community/tutorials/cdn-fastly)
 
 ### SSL
+* [introducing-managed-SSL-for-Google-App-Engine](https://cloudplatform.googleblog.com/2017/09/introducing-managed-SSL-for-Google-App-Engine.html)
 * [gacertsbot](https://github.com/hatstand/gacertsbot)
 
 ### KMS
