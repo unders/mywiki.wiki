@@ -1,3 +1,4 @@
+* [react-gopherjs-bindings-for-react.html](http://blog.myitcv.io/2017/04/16/myitcv.io_react-gopherjs-bindings-for-react.html)
 * [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs)
 * [deoxxa/protofudger](https://github.com/deoxxa/protofudger)
 * [atom-markdown-format](https://github.com/shurcooL-legacy/atom-markdown-format)
