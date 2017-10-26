@@ -1,9 +1,9 @@
-
+### ViperHTML (backend)
 * [viperHTML](https://github.com/WebReflection/viperHTML)
 * [create-viperhtml-app](https://github.com/WebReflection/create-viperhtml-app)
 * [viper-news](https://github.com/WebReflection/viper-news)
 
-### HyperHTML
+### HyperHTML (frontend)
 * [hyperhtml/documentation](https://viperhtml.js.org/hyperhtml/documentation/)
 * [Placeholder when loading...](https://viperhtml.js.org/hyperhtml/documentation/#essentials-10)
 
