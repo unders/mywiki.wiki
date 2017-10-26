@@ -5,6 +5,7 @@
 
 ### HyperHTML (frontend)
 * [hyperhtml/documentation](https://viperhtml.js.org/hyperhtml/documentation/)
+* [hyperhtml-app](https://github.com/WebReflection/hyperhtml-app)
 * [Placeholder when loading...](https://viperhtml.js.org/hyperhtml/documentation/#essentials-10)
 
 ### Articles
