@@ -4,6 +4,9 @@
 #### Testing
 * [facebook jest](https://facebook.github.io/jest/)
 
+## Charts
+* [Frappe](https://frappe.github.io/charts/)
+
 #### Babel
 * [babeljs](https://babeljs.io/)
 
