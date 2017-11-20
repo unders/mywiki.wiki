@@ -4,6 +4,7 @@
 
 ### Google Cloud Storage
 * [adding-a-backend-bucket-to-content-based-load-balancing](https://cloud.google.com/compute/docs/load-balancing/http/adding-a-backend-bucket-to-content-based-load-balancing)
+* [Cloud CDN](https://cloud.google.com/cdn/docs/quickstart)
 * [How to Host a Static Website](https://cloud.google.com/storage/docs/website-configuration)
 * [JavaScript Example](https://cloud.google.com/storage/docs/json_api/v1/json-api-javascript-samples)
 
