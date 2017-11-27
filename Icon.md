@@ -1,0 +1,1 @@
+* [SVG - SuperTinyIcons](https://github.com/edent/SuperTinyIcons)
