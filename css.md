@@ -8,6 +8,7 @@
 ### Forms
 * [form-validation-with-javascript](https://medium.com/the-ui-files/form-validation-with-javascript-4fcf4dd32846)
 * [HTML Spec form-control-infrastructure](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#inappropriate-for-the-control)
+* [autofill-what-web-devs-should-know-but-dont](https://cloudfour.com/thinks/autofill-what-web-devs-should-know-but-dont/)
 
 ### Tools
 * [gridsetapp ](https://gridsetapp.com/)
