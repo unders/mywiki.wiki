@@ -79,6 +79,7 @@
 * [testling](https://ci.testling.com/guide/quick_start)
 
 ### Libs
+* [superstruct - for validations](https://github.com/ianstormtaylor/superstruct)
 * [egoist/eventstop - A minimal event library](https://github.com/egoist/eventstop)
 * [nishanths/zoom.js - images](https://github.com/nishanths/zoom.js)
 * [Mori - A library for using ClojureScript's persistent data structures](http://swannodette.github.io/mori/)
