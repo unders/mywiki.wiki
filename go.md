@@ -3,6 +3,10 @@
 * [create-custom-tokens](https://firebase.google.com/docs/auth/admin/create-custom-tokens)
 * [web/custom-auth](https://firebase.google.com/docs/auth/web/custom-auth)
 
+### Errors
+* [upspin.io/errors](https://godoc.org/upspin.io/errors)
+* [2017/12/error-handling-in-upspin](https://commandcenter.blogspot.se/2017/12/error-handling-in-upspin.html)
+
 ### Mage (Make)
 * [mage.go](https://github.com/gnormal/gnorm/blob/master/mage.go)
 
