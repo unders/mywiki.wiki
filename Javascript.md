@@ -79,6 +79,7 @@
 * [testling](https://ci.testling.com/guide/quick_start)
 
 ### Libs
+* [momentjs - for working with time](http://momentjs.com/)
 * [slate richtext editor](https://github.com/ianstormtaylor/slate)
 * [superstruct - for validations](https://github.com/ianstormtaylor/superstruct)
 * [egoist/eventstop - A minimal event library](https://github.com/egoist/eventstop)
