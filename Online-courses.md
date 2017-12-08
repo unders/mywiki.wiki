@@ -43,8 +43,9 @@
 * [Computer Networking](https://www.udacity.com/courses/ud436)
 
 ### Udacity - startup
-* [rapid-prototyping](https://www.udacity.com/course/rapid-prototyping--ud723)
+* [get-your-startup-started--ud806](https://www.udacity.com/course/get-your-startup-started--ud806)
 * [product-design](https://www.udacity.com/course/product-design--ud509)
+* [rapid-prototyping](https://www.udacity.com/course/rapid-prototyping--ud723)
 * [how-to-build-a-startup - free](https://www.udacity.com/course/how-to-build-a-startup--ep245)
 * [app-marketing - free](https://www.udacity.com/course/app-marketing--ud719)
 * [tech-entrepreneur-nanodegree - $200 / month](https://www.udacity.com/course/tech-entrepreneur-nanodegree--nd007)
