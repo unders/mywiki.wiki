@@ -52,6 +52,11 @@
 * [app-monetization](https://www.udacity.com/course/app-monetization--ud518)
 * [tech-entrepreneur-nanodegree - $200 / month](https://www.udacity.com/course/tech-entrepreneur-nanodegree--nd007)
 
+## Udacity Ads
+* [display-advertising--cx17](https://www.udacity.com/course/display-advertising--cx17)
+* [search-engine-marketing-adwords--cx16](https://www.udacity.com/course/search-engine-marketing-adwords--cx16)
+* [search-engine-optimization--cx15](https://www.udacity.com/course/search-engine-optimization--cx15)
+
 ### Coursera
 * [user-interface-design](https://www.coursera.org/specializations/user-interface-design)
 
