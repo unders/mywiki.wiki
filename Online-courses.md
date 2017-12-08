@@ -33,6 +33,9 @@
 ### Udacity Data science
 * [Intro to Statistics, Beginner](https://www.udacity.com/courses/st101)
 * [Programming Foundations with Python](https://endor-staging.udacity.com/courses/ud036)
+* [intro-to-statistics--st101](https://www.udacity.com/course/intro-to-statistics--st101)
+* [intro-to-inferential-statistics--ud201](https://www.udacity.com/course/intro-to-inferential-statistics--ud201)
+* [intro-to-descriptive-statistics--ud827](https://www.udacity.com/course/intro-to-descriptive-statistics--ud827)
 * [Data Visualization and D3.js](https://www.udacity.com/courses/ud507)
 
 ### Udacity Computer Networking
