@@ -1,0 +1,1 @@
+* [firebase-firestore-unique-constraints](https://medium.com/@jqualls/firebase-firestore-unique-constraints-d0673b7a4952)
