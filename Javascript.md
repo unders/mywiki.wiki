@@ -23,6 +23,10 @@
 ### Code
 * [Hacker News readers as Progressive Web Apps](https://hnpwa.com/)
 
+## ID
+* [JavaScript code for generating Firebase Push IDs](https://gist.github.com/mikelehen/3596a30bd69384624c11)
+* [TypeScript code for generating Firebase Push IDs](https://gist.github.com/episage/0fa8fcf71a28985197c9ba1d51f84408)
+
 
 ### Stuff
 * [Mozilla - A_re-introduction_to_JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
