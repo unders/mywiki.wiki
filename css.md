@@ -5,6 +5,8 @@
 * [Layout lab](http://labs.jensimmons.com/2016/)
 * [learn-design](https://hellowebbooks.com/learn-design/)
 
+### Layout
+* [understanding-css-layout-block-formatting-context](https://www.smashingmagazine.com/2017/12/understanding-css-layout-block-formatting-context)
 
 
 ### Buttons
@@ -41,7 +43,6 @@
 
 ### Codepen
 * [Start using CSS Grid Layout today](http://codepen.io/collection/XQKoYq/)
-
 * [simpl.info - simplest possible examples of HTML, CSS and JavaScript](http://simpl.info/)
 * [text-spinners](http://tawian.io/text-spinners/)
 * [building-themes-with-css4-color-features](https://cloudfour.com/thinks/building-themes-with-css4-color-features)
