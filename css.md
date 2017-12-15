@@ -5,6 +5,11 @@
 * [Layout lab](http://labs.jensimmons.com/2016/)
 * [learn-design](https://hellowebbooks.com/learn-design/)
 
+
+
+### Buttons
+* [Stripe button - codepen](https://codepen.io/leerob/pen/bYQRpB)
+
 ### Forms
 
 * [form-validation-with-javascript](https://medium.com/the-ui-files/form-validation-with-javascript-4fcf4dd32846)
