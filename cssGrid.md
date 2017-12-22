@@ -1,6 +1,9 @@
 ### Tools
 * [cssgrid](https://cssgrid.cc/)
 
+### Course
+* [Learn CSS Grid for free](https://scrimba.com/g/gR8PTE)
+
 ### Guides
 * [Grid “fallbacks” and overrides](https://rachelandrew.co.uk/css/cheatsheets/grid-fallbacks)
 * [CSS grid responsive](https://medium.freecodecamp.org/how-to-make-your-html-responsive-by-adding-a-single-line-of-css-2a62de81e431)
