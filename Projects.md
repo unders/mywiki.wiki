@@ -16,6 +16,9 @@
 ## URL shortner
 * [bitly](https://bitly.com/)
 
+## Supporting 
+* [steemit](https://steemit.com/)
+
 ## Bookmark
 * [extension-boilerplate](https://github.com/EmailThis/extension-boilerplate)
 * [geekmarks](https://github.com/dimonomid/geekmarks)
