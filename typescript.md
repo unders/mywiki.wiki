@@ -1,3 +1,6 @@
+### Release
+* [2018/01/31/announcing-typescript-2-7](https://blogs.msdn.microsoft.com/typescript/2018/01/31/announcing-typescript-2-7/)
+
 ### Doc
 * [Documentation](https://www.typescriptlang.org/docs/home.html)
 
