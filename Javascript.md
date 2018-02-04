@@ -4,6 +4,9 @@
 #### Testing
 * [facebook jest](https://facebook.github.io/jest/)
 
+### Frameworks
+* [stimulusjs](https://stimulusjs.org/)
+
 ## Charts
 * [Frappe](https://frappe.github.io/charts/)
 
