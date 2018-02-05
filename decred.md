@@ -17,6 +17,9 @@
 * [Forum](https://forum.decred.org/)
 * [Reddit](https://www.reddit.com/r/decred/)
 
+### buy
+* [obtaining-dcr](https://docs.decred.org/getting-started/obtaining-dcr/)
+
 ### Software
 * [decred wallet dcrwallet](https://github.com/decred/dcrwallet)
 * [stake pool (dcrstakepool)](https://github.com/decred/dcrstakepool)
