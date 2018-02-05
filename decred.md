@@ -23,7 +23,7 @@
 * [Forum](https://forum.decred.org/)
 * [Reddit](https://www.reddit.com/r/decred/)
 
-### Articles
+### Articles Decred
 * [Your Best Pitch for Decred](https://www.reddit.com/r/decred/comments/6wxueo/your_best_pitch_for_decred/dmcer4d/)
 * [Decered presentation - 20180127_frisco.pdf](https://decred.org/media/20180127_frisco.pdf)
 * [what-are-atomic-swaps-a-beginners-guide](https://coincentral.com/what-are-atomic-swaps-a-beginners-guide/)
@@ -35,5 +35,9 @@
 * [decred wallet dcrwallet](https://github.com/decred/dcrwallet)
 * [stake pool (dcrstakepool)](https://github.com/decred/dcrstakepool)
 
+### Articles Cryptocurrencies
+* [tips-for-crypto-newcomers-2ee5ab2d85c1](https://medium.com/@linda.xie/tips-for-crypto-newcomers-2ee5ab2d85c1)
+
 ### Bitcoin
+* [Bitcoin: A Peer-to-Peer Electronic Cash System - PDF](https://bitcoin.org/bitcoin.pdf)
 * [bitcoin wallet - btcwallet](https://github.com/btcsuite/btcwallet)
