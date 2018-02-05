@@ -22,6 +22,7 @@
 * [Slack](https://decred.slack.com)
 * [Forum](https://forum.decred.org/)
 * [Reddit](https://www.reddit.com/r/decred/)
+* [Decred blog](https://blog.decred.org/)
 
 ### Articles Decred
 * [a-beginners-guide-to-decred](https://medium.com/@linda.xie/a-beginners-guide-to-decred-2fc61670d67c)
