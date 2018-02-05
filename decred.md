@@ -16,6 +16,7 @@
 * [proof-of-stake](https://docs.decred.org/mining/proof-of-stake/)
 
 ### Social
+* [Twitter](https://twitter.com/decredproject)
 * [Slack](https://decred.slack.com)
 * [Forum](https://forum.decred.org/)
 * [Reddit](https://www.reddit.com/r/decred/)
