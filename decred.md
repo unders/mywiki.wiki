@@ -9,6 +9,9 @@
 * go test coverage
 * Wallet support - support users of various wallets in Slack #support channel
 
+### Docs
+* [getting-started/beginner-guide/](https://docs.decred.org/getting-started/beginner-guide/)
+
 ### Social
 * [Slack](https://decred.slack.com)
 * [Forum](https://forum.decred.org/)
