@@ -37,6 +37,9 @@
 * [decred wallet dcrwallet](https://github.com/decred/dcrwallet)
 * [stake pool (dcrstakepool)](https://github.com/decred/dcrstakepool)
 
+### Courses
+* [coursera cryptocurrency](https://www.coursera.org/learn/cryptocurrency/home/welcome)
+
 ### Articles Cryptocurrencies
 * [tips-for-crypto-newcomers-2ee5ab2d85c1](https://medium.com/@linda.xie/tips-for-crypto-newcomers-2ee5ab2d85c1)
 
