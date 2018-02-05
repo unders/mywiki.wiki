@@ -25,6 +25,7 @@
 * [Your Best Pitch for Decred](https://www.reddit.com/r/decred/comments/6wxueo/your_best_pitch_for_decred/dmcer4d/)
 * [Decered presentation - 20180127_frisco.pdf](https://decred.org/media/20180127_frisco.pdf)
 * [what-are-atomic-swaps-a-beginners-guide](https://coincentral.com/what-are-atomic-swaps-a-beginners-guide/)
+* [2018/01/26/lessons-blockchain-battlefield-added-hard-fork-voting](https://www.cryptoninjas.net/2018/01/26/lessons-blockchain-battlefield-added-hard-fork-voting/)
 
 
 ### Software
