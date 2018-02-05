@@ -15,6 +15,7 @@
 ### Social
 * [Slack](https://decred.slack.com)
 * [Forum](https://forum.decred.org/)
+* [Reddit](https://www.reddit.com/r/decred/)
 
 ### Software
 * [decred wallet dcrwallet](https://github.com/decred/dcrwallet)
