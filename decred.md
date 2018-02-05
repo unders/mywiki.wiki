@@ -24,6 +24,7 @@
 * [Reddit](https://www.reddit.com/r/decred/)
 
 ### Articles Decred
+* [a-beginners-guide-to-decred](https://medium.com/@linda.xie/a-beginners-guide-to-decred-2fc61670d67c)
 * [Your Best Pitch for Decred](https://www.reddit.com/r/decred/comments/6wxueo/your_best_pitch_for_decred/dmcer4d/)
 * [Decered presentation - 20180127_frisco.pdf](https://decred.org/media/20180127_frisco.pdf)
 * [what-are-atomic-swaps-a-beginners-guide](https://coincentral.com/what-are-atomic-swaps-a-beginners-guide/)
