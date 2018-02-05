@@ -26,6 +26,7 @@
 * [Decered presentation - 20180127_frisco.pdf](https://decred.org/media/20180127_frisco.pdf)
 * [what-are-atomic-swaps-a-beginners-guide](https://coincentral.com/what-are-atomic-swaps-a-beginners-guide/)
 * [2018/01/26/lessons-blockchain-battlefield-added-hard-fork-voting](https://www.cryptoninjas.net/2018/01/26/lessons-blockchain-battlefield-added-hard-fork-voting/)
+* [decred-or-usddcr-or-explained](https://steemit.com/decred/@brandneweyes/decred-or-usddcr-or-explained)
 
 
 ### Software
