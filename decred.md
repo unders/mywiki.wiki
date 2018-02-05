@@ -40,6 +40,9 @@
 ### Courses
 * [coursera cryptocurrency](https://www.coursera.org/learn/cryptocurrency/home/welcome)
 
+### Books
+* [bitcoinbook](http://bitcoinbook.cs.princeton.edu/)
+
 ### Articles Cryptocurrencies
 * [tips-for-crypto-newcomers-2ee5ab2d85c1](https://medium.com/@linda.xie/tips-for-crypto-newcomers-2ee5ab2d85c1)
 
