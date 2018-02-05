@@ -13,6 +13,7 @@
 * [getting-started/beginner-guide/](https://docs.decred.org/getting-started/beginner-guide/)
 * [Buy decred - obtaining-dcr](https://docs.decred.org/getting-started/obtaining-dcr/)
 * [proof-of-work](https://docs.decred.org/mining/proof-of-work/)
+* [proof-of-stake](https://docs.decred.org/mining/proof-of-stake/)
 
 ### Social
 * [Slack](https://decred.slack.com)
