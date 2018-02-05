@@ -9,10 +9,13 @@
 * go test coverage
 * Wallet support - support users of various wallets in Slack #support channel
 
-### Chat
+### Social
 * [Slack](https://decred.slack.com)
+* [Forum](https://forum.decred.org/)
 
 ### Software
 * [decred wallet dcrwallet](https://github.com/decred/dcrwallet)
 * [stake pool (dcrstakepool)](https://github.com/decred/dcrstakepool)
+
+### Bitcoin
 * [bitcoin wallet - btcwallet](https://github.com/btcsuite/btcwallet)
