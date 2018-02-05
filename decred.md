@@ -11,14 +11,14 @@
 
 ### Docs
 * [getting-started/beginner-guide/](https://docs.decred.org/getting-started/beginner-guide/)
+* [Buy decred - obtaining-dcr](https://docs.decred.org/getting-started/obtaining-dcr/)
+* [proof-of-work](https://docs.decred.org/mining/proof-of-work/)
 
 ### Social
 * [Slack](https://decred.slack.com)
 * [Forum](https://forum.decred.org/)
 * [Reddit](https://www.reddit.com/r/decred/)
 
-### buy
-* [obtaining-dcr](https://docs.decred.org/getting-started/obtaining-dcr/)
 
 ### Software
 * [decred wallet dcrwallet](https://github.com/decred/dcrwallet)
