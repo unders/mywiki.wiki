@@ -4,8 +4,8 @@
 
 ### Work
 * [2017/07/25/Decred-Recruiting](https://blog.decred.org/2017/07/25/Decred-Recruiting/)
-* [wallet daemon (dcrwallet)]()
-* [stake pool (dcrstakepool)]()
+* [wallet daemon (dcrwallet)](https://github.com/decred/dcrwallet)
+* [stake pool (dcrstakepool)](https://github.com/decred/dcrstakepool)
 * go test coverage
 * Wallet support - support users of various wallets in Slack #support channel
 
@@ -14,4 +14,5 @@
 
 ### Software
 * [decred wallet dcrwallet](https://github.com/decred/dcrwallet)
+* [stake pool (dcrstakepool)](https://github.com/decred/dcrstakepool)
 * [bitcoin wallet - btcwallet](https://github.com/btcsuite/btcwallet)
