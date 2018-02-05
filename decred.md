@@ -21,6 +21,9 @@
 * [Forum](https://forum.decred.org/)
 * [Reddit](https://www.reddit.com/r/decred/)
 
+### Articles
+* [Your Best Pitch for Decred](https://www.reddit.com/r/decred/comments/6wxueo/your_best_pitch_for_decred/dmcer4d/)
+
 
 ### Software
 * [decred wallet dcrwallet](https://github.com/decred/dcrwallet)
