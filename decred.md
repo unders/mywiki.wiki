@@ -1,3 +1,5 @@
+### Value
+* [Cryptocurrency Market Capitalizations](https://coinmarketcap.com/currencies/decred/)
 
 ### Companies
 * [blog Company 0](https://blog.companyzero.com/)
