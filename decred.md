@@ -17,6 +17,9 @@
 * [proof-of-work](https://docs.decred.org/mining/proof-of-work/)
 * [proof-of-stake](https://docs.decred.org/mining/proof-of-stake/)
 
+### PoS
+* [Buying Tickets With dcrwallet](https://docs.decred.org/getting-started/user-guides/dcrwallet-tickets/)
+
 ### Social
 * [Twitter](https://twitter.com/decredproject)
 * [Slack](https://decred.slack.com)
