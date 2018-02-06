@@ -46,6 +46,9 @@
 ### Articles Cryptocurrencies
 * [tips-for-crypto-newcomers-2ee5ab2d85c1](https://medium.com/@linda.xie/tips-for-crypto-newcomers-2ee5ab2d85c1)
 
+### API
+* [cryptocompare](https://www.cryptocompare.com/api/)
+
 ### Bitcoin
 * [BITCOIN RESOURCES](http://lopp.net/bitcoin.html)
 * [Bitcoin: A Peer-to-Peer Electronic Cash System - PDF](https://bitcoin.org/bitcoin.pdf)
