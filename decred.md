@@ -1,6 +1,9 @@
 ### Value
 * [Cryptocurrency Market Capitalizations](https://coinmarketcap.com/currencies/decred/)
 
+### Voting
+* [voting.decred.org](https://voting.decred.org/)
+
 ### Companies
 * [blog Company 0](https://blog.companyzero.com/)
 
