@@ -3,6 +3,7 @@
 
 ### Voting
 * [voting.decred.org](https://voting.decred.org/)
+* [Mainnet Voting Guide](https://docs.decred.org/getting-started/user-guides/agenda-voting/)
 
 ### Companies
 * [blog Company 0](https://blog.companyzero.com/)
@@ -19,6 +20,7 @@
 * [Buy decred - obtaining-dcr](https://docs.decred.org/getting-started/obtaining-dcr/)
 * [proof-of-work](https://docs.decred.org/mining/proof-of-work/)
 * [proof-of-stake](https://docs.decred.org/mining/proof-of-stake/)
+
 
 ### PoS
 * [Buying Tickets With dcrwallet](https://docs.decred.org/getting-started/user-guides/dcrwallet-tickets/)
