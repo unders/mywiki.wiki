@@ -19,6 +19,9 @@
 ## Supporting 
 * [steemit](https://steemit.com/)
 
+### Funding
+* [fundrazr](https://fundrazr.com/pages/how-it-works)
+
 ## Bookmark
 * [extension-boilerplate](https://github.com/EmailThis/extension-boilerplate)
 * [geekmarks](https://github.com/dimonomid/geekmarks)
