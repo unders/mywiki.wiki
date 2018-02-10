@@ -51,6 +51,9 @@
 ### Books
 * [bitcoinbook](http://bitcoinbook.cs.princeton.edu/)
 
+### Papers
+* [DTB001: Decred Technical Brief](https://decred.org/dtb001.pdf)
+
 ### Articles Cryptocurrencies
 * [tips-for-crypto-newcomers-2ee5ab2d85c1](https://medium.com/@linda.xie/tips-for-crypto-newcomers-2ee5ab2d85c1)
 
