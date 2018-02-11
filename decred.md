@@ -52,7 +52,9 @@
 * [bitcoinbook](http://bitcoinbook.cs.princeton.edu/)
 
 ### Papers
+* [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)
 * [DTB001: Decred Technical Brief](https://decred.org/dtb001.pdf)
+* [ethereum White-Paper](https://github.com/ethereum/wiki/wiki/White-Paper)
 
 ### Articles Cryptocurrencies
 * [2018/02/10/crypto-readings-resources](https://a16z.com/2018/02/10/crypto-readings-resources/)
