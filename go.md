@@ -1,5 +1,6 @@
 ### Videos
 * [Gopher videos search](http://gophervids.appspot.com/)
+* [golang news videos](https://golangnews.com/stories?q=Video:)
 
 ### Auth
 * [firebase-admin-go](https://github.com/firebase/firebase-admin-go)
