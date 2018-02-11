@@ -57,6 +57,7 @@
 ### Articles Cryptocurrencies
 * [2018/02/10/crypto-readings-resources](https://a16z.com/2018/02/10/crypto-readings-resources/)
 * [tips-for-crypto-newcomers-2ee5ab2d85c1](https://medium.com/@linda.xie/tips-for-crypto-newcomers-2ee5ab2d85c1)
+* [https://a16z.com/category/blockchain-cryptocurrencies-bitcoin-ethereum/](https://a16z.com/category/blockchain-cryptocurrencies-bitcoin-ethereum/)
 
 ### API
 * [cryptocompare](https://www.cryptocompare.com/api/)
