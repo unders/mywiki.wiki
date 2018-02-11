@@ -55,6 +55,7 @@
 * [DTB001: Decred Technical Brief](https://decred.org/dtb001.pdf)
 
 ### Articles Cryptocurrencies
+* [2018/02/10/crypto-readings-resources](https://a16z.com/2018/02/10/crypto-readings-resources/)
 * [tips-for-crypto-newcomers-2ee5ab2d85c1](https://medium.com/@linda.xie/tips-for-crypto-newcomers-2ee5ab2d85c1)
 
 ### API
