@@ -1,3 +1,6 @@
+### Videos
+* [Gopher videos search](http://gophervids.appspot.com/)
+
 ### Auth
 * [firebase-admin-go](https://github.com/firebase/firebase-admin-go)
 * [create-custom-tokens](https://firebase.google.com/docs/auth/admin/create-custom-tokens)
