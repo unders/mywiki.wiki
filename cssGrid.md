@@ -9,6 +9,7 @@
 * [CSS grid responsive](https://medium.freecodecamp.org/how-to-make-your-html-responsive-by-adding-a-single-line-of-css-2a62de81e431)
 
 ### Articles
+* [how-i-design-with-css-grid](https://www.chenhuijing.com/blog/how-i-design-with-css-grid)
 * [INTRODUCTION TO CSS GRID LAYOUT](https://mozilladevelopers.github.io/playground/css-grid)
 * [complete-guide-grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [css-grid-starter-layouts](https://css-tricks.com/snippets/css/css-grid-starter-layouts/)
