@@ -1,3 +1,6 @@
+### AWS lambda
+* [2018/02/08/getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
+
 ### Videos
 * [Gopher videos search](http://gophervids.appspot.com/)
 * [golang news videos](https://golangnews.com/stories?q=Video:)
