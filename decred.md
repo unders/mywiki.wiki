@@ -68,6 +68,7 @@
 * [cryptocompare](https://www.cryptocompare.com/api/)
 
 ### Bitcoin
+* [Whitepaper In Four Minutes - Bitcoin](https://infourminutes.co/whitepaper/bitcoin)
 * [BITCOIN RESOURCES](http://lopp.net/bitcoin.html)
 * [Bitcoin: A Peer-to-Peer Electronic Cash System - PDF](https://bitcoin.org/bitcoin.pdf)
 * [bitcoin wallet - btcwallet](https://github.com/btcsuite/btcwallet)
