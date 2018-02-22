@@ -2,6 +2,7 @@
 
 ### Hardware
 * [Trezor wallet](https://doc.satoshilabs.com/trezor-faq/overview.html#which-coins-are-currently-supported)
+* [Ledger](https://www.ledger.fr/)
 
 
 ## USB
