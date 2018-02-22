@@ -4,6 +4,8 @@
 * [Trezor wallet](https://doc.satoshilabs.com/trezor-faq/overview.html#which-coins-are-currently-supported)
 * [Ledger](https://www.ledger.fr/)
 
+### offline
+* [How_to_set_up_a_secure_offline_savings_wallet](https://en.bitcoin.it/wiki/How_to_set_up_a_secure_offline_savings_wallet)
 
 ## USB
 * [Kingston Digital DataTraveler SE9 16GB USB 2.0 ](https://www.amazon.com/Kingston-Digital-DataTraveler-DTSE9H-16GBZET/dp/B00DYQYITG)
