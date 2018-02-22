@@ -1,5 +1,8 @@
 * [encpass.sh](https://github.com/unders/encpass.sh)
 
+### Hardware
+* [Trezor wallet](https://doc.satoshilabs.com/trezor-faq/overview.html#which-coins-are-currently-supported)
+
 
 ## USB
 * [Kingston Digital DataTraveler SE9 16GB USB 2.0 ](https://www.amazon.com/Kingston-Digital-DataTraveler-DTSE9H-16GBZET/dp/B00DYQYITG)
