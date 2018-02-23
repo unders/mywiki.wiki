@@ -1,5 +1,7 @@
 ### Setup
 * [Sign up](https://upspin.io/doc/signup.md)
+* [server setup](https://upspin.io/doc/server_setup.md)
+* [dropbox](https://github.com/upspin/dropbox)
 
 
 ### Links
