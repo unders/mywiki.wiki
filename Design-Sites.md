@@ -10,6 +10,7 @@
 * [Astral](https://html5up.net/astral)
 * [Read Only](https://html5up.net/read-only)
 * [blog.ycombinator](https://blog.ycombinator.com/meet-12-companies-from-the-winter-2018-batch/)
+* [mideastshuffle](https://mideastshuffle.com/)
 
 #### Blog
 * [Native - Photos](https://native-demo.squarespace.com/)
