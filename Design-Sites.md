@@ -24,6 +24,7 @@
 #### Magazine
 * [Aeon](https://aeon.co/)
 * [FiveThirtyEight](https://fivethirtyeight.com/science/)
+* [haaretz](https://www.haaretz.com/)
 
 #### News site
 * [New York Post](http://nypost.com/)
