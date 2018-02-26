@@ -55,6 +55,7 @@
 * [material design color tool](https://material.io/color/#!/?view.left=0&view.right=0)
 * [Dribble Colors](https://dribbble.com/colors/e83a30)
 * [Paletton](http://paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
+* [thenewdefaults](http://dudleystorey.github.io/thenewdefaults/)
 
 # Animations
 * [Animista](http://animista.net/)
