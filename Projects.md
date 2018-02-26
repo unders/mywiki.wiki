@@ -19,6 +19,9 @@
 ## Supporting 
 * [steemit](https://steemit.com/)
 
+### Newslist
+* [serverless.email](https://serverless.email/issues/40)
+
 ### Funding
 * [fundrazr](https://fundrazr.com/pages/how-it-works)
 
