@@ -20,6 +20,7 @@
 #### Small Company
 * [Border Left](https://borderleft.com/)
 * [Posse](http://goposse.com/)
+* [praqma](https://www.praqma.com/)
 
 #### Company
 
