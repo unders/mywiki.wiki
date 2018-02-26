@@ -61,7 +61,7 @@
 * [Unsplash - Beautiful, free photos](https://unsplash.com/)
 
 # Fonts
-* [Google Fonts](https://fonts.google.com/specimen/Bevan)
+* [Google Fonts](https://fonts.google.com)
 
 # Tools
 * [Responsive-Design-Testing](https://github.com/mattkersley/Responsive-Design-Testing)
