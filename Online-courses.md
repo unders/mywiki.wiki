@@ -1,3 +1,6 @@
+### Machine learning
+* [Google - machine-learning/crash-course/](https://developers.google.com/machine-learning/crash-course/)
+
 ### React
 * [react-nanodegree--nd019](https://www.udacity.com/course/react-nanodegree--nd019)
 
