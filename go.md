@@ -1,3 +1,6 @@
+### Resources
+* [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
+
 ### AWS lambda
 * [2018/02/08/getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
 
