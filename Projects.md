@@ -1,3 +1,6 @@
+## Payment
+* [Stripe connect](https://stripe.com/connect)
+
 ## News
 * [Layout like Hacker news](https://news.ycombinator.com/)
 * [thehackernews](http://thehackernews.com)
