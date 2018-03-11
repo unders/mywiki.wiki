@@ -29,6 +29,9 @@
 ### Funding
 * [fundrazr](https://fundrazr.com/pages/how-it-works)
 
+### Peer to peer leanding
+* [Zopa - Simple loans. Smart investments.](https://www.zopa.com/)
+
 ## Bookmark
 * [extension-boilerplate](https://github.com/EmailThis/extension-boilerplate)
 * [geekmarks](https://github.com/dimonomid/geekmarks)
