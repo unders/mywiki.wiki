@@ -3,6 +3,7 @@
 
 ### AWS lambda
 * [2018/02/08/getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
+* [go-lambda-ping](https://github.com/frankcash/go-lambda-ping)
 
 ### Go versioning
 * [Go & Versioning](https://research.swtch.com/vgo)
