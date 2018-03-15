@@ -5,6 +5,9 @@
 * [2018/02/08/getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
 * [go-lambda-ping](https://github.com/frankcash/go-lambda-ping)
 
+### Systemd
+* [Integration of a Go service with systemd](https://vincent.bernat.im/en/blog/2017-systemd-golang)
+
 ### Go versioning
 * [Go & Versioning](https://research.swtch.com/vgo)
 
