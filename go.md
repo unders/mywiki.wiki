@@ -4,6 +4,7 @@
 ### AWS lambda
 * [2018/02/08/getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
 * [go-lambda-ping](https://github.com/frankcash/go-lambda-ping)
+* [go-url-shortener-lambda](https://outcrawl.com/go-url-shortener-lambda/)
 
 ### Systemd
 * [Integration of a Go service with systemd](https://vincent.bernat.im/en/blog/2017-systemd-golang)
