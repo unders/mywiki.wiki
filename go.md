@@ -8,6 +8,7 @@
 
 ### Systemd
 * [Integration of a Go service with systemd](https://vincent.bernat.im/en/blog/2017-systemd-golang)
+* [2018-systemd-golang-socket-activation](https://vincent.bernat.im/en/blog/2018-systemd-golang-socket-activation)
 
 ### Go versioning
 * [Go & Versioning](https://research.swtch.com/vgo)
