@@ -8,6 +8,9 @@
 * [Keep it Simple, State: Architecture for Flutter Apps (DartConf 2018)](https://www.youtube.com/watch?v=zKXz3pUkw9A)
 * [Dart Flutter 3018](https://www.youtube.com/watch?v=0a0iZW4RZXg&list=PLOU2XLYxmsIIJr3vjxggY7yGcGO7i9BK5)
 
+### Destop
+* [Code - google/flutter-desktop-embedding](https://github.com/google/flutter-desktop-embedding)
+
 ### Tutorials
 * [codelabs/flutter](https://codelabs.developers.google.com/codelabs/flutter/#0)
 * [Write Your First Flutter App](https://flutter.io/get-started/codelab/)
