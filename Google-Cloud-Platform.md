@@ -26,6 +26,7 @@
 * [store-secrets](https://cloud.google.com/kms/docs/store-secrets)
 * [key-rotation](https://cloud.google.com/kms/docs/key-rotation)
 * [kms example](https://github.com/GoogleCloudPlatform/golang-samples/blob/master/kms/crypter/crypter.go)
+* [Using Google Cloud Platform’s Cloud Key Management Service (KMS) to Encrypt / Decrypt Secrets](https://medium.com/google-cloud/using-google-cloud-platforms-cloud-key-management-service-kms-to-encrypt-decrypt-secrets-8ca7454a6b96)
 
 ### EU
 * [Google-App-Engine-flexible-environment-now-available-from-Europe-west-regionnt](https://cloudplatform.googleblog.com/2017/03/Google-App-Engine-flexible-environment-now-available-from-Europe-west-regionnt.html)
