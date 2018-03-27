@@ -1,6 +1,10 @@
 ### Resources
 * [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
 
+
+### Firebase
+* [Firebase: Database interactions from Go](https://medium.com/@hiranya911/firebase-database-interactions-from-go-121d19217639)
+
 ### AWS lambda
 * [2018/02/08/getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
 * [go-lambda-ping](https://github.com/frankcash/go-lambda-ping)
