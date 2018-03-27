@@ -7,7 +7,8 @@
 ### Frameworks
 * [stimulusjs](https://stimulusjs.org/)
 
-## Charts
+### Charts
+* [tui-chart](http://ui.toast.com/tui-chart/)
 * [Frappe](https://frappe.github.io/charts/)
 
 #### Babel
