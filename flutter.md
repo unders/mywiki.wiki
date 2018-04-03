@@ -4,6 +4,9 @@
 ### Code
 * [fluttersamples](http://fluttersamples.com/)
 
+### Firebase
+* [firebase-firestore](https://flutter.institute/firebase-firestore/)
+
 ### Video
 * [Keep it Simple, State: Architecture for Flutter Apps (DartConf 2018)](https://www.youtube.com/watch?v=zKXz3pUkw9A)
 * [Dart Flutter 3018](https://www.youtube.com/watch?v=0a0iZW4RZXg&list=PLOU2XLYxmsIIJr3vjxggY7yGcGO7i9BK5)
