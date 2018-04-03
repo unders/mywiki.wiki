@@ -15,6 +15,7 @@
 * [Code - google/flutter-desktop-embedding](https://github.com/google/flutter-desktop-embedding)
 
 ### Tutorials
+* [flutter.institute](https://flutter.institute/)
 * [codelabs/flutter](https://codelabs.developers.google.com/codelabs/flutter/#0)
 * [Write Your First Flutter App](https://flutter.io/get-started/codelab/)
 * [Building Layouts in Flutter](https://flutter.io/tutorials/layout/)
