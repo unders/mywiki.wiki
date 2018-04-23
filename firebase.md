@@ -1,3 +1,6 @@
+### Cloud Functions
+* [deploying-a-functions-serverless-app-on-google-cloud](https://medium.com/google-cloud/deploying-a-functions-serverless-app-on-google-cloud-e8f0e3011b2b?__s=eichnfa2q6pxdzxpkpdu)
+
 ### Mail
 * [sendgrid-email-automation-with-google-firestore-functions](https://medium.com/google-cloud/sendgrid-email-automation-with-google-firestore-functions-30afcf7ac7aa?__s=eichnfa2q6pxdzxpkpdu)
 
