@@ -18,6 +18,7 @@
 * [gacertsbot](https://github.com/hatstand/gacertsbot)
 
 ### KMS
+* [gcs-kms-and-wrapped-secrets](https://medium.com/@salmaan.rashid/gcs-kms-and-wrapped-secrets-e5bde6b0c859)
 * [quickstart](https://cloud.google.com/kms/docs/quickstart)
 * [accessing-the-api](https://cloud.google.com/kms/docs/accessing-the-api)
 * [secret-management](https://cloud.google.com/kms/docs/secret-management)
