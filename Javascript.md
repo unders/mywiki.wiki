@@ -1,5 +1,7 @@
-### Crome dp
-* [The power of Headless Chrome and browser automation](https://www.youtube.com/watch?v=lhZOFUY1weo)
+### Crome / puppeteer
+* [puppeteer](https://developers.google.com/web/tools/puppeteer/)
+* [headless-chrome](https://developers.google.com/web/updates/2017/04/headless-chrome)
+* [Youtube: The power of Headless Chrome and browser automation](https://www.youtube.com/watch?v=lhZOFUY1weo)
 
 ### Cheat sheet
 * [youmightnotneedjquery](http://youmightnotneedjquery.com/)
