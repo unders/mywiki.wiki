@@ -1,0 +1,1 @@
+* [Github: serverless-application-model](https://github.com/awslabs/serverless-application-model)
