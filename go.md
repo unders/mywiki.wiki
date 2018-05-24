@@ -6,6 +6,7 @@
 
 ### Libs
 * [saltpack](https://github.com/keybase/saltpack)
+* [bine Go Tor lib](https://github.com/cretz/bine)
 
 
 ### Firebase
