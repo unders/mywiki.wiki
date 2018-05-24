@@ -1,5 +1,6 @@
 ### Articles
 * [go-microservices-cqrs-docker](https://outcrawl.com/go-microservices-cqrs-docker/)
+* [how-to-create-a-search-microservice](https://ryanmccue.ca/how-to-create-a-search-microservice/)
 
 ### Resources
 * [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
