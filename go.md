@@ -4,6 +4,9 @@
 ### Resources
 * [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
 
+### Libs
+* [saltpack](https://github.com/keybase/saltpack)
+
 
 ### Firebase
 * [Firebase: Database interactions from Go](https://medium.com/@hiranya911/firebase-database-interactions-from-go-121d19217639)
