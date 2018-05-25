@@ -21,6 +21,10 @@ Use Go
 * [Godog API test examples](https://github.com/DATA-DOG/godog/tree/master/examples/api)
 
 ## Frontend
+
+#### Dart & Angular
+* [Getting started](https://webdev-dartlang-org-dev.firebaseapp.com/guides/get-started)
+
 #### Gopherjs & React and GRPC
 * [React](https://github.com/myitcv/react/wiki)
 * [grpc-web](https://github.com/improbable-eng/grpc-web/)
