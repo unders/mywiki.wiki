@@ -4,6 +4,9 @@ Add a link to my tool
 * Backend: Go & BoltDB
 * Docker for deployment
 
+## CI / CD
+* [Jenkins - The leading open source automation server](https://jenkins.io/projects/blueocean/)
+
 ## Test Web UI
  
 #### Use Crome & puppeteer
