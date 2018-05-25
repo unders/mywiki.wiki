@@ -1,3 +1,6 @@
+### Testing
+* [bats](https://github.com/sstephenson/bats)
+
 ### Doc
 * [shellhaters](http://shellhaters.org/)
 
