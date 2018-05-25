@@ -6,4 +6,4 @@
 * [Youtube: The power of Headless Chrome and browser automation](https://www.youtube.com/watch?v=lhZOFUY1weo)
 
 #### Jest
-[Jest](https://facebook.github.io/jest/)
+* [Jest](https://facebook.github.io/jest/)
