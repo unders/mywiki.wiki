@@ -20,4 +20,10 @@ Use Go
 
 
 ## Resources
+
+#### Make
+* [live-code-reloading-for-golang-web](https://medium.com/@olebedev/live-code-reloading-for-golang-web-projects-in-19-lines-8b2e8777b1ea)
+
+#### More
 * [Statistical Formulas For Programmers](http://www.evanmiller.org/statistical-formulas-for-programmers.html)
+* [Material Design links](https://github.com/unders/mywiki/wiki/material-design)
