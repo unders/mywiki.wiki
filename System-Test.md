@@ -22,6 +22,7 @@ Use Go
 #### Gopherjs & React and GRPC
 * [React](https://github.com/myitcv/react/wiki)
 * [grpc-web](https://github.com/improbable-eng/grpc-web/)
+* [GopherJS gRPC-Web Client Examples](https://grpcweb.jbrandhorst.com/)
 
 
 
