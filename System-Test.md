@@ -24,6 +24,7 @@ Use Go
 
 #### Dart & Angular
 * [Getting started](https://webdev-dartlang-org-dev.firebaseapp.com/guides/get-started)
+* [golang-html5-sse-example](https://github.com/kljensen/golang-html5-sse-example)
 
 #### Gopherjs & React and GRPC
 * [React](https://github.com/myitcv/react/wiki)
