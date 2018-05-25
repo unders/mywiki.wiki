@@ -25,6 +25,7 @@ Use Go
 #### Dart & Angular
 * [Getting started Angular Dart](https://webdev-dartlang-org-dev.firebaseapp.com/guides/get-started)
 * [golang-html5-sse-example](https://github.com/kljensen/golang-html5-sse-example)
+* [Stream Updates with Server-Sent Events](https://www.html5rocks.com/en/tutorials/eventsource/basics/)
 * [chartjs.dart](https://github.com/google/chartjs.dart)
 * [Dart codelabs](https://webdev.dartlang.org/codelabs)
 * [Dart Angular Tutorial](https://webdev-dartlang-org-dev.firebaseapp.com/angular/tutorial)
