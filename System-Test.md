@@ -17,7 +17,8 @@ Add a link to my tool
 
 ## Test APIs
 Use Go
-* [Godog - Cucumber for Go](https://github.com/DATA-DOG/godog)
+* [Godog - Cucumber for Go](http://data-dog.github.io/godog/)
+* [Godog API test examples](https://github.com/DATA-DOG/godog/tree/master/examples/api)
 
 ## Frontend
 #### Gopherjs & React and GRPC
