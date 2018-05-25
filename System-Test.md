@@ -17,3 +17,7 @@ Add a link to my tool
 
 ## Test APIs
 Use Go
+
+
+## Resources
+* [Statistical Formulas For Programmers](http://www.evanmiller.org/statistical-formulas-for-programmers.html)
