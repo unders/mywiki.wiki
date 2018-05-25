@@ -23,7 +23,10 @@ Use Go
 
 #### Make
 * [live-code-reloading-for-golang-web](https://medium.com/@olebedev/live-code-reloading-for-golang-web-projects-in-19-lines-8b2e8777b1ea)
+* [Make and Go](https://unwiredcouch.com/2016/05/31/go-make.html)
 
 #### More
 * [Statistical Formulas For Programmers](http://www.evanmiller.org/statistical-formulas-for-programmers.html)
 * [Material Design links](https://github.com/unders/mywiki/wiki/material-design)
+* [Google API design](https://cloud.google.com/apis/design/)
+* [practical-golang-using-protobuffs](https://jacobmartins.com/2016/05/24/practical-golang-using-protobuffs/)
