@@ -1,6 +1,6 @@
 ## Tool
 Add a link to my tool
-* Frontend: Dart & Angular
+* Frontend: Dart & Angular, and protobuffer || Gopherjs, react, and GRPC
 * Backend: Go & BoltDB
 * Docker for deployment
 
