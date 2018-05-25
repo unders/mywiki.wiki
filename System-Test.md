@@ -7,6 +7,7 @@ Add a link to my tool
 ## CI / CD
 #### Jenkins
 * [Jenkins - The leading open source automation server](https://jenkins.io/projects/blueocean/)
+* [Jenkins pipeline](https://jenkins.io/solutions/pipeline/)
 
 #### Drone 
 * [Drone](https://drone.io/)
