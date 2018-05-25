@@ -21,6 +21,8 @@ Use Go
 ## Frontend
 #### Gopherjs & React and GRPC
 * [React](https://github.com/myitcv/react/wiki)
+* [grpc-web](https://github.com/improbable-eng/grpc-web/)
+
 
 
 
