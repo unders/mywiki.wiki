@@ -1,5 +1,8 @@
 ## Tool
-Link to my tool
+Add a link to my tool
+* Frontend: Dart & Angular
+* Backend: Go & BoltDB
+* Docker for deployment
 
 ## Test Web UI
  
