@@ -27,6 +27,7 @@ Use Go
 * [golang-html5-sse-example](https://github.com/kljensen/golang-html5-sse-example)
 * [chartjs.dart](https://github.com/google/chartjs.dart)
 * [Dart codelabs](https://webdev.dartlang.org/codelabs)
+* [Dart Angular Tutorial](https://webdev-dartlang-org-dev.firebaseapp.com/angular/tutorial)
 
 #### Gopherjs & React and GRPC
 * [React](https://github.com/myitcv/react/wiki)
