@@ -11,6 +11,7 @@ Add a link to my tool
 * [Jenkins pipeline](https://jenkins.io/solutions/pipeline/)
 * [Goteborg-Jenkins-Area-Meetup](https://www.meetup.com/Goteborg-Jenkins-Area-Meetup/events/250208648/)
 * [Jenkins on Docker Hub](https://hub.docker.com/r/jenkins/jenkins/)
+* [Jenkins Docker Run](https://github.com/jenkinsci/docker/blob/master/README.md)
 
 #### Drone 
 * [Drone](https://drone.io/)
