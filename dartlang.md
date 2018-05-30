@@ -3,6 +3,7 @@
 * [Dart By example](http://jpryan.me/dartbyexample/)
 
 ### Packages
+* [viperhtML works in Dart](https://twitter.com/WebReflection/status/965625206810333190)
 * [test](https://pub.dartlang.org/packages/test)
 * [transform-sass](https://github.com/halverneus/transform-sass)
 * [dart_dev](https://pub.dartlang.org/packages/dart_dev)
