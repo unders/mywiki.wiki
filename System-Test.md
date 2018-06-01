@@ -47,6 +47,10 @@ Use Go
 * [grpc-web](https://github.com/improbable-eng/grpc-web/)
 * [GopherJS gRPC-Web Client Examples](https://github.com/johanbrandhorst/grpcweb-example)
 
+#### Stimulus & Turbolinks, and SSE
+* [turbolinks](https://github.com/turbolinks/turbolinks)
+* [stimulus](https://github.com/stimulusjs/stimulus)
+
 
 
 
