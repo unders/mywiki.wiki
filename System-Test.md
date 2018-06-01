@@ -51,6 +51,7 @@ Use Go
 * [turbolinks](https://github.com/turbolinks/turbolinks)
 * [stimulus](https://github.com/stimulusjs/stimulus)
 * [grpc-web TypeScript and Go](https://github.com/improbable-eng/grpc-web)
+* [ts-protoc-gen](https://github.com/improbable-eng/ts-protoc-gen)
 
 
 
