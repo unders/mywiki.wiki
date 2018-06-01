@@ -50,6 +50,7 @@ Use Go
 #### Stimulus & Turbolinks, and SSE
 * [turbolinks](https://github.com/turbolinks/turbolinks)
 * [stimulus](https://github.com/stimulusjs/stimulus)
+* [grpc-web TypeScript and Go](https://github.com/improbable-eng/grpc-web)
 
 
 
