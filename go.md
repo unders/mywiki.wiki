@@ -26,6 +26,9 @@
 ### Tools
 * [ Fast, simple and clean video downloader](https://github.com/iawia002/annie)
 
+### GRPC
+* [Easily generate gRPC services in Go](https://github.com/lileio/lile)
+
 ### Go versioning
 * [Go & Versioning](https://research.swtch.com/vgo)
 
