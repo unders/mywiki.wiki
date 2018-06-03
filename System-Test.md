@@ -60,6 +60,7 @@ Use Go
 ## Resources
 
 ### Test Pipeline
+* [five-considerations-continuous-delivery-microservices](https://www.gocd.org/2018/04/25/five-considerations-continuous-delivery-microservices/)
 * [continuous-delivery-microservices-test-strategy](https://www.gocd.org/2018/05/08/continuous-delivery-microservices-test-strategy/)
 
 #### Make
