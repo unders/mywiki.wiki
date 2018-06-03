@@ -59,6 +59,9 @@ Use Go
 
 ## Resources
 
+### Test Pipeline
+* [continuous-delivery-microservices-test-strategy](https://www.gocd.org/2018/05/08/continuous-delivery-microservices-test-strategy/)
+
 #### Make
 * [live-code-reloading-for-golang-web](https://medium.com/@olebedev/live-code-reloading-for-golang-web-projects-in-19-lines-8b2e8777b1ea)
 * [Make and Go](https://unwiredcouch.com/2016/05/31/go-make.html)
