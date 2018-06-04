@@ -17,6 +17,7 @@
 ### AWS lambda
 * [serverless-application-model](https://github.com/awslabs/serverless-application-model)
 * [aws-sam-cli](https://github.com/awslabs/aws-sam-cli)
+* [iamatypeofwalrus/shim](https://github.com/iamatypeofwalrus/shim)
 * [Example:-AWS-Sam-Local](https://github.com/iamatypeofwalrus/shim/wiki/Example:-AWS-Sam-Local)
 * [announcing-go-support-for-aws-lambda](https://aws.amazon.com/blogs/compute/announcing-go-support-for-aws-lambda/)
 * [AWS codepipeline](https://aws.amazon.com/codepipeline/)
