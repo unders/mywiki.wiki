@@ -32,6 +32,7 @@
 * [building-a-golang-graphql-api-on-aws-lambda](https://medium.com/a-man-with-no-server/building-a-golang-graphql-api-on-aws-lambda-b5278b7afc8c)
 * [porting-go-web-applications-to-aws-lambda](https://artem.krylysov.com/blog/2018/01/18/porting-go-web-applications-to-aws-lambda/)
 * [getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
+* [A Mighty CLI for AWS](https://github.com/wallix/awless)
 
 ### Embedding Static files
 * [packr](https://github.com/gobuffalo/packr)
