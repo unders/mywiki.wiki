@@ -16,6 +16,7 @@
 
 ### AWS lambda
 * [announcing-go-support-for-aws-lambda](https://aws.amazon.com/blogs/compute/announcing-go-support-for-aws-lambda/)
+* [AWS codepipeline](https://aws.amazon.com/codepipeline/)
 * [2018/02/08/getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
 * [go-lambda-ping](https://github.com/frankcash/go-lambda-ping)
 * [go-url-shortener-lambda](https://outcrawl.com/go-url-shortener-lambda/)
