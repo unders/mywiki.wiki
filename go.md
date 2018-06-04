@@ -43,6 +43,7 @@
 * [a-pattern-for-go-tests](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
 
 ### Tools
+* [hermes - clean, responsive HTML e-mails for sending transactional mail](https://github.com/matcornic/hermes)
 * [ Fast, simple and clean video downloader](https://github.com/iawia002/annie)
 
 ### GRPC
