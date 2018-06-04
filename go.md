@@ -27,6 +27,7 @@
 * [blazing-fast-microservice-with-go-and-lambda](https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28)
 * [building-a-golang-graphql-api-on-aws-lambda](https://medium.com/a-man-with-no-server/building-a-golang-graphql-api-on-aws-lambda-b5278b7afc8c)
 * [porting-go-web-applications-to-aws-lambda](https://artem.krylysov.com/blog/2018/01/18/porting-go-web-applications-to-aws-lambda/)
+* [getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
 
 ### Embedding Static files
 * [packr](https://github.com/gobuffalo/packr)
