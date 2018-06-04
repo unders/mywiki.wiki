@@ -15,6 +15,8 @@
 * [Firebase: Database interactions from Go](https://medium.com/@hiranya911/firebase-database-interactions-from-go-121d19217639)
 
 ### AWS lambda
+* [aws-sam-cli](https://github.com/awslabs/aws-sam-cli)
+* [Example:-AWS-Sam-Local](https://github.com/iamatypeofwalrus/shim/wiki/Example:-AWS-Sam-Local)
 * [announcing-go-support-for-aws-lambda](https://aws.amazon.com/blogs/compute/announcing-go-support-for-aws-lambda/)
 * [AWS codepipeline](https://aws.amazon.com/codepipeline/)
 * [2018/02/08/getting-started-with-serverless-go](https://yos.io/2018/02/08/getting-started-with-serverless-go/)
@@ -24,6 +26,8 @@
 * [building-a-golang-graphql-api-on-aws-lambda](https://medium.com/a-man-with-no-server/building-a-golang-graphql-api-on-aws-lambda-b5278b7afc8c)
 * [porting-go-web-applications-to-aws-lambda](https://artem.krylysov.com/blog/2018/01/18/porting-go-web-applications-to-aws-lambda/)
 
+### Embedding Static files
+* [packr](https://github.com/gobuffalo/packr)
 
 ### Systemd
 * [Integration of a Go service with systemd](https://vincent.bernat.im/en/blog/2017-systemd-golang)
