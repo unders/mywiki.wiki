@@ -18,7 +18,7 @@
 ### Articles
 * [quickstart-triggering-builds-with-source-repositories](https://cloud.google.com/source-repositories/docs/quickstart-triggering-builds-with-source-repositories)
 
-### Container OS
+## Container OS
 * [container-optimized-os/create-configure-instance](https://cloud.google.com/container-optimized-os/docs/how-to/create-configure-instance)
 * [Container-Optimized-OS-from-Google-is-generally-available](https://cloudplatform.googleblog.com/2017/04/Container-Optimized-OS-from-Google-is-generally-available.html)
 
