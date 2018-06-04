@@ -15,6 +15,7 @@
 * [Firebase: Database interactions from Go](https://medium.com/@hiranya911/firebase-database-interactions-from-go-121d19217639)
 
 ### AWS lambda
+* [serverless-application-model](https://github.com/awslabs/serverless-application-model)
 * [aws-sam-cli](https://github.com/awslabs/aws-sam-cli)
 * [Example:-AWS-Sam-Local](https://github.com/iamatypeofwalrus/shim/wiki/Example:-AWS-Sam-Local)
 * [announcing-go-support-for-aws-lambda](https://aws.amazon.com/blogs/compute/announcing-go-support-for-aws-lambda/)
