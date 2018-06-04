@@ -38,6 +38,9 @@
 ### Docker
 * [the-ultimate-guide-to-writing-dockerfiles-for-go-web-apps](https://blog.hasura.io/the-ultimate-guide-to-writing-dockerfiles-for-go-web-apps-336efad7012c)
 
+### Test
+* [a-pattern-for-go-tests](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
+
 ### Tools
 * [ Fast, simple and clean video downloader](https://github.com/iawia002/annie)
 
