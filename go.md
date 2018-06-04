@@ -21,6 +21,7 @@
 * [go-lambda-ping](https://github.com/frankcash/go-lambda-ping)
 * [go-url-shortener-lambda](https://outcrawl.com/go-url-shortener-lambda/)
 * [blazing-fast-microservice-with-go-and-lambda](https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28)
+* [building-a-golang-graphql-api-on-aws-lambda](https://medium.com/a-man-with-no-server/building-a-golang-graphql-api-on-aws-lambda-b5278b7afc8c)
 
 
 ### Systemd
