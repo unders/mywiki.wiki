@@ -2,6 +2,7 @@
 * [go-microservices-cqrs-docker](https://outcrawl.com/go-microservices-cqrs-docker/)
 * [how-to-create-a-search-microservice](https://ryanmccue.ca/how-to-create-a-search-microservice/)
 * [writing-slackbots-with-goroutines](https://x-team.com/blog/writing-slackbots-with-goroutines/)
+* [failure-is-your-domain](https://middlemost.com/failure-is-your-domain/)
 
 ### Resources
 * [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
