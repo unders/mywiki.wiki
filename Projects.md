@@ -1,3 +1,6 @@
+### Ping
+* [Ping](https://apex.sh/ping/)
+
 ### Health Service
 * [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks)
 * [healthchecks](https://healthchecks.io/)
