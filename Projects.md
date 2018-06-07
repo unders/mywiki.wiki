@@ -26,6 +26,9 @@
 ## URL shortner
 * [bitly](https://bitly.com/)
 
+## Easypost
+* [Easypost - API for other companies](https://www.easypost.com/products.html)
+
 ## Supporting 
 * [steemit](https://steemit.com/)
 
