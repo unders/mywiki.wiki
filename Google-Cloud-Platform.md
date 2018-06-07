@@ -29,6 +29,9 @@
 * [introducing-managed-SSL-for-Google-App-Engine](https://cloudplatform.googleblog.com/2017/09/introducing-managed-SSL-for-Google-App-Engine.html)
 * [gacertsbot](https://github.com/hatstand/gacertsbot)
 
+### Load balancing
+* [Internal load balancing](https://cloud.google.com/compute/docs/load-balancing/internal/)
+
 ### KMS
 * [gcs-kms-and-wrapped-secrets](https://medium.com/@salmaan.rashid/gcs-kms-and-wrapped-secrets-e5bde6b0c859)
 * [quickstart](https://cloud.google.com/kms/docs/quickstart)
