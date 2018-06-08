@@ -33,6 +33,8 @@
 ### Tools
 * [hermes - clean, responsive HTML e-mails for sending transactional mail](https://github.com/matcornic/hermes)
 * [ Fast, simple and clean video downloader](https://github.com/iawia002/annie)
+* [minify](https://github.com/tdewolff/minify)
+* [acmetool, an automatic certificate acquisition tool for ACME (Let's Encrypt) ](https://github.com/hlandau/acme)
 
 ### Scraping
 * [Colly](http://go-colly.org/)
