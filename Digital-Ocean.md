@@ -1,3 +1,6 @@
+### CLI
+* [doctl](https://github.com/digitalocean/doctl)
+
 ### High Availablility
 * [how-to-use-floating-ips-on-digitalocean](https://www.digitalocean.com/community/tutorials/how-to-use-floating-ips-on-digitalocean)
 
