@@ -36,6 +36,8 @@
 * [minify](https://github.com/tdewolff/minify)
 * [acmetool, an automatic certificate acquisition tool for ACME (Let's Encrypt) ](https://github.com/hlandau/acme)
 * [A general purpose syntax highlighter in pure Go](https://github.com/alecthomas/chroma)
+* [splash](https://github.com/xyproto/splash)
+* [gobuffalo/packr](https://github.com/gobuffalo/packr)
 
 ### Scraping
 * [Colly](http://go-colly.org/)
