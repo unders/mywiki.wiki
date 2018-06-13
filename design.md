@@ -1,3 +1,6 @@
+### Design PAtterns
+* [inclusive-components.design](https://inclusive-components.design/)
+
 ## Guides
 * [web/fundamentals/design-and-ui](https://developers.google.com/web/fundamentals/design-and-ui/?hl=en)
 * [your-body-text-is-too-small](https://medium.com/@xtianmiller/your-body-text-is-too-small-5e02d36dc902#.9c0bxu6va)
