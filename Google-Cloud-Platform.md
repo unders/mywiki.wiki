@@ -1,6 +1,9 @@
 ### Tutorials
 * [cloud-encrypt-with-kms](https://codelabs.developers.google.com/codelabs/cloud-encrypt-with-kms/index.html?index=..%2F..%2Findex#0)
 
+### Datastore
+* [building-scalable-web-apps-with-cloud-datastore](https://cloud.google.com/solutions/building-scalable-web-apps-with-cloud-datastore)
+
 ### Databases
 * [Firestore](https://cloud.google.com/firestore/docs/)
 
