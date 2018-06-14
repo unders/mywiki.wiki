@@ -18,6 +18,9 @@
 ### Container Builder
  * [Doc Container Builder](https://cloud.google.com/container-builder/)
 
+### Compute Engine
+* [Go bookshelf-on-compute-engine](https://cloud.google.com/go/docs/tutorials/bookshelf-on-compute-engine)
+
 ### Articles
 * [quickstart-triggering-builds-with-source-repositories](https://cloud.google.com/source-repositories/docs/quickstart-triggering-builds-with-source-repositories)
 
