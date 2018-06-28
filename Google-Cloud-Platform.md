@@ -1,6 +1,7 @@
 ### Tutorials
 * [cloud-encrypt-with-kms](https://codelabs.developers.google.com/codelabs/cloud-encrypt-with-kms/index.html?index=..%2F..%2Findex#0)
 * [KMS -customer-managed-encryption](https://cloud.google.com/compute/docs/disks/customer-managed-encryption?hl=en/)
+* [2018/06/Time-to-Hello-World-VMs-vs-containers-vs-PaaS-vs-FaaS](https://cloudplatform.googleblog.com/2018/06/Time-to-Hello-World-VMs-vs-containers-vs-PaaS-vs-FaaS.html)
 
 ### Datastore
 * [building-scalable-web-apps-with-cloud-datastore](https://cloud.google.com/solutions/building-scalable-web-apps-with-cloud-datastore)
