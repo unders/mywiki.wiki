@@ -5,6 +5,9 @@
 * [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks)
 * [healthchecks](https://healthchecks.io/)
 
+### podcast hosting
+* [libsyn](https://signup.libsyn.com/)
+
 ### Load testing using lambda
 * [goad](https://github.com/goadapp/goad)
 
