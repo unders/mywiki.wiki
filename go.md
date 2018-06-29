@@ -14,6 +14,9 @@
 * [asciigraph](https://github.com/guptarohit/asciigraph)
 
 
+### Web assembly
+* [web-assembly-and-go-a-look-to-the-future](https://brianketelsen.com/web-assembly-and-go-a-look-to-the-future/)
+
 ### Firebase
 * [Firebase: Database interactions from Go](https://medium.com/@hiranya911/firebase-database-interactions-from-go-121d19217639)
 
