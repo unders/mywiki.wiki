@@ -22,6 +22,7 @@
 * [markdownvecty](https://github.com/bketelsen/wasmplay/tree/master/markdownvecty)
 * [wasmplay](https://github.com/bketelsen/wasmplay)
 * [go-1-11-webassembly-for-the-gophers](https://medium.zenika.com/go-1-11-webassembly-for-the-gophers-ae4bb8b1ee03)
+* [wasm-golang-ce](https://matthewphillips.info/programming/wasm-golang-ce.html)
 * [syscall/js/js.go](https://github.com/golang/go/blob/master/src/syscall/js/js.go)
 * [syscall/js/callback.go](https://github.com/golang/go/blob/master/src/syscall/js/callback.go)
 
