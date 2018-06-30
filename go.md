@@ -19,7 +19,7 @@
 * [2018/06/08/some-notes-about-the-upcoming-webassembly-support-in-go](https://blog.owulveryck.info/2018/06/08/some-notes-about-the-upcoming-webassembly-support-in-go.html)
 * [markdownvecty](https://github.com/bketelsen/wasmplay/tree/master/markdownvecty)
 * [wasmplay](https://github.com/bketelsen/wasmplay)
-* [webassembly-excursion-with-go](https://medium.com/@djboris/webassembly-excursion-with-go-2bb3eded536e)
+* [go-1-11-webassembly-for-the-gophers](https://medium.zenika.com/go-1-11-webassembly-for-the-gophers-ae4bb8b1ee03)
 
 ### Firebase
 * [Firebase: Database interactions from Go](https://medium.com/@hiranya911/firebase-database-interactions-from-go-121d19217639)
