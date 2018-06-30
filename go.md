@@ -13,8 +13,10 @@
 * [bine Go Tor lib](https://github.com/cretz/bine)
 * [asciigraph](https://github.com/guptarohit/asciigraph)
 
+### Webassembly JS
+* [getting-started/js-api/](https://webassembly.org/getting-started/js-api/)
 
-### Web assembly
+### Web assembly GO
 * [web-assembly-and-go-a-look-to-the-future](https://brianketelsen.com/web-assembly-and-go-a-look-to-the-future/)
 * [2018/06/08/some-notes-about-the-upcoming-webassembly-support-in-go](https://blog.owulveryck.info/2018/06/08/some-notes-about-the-upcoming-webassembly-support-in-go.html)
 * [markdownvecty](https://github.com/bketelsen/wasmplay/tree/master/markdownvecty)
