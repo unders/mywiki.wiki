@@ -43,6 +43,7 @@
 ### SSL
 * [introducing-managed-SSL-for-Google-App-Engine](https://cloudplatform.googleblog.com/2017/09/introducing-managed-SSL-for-Google-App-Engine.html)
 * [gacertsbot](https://github.com/hatstand/gacertsbot)
+* [securing-custom-domains-with-ssl](https://cloud.google.com/appengine/docs/standard/go/securing-custom-domains-with-ssl)
 
 ### Load balancing
 * [Internal load balancing](https://cloud.google.com/compute/docs/load-balancing/internal/)
