@@ -6,6 +6,8 @@
 * [KMS -customer-managed-encryption](https://cloud.google.com/compute/docs/disks/customer-managed-encryption?hl=en/)
 * [2018/06/Time-to-Hello-World-VMs-vs-containers-vs-PaaS-vs-FaaS](https://cloudplatform.googleblog.com/2018/06/Time-to-Hello-World-VMs-vs-containers-vs-PaaS-vs-FaaS.html)
 
+### Repo
+* [detecting-security-keys](https://cloud.google.com/source-repositories/docs/detecting-security-keys)
 
 ### Datastore
 * [building-scalable-web-apps-with-cloud-datastore](https://cloud.google.com/solutions/building-scalable-web-apps-with-cloud-datastore)
