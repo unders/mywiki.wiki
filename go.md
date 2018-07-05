@@ -26,6 +26,9 @@
 * [syscall/js/js.go](https://github.com/golang/go/blob/master/src/syscall/js/js.go)
 * [syscall/js/callback.go](https://github.com/golang/go/blob/master/src/syscall/js/callback.go)
 
+### HTML
+* [Form](https://github.com/joncalhoun/form)
+
 ### Firebase
 * [Firebase: Database interactions from Go](https://medium.com/@hiranya911/firebase-database-interactions-from-go-121d19217639)
 
