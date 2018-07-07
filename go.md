@@ -17,6 +17,7 @@
 * [getting-started/js-api/](https://webassembly.org/getting-started/js-api/)
 
 ### Web assembly GO
+* [go-webassembly-binding-structures-to-js-references](https://medium.com/@nlepage/go-webassembly-binding-structures-to-js-references-4eddd6fd4d23)
 * [web-assembly-and-go-a-look-to-the-future](https://brianketelsen.com/web-assembly-and-go-a-look-to-the-future/)
 * [2018/06/08/some-notes-about-the-upcoming-webassembly-support-in-go](https://blog.owulveryck.info/2018/06/08/some-notes-about-the-upcoming-webassembly-support-in-go.html)
 * [markdownvecty](https://github.com/bketelsen/wasmplay/tree/master/markdownvecty)
