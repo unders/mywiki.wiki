@@ -8,6 +8,9 @@
 ### Photo
 * [darktable](https://www.darktable.org/)
 
+### Music
+* [lollypop](https://www.fossmint.com/lollypop-a-new-modern-music-player-for-linux/)
+
 ### Video
 * [kdenlive](https://kdenlive.org/en/features/)
 * [Lightworks](https://www.lwks.com/)
