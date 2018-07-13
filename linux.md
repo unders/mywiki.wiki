@@ -2,6 +2,7 @@
 * [tilda](https://github.com/lanoxx/tilda)
 
 ### Audio
+* [audacity](https://www.audacityteam.org/)
 * [ocenaudio](http://www.ocenaudio.com/)
 
 ### Photo
