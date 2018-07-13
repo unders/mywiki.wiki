@@ -8,6 +8,9 @@
 ### Photo
 * [darktable](https://www.darktable.org/)
 
+### Drawing
+* [Krita](https://krita.org/en/)
+
 ### Music
 * [lollypop](https://www.fossmint.com/lollypop-a-new-modern-music-player-for-linux/)
 
