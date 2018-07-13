@@ -10,7 +10,7 @@
 
 ### Photo
 * [darktable](https://www.darktable.org/)
-* [Shotwell](https://wiki.gnome.org/Apps/Shotwell)
+* [Shotwell - photo manager](https://wiki.gnome.org/Apps/Shotwell)
 
 ### Drawing
 * [Krita](https://krita.org/en/)
