@@ -16,6 +16,7 @@
 * [Krita](https://krita.org/en/)
 
 ### Music
+* [pithos](https://pithos.github.io/)
 * [lollypop](https://www.fossmint.com/lollypop-a-new-modern-music-player-for-linux/)
 
 ### Video
