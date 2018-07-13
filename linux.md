@@ -4,6 +4,9 @@
 ### Notes
 * [Simplenote](https://simplenote.com/)
 
+### Package manager
+* [flatpak](https://flatpak.org/setup/)
+
 ### Audio
 * [audacity](https://www.audacityteam.org/)
 * [ocenaudio](http://www.ocenaudio.com/)
