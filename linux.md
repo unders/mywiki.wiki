@@ -15,6 +15,9 @@
 ### Video recording / streaming
 * [OBS Studio](https://obsproject.com/)
 
+### 3D
+* [Blender](https://www.blender.org/)
+
 ### Word
 * [WPS Office](https://www.wps.com/)
 
