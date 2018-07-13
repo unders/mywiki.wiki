@@ -36,6 +36,7 @@
 * [Blender](https://www.blender.org/)
 
 ### Word
+* [libreoffice](https://www.libreoffice.org/)
 * [WPS Office](https://www.wps.com/)
 
 ### Stockmusic
