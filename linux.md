@@ -1,6 +1,9 @@
 ### Terminal
 * [tilda](https://github.com/lanoxx/tilda)
 
+### Notes
+* [Simplenote](https://simplenote.com/)
+
 ### Audio
 * [audacity](https://www.audacityteam.org/)
 * [ocenaudio](http://www.ocenaudio.com/)
