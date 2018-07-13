@@ -18,6 +18,9 @@
 ### Video recording / streaming
 * [OBS Studio](https://obsproject.com/)
 
+### Game
+* [Steam](https://store.steampowered.com/)
+
 ### 3D
 * [Blender](https://www.blender.org/)
 
