@@ -31,6 +31,7 @@
 
 ### Game
 * [Steam](https://store.steampowered.com/)
+* [Lutris](https://lutris.net/)
 
 ### 3D
 * [Blender](https://www.blender.org/)
