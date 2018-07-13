@@ -6,6 +6,7 @@
 
 ### Video
 * [kdenlive](https://kdenlive.org/en/features/)
+* [Lightworks](https://www.lwks.com/)
 
 
 ### Stockmusic
