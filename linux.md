@@ -12,6 +12,9 @@
 * [kdenlive](https://kdenlive.org/en/features/)
 * [Lightworks](https://www.lwks.com/)
 
+### Video recording / streaming
+* [OBS Studio](https://obsproject.com/)
+
 ### Word
 * [WPS Office](https://www.wps.com/)
 
