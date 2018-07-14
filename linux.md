@@ -14,6 +14,7 @@
 * [jackaudio](http://jackaudio.org/)
 * [Cadence](http://kxstudio.linuxaudio.org/Applications:Cadence)
 * [Claudia](http://kxstudio.linuxaudio.org/Applications:Claudia)
+* [Calf studio Gear](http://boomshop.net/Calf.html)
 * [jack audio applications](http://jackaudio.org/applications/)
 * [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/)
 
@@ -73,3 +74,7 @@
 ### Cameras
 dslr clean hdmi out
 * [magiclantern](https://magiclantern.fm/)
+
+
+### Learning
+* [10 Linux Apps I Can't Live Without](https://www.youtube.com/watch?v=7xpgABJ5uvc&t=660s)
