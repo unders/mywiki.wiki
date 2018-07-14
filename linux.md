@@ -31,6 +31,9 @@
 * [kdenlive](https://kdenlive.org/en/features/)
 * [Lightworks](https://www.lwks.com/)
 
+### Video Playing
+* [VLC](https://www.videolan.org/vlc/)
+
 ### Video recording / streaming
 * [OBS Studio](https://obsproject.com/)
 
