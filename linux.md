@@ -11,6 +11,7 @@
 ### Audio
 * [audacity](https://www.audacityteam.org/)
 * [ocenaudio](http://www.ocenaudio.com/)
+* [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/)
 
 ### Photo
 * [darktable](https://www.darktable.org/)
