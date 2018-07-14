@@ -36,6 +36,9 @@
 ### Drawing
 * [Krita](https://krita.org/en/)
 
+### Podcasts
+* [Hammond - podcasts manager](https://github.com/alatiera/hammond)
+
 ### Music
 * [tizonia](http://tizonia.org/)
 * [cmus](https://cmus.github.io/)
