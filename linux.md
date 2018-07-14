@@ -40,6 +40,9 @@
 * [libreoffice](https://www.libreoffice.org/)
 * [WPS Office](https://www.wps.com/)
 
+### Research
+[Stencial](http://stenci.la/)
+
 ### Stockmusic
 * [epidemicsound](https://www.epidemicsound.com/)
 * [audiolibrary/music](https://www.youtube.com/audiolibrary/music)
