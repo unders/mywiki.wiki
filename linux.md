@@ -82,6 +82,8 @@
 ### Android
 * [Run Android applications on any GNU/Linux operating system](https://anbox.io/)
 
+### Password Managers
+* [keepassxc](https://keepassxc.org/screenshots/)
 
 ### Cameras
 dslr clean hdmi out
