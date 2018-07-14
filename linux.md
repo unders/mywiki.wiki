@@ -15,6 +15,8 @@
 * [darktable](https://www.darktable.org/)
 * [Shotwell - photo manager](https://wiki.gnome.org/Apps/Shotwell)
 
+
+
 ### Drawing
 * [Krita](https://krita.org/en/)
 
@@ -51,3 +53,7 @@
 ### Stockmusic
 * [epidemicsound](https://www.epidemicsound.com/)
 * [audiolibrary/music](https://www.youtube.com/audiolibrary/music)
+
+
+### Cameras
+dslr clean hdmi out
