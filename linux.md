@@ -85,6 +85,9 @@
 ### Password Managers
 * [keepassxc](https://keepassxc.org/screenshots/)
 
+### Chat
+* [fractal - using Matrix](https://gitlab.gnome.org/danigm/fractal)
+
 ### Cameras
 dslr clean hdmi out
 * [magiclantern](https://magiclantern.fm/)
