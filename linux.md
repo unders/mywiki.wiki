@@ -57,3 +57,4 @@
 
 ### Cameras
 dslr clean hdmi out
+* [magiclantern](https://magiclantern.fm/)
