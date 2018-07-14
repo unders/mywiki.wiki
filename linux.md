@@ -43,6 +43,9 @@
 ### Research
 [Stencial](http://stenci.la/)
 
+### Cloud
+* [nextcloud](https://nextcloud.com/)
+
 ### Stockmusic
 * [epidemicsound](https://www.epidemicsound.com/)
 * [audiolibrary/music](https://www.youtube.com/audiolibrary/music)
