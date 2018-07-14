@@ -13,6 +13,7 @@
 
 ## Payment
 * [Stripe connect](https://stripe.com/connect)
+* [mangopay](https://www.mangopay.com/legal-notices/)
 
 ## News
 * [Layout like Hacker news](https://news.ycombinator.com/)
