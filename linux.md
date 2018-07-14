@@ -49,7 +49,7 @@
 * [kdenlive](https://kdenlive.org/en/features/)
 * [Lightworks](https://www.lwks.com/)
 
-### Video recording
+### Web camera
 * [Guvcview - control webcam](https://en.wikipedia.org/wiki/Guvcview)
 
 ### Video Playing
@@ -57,6 +57,7 @@
 
 ### Video recording / streaming
 * [OBS Studio](https://obsproject.com/)
+* [simplescreenrecorder](http://www.maartenbaert.be/simplescreenrecorder/)
 
 ### Game
 * [Steam](https://store.steampowered.com/)
