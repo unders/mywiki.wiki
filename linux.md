@@ -6,6 +6,7 @@
 
 ### Package manager
 * [flatpak](https://flatpak.org/setup/)
+* [snapcraft](https://snapcraft.io/)
 
 ### Audio
 * [audacity](https://www.audacityteam.org/)
