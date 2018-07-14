@@ -15,6 +15,9 @@
 * [jack audio applications](http://jackaudio.org/applications/)
 * [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/)
 
+### Microphones
+* [Yeti](http://www.bluedesigns.com/products/yeti/)
+
 ### Photo
 * [darktable](https://www.darktable.org/)
 * [Shotwell - photo manager](https://wiki.gnome.org/Apps/Shotwell)
