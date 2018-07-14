@@ -42,6 +42,9 @@
 * [kdenlive](https://kdenlive.org/en/features/)
 * [Lightworks](https://www.lwks.com/)
 
+### Video recording
+* [Guvcview - control webcam](https://en.wikipedia.org/wiki/Guvcview)
+
 ### Video Playing
 * [VLC](https://www.videolan.org/vlc/)
 
