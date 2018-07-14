@@ -12,6 +12,7 @@
 * [audacity](https://www.audacityteam.org/)
 * [ocenaudio](http://www.ocenaudio.com/)
 * [jackaudio](http://jackaudio.org/)
+* [Claudia](http://kxstudio.linuxaudio.org/Applications:Claudia)
 * [jack audio applications](http://jackaudio.org/applications/)
 * [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/)
 
