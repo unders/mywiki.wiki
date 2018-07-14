@@ -11,6 +11,8 @@
 ### Audio
 * [audacity](https://www.audacityteam.org/)
 * [ocenaudio](http://www.ocenaudio.com/)
+
+### Audio Recording / Capuring
 * [jackaudio](http://jackaudio.org/)
 * [Cadence](http://kxstudio.linuxaudio.org/Applications:Cadence)
 * [Claudia](http://kxstudio.linuxaudio.org/Applications:Claudia)
