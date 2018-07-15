@@ -2,7 +2,8 @@
 * [tilda](https://github.com/lanoxx/tilda)
 
 ### Editing
-[Marker - Markdown](https://github.com/fabiocolacio/Marker)
+* [Marker - Markdown](https://github.com/fabiocolacio/Marker)
+* [TEXMaker - Latex](http://www.xm1math.net/texmaker/)
 
 ### Notes
 * [Simplenote](https://simplenote.com/)
@@ -95,4 +96,5 @@ dslr clean hdmi out
 
 
 ### Learning
+* [15-best-linux-screen-recorder-and-how-to-install-those-on-ubuntu](https://www.ubuntupit.com/15-best-linux-screen-recorder-and-how-to-install-those-on-ubuntu/)
 * [10 Linux Apps I Can't Live Without](https://www.youtube.com/watch?v=7xpgABJ5uvc&t=660s)
