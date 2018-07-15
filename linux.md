@@ -9,6 +9,9 @@
 ### Notes
 * [Simplenote](https://simplenote.com/)
 
+### Wiki
+* [Zim](http://zim-wiki.org/)
+
 ### Package manager
 * [flatpak](https://flatpak.org/setup/)
 * [flathub](https://beta.flathub.org/home)
