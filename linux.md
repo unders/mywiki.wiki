@@ -60,6 +60,9 @@
 * [OBS Studio](https://obsproject.com/)
 * [simplescreenrecorder](http://www.maartenbaert.be/simplescreenrecorder/)
 
+### BitTorrent
+* [transmission](https://transmissionbt.com/)
+
 ### Game
 * [Steam](https://store.steampowered.com/)
 * [Lutris](https://lutris.net/)
