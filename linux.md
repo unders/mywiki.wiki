@@ -36,6 +36,7 @@
 
 ### Drawing
 * [Krita](https://krita.org/en/)
+* [inkscape - SVG](https://inkscape.org/en/about/)
 
 ### Podcasts
 * [Hammond - podcasts manager](https://github.com/alatiera/hammond)
