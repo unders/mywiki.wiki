@@ -1,5 +1,6 @@
 ### Terminal
 * [tilda](https://github.com/lanoxx/tilda)
+* [xiki](http://xiki.org/)
 
 ### Editing
 * [Marker - Markdown](https://github.com/fabiocolacio/Marker)
@@ -93,6 +94,9 @@
 
 ### Password Managers
 * [keepassxc](https://keepassxc.org/screenshots/)
+
+### Accounting
+* [gnucash](http://gnucash.org/)
 
 ### Chat
 * [fractal - using Matrix](https://gitlab.gnome.org/danigm/fractal)
