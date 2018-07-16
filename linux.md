@@ -29,9 +29,14 @@
 * [jack audio applications](http://jackaudio.org/applications/)
 * [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/)
 
-### Microphones
+### Microphones 1
 * [Yeti](http://www.bluedesigns.com/products/yeti/)
+
+### Microphones 2
 * [Audio-Technica](https://www.amazon.co.uk/Audio-Technica-ATR2100-USB-Cardioid-Dynamic-Microphone/dp/B004QJOZS4?tag=smarpassinco-21)
+* [pop filter](https://www.amazon.com/Dragonpad-USA-filter-Studio-Microphone/dp/B008AOH1O6/ref=as_li_ss_tl?ie=UTF8&qid=1488826927&sr=8-1&keywords=dragon+pop+filter&linkCode=sl1&tag=smartpassiveincome-20&linkId=8068db5bb39e99a2e67957f5f2eb187b)
+* [Shock mount](https://www.amazon.com/Stage-MY-420-Studio-Microphone-Shock/dp/B001AUSOAW/ref=sr_1_1?tag=smartpassiveincome-20&ie=UTF8&qid=1488495321&sr=8-1&keywords=on+stage+my-420+microphone+shock+mount)
+* [Microphone stand](https://www.amazon.co.uk/NEEWER-Microphone-Suspension-Scissor-Stand/dp/B00DY1F2CS/ref=sr_1_3?tag=smarpassinco-21&s=musical-instruments&ie=UTF8&qid=1488495770&sr=1-3&keywords=neewer+microphone+suspension+boom+scissor+arm+stand)
 
 ### Photo
 * [darktable](https://www.darktable.org/)
