@@ -116,6 +116,7 @@ dslr clean hdmi out
 
 
 ### Learning
+* [Podcast gears](https://seanwes.com/gear/)
 * [15-best-linux-screen-recorder-and-how-to-install-those-on-ubuntu](https://www.ubuntupit.com/15-best-linux-screen-recorder-and-how-to-install-those-on-ubuntu/)
 * [best-media-server-software-for-linux](https://www.tecmint.com/best-media-server-software-for-linux/)
 * [10 Linux Apps I Can't Live Without](https://www.youtube.com/watch?v=7xpgABJ5uvc&t=660s)
