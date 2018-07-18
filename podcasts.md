@@ -6,4 +6,5 @@
 * [Zoom H6](https://www.zoom-na.com/zoom-h6-handy-recorder)
 
 ### Videos
+* [The Best Podcast Equipment](https://www.youtube.com/watch?v=NfJWmGgncB4&t=415s)
 * [Podcast Hosting & Submission Made Simple (iTunes, Stitcher, Google Play)](https://www.youtube.com/watch?v=6fbdB-pmWFA)
