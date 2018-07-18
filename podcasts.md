@@ -7,6 +7,7 @@
 
 ### Recording calls
 * [Source-Connect Now: free high-quality, bi-directional streaming in your Chrome web browser.](https://now.source-elements.com/#!/)
+* [ipdtl](https://ipdtl.com/)
 
 ### Videos
 * [How to record a phone interview for a podcast (without using a phone)](https://www.youtube.com/watch?v=vGorSGMhHaE)
