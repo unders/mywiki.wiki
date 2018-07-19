@@ -13,6 +13,7 @@
 * [choosing-a-microphone-for-podcasting](http://blog.shure.com/choosing-a-microphone-for-podcasting/)
 
 ### Videos
+* [Blue Yeti Review and Setup Guide - How to get the best sound](https://www.youtube.com/watch?v=PzHW6Jybp9g)
 * [How to record a phone interview for a podcast (without using a phone)](https://www.youtube.com/watch?v=vGorSGMhHaE)
 * [Zoom H6: The Perfect Podcasting Interface](https://www.youtube.com/watch?v=V1cKMxNbBW4)
 * [The Best Podcast Equipment](https://www.youtube.com/watch?v=NfJWmGgncB4&t=415s)
