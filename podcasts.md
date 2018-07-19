@@ -9,6 +9,9 @@
 * [Source-Connect Now: free high-quality, bi-directional streaming in your Chrome web browser.](https://now.source-elements.com/#!/)
 * [ipdtl](https://ipdtl.com/)
 
+### Articles
+* [choosing-a-microphone-for-podcasting](http://blog.shure.com/choosing-a-microphone-for-podcasting/)
+
 ### Videos
 * [How to record a phone interview for a podcast (without using a phone)](https://www.youtube.com/watch?v=vGorSGMhHaE)
 * [Zoom H6: The Perfect Podcasting Interface](https://www.youtube.com/watch?v=V1cKMxNbBW4)
