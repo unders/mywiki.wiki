@@ -8,6 +8,9 @@
 ### Mics
 * [Lavalier-Microphone-Smartphone-Canon-Camera](https://www.amazon.co.uk/Lavalier-Microphone-Smartphone-Canon-Camera/dp/B00MPDYGBE)
 
+### Podcast gears
+* [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
+
 ### Recording calls
 * [Source-Connect Now: free high-quality, bi-directional streaming in your Chrome web browser.](https://now.source-elements.com/#!/)
 * [ipdtl](https://ipdtl.com/)
