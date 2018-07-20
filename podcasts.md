@@ -4,6 +4,7 @@
 
 ### Recording
 * [Zoom H6](https://www.zoom-na.com/zoom-h6-handy-recorder)
+* [Zoom f4](https://www.bhphotovideo.com/c/product/1260110-REG/zoom_zf4_f4_multitack_field_recorder.html)
 
 ### Mics
 * [Lavalier-Microphone-Smartphone-Canon-Camera](https://www.amazon.co.uk/Lavalier-Microphone-Smartphone-Canon-Camera/dp/B00MPDYGBE)
