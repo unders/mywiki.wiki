@@ -23,7 +23,8 @@
 * [Rode Microphones SC6](https://www.amazon.com/gp/product/B00IEM2NM4/)
 
 ### Interview (2 people) / Plus podcast
-* [Zoom H4n PRO 4 with 2 mics - price: $230](https://www.amazon.com/Zoom-4-Channel-Microphone-Omnidirectional-Microphones/dp/B076JHM19F/) 
+* [Zoom H4n PRO 4 with 2 mics (Boya BY-M40D) - price: $230](https://www.amazon.com/Zoom-4-Channel-Microphone-Omnidirectional-Microphones/dp/B076JHM19F/)
+* [Boya BY-M40D Microphone Test](https://www.youtube.com/watch?v=npmgDusc7k8)
 
 ### Iphone
 
