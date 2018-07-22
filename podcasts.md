@@ -16,8 +16,13 @@
 * [Source-Connect Now: free high-quality, bi-directional streaming in your Chrome web browser.](https://now.source-elements.com/#!/)
 * [ipdtl](https://ipdtl.com/)
 
-### Iphone
+### Phone interview (2 people)
 * [Video - how to record 2 people on an Phone](https://www.youtube.com/watch?v=i3E7z3xfeik)
+* [Rode smartLav+ Lavalier Microphone](https://www.amazon.com/gp/product/B00EO4A7L0)
+* [Rode Microphones SC6](https://www.amazon.com/gp/product/B00IEM2NM4/)
+
+### Iphone
+
 * [ iRig Mic Lav](https://www.amazon.com/IK-Multimedia-IP-IRIG-MICLAV--Condenser-Microphone/dp/B016V3663Y/)
 * [Rode-smartLav-Lavalier-Microphone](https://www.amazon.com/Rode-smartLav-Lavalier-Microphone-Smartphones/dp/B00EO4A7L0/)
 
