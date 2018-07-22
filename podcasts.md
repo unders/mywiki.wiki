@@ -22,6 +22,9 @@
 * [Rode smartLav+ Lavalier Microphone](https://www.amazon.com/gp/product/B00EO4A7L0)
 * [Rode Microphones SC6](https://www.amazon.com/gp/product/B00IEM2NM4/)
 
+### Interview (2 people) / Plus podcast
+* [Zoom H4n PRO 4 with 2 mics - price: $230](https://www.amazon.com/Zoom-4-Channel-Microphone-Omnidirectional-Microphones/dp/B076JHM19F/) 
+
 ### Iphone
 
 * [ iRig Mic Lav](https://www.amazon.com/IK-Multimedia-IP-IRIG-MICLAV--Condenser-Microphone/dp/B016V3663Y/)
