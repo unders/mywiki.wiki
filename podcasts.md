@@ -38,6 +38,7 @@
 
 ### Video and stabilizer
 * [Best Gimbal for GoPro](https://www.youtube.com/watch?v=drOFHt36FW8)
+* [EVO-GP-PRO-Joystick](https://www.amazon.com/EVO-GP-PRO-Joystick-Multiple-Operating/dp/B01AB5SFGE/)
 
 ### Iphone
 
