@@ -3,6 +3,7 @@
 * [buzzsprout](https://www.buzzsprout.com/)
 
 ### Recording
+* [Zoom H4N PRO](https://www.amazon.com/dp/B01DPOXS8I)
 * [Zoom H6](https://www.zoom-na.com/zoom-h6-handy-recorder)
 * [Zoom f4](https://www.bhphotovideo.com/c/product/1260110-REG/zoom_zf4_f4_multitack_field_recorder.html)
 
