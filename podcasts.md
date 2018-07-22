@@ -10,6 +10,9 @@
 ### Mics
 * [Lavalier-Microphone-Smartphone-Canon-Camera](https://www.amazon.co.uk/Lavalier-Microphone-Smartphone-Canon-Camera/dp/B00MPDYGBE)
 
+### Broadcast Stereo Headset
+* [Audio-Technica BPHS1 Broadcast Stereo Headset with Dynamic Boom Mic](https://www.amazon.com/Audio-Technica-BPHS1-Broadcast-Headset-Dynamic/dp/B003D87JI2/)
+
 ### Podcast gears
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
 
