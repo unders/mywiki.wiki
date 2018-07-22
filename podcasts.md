@@ -15,6 +15,7 @@
 * [Audio-Technica BPHS1 Broadcast Stereo Headset with Dynamic Boom Mic](https://www.amazon.com/Audio-Technica-BPHS1-Broadcast-Headset-Dynamic/dp/B003D87JI2/)
 
 ### Mixing Headphones
+* [Sennheiser-HD-280-Pro](https://www.amazon.com/Sennheiser-HD-280-Pro-Headphones/dp/B00IT0IHOY?th=1)
 * [YouTube - Sennheiser HD 280 PRO Headphones](https://www.youtube.com/watch?v=LmeHXfixG3Q)
 
 ### Podcast gears
