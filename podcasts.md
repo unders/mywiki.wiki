@@ -35,6 +35,10 @@
 * [Zoom H4n PRO 4 with 2 mics (Boya BY-M40D) - price: $230](https://www.amazon.com/Zoom-4-Channel-Microphone-Omnidirectional-Microphones/dp/B076JHM19F/)
 * [Boya BY-M40D Microphone Test](https://www.youtube.com/watch?v=npmgDusc7k8)
 
+
+### Video and stabilizer
+* [Best Gimbal for GoPro](https://www.youtube.com/watch?v=drOFHt36FW8)
+
 ### Iphone
 
 * [ iRig Mic Lav](https://www.amazon.com/IK-Multimedia-IP-IRIG-MICLAV--Condenser-Microphone/dp/B016V3663Y/)
