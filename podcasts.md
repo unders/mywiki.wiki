@@ -11,7 +11,11 @@
 * [Lavalier-Microphone-Smartphone-Canon-Camera](https://www.amazon.co.uk/Lavalier-Microphone-Smartphone-Canon-Camera/dp/B00MPDYGBE)
 
 ### Broadcast Stereo Headset
+* [https://www.amazon.com/dp/B00B4EO890/](https://www.amazon.com/dp/B00B4EO890/)
 * [Audio-Technica BPHS1 Broadcast Stereo Headset with Dynamic Boom Mic](https://www.amazon.com/Audio-Technica-BPHS1-Broadcast-Headset-Dynamic/dp/B003D87JI2/)
+
+### Mixing Headphones
+* [YouTube - Sennheiser HD 280 PRO Headphones](https://www.youtube.com/watch?v=LmeHXfixG3Q)
 
 ### Podcast gears
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
