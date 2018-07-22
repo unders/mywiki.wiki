@@ -17,6 +17,7 @@
 * [ipdtl](https://ipdtl.com/)
 
 ### Iphone
+* [Video - how to record 2 people on an Phone](https://www.youtube.com/watch?v=i3E7z3xfeik)
 * [ iRig Mic Lav](https://www.amazon.com/IK-Multimedia-IP-IRIG-MICLAV--Condenser-Microphone/dp/B016V3663Y/)
 * [Rode-smartLav-Lavalier-Microphone](https://www.amazon.com/Rode-smartLav-Lavalier-Microphone-Smartphones/dp/B00EO4A7L0/)
 
