@@ -20,6 +20,7 @@
 
 ### Podcast gears
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
+* [Voice over gears](https://kit.com/mikedelgaudio)
 
 ### Recording calls
 * [Source-Connect Now: free high-quality, bi-directional streaming in your Chrome web browser.](https://now.source-elements.com/#!/)
