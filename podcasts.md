@@ -27,6 +27,7 @@
 
 ### Audio podcast on the go
 * [How to Podcast: My Portable Podcast Setup Bag!](https://www.youtube.com/watch?v=3TU35Yh529o)
+* [podcasting-kit](https://kit.com/JustinOdisho/podcasting-kit)
 
 ### Podcast gears
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
