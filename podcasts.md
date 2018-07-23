@@ -48,6 +48,9 @@
 ### Articles
 * [choosing-a-microphone-for-podcasting](http://blog.shure.com/choosing-a-microphone-for-podcasting/)
 
+### Apps
+* [Videohub app - videohubapp](https://videohubapp.com/)
+
 ### Videos
 * [Zoom H6 Complete setup tutorial for podcasting, podcast recording](https://www.youtube.com/watch?v=23Yw7ejDaMc)
 * [Zoom H6: The Perfect Podcasting Interface](https://www.youtube.com/watch?v=V1cKMxNbBW4)
