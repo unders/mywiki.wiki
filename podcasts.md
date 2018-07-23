@@ -18,6 +18,12 @@
 * [Sennheiser-HD-280-Pro](https://www.amazon.com/Sennheiser-HD-280-Pro-Headphones/dp/B00IT0IHOY?th=1)
 * [YouTube - Sennheiser HD 280 PRO Headphones](https://www.youtube.com/watch?v=LmeHXfixG3Q)
 
+### Audio Podcast in Studio
+* [Y Combinator's Awesome Podcast Setup](https://www.youtube.com/watch?v=dWg9gzOCxfM)
+* [Zoom H6 Six-Track Portable Recorder](https://www.amazon.com/gp/product/B00DFU9BRK)
+* [RODE PSA1 Swivel Mount Studio Microphone Boom Arm](https://www.amazon.com/gp/product/B001D7UYBO/)
+* [Shure SM7B Vocal Dynamic Microphone, Cardioid](https://www.amazon.com/gp/product/B0002E4Z8M)
+
 ### Podcast gears
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
 * [Voice over gears](https://kit.com/mikedelgaudio)
