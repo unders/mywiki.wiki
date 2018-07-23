@@ -25,6 +25,9 @@
 * [RODE PSA1 Swivel Mount Studio Microphone Boom Arm](https://www.amazon.com/gp/product/B001D7UYBO/)
 * [Shure SM7B Vocal Dynamic Microphone, Cardioid](https://www.amazon.com/gp/product/B0002E4Z8M)
 
+### Audio podcast on the go
+* [How to Podcast: My Portable Podcast Setup Bag!](https://www.youtube.com/watch?v=3TU35Yh529o)
+
 ### Podcast gears
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
 * [Voice over gears](https://kit.com/mikedelgaudio)
