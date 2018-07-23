@@ -3,6 +3,9 @@
 * [svg-can-do-that](http://slides.com/sdrasner/svg-can-do-that#)
 * [SVG for Complex Responsive Animation](http://slides.com/sdrasner/sfhtml5-17#/)
 
+### Ascii to SVG
+* [svgbobrus](https://github.com/ivanceras/svgbobrus)
+
 ### Tools
 * [svg/svgo - optimizing SVG vector graphics](https://github.com/svg/svgo)
 * [blog/svgo-tools](https://www.sarasoueidan.com/blog/svgo-tools/)
