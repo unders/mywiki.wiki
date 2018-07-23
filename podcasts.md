@@ -20,6 +20,7 @@
 
 ### Audio Podcast in Studio
 * [Y Combinator's Awesome Podcast Setup](https://www.youtube.com/watch?v=dWg9gzOCxfM)
+* [Podcast/Vlog Studio Set Up](https://www.youtube.com/watch?v=9vSrssBVJkU&t=1s)
 * [Zoom H6 Six-Track Portable Recorder](https://www.amazon.com/gp/product/B00DFU9BRK)
 * [RODE PSA1 Swivel Mount Studio Microphone Boom Arm](https://www.amazon.com/gp/product/B001D7UYBO/)
 * [Shure SM7B Vocal Dynamic Microphone, Cardioid](https://www.amazon.com/gp/product/B0002E4Z8M)
