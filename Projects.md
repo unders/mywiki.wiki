@@ -10,6 +10,7 @@
 
 ### podcast hosting
 * [libsyn](https://signup.libsyn.com/)
+* [simplecast](https://simplecast.com/)
 
 ### Load testing using lambda
 * [goad](https://github.com/goadapp/goad)
