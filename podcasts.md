@@ -2,6 +2,9 @@
 * [libsyn](https://www.libsyn.com/)
 * [buzzsprout](https://www.buzzsprout.com/)
 
+### Bossjock for Ipad
+* [Audio Technica ATR 2100 USB mic into Bossjock podcast app for iOS](https://www.youtube.com/watch?v=B9yc1CN1fxE)
+
 ### Recording
 * [Zoom H4N PRO](https://www.amazon.com/dp/B01DPOXS8I)
 * [Zoom H6](https://www.zoom-na.com/zoom-h6-handy-recorder)
