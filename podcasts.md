@@ -45,6 +45,7 @@
 
 ### GoPro vlogging
 * [Best Compact GoPro Vlogging Setup](https://www.youtube.com/watch?v=cGgUsjHeKAA)
+* [GoPro Vlogging Camera How-To Assembly](https://www.youtube.com/watch?v=HxLnpAK8euY)
 
 ### Recording calls
 * [Source-Connect Now: free high-quality, bi-directional streaming in your Chrome web browser.](https://now.source-elements.com/#!/)
