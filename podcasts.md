@@ -43,6 +43,9 @@
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
 * [Voice over gears](https://kit.com/mikedelgaudio)
 
+### GoPro vlogging
+* [Best Compact GoPro Vlogging Setup](https://www.youtube.com/watch?v=cGgUsjHeKAA)
+
 ### Recording calls
 * [Source-Connect Now: free high-quality, bi-directional streaming in your Chrome web browser.](https://now.source-elements.com/#!/)
 * [ipdtl](https://ipdtl.com/)
