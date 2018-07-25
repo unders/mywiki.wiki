@@ -2,6 +2,9 @@
 * [libsyn](https://www.libsyn.com/)
 * [buzzsprout](https://www.buzzsprout.com/)
 
+### YouTube Tools
+* [tubertools](http://tubertools.com/)
+
 ### Bossjock for Ipad
 * [Audio Technica ATR 2100 USB mic into Bossjock podcast app for iOS](https://www.youtube.com/watch?v=B9yc1CN1fxE)
 
