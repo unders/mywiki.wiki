@@ -7,6 +7,7 @@
 
 ### OBS
 * [How To Make Live Streams Look Professional With OBS](https://www.youtube.com/watch?v=bmS-DzYy0MQ)
+* [How To Live Stream On YouTube With OBS | Fast Start Guide](https://www.youtube.com/watch?v=OtJHX7O3p5U&list=PLsDhsOkbwsC5w94M1C_MvdEHge-_XpTAU)
 
 ### Recording
 * [Zoom H4N PRO](https://www.amazon.com/dp/B01DPOXS8I)
