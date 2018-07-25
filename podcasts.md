@@ -50,6 +50,7 @@
 
 #### Webcamera
 * [ULTIMATE Webcam Replacement Setup for 2018 - Ditch your USB webcam for something better!](https://www.youtube.com/watch?v=sKmY-tWwXPk)
+* [Elgato Systems Cam Link](https://www.bhphotovideo.com/c/product/1354530-REG/elgato_systems_10026600_cam_link.html)
 
 ### GoPro vlogging
 * [Best Compact GoPro Vlogging Setup](https://www.youtube.com/watch?v=cGgUsjHeKAA)
