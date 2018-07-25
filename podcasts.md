@@ -27,6 +27,7 @@
 ### Microphone for Headsets
 * [modmic-5-xlr-power-converter-combo](https://antlionaudio.com/collections/modmic-for-gaming/products/modmic-5-xlr-power-converter-combo)
 * [Antlion-Audio-Modular @ Amazon](https://www.amazon.com/Antlion-Audio-Modular-Attachable-Microphone/dp/B01MCYRKY3/)
+* [USB adapter](https://www.amazon.com/Sabrent-External-Adapter-Windows-AU-MMSA/dp/B00IRVQ0F8/)
 
 ### Mixing Headphones
 * [Sennheiser-HD-280-Pro](https://www.amazon.com/Sennheiser-HD-280-Pro-Headphones/dp/B00IT0IHOY?th=1)
