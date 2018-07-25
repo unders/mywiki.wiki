@@ -43,6 +43,9 @@
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
 * [Voice over gears](https://kit.com/mikedelgaudio)
 
+#### Webcamera
+* [ULTIMATE Webcam Replacement Setup for 2018 - Ditch your USB webcam for something better!](https://www.youtube.com/watch?v=sKmY-tWwXPk)
+
 ### GoPro vlogging
 * [Best Compact GoPro Vlogging Setup](https://www.youtube.com/watch?v=cGgUsjHeKAA)
 * [GoPro Vlogging Camera How-To Assembly](https://www.youtube.com/watch?v=HxLnpAK8euY)
