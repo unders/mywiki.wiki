@@ -49,6 +49,7 @@
 * [Voice over gears](https://kit.com/mikedelgaudio)
 
 #### Webcamera
+* [Z CAM E1](http://www.z-cam.com/e1/)
 * [ULTIMATE Webcam Replacement Setup for 2018 - Ditch your USB webcam for something better!](https://www.youtube.com/watch?v=sKmY-tWwXPk)
 * [Elgato Systems Cam Link](https://www.bhphotovideo.com/c/product/1354530-REG/elgato_systems_10026600_cam_link.html)
 
