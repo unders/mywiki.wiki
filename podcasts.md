@@ -25,7 +25,7 @@
 * [Audio-Technica BPHS1 Broadcast Stereo Headset with Dynamic Boom Mic](https://www.amazon.com/Audio-Technica-BPHS1-Broadcast-Headset-Dynamic/dp/B003D87JI2/)
 
 ### Microphone for Headsets
-* [modmic-for-gaming](https://antlionaudio.com/collections/modmic-for-gaming/)
+* [modmic-5-xlr-power-converter-combo](https://antlionaudio.com/collections/modmic-for-gaming/products/modmic-5-xlr-power-converter-combo)
 
 ### Mixing Headphones
 * [Sennheiser-HD-280-Pro](https://www.amazon.com/Sennheiser-HD-280-Pro-Headphones/dp/B00IT0IHOY?th=1)
