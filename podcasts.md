@@ -21,6 +21,7 @@
 * [Lavalier-Microphone-Smartphone-Canon-Camera](https://www.amazon.co.uk/Lavalier-Microphone-Smartphone-Canon-Camera/dp/B00MPDYGBE)
 
 ### Broadcast Stereo Headset
+* [Sennheiser-26-II-600-8-Broadcast](https://www.amazon.com/Sennheiser-26-II-600-8-Broadcast-ActiveGard-Microphone/dp/B00HNJIOY0)
 * [Sennheiser HMD280-XQ-2 Dual-Ear Closed Headphones with Supercardioid Dynamic Boom Microphone](https://www.amazon.com/dp/B00B4EO890/)
 * [Audio-Technica BPHS1 Broadcast Stereo Headset with Dynamic Boom Mic](https://www.amazon.com/Audio-Technica-BPHS1-Broadcast-Headset-Dynamic/dp/B003D87JI2/)
 
