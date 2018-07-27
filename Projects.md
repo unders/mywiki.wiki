@@ -17,6 +17,9 @@
 ### Load testing using lambda
 * [goad](https://github.com/goadapp/goad)
 
+### Fintech
+* [Stripe Issuing](https://stripe.com/docs/issuing)
+
 ## Payment
 * [Stripe connect](https://stripe.com/connect)
 * [mangopay](https://www.mangopay.com/legal-notices/)
