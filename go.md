@@ -13,6 +13,9 @@
 * [bine Go Tor lib](https://github.com/cretz/bine)
 * [asciigraph](https://github.com/guptarohit/asciigraph)
 
+### Tools
+* [netgraph - A cross platform http sniffer with a web UI](https://github.com/ga0/netgraph)
+
 ### Webassembly JS
 * [getting-started/js-api/](https://webassembly.org/getting-started/js-api/)
 
