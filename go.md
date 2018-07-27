@@ -8,6 +8,9 @@
 ### Resources
 * [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
 
+### Modules
+* [2018-07-22-go-modules](https://systemdump.io/posts/2018-07-22-go-modules)
+
 ### Libs
 * [saltpack](https://github.com/keybase/saltpack)
 * [bine Go Tor lib](https://github.com/cretz/bine)
