@@ -1,6 +1,7 @@
 ## Sites
 
 ### Global News
+### Altnews
 ### Music
  * [undergroundhiphopblog.com](http://feeds.feedburner.com/ughhblog)
 ### Cryptocurrency
