@@ -19,6 +19,7 @@
 
 ### Fintech
 * [Stripe Issuing](https://stripe.com/docs/issuing)
+* [https://www.simple.com/](https://www.simple.com/)
 
 ## Payment
 * [Stripe connect](https://stripe.com/connect)
