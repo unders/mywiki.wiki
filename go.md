@@ -14,6 +14,7 @@
 * [asciigraph](https://github.com/guptarohit/asciigraph)
 
 ### Tools
+* [gosec - Golang Security Checker](https://github.com/securego/gosec)
 * [netgraph - A cross platform http sniffer with a web UI](https://github.com/ga0/netgraph)
 
 ### Webassembly JS
