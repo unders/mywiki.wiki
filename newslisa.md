@@ -1,3 +1,7 @@
+### Payment
+* [themediafund](https://themediafund.org/donate/)
+* [patreon](https://www.patreon.com/)
+
 ## Sites
 
 ### Global News
