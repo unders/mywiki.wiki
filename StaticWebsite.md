@@ -1,6 +1,6 @@
 ### Blog Engine
 * [tgram - zen platform for writers and their subscribers with a minimalistic design](https://github.com/recoilme/tgram)
-* [DB - slowpoke implements a low-level key/value store in pure Go](https://github.com/recoilme/slowpoke)
+* [Simple CSS library for semantic HTML markup](https://github.com/igoradamenko/awsm.css)
 
 
 ### Hugo
