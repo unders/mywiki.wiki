@@ -8,6 +8,9 @@
 ### radio aggregator
 * [radio indymedia](http://radio.indymedia.org/)
 
+### Static Website Engine
+* [StaticWebsite](https://github.com/unders/mywiki/wiki/StaticWebsite)
+
 ### podcast hosting
 * [libsyn](https://signup.libsyn.com/)
 * [simplecast](https://simplecast.com/)
