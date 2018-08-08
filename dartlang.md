@@ -3,6 +3,7 @@
 
 ### AngularDart
 * [Material design components for AngularDart](https://dart-lang.github.io/angular_components_example/)
+* [Hacker news in Angulardart](https://hnpwa.dartlang.org/)
 
 ### Example apps
 * [gwt_mail_sample](https://github.com/isoos/gwt_mail_sample)
