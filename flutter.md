@@ -1,3 +1,6 @@
+### Flutter on Desktop
+* [feather-apps - Mobile Apps That Run on the Desktop](https://feather-apps.com/)
+
 * [Flutter layout](https://flutter.io/tutorials/layout/)
 * [web-analogs](https://flutter.io/web-analogs/)
 
