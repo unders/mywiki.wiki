@@ -1,3 +1,6 @@
+### Dart 2
+* [dart-2-stable-and-the-dart-web-platform](https://medium.com/dartlang/dart-2-stable-and-the-dart-web-platform-3775d5f8eac7)
+
 ### Example apps
 * [gwt_mail_sample](https://github.com/isoos/gwt_mail_sample)
 * [Dart By example](http://jpryan.me/dartbyexample/)
