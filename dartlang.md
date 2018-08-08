@@ -2,6 +2,7 @@
 * [dart-2-stable-and-the-dart-web-platform](https://medium.com/dartlang/dart-2-stable-and-the-dart-web-platform-3775d5f8eac7)
 
 ### AngularDart
+* [angular_components](https://pub.dartlang.org/packages/angular_components)
 * [Material design components for AngularDart](https://dart-lang.github.io/angular_components_example/)
 * [Hacker news in Angulardart](https://hnpwa.dartlang.org/)
 
