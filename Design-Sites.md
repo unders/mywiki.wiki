@@ -6,6 +6,7 @@
 * [Posse](http://goposse.com/)
 
 #### Personal site
+* [randsinrepose](http://randsinrepose.com/blog/)
 * [Mark Curtis](http://markcurtis.info/)
 * [Astral](https://html5up.net/astral)
 * [Read Only](https://html5up.net/read-only)
