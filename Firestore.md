@@ -1,2 +1,3 @@
+* [GCP - firestore docs](https://cloud.google.com/firestore/)
 * [gcp/expanding-the-cloud-firestore-beta-to-more-users](https://cloud.google.com/blog/products/gcp/expanding-the-cloud-firestore-beta-to-more-users)
 * [firebase-firestore-unique-constraints](https://medium.com/@jqualls/firebase-firestore-unique-constraints-d0673b7a4952)
