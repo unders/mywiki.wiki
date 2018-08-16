@@ -2,6 +2,8 @@
 * [tgram - zen platform for writers and their subscribers with a minimalistic design](https://github.com/recoilme/tgram)
 * [Simple CSS library for semantic HTML markup](https://github.com/igoradamenko/awsm.css)
 
+### Digital ocean
+* [deploying-a-fully-automated-git-based-static-website-in-under-5-minutes/](https://blog.digitalocean.com/deploying-a-fully-automated-git-based-static-website-in-under-5-minutes/)
 
 ### Hugo
 * [static-websites-with-hugo-on-google-cloud-storag](http://www.moxie.io/post/static-websites-with-hugo-on-google-cloud-storage/#finished:753be07a921abfbd1ae2db7a0c5f3d1b)
