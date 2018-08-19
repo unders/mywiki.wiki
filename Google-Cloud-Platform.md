@@ -49,6 +49,7 @@
 * [Internal load balancing](https://cloud.google.com/compute/docs/load-balancing/internal/)
 
 ### KMS
+* [kms/docs/secret-management](https://cloud.google.com/kms/docs/secret-management)
 * [Secrets management stinks, use some sops!](https://github.com/mozilla/sops)
 * [gcs-kms-and-wrapped-secrets](https://medium.com/@salmaan.rashid/gcs-kms-and-wrapped-secrets-e5bde6b0c859)
 * [quickstart](https://cloud.google.com/kms/docs/quickstart)
