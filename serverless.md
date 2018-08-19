@@ -1,6 +1,8 @@
 ### Tools
 - Cloud build - for CI/CD
 
+## CI/CD
+* [From Zero to Production: Build a Production-Ready Deployment Pipeline for Your App (Cloud Next '18)](https://www.youtube.com/watch?v=GtwNWQ4baYk&t=0s&list=PLBgogxgQVM9uSqzLOc66kNIZMUOvnGbU4&index=36)
 
 ### Firebase
 * [From Your Workstation to Production: The Serverless Development Lifecycle](https://www.youtube.com/watch?v=OPj26MY16F8&list=PLl-K7zZEsYLmYx3MkJRIUPH_JVFHLTlwL)
