@@ -9,6 +9,8 @@
 ### Repo
 * [detecting-security-keys](https://cloud.google.com/source-repositories/docs/detecting-security-keys)
 * [quickstart-adding-pubsub-notifications](https://cloud.google.com/source-repositories/docs/quickstart-adding-pubsub-notifications)
+* [nboarding/welcome](https://source.cloud.google.com/onboarding/welcome)
+
 
 ### Datastore
 * [building-scalable-web-apps-with-cloud-datastore](https://cloud.google.com/solutions/building-scalable-web-apps-with-cloud-datastore)
