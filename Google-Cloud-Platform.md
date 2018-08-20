@@ -24,6 +24,8 @@
 * [Calculator](https://cloud.google.com/products/calculator/)
 
 ## CI/CD Pipeline
+* [cloud-build](https://cloud.google.com/cloud-build/)
+
 ### Cloud Source Repositories
 * [Doc Source Repositories](https://cloud.google.com/source-repositories/)
 * [Blog Source Repositories](https://cloudplatform.googleblog.com/2018/05/Cloud-Source-Repositories-more-than-just-a-private-Git-repository.html)
