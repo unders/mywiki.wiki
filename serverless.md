@@ -2,6 +2,7 @@
 - Cloud build - for CI/CD
 
 ### Cloud builders - CI/CD 
+* [Doc - cloud-build/](https://cloud.google.com/cloud-build/)
 * [cloud build video - From Zero to Production: Build a Production-Ready Deployment Pipeline for Your App (Cloud Next '18)](https://www.youtube.com/watch?v=GtwNWQ4baYk&t=0s&list=PLBgogxgQVM9uSqzLOc66kNIZMUOvnGbU4&index=36)
 * [GoogleCloudPlatform/cloud-builders](https://github.com/GoogleCloudPlatform/cloud-builders)
 * [KMS securing-builds/use-encrypted-secrets-credentials](https://cloud.google.com/cloud-build/docs/securing-builds/use-encrypted-secrets-credentials)
