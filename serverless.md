@@ -6,6 +6,7 @@
 * [GoogleCloudPlatform/cloud-builders](https://github.com/GoogleCloudPlatform/cloud-builders)
 * [KMS securing-builds/use-encrypted-secrets-credentials](https://cloud.google.com/cloud-build/docs/securing-builds/use-encrypted-secrets-credentials)
 * [cloud-builders-community](https://github.com/GoogleCloudPlatform/cloud-builders-community)
+* [github - google-cloud-build](https://github.com/marketplace/google-cloud-build)
 
 
 
