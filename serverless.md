@@ -8,6 +8,7 @@
 * [KMS securing-builds/use-encrypted-secrets-credentials](https://cloud.google.com/cloud-build/docs/securing-builds/use-encrypted-secrets-credentials)
 * [cloud-builders-community](https://github.com/GoogleCloudPlatform/cloud-builders-community)
 * [github - google-cloud-build](https://github.com/marketplace/google-cloud-build)
+* [go-fast-safely-and-easily-with-cloud-build-and-github](https://cloudplatform.googleblog.com/2018/07/go-fast-safely-and-easily-with-cloud-build-and-github.html)
 
 
 
