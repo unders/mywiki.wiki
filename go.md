@@ -35,6 +35,9 @@
 * [syscall/js/js.go](https://github.com/golang/go/blob/master/src/syscall/js/js.go)
 * [syscall/js/callback.go](https://github.com/golang/go/blob/master/src/syscall/js/callback.go)
 
+### Test
+* [2017-01-25/advanced_testing_with_go](https://github.com/golang-lt/presentations/blob/master/2017-01-25/advanced_testing_with_go.pdf)
+
 ### HTML
 * [Form](https://github.com/joncalhoun/form)
 
