@@ -1,6 +1,7 @@
 ### Blog Engine
 * [tgram - zen platform for writers and their subscribers with a minimalistic design](https://github.com/recoilme/tgram)
 * [Simple CSS library for semantic HTML markup](https://github.com/igoradamenko/awsm.css)
+* [Ghost](https://blog.ghost.org/2-0/)
 
 ### Digital ocean
 * [deploying-a-fully-automated-git-based-static-website-in-under-5-minutes/](https://blog.digitalocean.com/deploying-a-fully-automated-git-based-static-website-in-under-5-minutes/)
