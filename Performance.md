@@ -1,3 +1,6 @@
+### Web
+* [2018/08/web-performance-made-easy](https://developers.google.com/web/updates/2018/08/web-performance-made-easy)
+
 ### Servers
 * [scalable-networking](http://bulk.fefe.de/scalable-networking.pdf)
 * [c10k](http://www.kegel.com/c10k.html)
