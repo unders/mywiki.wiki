@@ -1,0 +1,1 @@
+* [Interacting with Ethereum Smart Contract Events in Go with the Civil Events Crawler](https://blog.joincivil.com/interacting-with-ethereum-smart-contract-events-in-go-with-the-civil-events-crawler-7db484a78d5f)
