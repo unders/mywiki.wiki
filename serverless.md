@@ -5,7 +5,7 @@
 * [cloud-build/docs/build-debug-locally](https://cloud.google.com/cloud-build/docs/build-debug-locally)
 * [cloud-build/docs/configuring-builds/build-test-deploy-artifacts](https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts)
 * [cloud-build/docs/running-builds/start-build-manually](https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually)
-* [cloud-build/docs/running-builds/automate-builds](https://cloud.google.com/cloud-build/docs/running-builds/automate-builds)
+* [cloud-build/docs/create-custom-build-steps](https://cloud.google.com/cloud-build/docs/create-custom-build-steps)
 * [cloud-build/docs/running-builds/automate-builds](https://cloud.google.com/cloud-build/docs/running-builds/automate-builds)
 * [cloud-build/docs/build-config](https://cloud.google.com/cloud-build/docs/build-config)
 * [Doc - cloud-build/](https://cloud.google.com/cloud-build/)
