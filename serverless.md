@@ -6,6 +6,7 @@
 * [container-registry/docs/continuous-delivery](https://cloud.google.com/container-registry/docs/continuous-delivery)
 
 ### Cloud Build - CI/CD
+* [cloud-build/docs/quickstart-go](https://cloud.google.com/cloud-build/docs/quickstart-go)
 * [cloud-build/docs/build-debug-locally](https://cloud.google.com/cloud-build/docs/build-debug-locally)
 * [cloud-build/docs/configuring-builds/build-test-deploy-artifacts](https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts)
 * [deploying_artifacts](https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts#deploying_artifacts)
