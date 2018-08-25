@@ -8,6 +8,7 @@
 * [cloud-build/docs/create-custom-build-steps](https://cloud.google.com/cloud-build/docs/create-custom-build-steps)
 * [cloud-build/docs/running-builds/automate-builds](https://cloud.google.com/cloud-build/docs/running-builds/automate-builds)
 * [cloud-build/docs/build-config](https://cloud.google.com/cloud-build/docs/build-config)
+* [cloud-build/docs/securing-builds/use-encrypted-secrets-credentials](https://cloud.google.com/cloud-build/docs/securing-builds/use-encrypted-secrets-credentials)
 * [using_the_encrypted_variable_in_build_requests](https://cloud.google.com/cloud-build/docs/securing-builds/use-encrypted-secrets-credentials#using_the_encrypted_variable_in_build_requests)
 * [Doc - cloud-build/](https://cloud.google.com/cloud-build/)
 * [cloud build video - From Zero to Production: Build a Production-Ready Deployment Pipeline for Your App (Cloud Next '18)](https://www.youtube.com/watch?v=GtwNWQ4baYk&t=0s&list=PLBgogxgQVM9uSqzLOc66kNIZMUOvnGbU4&index=36)
