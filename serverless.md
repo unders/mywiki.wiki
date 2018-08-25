@@ -2,6 +2,7 @@
 - Cloud build - for CI/CD
 
 ### Cloud builders - CI/CD
+* [cloud-build/docs/configuring-builds/build-test-deploy-artifacts](https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts)
 * [cloud-build/docs/running-builds/start-build-manually](https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually)
 * [cloud-build/docs/running-builds/automate-builds](https://cloud.google.com/cloud-build/docs/running-builds/automate-builds)
 * [cloud-build/docs/build-config](https://cloud.google.com/cloud-build/docs/build-config)
