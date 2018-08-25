@@ -1,8 +1,9 @@
 ### Tools
 - Cloud build - for CI/CD
 
-### Continuous Delivery
+### Continuous Delivery (not needed, see Cloud build)
 * [solutions/continuous-delivery](https://cloud.google.com/solutions/continuous-delivery/)
+* [container-registry/docs/continuous-delivery](https://cloud.google.com/container-registry/docs/continuous-delivery)
 
 ### Cloud Build - CI/CD
 * [cloud-build/docs/build-debug-locally](https://cloud.google.com/cloud-build/docs/build-debug-locally)
