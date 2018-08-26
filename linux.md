@@ -88,6 +88,9 @@
 * [libreoffice](https://www.libreoffice.org/)
 * [WPS Office](https://www.wps.com/)
 
+### Monitoring
+* [Cockpit](https://cockpit-project.org/)
+
 ### Research
 [Stencial](http://stenci.la/)
 
