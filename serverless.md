@@ -25,7 +25,8 @@
 * [go-fast-safely-and-easily-with-cloud-build-and-github](https://cloudplatform.googleblog.com/2018/07/go-fast-safely-and-easily-with-cloud-build-and-github.html)
 
 
-### GitHub
+### GitHub & Cloud Build
+* [apps/google-cloud-build](https://github.com/apps/google-cloud-build)
 * [cloud-build/docs/run-builds-on-github](https://cloud.google.com/cloud-build/docs/run-builds-on-github)
 
 ### Firebase
