@@ -23,6 +23,7 @@
 * [cloud-builders-community](https://github.com/GoogleCloudPlatform/cloud-builders-community)
 * [github - google-cloud-build](https://github.com/marketplace/google-cloud-build)
 * [go-fast-safely-and-easily-with-cloud-build-and-github](https://cloudplatform.googleblog.com/2018/07/go-fast-safely-and-easily-with-cloud-build-and-github.html)
+* [protobuf-compilation-with-google-cloud-build](https://medium.com/@sbsends/protobuf-compilation-with-google-cloud-build-a9db25ca529a?__s=eichnfa2q6pxdzxpkpdu)
 
 
 ### GitHub & Cloud Build
