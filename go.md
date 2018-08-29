@@ -38,6 +38,7 @@
 
 ### Test
 * [2017-01-25/advanced_testing_with_go](https://github.com/golang-lt/presentations/blob/master/2017-01-25/advanced_testing_with_go.pdf)
+* [davecheney/gophercon2018-performance-tuning-workshop](https://github.com/davecheney/gophercon2018-performance-tuning-workshop)
 
 ### HTML
 * [Form](https://github.com/joncalhoun/form)
