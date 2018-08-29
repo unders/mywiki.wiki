@@ -35,6 +35,9 @@
 * [From Your Workstation to Production: The Serverless Development Lifecycle](https://www.youtube.com/watch?v=OPj26MY16F8&list=PLl-K7zZEsYLmYx3MkJRIUPH_JVFHLTlwL)
 * [Application Development | Google Cloud Next '18](https://www.youtube.com/playlist?list=PLBgogxgQVM9uSqzLOc66kNIZMUOvnGbU4&disable_polymer=true)
 
+### Security Key
+* [securing-gcp-account-security-keys](https://cloud.google.com/solutions/securing-gcp-account-security-keys)
+
 ### Make
 * [cloud-builders-community/tree/master/make](https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/make)
 
