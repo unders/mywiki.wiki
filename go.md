@@ -11,6 +11,7 @@
 ### Modules
 * [2018-07-22-go-modules](https://systemdump.io/posts/2018-07-22-go-modules)
 * [2018-08-19 - intro-to-go-modules](https://roberto.selbach.ca/intro-to-go-modules/)
+* [using-go-modules-with-vendor-support-on-travis-ci](https://arslan.io/2018/08/26/using-go-modules-with-vendor-support-on-travis-ci/)
 
 ### Libs
 * [saltpack](https://github.com/keybase/saltpack)
