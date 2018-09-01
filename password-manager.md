@@ -1,0 +1,1 @@
+* [gopass](https://www.gopass.pw/)
