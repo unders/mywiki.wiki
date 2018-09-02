@@ -3,6 +3,7 @@
 
 
 ### Croud funding
+* [codefund](https://codefund.io/)
 * [gitcoin](https://gitcoin.co/)
 * [bountysource](https://www.bountysource.com/)
 * [patreon](https://www.patreon.com/)
