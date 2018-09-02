@@ -3,6 +3,7 @@
 
 
 ### Croud funding
+* [gitcoin](https://gitcoin.co/)
 * [bountysource](https://www.bountysource.com/)
 * [patreon](https://www.patreon.com/)
 * [liberapay](https://liberapay.com/)
