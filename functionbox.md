@@ -4,3 +4,4 @@
 
 ### Croud funding
 * [patreon](https://www.patreon.com/)
+* [liberapay](https://liberapay.com/)
