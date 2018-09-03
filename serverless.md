@@ -25,6 +25,9 @@
 * [go-fast-safely-and-easily-with-cloud-build-and-github](https://cloudplatform.googleblog.com/2018/07/go-fast-safely-and-easily-with-cloud-build-and-github.html)
 * [protobuf-compilation-with-google-cloud-build](https://medium.com/@sbsends/protobuf-compilation-with-google-cloud-build-a9db25ca529a?__s=eichnfa2q6pxdzxpkpdu)
 
+### End to end testing
+* [running-end-to-end-tests-as-google-cloud-functions](https://hackernoon.com/running-end-to-end-tests-as-google-cloud-functions-f5e34ffc3984)
+
 
 ### GitHub & Cloud Build
 * [apps/google-cloud-build](https://github.com/apps/google-cloud-build)
