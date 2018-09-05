@@ -30,6 +30,9 @@
 ### End to end testing
 * [running-end-to-end-tests-as-google-cloud-functions](https://hackernoon.com/running-end-to-end-tests-as-google-cloud-functions-f5e34ffc3984)
 
+### GO
+* [google-cloud-functions-for-go](https://medium.com/google-cloud/google-cloud-functions-for-go-57e4af9b10da)
+
 
 ### GitHub & Cloud Build
 * [apps/google-cloud-build](https://github.com/apps/google-cloud-build)
