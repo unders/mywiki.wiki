@@ -64,6 +64,11 @@
 ### Funding
 * [fundrazr](https://fundrazr.com/pages/how-it-works)
 
+### Notification
+* [pagerduty](https://www.pagerduty.com/)
+* [2018/09/06/pagerduty-funding-billion-dollar-valuation]
+(https://www.forbes.com/sites/alexkonrad/2018/09/06/pagerduty-funding-billion-dollar-valuation/#73de3175411d)
+
 ### Peer to peer leanding
 * [Zopa - Simple loans. Smart investments.](https://www.zopa.com/)
 
