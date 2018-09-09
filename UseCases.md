@@ -17,3 +17,15 @@ Primary Course:
 Exception Coure: Validation Error
     1. System delivers error message to clerk
 ````
+
+
+Plugins to the Use Cases
+````
+  [ UI ]    ->      [ Use Cases ]
+
+                        ^
+                        |
+                       / \ 
+                 [DB]       [Frameworks]
+    
+````
