@@ -26,6 +26,7 @@
 * [protobuf-compilation-with-google-cloud-build](https://medium.com/@sbsends/protobuf-compilation-with-google-cloud-build-a9db25ca529a?__s=eichnfa2q6pxdzxpkpdu)
 * [working-with-multiple-environments-in-google-cloud-build](https://medium.com/@douglasaugus.to/working-with-multiple-environments-in-google-cloud-build-c642ace9ee6)
 * [cloud-build-golang-app-engine](https://medium.com/google-cloud/cloud-build-golang-app-engine-36e27ba976cd)
+* [ci-cd-in-a-serverless-google-cloud-world](https://medium.com/weareservian/ci-cd-in-a-serverless-google-cloud-world-65486dd33598)
 
 ### End to end testing
 * [running-end-to-end-tests-as-google-cloud-functions](https://hackernoon.com/running-end-to-end-tests-as-google-cloud-functions-f5e34ffc3984)
