@@ -5,6 +5,10 @@
 * [solutions/continuous-delivery](https://cloud.google.com/solutions/continuous-delivery/)
 * [container-registry/docs/continuous-delivery](https://cloud.google.com/container-registry/docs/continuous-delivery)
 
+### Cloud Functions Go
+* [Kelsey's GopherCon 2018 Keynote: Going Serverless](https://github.com/kelseyhightower/gophercon-2018)
+* [Video: GopherCon 2018: Kelsey Hightower - Going Serverless](https://youtu.be/laz6ghZv-ZU)
+
 ### Cloud Build - CI/CD
 * [cloud-build/docs/quickstart-go](https://cloud.google.com/cloud-build/docs/quickstart-go)
 * [cloud-build/docs/build-debug-locally](https://cloud.google.com/cloud-build/docs/build-debug-locally)
