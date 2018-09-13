@@ -1,4 +1,5 @@
 ### GCP
+* [qwiklabs](https://google.qwiklabs.com/home)
 * [training](https://cloud.google.com/training/?authuser=1)
 
 ### Machine learning
