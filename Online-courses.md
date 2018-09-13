@@ -1,3 +1,6 @@
+### GCP
+* [training](https://cloud.google.com/training/?authuser=1)
+
 ### Machine learning
 * [Google - machine-learning/crash-course/](https://developers.google.com/machine-learning/crash-course/)
 
