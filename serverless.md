@@ -6,6 +6,8 @@
 * [container-registry/docs/continuous-delivery](https://cloud.google.com/container-registry/docs/continuous-delivery)
 
 ### Cloud Functions Go
+* [what-does-a-production-ready-google-cloud-function-look-like](https://stackoverflow.com/questions/52075778/what-does-a-production-ready-google-cloud-function-look-like/52076413)
+* [google-cloud-functions-for-go](https://medium.com/google-cloud/google-cloud-functions-for-go-57e4af9b10da)
 * [Kelsey's GopherCon 2018 Keynote: Going Serverless](https://github.com/kelseyhightower/gophercon-2018)
 * [Video: GopherCon 2018: Kelsey Hightower - Going Serverless](https://youtu.be/laz6ghZv-ZU)
 
