@@ -87,6 +87,7 @@
 ### Word
 * [libreoffice](https://www.libreoffice.org/)
 * [WPS Office](https://www.wps.com/)
+* [AbiWord](https://www.abisource.com/)
 
 ### Monitoring
 * [Cockpit](https://cockpit-project.org/)
