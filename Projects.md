@@ -37,6 +37,7 @@ An public in-queue and a publish out-queue.
 everything is encrypted. Have all friends in a file with their public keys and addresses...
 Needs a domain: 
 Features: chat (group & one-one), post a message, post a blog post (on which address ??)... share files, photos,... etc...
+How do we we solve this on iPhone and Android?
 
 ## News
 * [Layout like Hacker news](https://news.ycombinator.com/)
