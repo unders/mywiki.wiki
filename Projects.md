@@ -25,9 +25,18 @@
 * [Stripe Issuing](https://stripe.com/docs/issuing)
 * [https://www.simple.com/](https://www.simple.com/)
 
-## Payment
+### Payment
 * [Stripe connect](https://stripe.com/connect)
 * [mangopay](https://www.mangopay.com/legal-notices/)
+
+### Facebook
+USP: create a distributed Facebook.
+Use upspin.io to do a decentralized community. Write to your own files and have an overlay
+that distributes to each friend etc everythin encrypted.
+An public in-queue and a publish out-queue.
+everything is encrypted. Have all friends in a file with their public keys and addresses...
+Needs a domain: 
+Features: chat (group & one-one), post a message, post a blog post (on which address ??)... share files, photos,... etc...
 
 ## News
 * [Layout like Hacker news](https://news.ycombinator.com/)
