@@ -41,6 +41,11 @@
 * [google-cloud-functions-for-go](https://medium.com/google-cloud/google-cloud-functions-for-go-57e4af9b10da)
 
 
+### Headless Chrome
+* [introducing-headless-chrome-support-in-cloud-functions-and-app-engine](https://cloud.google.com/blog/products/gcp/introducing-headless-chrome-support-in-cloud-functions-and-app-engine)
+* [appengine/docs/standard/nodejs/using-headless-chrome-with-puppeteer](https://cloud.google.com/appengine/docs/standard/nodejs/using-headless-chrome-with-puppeteer)
+* [headless-chrome](https://developers.google.com/web/updates/2017/04/headless-chrome)
+
 ### GitHub & Cloud Build
 * [apps/google-cloud-build](https://github.com/apps/google-cloud-build)
 * [cloud-build/docs/run-builds-on-github](https://cloud.google.com/cloud-build/docs/run-builds-on-github)
