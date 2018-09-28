@@ -61,5 +61,8 @@
 ### Make
 * [cloud-builders-community/tree/master/make](https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/make)
 
+### Cloudflare
+* [building-with-workers-kv](https://blog.cloudflare.com/building-with-workers-kv/)
+
 ### Chrome
 * [introducing-headless-chrome-support-in-cloud-functions-and-app-engine](https://cloud.google.com/blog/products/gcp/introducing-headless-chrome-support-in-cloud-functions-and-app-engine)
