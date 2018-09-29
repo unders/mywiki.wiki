@@ -8,3 +8,6 @@
 * [Golang - pbkdf2 ](https://godoc.org/golang.org/x/crypto/pbkdf2)
 * [Golang - argon2](https://godoc.org/golang.org/x/crypto/argon2)
 * [Argon2](https://en.wikipedia.org/wiki/Argon2)
+
+### 
+* [What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018](https://www.quora.com/What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018)
