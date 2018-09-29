@@ -9,5 +9,6 @@
 * [Golang - argon2](https://godoc.org/golang.org/x/crypto/argon2)
 * [Argon2](https://en.wikipedia.org/wiki/Argon2)
 
-### 
+### Security
 * [What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018](https://www.quora.com/What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018)
+* [hashing-security.htm](https://crackstation.net/hashing-security.htm)
