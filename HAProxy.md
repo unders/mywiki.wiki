@@ -1,0 +1,1 @@
+[using-haproxy-as-an-api-gateway-part-1](https://www.haproxy.com/blog/using-haproxy-as-an-api-gateway-part-1/)
