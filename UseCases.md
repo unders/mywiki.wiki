@@ -37,6 +37,15 @@ I want <what?>
 so that <why?>
 ```
 
+### Nonfunctional Requirements
+I like to capture nonfunctional requirements as constraint stories. Here is an example:
+![Constraint story](https://www.romanpichler.com/wp-content/uploads/2013/03/ConstraintStory.jpg)
+
+### Acceptance Criteria
+
+
+
 
 ### Links
 * [10-tips-writing-good-user-stories](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
+* [agile-nonfunctional-requirements](https://www.romanpichler.com/blog/agile-nonfunctional-requirements/)
