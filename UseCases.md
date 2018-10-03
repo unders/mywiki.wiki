@@ -56,3 +56,4 @@ I like to capture nonfunctional requirements as constraint stories. Here is an e
 ### Links
 * [10-tips-writing-good-user-stories](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
 * [agile-nonfunctional-requirements](https://www.romanpichler.com/blog/agile-nonfunctional-requirements/)
+* [persona-template-for-agile-product-management](https://www.romanpichler.com/blog/persona-template-for-agile-product-management/)
