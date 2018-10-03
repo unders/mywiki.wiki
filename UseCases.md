@@ -30,6 +30,13 @@ Plugins to the Use Cases
     
 ````
 
+### Personas
+* Developer
+* Driver
+* API User
+* Stake Holder
+
+
 ### user stories
 ```
 As <persona> ,
@@ -37,7 +44,7 @@ I want <what?>
 so that <why?>
 ```
 
-### Nonfunctional Requirements
+### NONFUNCTIONAL REQUIREMENTS
 I like to capture nonfunctional requirements as constraint stories. Here is an example:
 ![Constraint story](https://www.romanpichler.com/wp-content/uploads/2013/03/ConstraintStory.jpg)
 
