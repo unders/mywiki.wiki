@@ -29,3 +29,14 @@ Plugins to the Use Cases
                  [DB]       [Frameworks]
     
 ````
+
+### user stories
+```
+As <persona> ,
+I want <what?>
+so that <why?>
+```
+
+
+### Links
+* [10-tips-writing-good-user-stories](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
