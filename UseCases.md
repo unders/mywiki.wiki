@@ -44,6 +44,8 @@ I want <what?>
 so that <why?>
 ```
 
+![user story example](https://docs.ca.com/sites/default/files/multimedia/user_story_callouts.png)
+
 ### NONFUNCTIONAL REQUIREMENTS
 I like to capture nonfunctional requirements as constraint stories. Here is an example:
 ![Constraint story](https://www.romanpichler.com/wp-content/uploads/2013/03/ConstraintStory.jpg)
