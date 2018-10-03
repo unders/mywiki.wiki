@@ -35,7 +35,7 @@ Plugins to the Use Cases
 * Driver
 * API User
 * Stake Holder
-
+![peter](https://www.romanpichler.com/wp-content/uploads/2012/05/SamplePersonaPete-1.png)
 
 ### user stories
 ```
