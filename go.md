@@ -51,6 +51,7 @@
 
 ### Embedding Static files
 * [packr](https://github.com/gobuffalo/packr)
+* [benbjohnson/genesis](https://github.com/benbjohnson/genesis)
 
 ### Systemd
 * [Integration of a Go service with systemd](https://vincent.bernat.im/en/blog/2017-systemd-golang)
