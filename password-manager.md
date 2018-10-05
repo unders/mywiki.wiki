@@ -10,5 +10,6 @@
 * [Argon2](https://en.wikipedia.org/wiki/Argon2)
 
 ### Security
+* [Golang gtank/cryptopasta](https://github.com/gtank/cryptopasta)
 * [What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018](https://www.quora.com/What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018)
 * [hashing-security.htm](https://crackstation.net/hashing-security.htm)
