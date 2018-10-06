@@ -2,6 +2,7 @@
 ### Tools
 * [JavaScript Libraries for Progressive Web Apps](https://workboxjs.org/)
 * [web/tools/lighthouse/](https://developers.google.com/web/tools/lighthouse/)
+* [pwa-starter-kit/](https://polymer.github.io/pwa-starter-kit/)
 
 ### Tutorial
 * [codelabs/your-first-pwapp/](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/)
