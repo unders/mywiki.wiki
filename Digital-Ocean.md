@@ -1,3 +1,8 @@
+### CDN
+[spaces-now-includes-cdn](https://blog.digitalocean.com/spaces-now-includes-cdn/)
+
+### SPACES
+
 ### CLI
 * [doctl](https://github.com/digitalocean/doctl)
 
