@@ -4,6 +4,7 @@
 * [Ghost](https://blog.ghost.org/2-0/)
 
 ### Digital ocean
+* [Fastly and digitalocean-spaces](https://docs.fastly.com/guides/integrations/digitalocean-spaces)
 * [deploying-a-fully-automated-git-based-static-website-in-under-5-minutes/](https://blog.digitalocean.com/deploying-a-fully-automated-git-based-static-website-in-under-5-minutes/)
 
 ### Hugo
