@@ -1,5 +1,6 @@
 ### CDN
 [spaces-now-includes-cdn](https://blog.digitalocean.com/spaces-now-includes-cdn/)
+* [rolling-your-own-cdn-build-a-3-continent-cdn-for-25-in-1-hour](http://www.scalescale.com/rolling-your-own-cdn-build-a-3-continent-cdn-for-25-in-1-hour/)
 
 ### SPACES
 
