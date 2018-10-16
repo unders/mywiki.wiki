@@ -1,5 +1,6 @@
 ### Appengine
 * [go-1-11-is-now-available-on-app-engine](https://cloud.google.com/blog/products/application-development/go-1-11-is-now-available-on-app-engine)
+* [go111/go-differences](https://cloud.google.com/appengine/docs/standard/go111/go-differences)
 
 ### Tools
 - Cloud build - for CI/CD
