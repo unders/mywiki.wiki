@@ -21,6 +21,10 @@
 * [tui-chart](http://ui.toast.com/tui-chart/)
 * [Frappe](https://frappe.github.io/charts/)
 
+
+###Libs
+* [fullPage.js](https://github.com/alvarotrigo/fullPage.js)
+
 #### Babel
 * [babeljs](https://babeljs.io/)
 
