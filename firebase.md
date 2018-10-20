@@ -1,5 +1,5 @@
 ### TypeScript
-* [Puppeteer on Cloud Functions (with TypeScript)](https://www.youtube.com/watch?time_continue=123&v=BMFS9fWiv98)
+* [Puppeteer on Cloud Functions (with TypeScript & node 8)](https://www.youtube.com/watch?time_continue=123&v=BMFS9fWiv98)
 
 ### Cloud Functions
 * [deploying-a-functions-serverless-app-on-google-cloud](https://medium.com/google-cloud/deploying-a-functions-serverless-app-on-google-cloud-e8f0e3011b2b?__s=eichnfa2q6pxdzxpkpdu)
