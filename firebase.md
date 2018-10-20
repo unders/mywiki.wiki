@@ -1,5 +1,6 @@
 ### TypeScript
 * [how-to-use-puppeteer-on-firebase-cloud-functions](https://angularfirebase.com/lessons/how-to-use-puppeteer-on-firebase-cloud-functions/)
+* [2018/01/why-you-should-use-typescript-for](https://firebase.googleblog.com/2018/01/why-you-should-use-typescript-for.html)
 * [cloud-functions-for-firebase-config-node-8-timeout-memory-region](https://firebase.googleblog.com/2018/08/cloud-functions-for-firebase-config-node-8-timeout-memory-region.html)
 * [Puppeteer on Cloud Functions (with TypeScript & node 8)](https://www.youtube.com/watch?time_continue=123&v=BMFS9fWiv98)
 
