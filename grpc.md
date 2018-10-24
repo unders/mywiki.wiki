@@ -3,6 +3,7 @@
 
 ### Proxy
 * [envoyproxy](https://www.envoyproxy.io/)
+* [traefik](https://docs.traefik.io/user-guide/grpc/)
 
 ### API guidelines
 * [google.com/apis/design](https://cloud.google.com/apis/design/)
