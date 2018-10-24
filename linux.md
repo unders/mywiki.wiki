@@ -1,3 +1,6 @@
+### Window Manager
+* [Sway](https://swaywm.org/)
+
 ### Terminal
 * [tilda](https://github.com/lanoxx/tilda)
 * [xiki](http://xiki.org/)
