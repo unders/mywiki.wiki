@@ -1,3 +1,6 @@
+### Web
+* [grpc-web-is-going-ga](https://www.cncf.io/blog/2018/10/24/grpc-web-is-going-ga/)
+
 ### API guidelines
 * [google.com/apis/design](https://cloud.google.com/apis/design/)
 * [Stripe article on idempotency](https://stripe.com/blog/idempotency)
