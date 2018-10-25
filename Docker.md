@@ -1,3 +1,6 @@
+### Go
+* [using-go-mod-download-to-speed-up-golang-docker-builds](https://medium.com/@petomalina/using-go-mod-download-to-speed-up-golang-docker-builds-707591336888)
+
 ### Articles
 * [how-to-remove-docker-images-containers-and-volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
 
