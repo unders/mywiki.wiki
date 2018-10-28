@@ -1,6 +1,9 @@
 ### Window Manager
 * [Sway](https://swaywm.org/)
 
+### Firewall
+* [Gufw Firewall](http://gufw.org/)
+
 ### Terminal
 * [tilda](https://github.com/lanoxx/tilda)
 * [xiki](http://xiki.org/)
