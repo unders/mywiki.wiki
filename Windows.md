@@ -10,6 +10,8 @@ Run as Admin in PowerShell:
 Run as Admin in PowerShell:
 
 ```
+> Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
+... restart computer ...
 > choco install -y Microsoft-Windows-Subsystem-Linux -source windowsfeatures
 > Invoke-WebRequest -Uri https://aka.ms/wsl-ubuntu-1804 -OutFile ~/Ubuntu.appx -UseBasicParsing
 > Add-AppxPackage -Path ~/Ubuntu.appx
