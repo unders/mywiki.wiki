@@ -7,6 +7,7 @@ Run as Admin in PowerShell:
 ```
 
 ### Install WSL
+* [WSL install](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 Run as Admin in PowerShell:
 
 ```
