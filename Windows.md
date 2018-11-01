@@ -1,6 +1,12 @@
 ### Chocolatey
 * [chocolatey install](https://chocolatey.org/install)
 
+### Install WSL
+
+```
+choco install -y Microsoft-Windows-Subsystem-Linux -source windowsfeature
+```
+
 ### WSL - Windows Subsystem for Linux
 * [Windows Subsystem for Linux Documentation](https://docs.microsoft.com/en-us/windows/wsl/about)
 * [Windows Subsystem for Linux Blog](https://blogs.msdn.microsoft.com/wsl/)
