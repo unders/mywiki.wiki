@@ -1,11 +1,15 @@
 ### Chocolatey
 * [chocolatey install](https://chocolatey.org/install)
 
+```
+```
+
 ### Install WSL
 Run in PowerShell as Admin:
 
 ```
 choco install -y Microsoft-Windows-Subsystem-Linux -source windowsfeatures
+Invoke-WebRequest -Uri https://aka.ms/wsl=-ubuntu-1804 - OutFile ~/Ubuntu.appx -UseBasicParsing
 ```
 
 ### WSL - Windows Subsystem for Linux
