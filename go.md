@@ -1,6 +1,9 @@
 ### HTTP Server
 * [how-i-write-go-http-services-after-seven-years](https://medium.com/statuscode/how-i-write-go-http-services-after-seven-years-37c208122831)
 
+### PROXY
+* [setting-up-proxy-for-http-client](https://stackoverflow.com/questions/14661511/setting-up-proxy-for-http-client#14663620)
+
 ### Articles
 * [go-microservices-cqrs-docker](https://outcrawl.com/go-microservices-cqrs-docker/)
 * [how-to-create-a-search-microservice](https://ryanmccue.ca/how-to-create-a-search-microservice/)
