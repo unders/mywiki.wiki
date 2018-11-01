@@ -2,9 +2,10 @@
 * [chocolatey install](https://chocolatey.org/install)
 
 ### Install WSL
+Run in PowerShell as Admin:
 
 ```
-choco install -y Microsoft-Windows-Subsystem-Linux -source windowsfeature
+choco install -y Microsoft-Windows-Subsystem-Linux -source windowsfeatures
 ```
 
 ### WSL - Windows Subsystem for Linux
