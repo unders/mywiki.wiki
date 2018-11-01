@@ -3,6 +3,7 @@
 
 ### PROXY
 * [setting-up-proxy-for-http-client](https://stackoverflow.com/questions/14661511/setting-up-proxy-for-http-client#14663620)
+* [net/http package](https://golang.org/pkg/net/http/)
 
 ### Articles
 * [go-microservices-cqrs-docker](https://outcrawl.com/go-microservices-cqrs-docker/)
