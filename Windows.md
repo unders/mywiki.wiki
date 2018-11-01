@@ -1,11 +1,12 @@
 ### Chocolatey
 * [chocolatey install](https://chocolatey.org/install)
-
+Run as Admin in PowerShell:
 ```
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 ```
 
 ### Install WSL
-Run in PowerShell as Admin:
+Run as Admin in PowerShell:
 
 ```
 choco install -y Microsoft-Windows-Subsystem-Linux -source windowsfeatures
