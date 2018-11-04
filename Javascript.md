@@ -1,3 +1,6 @@
+### Performance
+* [Web Performance 101](https://3perf.com/talks/web-perf-101/)
+
 ### Polyfills
 * [polyfill.io/v2/docs/](https://polyfill.io/v2/docs/)
 * [HTML5 Cross Browser Polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills)
