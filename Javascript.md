@@ -1,5 +1,6 @@
 ### Performance
 * [Web Performance 101](https://3perf.com/talks/web-perf-101/)
+* [Webpack guides/code-splitting](https://webpack.js.org/guides/code-splitting/)
 
 ### Polyfills
 * [polyfill.io/v2/docs/](https://polyfill.io/v2/docs/)
