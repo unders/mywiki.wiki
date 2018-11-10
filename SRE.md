@@ -59,6 +59,11 @@ Risk and error budgets are directly related to many DevOps principles. Error bud
 * [Embracing Risk](https://landing.google.com/sre/sre-book/chapters/embracing-risk/)
 * [Know thy enemy: how to prioritize and communicate risks - CRE life lessons](https://cloud.google.com/blog/products/gcp/know-thy-enemy-how-to-prioritize-and-communicate-risks-cre-life-lessons)
 
+## 4. Toil and Toil Budgets
+
+#### Resource
+* [Eliminating Toil](https://landing.google.com/sre/sre-book/chapters/eliminating-toil/)
+
 # End of course
 
 
