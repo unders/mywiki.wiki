@@ -98,6 +98,8 @@ List of items that may case SLO violation:
 | Production database  | 0  | 2h  | 12  | 100%  | 1440m      |
 | Degraded code push during deployment| 30m  |  30m | 26  | 50%  | 780m |
 | Datacenter failure  | 15m  | 1h  | 1  |  100% | 495m |
+| Bad code deploy  | 45m  | 15min  | 150  |  25% | 2250m |
+| Upstream provider failure  | 5 m  | 30m  | 6  |  75% | 157m |
 
 
 #### 99.5 % Error Budget
