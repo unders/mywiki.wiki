@@ -16,7 +16,7 @@ SRE is a prescriptive way to accomplish the DevOps philosophy and you could say 
 
 # 2. SLIs, SLOs, SLAs, oh my!
 
-## SRE
+### SRE
 We must first define what availability is and then set levels of availability and finally plan what we do in case of a failure.
 
 SLIs drive SLOs which inform SLAs
