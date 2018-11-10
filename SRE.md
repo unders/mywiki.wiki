@@ -14,9 +14,7 @@ SRE is a prescriptive way to accomplish the DevOps philosophy and you could say 
 * Automate this year's job away
 * Measure toil and reliability
 
-# SLIs, SLOs, SLAs, oh my!
-
-## Site Reliability Engineering - SRE
+# 2. SLIs, SLOs, SLAs, oh my!
 SLIs drive SLOs which inform SLAs
 
 * SLIs are **Service Level Indicators** or metrics over time which inform about the health of a service
