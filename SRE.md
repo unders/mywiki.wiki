@@ -50,9 +50,13 @@ Service credits if 95th percentile homepage SLI succeeds less than 99.5% over tr
 
 ## 3. Risk and Error Budgets
 While we want to reduce the risk of system failure, we also have to accept risk in order to deliver new products and features.
-In the SRE discipline, error budgets are the prescriptive, quantitative measurements for how much risk a service is willing to tolerate. Error budgets are the byproduct of the agreed-upon SLOs (Service Level Objectives) between product owners and systems engineers. Risk and error budgets are directly related to many DevOps principles. Error budgets clearly define that "accidents are normal" by quantifying accidents and risk. Error budgets also enforce that "change should be gradual", because non-gradual changes could quickly break the SLO and prevent further development for the quarter. This is why we say class SRE implements DevOps.
+
+In the SRE discipline, error budgets are the prescriptive, quantitative measurements for how much risk a service is willing to tolerate. Error budgets are the byproduct of the agreed-upon SLOs (Service Level Objectives) between product owners and systems engineers. 
+
+Risk and error budgets are directly related to many DevOps principles. Error budgets clearly define that "accidents are normal" by quantifying accidents and risk. Error budgets also enforce that "change should be gradual", because non-gradual changes could quickly break the SLO and prevent further development for the quarter. This is why we say class SRE implements DevOps.
 
 ### Resources
+* [Embracing Risk](https://landing.google.com/sre/sre-book/chapters/embracing-risk/)
 * [Know thy enemy: how to prioritize and communicate risks - CRE life lessons](https://cloud.google.com/blog/products/gcp/know-thy-enemy-how-to-prioritize-and-communicate-risks-cre-life-lessons)
 
 # End of course
