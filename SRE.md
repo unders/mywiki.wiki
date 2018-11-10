@@ -3,9 +3,14 @@
 * Accept Failure as Normal
 * Implement Gradual Change
 * Leverage Tooling & Automation
-* Measure Everything
+* Measure "Everything"
 
 SRE is a prescriptive way to accomplish this (DevOps) philosophy: `class SRE implements DevOps`
+* Share ownership
+* SLOs & Blameless PMs
+* Reduces costs of failure - canary deploy
+* Automate this year's job away
+* Measure toil and reliability
 
 ## Site Reliability Engineering - SRE
 SLIs drive SLOs which inform SLAs
