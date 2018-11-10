@@ -2,6 +2,7 @@
 The simplest way to think about **black-box** monitoring versus **white-box** monitoring is that black-box monitoring is  symptom-oriented and represent active -- not predicted -- problems.
 
 * Tracing 
+
   ** span
   ** sampling
 * Stats/Metrics
