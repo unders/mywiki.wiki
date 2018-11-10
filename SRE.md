@@ -1,4 +1,4 @@
-# 1. class SRE implements DevOps
+# 1. Whats the difference between DevOPs and SRE
 
 ## DevOps
 * Reduce Organizational Silos
@@ -14,7 +14,7 @@ SRE is a prescriptive way to accomplish this (DevOps) philosophy: `class SRE imp
 * Automate this year's job away
 * Measure toil and reliability
 
-# xxx
+# SLIs, SLOs, SLAs, oh my!
 
 ## Site Reliability Engineering - SRE
 SLIs drive SLOs which inform SLAs
