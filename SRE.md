@@ -1,3 +1,5 @@
+# 1. class SRE implements DevOps
+
 ## DevOps
 * Reduce Organizational Silos
 * Accept Failure as Normal
@@ -11,6 +13,8 @@ SRE is a prescriptive way to accomplish this (DevOps) philosophy: `class SRE imp
 * Reduces costs of failure - canary deploy
 * Automate this year's job away
 * Measure toil and reliability
+
+# xxx
 
 ## Site Reliability Engineering - SRE
 SLIs drive SLOs which inform SLAs
