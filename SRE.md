@@ -89,8 +89,7 @@ Additionally, it relates closely to "accepting failure as normal" by setting cle
 
 #### Risk Analysis
 List of items that may case SLO violation:
-* Database backup downtown
-120 min * 12 months * 100% of users = 1,440 bad minutes / year
+* Database backup downtown: `120 min * 12 months 100% of users = 1,440 bad minutes / year`
 
 #### 99.5 % Error Budget
 ```
