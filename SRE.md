@@ -1,4 +1,4 @@
-# 1. Whats the difference between DevOPs and SRE
+# 1. Whats the difference between DevOps and SRE
 
 ## DevOps
 * Reduce Organizational Silos
@@ -7,7 +7,7 @@
 * Leverage Tooling & Automation
 * Measure "Everything"
 
-SRE is a prescriptive way to accomplish this (DevOps) philosophy: `class SRE implements DevOps`
+SRE is a prescriptive way to accomplish the DevOps philosophy and you could say that: `class SRE implements DevOps`
 * Share ownership
 * SLOs & Blameless PMs
 * Reduces costs of failure - canary deploy
