@@ -9,5 +9,8 @@ The simplest way to think about **black-box** monitoring versus **white-box** mo
 ### Services
 * [Catchpoint](https://www.catchpoint.com/learn/demos)
 
+### Logging
+* [opencensus](https://opencensus.io )
+
 ### Video
 * [GOTO 2017 • How Prometheus Revolutionized Monitoring at SoundCloud • Björn Rabenstein](https://www.youtube.com/watch?v=hhZrOHKIxLw)
