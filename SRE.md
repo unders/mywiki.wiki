@@ -15,7 +15,9 @@ SRE is a prescriptive way to accomplish the DevOps philosophy and you could say 
 * Measure toil and reliability
 
 # 2. SLIs, SLOs, SLAs, oh my!
-We must define what availability is and set level of availability and plan what we do in case of a failure.
+
+## SRE
+We must first define what availability is and then set levels of availability and finally plan what we do in case of a failure.
 
 SLIs drive SLOs which inform SLAs
 
@@ -47,8 +49,7 @@ Business agreement between a customer and a service provider typically based on 
 Service credits if 95th percentile homepage SLI succeeds less than 99.5% over trailing year.
 
 
-We must define what availability is and set level of availability and plan what we do in case of a failure.
-
+# End of course
 
 
 ## Monitoring
