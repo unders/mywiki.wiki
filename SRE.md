@@ -6,6 +6,9 @@ The simplest way to think about **black-box** monitoring versus **white-box** mo
 2. Long-tail latency matters.
 3. You still need to investigate causes.
 
+### White-box
+* Instrumentation
+
 ### Services
 * [Catchpoint](https://www.catchpoint.com/learn/demos)
 
@@ -14,6 +17,9 @@ The simplest way to think about **black-box** monitoring versus **white-box** mo
 
 ### Logging
 * [opencensus](https://opencensus.io )
+
+### Opencencus Go
+* [grpc/go/](https://opencensus.io/guides/grpc/go/)
 
 ### Video
 * [GOTO 2017 • How Prometheus Revolutionized Monitoring at SoundCloud • Björn Rabenstein](https://www.youtube.com/watch?v=hhZrOHKIxLw)
