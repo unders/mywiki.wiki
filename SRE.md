@@ -85,6 +85,16 @@ Additionally, it relates closely to "accepting failure as normal" by setting cle
 #### Resource
 * [Introducing Google Customer Reliability Engineering](https://cloud.google.com/blog/products/gcp/introducing-a-new-era-of-customer-support-google-customer-reliability-engineering)
 
+## 6. Managing Risks as a Site Reliability Engineer
+
+#### Risk Analysis
+
+##### 99.5 % Error Budget
+```
+365 * 24 * 60 * (100-99.5) / 100 = 2,628 bad minutes minutes/year
+```
+
+
 # End of course
 
 
