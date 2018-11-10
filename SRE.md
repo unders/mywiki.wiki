@@ -1,3 +1,12 @@
+## DevOps
+* Reduce Organizational Silos
+* Accept Failure as Normal
+* Implement Gradual Change
+* Leverage Tooling & Automation
+* Measure Everything
+
+SRE is a prescriptive way to accomplish this (DevOps) philosophy: `class SRE implements DevOps`
+
 ## Site Reliability Engineering - SRE
 SLIs drive SLOs which inform SLAs
 
