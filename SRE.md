@@ -24,5 +24,8 @@ The simplest way to think about **black-box** monitoring versus **white-box** mo
 ### Opencensus Java
 * [grpc/java/](https://opencensus.io/guides/grpc/java/)
 
+### Grafana
+* [aws cloudwatch](http://docs.grafana.org/features/datasources/cloudwatch/)
+
 ### Video
 * [GOTO 2017 • How Prometheus Revolutionized Monitoring at SoundCloud • Björn Rabenstein](https://www.youtube.com/watch?v=hhZrOHKIxLw)
