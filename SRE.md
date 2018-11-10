@@ -130,8 +130,8 @@ Alerting on low-level metrics such as CPU usage or disk space doesn't actually s
 
 ## 8. Observability of Distributed Systems
 * Structured logging
-* Metrics (aggregat typed data: counters:requests, Gauges:cpu-load, Distribution:Latency)
-* Traces
+* Metrics (aggregat typed data: `counters:requests`, `Gauges:cpu-load`, `Distribution:Latency`)
+* Traces - execution flows
 
 
 # End of course
