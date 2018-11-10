@@ -60,6 +60,19 @@ Risk and error budgets are directly related to many DevOps principles. Error bud
 * [Know thy enemy: how to prioritize and communicate risks - CRE life lessons](https://cloud.google.com/blog/products/gcp/know-thy-enemy-how-to-prioritize-and-communicate-risks-cre-life-lessons)
 
 ## 4. Toil and Toil Budgets
+Toil is work that is tied to work running an operations service that is:
+* Manual
+* repetitive
+* Automatable
+* Tactical
+* Devoid of long-term value
+* Scales linearly as service grows
+
+#### Overhead (Not toil)
+* Email
+* Expense reports
+* meetings
+* traveling
 
 #### Resource
 * [Eliminating Toil](https://landing.google.com/sre/sre-book/chapters/eliminating-toil/)
