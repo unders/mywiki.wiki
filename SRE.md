@@ -1,6 +1,12 @@
 ## Monitoring
 The simplest way to think about **black-box** monitoring versus **white-box** monitoring is that black-box monitoring is  symptom-oriented and represent active -- not predicted -- problems.
 
+* Tracing 
+  ** span
+  ** sampling
+* Stats/Metrics
+* zPages
+
 ### Why black-box monitoring is not sufficient
 1. Your probe is not real user traffic.
 2. Long-tail latency matters.
@@ -8,6 +14,8 @@ The simplest way to think about **black-box** monitoring versus **white-box** mo
 
 ### White-box
 * Instrumentation
+
+
 
 ### Services
 * [Catchpoint](https://www.catchpoint.com/learn/demos)
