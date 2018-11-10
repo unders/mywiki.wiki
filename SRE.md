@@ -1,3 +1,14 @@
+# Availability Chart (Rounded)
+|  Level  | Per Year   | Per Quarter  | Per 30 days    |
+|---------|-------------|--------------|---------------|
+| 95%     |    18d      |          9d  |           3d  |
+| 99%     |    3d       |          21h |           7h  |
+| 99.9%   |    8h       |          2h  |           43m |
+| 99.95%  |    4h       |          1h  |           21m |
+| 99.99%  |    52m      |          12m |           4m  |
+| 99.999% |    5m       |          1m  |           25s  |
+
+
 # 1. Whats the difference between DevOps and SRE
 
 ### DevOps
@@ -107,6 +118,12 @@ List of items that may case SLO violation:
 365 * 24 * 60 * (100-99.5) / 100 = 2,628 bad minutes minutes/year
 ```
 
+## 7. Actionable Alerting for SRE
+Alerting on low-level metrics such as CPU usage or disk space doesn't actually show whether our users are experiencing issues with our product or service. Instead, we should build our alerts using our SLOs. By integrating our remaining error budget over time, we can see how outages or partial outages will affect our SLO.
+
+#### Resource
+* [Drilling down into Stackdriver Service Monitoring](https://cloud.google.com/blog/products/gcp/drilling-down-into-stackdriver-service-monitoring)
+* [creating-a-dashboard-with-stackdriver-sli-monitoring](https://medium.com/google-cloud/creating-a-dashboard-with-stackdriver-sli-monitoring-metrics-eaf6d19386de)
 
 # End of course
 
