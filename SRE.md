@@ -77,6 +77,14 @@ Toil is work that is tied to work running an operations service that is:
 #### Resource
 * [Eliminating Toil](https://landing.google.com/sre/sre-book/chapters/eliminating-toil/)
 
+## 5. Now SRE Everyone Else with CRE!
+We need to teach our customer about SRE so they understand our API SLIs and SLOs...
+
+Additionally, it relates closely to "accepting failure as normal" by setting clear expectations with users about service availability. Lastly, it relates to "measuring everything" by sharing service level measurements in a single pane of glass between customers and platform providers. This is why we say class SRE implements DevOps.
+
+#### Resource
+* [Introducing Google Customer Reliability Engineering](https://cloud.google.com/blog/products/gcp/introducing-a-new-era-of-customer-support-google-customer-reliability-engineering)
+
 # End of course
 
 
