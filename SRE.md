@@ -133,6 +133,11 @@ Alerting on low-level metrics such as CPU usage or disk space doesn't actually s
 * Metrics (aggregat typed data: `counters:requests`, `Gauges:cpu-load`, `Distribution:Latency`)
 * Traces - execution flows
 
+#### Resosource
+* [stackdriver](https://cloud.google.com/stackdriver/)
+* [drilling-down-into-stackdriver-service-monitoring](https://cloud.google.com/blog/products/gcp/drilling-down-into-stackdriver-service-monitoring)
+* [Improving Reliability with Error Budgets, Metrics, and Tracing in Stackdriver (Cloud Next '18)](https://www.youtube.com/watch?v=TzFjweKACMY)
+
 
 # End of course
 
