@@ -1,9 +1,9 @@
 ## Site Reliability Engineering - SRE
 SLIs drive SLOs which inform SLAs
 
-* SLIs are *Service Level Indicators* or metrics over time which inform about the health of a service
-* SLOs are *Service Level Objectives* which are agreed upon bounds for how often those SLIs must be met.
-* SLAs are *business-level agreements* which define the service availability for a customer and the penalties for breaking that availability.
+* SLIs are **Service Level Indicators** or metrics over time which inform about the health of a service
+* SLOs are **Service Level Objectives** which are agreed upon bounds for how often those SLIs must be met.
+* SLAs are **business-level agreements** which define the service availability for a customer and the penalties for breaking that availability.
 
 ### Define availability
 *SLI - Service Level Indicator*
