@@ -1,7 +1,26 @@
 ## Site Reliability Engineering - SRE
+SLIs drive SLOs which inform SLAs
+
+* SLIs are Service Level Indicators or metrics over time which inform about the health of a service
+* SLOs are Service Level Objectives which are agreed upon bounds for how often those SLIs must be met.
+* SLAs are business-level agreements which define the service availability for a customer and the penalties for breaking that availability.
 
 ### Define availability
-* SLI - Service Level Indicator
+*SLI - Service Level Indicator*
+95th percentile latency of homepage request ove past 5 minutes < 300 ms
+ * Request latency (is 99 percentile in the last 5 minutes < 300ms)
+ * Batch throughput
+ * Failures per request (is the errors / total request < 1%)
+
+*SLO - Service Level Objectives*
+95th percentile homepage SLI will succeed 99.9% over trailing year.
+* Binding targets for a collection of SLIs
+
+*SLA - Service Level Agreement*
+Service credits if 95th percentile homepage SLI succeeds less than 99.5% over trailing year.
+
+* Business agreement between a customer and a service provider typically based on SLOs
+
 ### Level of availability (not 100%)
 ### Plan in case of failure
 
