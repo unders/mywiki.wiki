@@ -29,6 +29,9 @@
 * [bine Go Tor lib](https://github.com/cretz/bine)
 * [asciigraph](https://github.com/guptarohit/asciigraph)
 
+## DB
+* [dgraph-io/badger](https://github.com/dgraph-io/badger)
+
 ### Tools
 * [gosec - Golang Security Checker](https://github.com/securego/gosec)
 * [netgraph - A cross platform http sniffer with a web UI](https://github.com/ga0/netgraph)
