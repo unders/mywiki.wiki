@@ -21,5 +21,8 @@ The simplest way to think about **black-box** monitoring versus **white-box** mo
 ### Opencencus Go
 * [grpc/go/](https://opencensus.io/guides/grpc/go/)
 
+### Opencensus Java
+* [grpc/java/](https://opencensus.io/guides/grpc/java/)
+
 ### Video
 * [GOTO 2017 • How Prometheus Revolutionized Monitoring at SoundCloud • Björn Rabenstein](https://www.youtube.com/watch?v=hhZrOHKIxLw)
