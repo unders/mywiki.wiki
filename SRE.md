@@ -92,6 +92,14 @@ List of items that may case SLO violation:
 * Database backup downtown: `120 min * 12 months 100% of users = 1,440 bad minutes / year`
 * Slow response times on every second Friday: `60 min * 26 weeks/year * 50% of users = 780 bad minutes / year`
 
+#### Expected Const
+|  Risk | TTD   | TTR  | Freq / Year   | Users  | Bad / Year |
+|-------|-------|------|---------------|--------|------------|
+| Production database  | 0  | 2h  | 12  | 100%  | 1440m      |
+| Degraded code push during deployment| 30m  |  30m | 26  | 50%  | 780m |
+| Datacenter failure  | 15m  | 1h  | 1  |  100% | 495m |
+
+
 #### 99.5 % Error Budget
 ```
 365 * 24 * 60 * (100-99.5) / 100 = 2,628 bad minutes minutes/year
