@@ -89,6 +89,9 @@ Additionally, it relates closely to "accepting failure as normal" by setting cle
 
 #### Risk Analysis
 
+##### Database backup downtown
+120 min * 12 months * 100% of users = 1,440 bad minutes / year
+
 ##### 99.5 % Error Budget
 ```
 365 * 24 * 60 * (100-99.5) / 100 = 2,628 bad minutes minutes/year
