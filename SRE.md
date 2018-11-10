@@ -1,3 +1,12 @@
+## Site Reliability Engineering - SRE
+
+### Define availability
+* SLI - Service Level Indicator
+### Level of availability (not 100%)
+### Plan in case of failure
+
+
+
 ## Monitoring
 The simplest way to think about **black-box** monitoring versus **white-box** monitoring is that black-box monitoring is  symptom-oriented and represent active -- not predicted -- problems.
 
@@ -35,3 +44,4 @@ The simplest way to think about **black-box** monitoring versus **white-box** mo
 
 ### Video
 * [GOTO 2017 • How Prometheus Revolutionized Monitoring at SoundCloud • Björn Rabenstein](https://www.youtube.com/watch?v=hhZrOHKIxLw)
+* [SLIs, SLOs, SLAs, oh my! (class SRE implements DevOps)](https://www.youtube.com/watch?v=tEylFyxbDLE)
