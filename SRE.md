@@ -1,6 +1,6 @@
 # 1. Whats the difference between DevOps and SRE
 
-## DevOps
+### DevOps
 * Reduce Organizational Silos
 * Accept Failure as Normal
 * Implement Gradual Change
