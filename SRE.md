@@ -121,9 +121,18 @@ List of items that may case SLO violation:
 ## 7. Actionable Alerting for SRE
 Alerting on low-level metrics such as CPU usage or disk space doesn't actually show whether our users are experiencing issues with our product or service. Instead, we should build our alerts using our SLOs. By integrating our remaining error budget over time, we can see how outages or partial outages will affect our SLO.
 
+* Fast burn alert
+* Slow burn alert
+
 #### Resource
 * [Drilling down into Stackdriver Service Monitoring](https://cloud.google.com/blog/products/gcp/drilling-down-into-stackdriver-service-monitoring)
 * [creating-a-dashboard-with-stackdriver-sli-monitoring](https://medium.com/google-cloud/creating-a-dashboard-with-stackdriver-sli-monitoring-metrics-eaf6d19386de)
+
+## 8. Observability of Distributed Systems
+* Structured logging
+* Metrics (aggregat typed data: counters:requests, Gauges:cpu-load, Distribution:Latency)
+* Traces
+
 
 # End of course
 
