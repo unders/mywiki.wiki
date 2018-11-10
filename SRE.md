@@ -129,6 +129,8 @@ Alerting on low-level metrics such as CPU usage or disk space doesn't actually s
 * [creating-a-dashboard-with-stackdriver-sli-monitoring](https://medium.com/google-cloud/creating-a-dashboard-with-stackdriver-sli-monitoring-metrics-eaf6d19386de)
 
 ## 8. Observability of Distributed Systems
+We use structured logs, metrics, and traces help SRE and DevOps practitioners find out where the systems are broken. We'll use metrics to find slow or erroring queries, traces to find interactions between components, and logs to understand the errors in more detail.
+
 * Structured logging
 * Metrics (aggregat typed data: `counters:requests`, `Gauges:cpu-load`, `Distribution:Latency`)
 * Traces - execution flows
@@ -138,6 +140,26 @@ Alerting on low-level metrics such as CPU usage or disk space doesn't actually s
 * [drilling-down-into-stackdriver-service-monitoring](https://cloud.google.com/blog/products/gcp/drilling-down-into-stackdriver-service-monitoring)
 * [Improving Reliability with Error Budgets, Metrics, and Tracing in Stackdriver (Cloud Next '18)](https://www.youtube.com/watch?v=TzFjweKACMY)
 
+## 9. Incident Management
+1. Process for **declaring incidents**
+2. **Dashboard** for viewing current incidents
+3. Database of **who to contact** for each kind of incident
+
+#### Roles
+* Incident Commander ("IC") - Overview plan
+* Operations Lead - running the command
+* Communications Lead
+* Planing Lead
+* Logistic Lead
+
+## 10. Postmortem and Retrospectives
+#### Blameless Postmortem Metadata
+1. What systems were affected?
+2. Who was involved in responding?
+3. How did we found out about the event?
+4. When did we start responding?
+5. What mitigations did we deploy?
+6. When did the incident conclude?
 
 # End of course
 
