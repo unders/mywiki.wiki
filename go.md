@@ -1,3 +1,6 @@
+### Conferences
+* [go/wiki/Conferences](https://github.com/golang/go/wiki/Conferences)
+
 ### HTTP Server
 * [how-i-write-go-http-services-after-seven-years](https://medium.com/statuscode/how-i-write-go-http-services-after-seven-years-37c208122831)
 
