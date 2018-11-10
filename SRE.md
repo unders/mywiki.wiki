@@ -1,3 +1,6 @@
+## Monitoring
+The simplest way to think about black-box monitoring versus white-box monitoring is that black-box monitoring is  symptom-oriented and represent active -- not predicted -- problems.
+
 ### White-box monitoring
 
 ### Black-box monitoring
