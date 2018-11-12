@@ -1,4 +1,5 @@
 ### GCP
+* [GOOGLE CLOUD CERTIFIED](https://cloud.google.com/certification/)
 * [google-cloud-specializations-on-coursera-free-for-1-month](https://medium.com/@robertjoe/google-cloud-specializations-on-coursera-free-for-1-month-b482b4c47711?__s=eichnfa2q6pxdzxpkpdu)
 * [qwiklabs](https://google.qwiklabs.com/home)
 * [training](https://cloud.google.com/training/?authuser=1)
