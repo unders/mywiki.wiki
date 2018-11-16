@@ -9,3 +9,6 @@
 
 ### Recipes 
 * [how-to-pass-current-user-id-to-a-controller](https://discourse.stimulusjs.org/t/how-to-pass-current-user-id-to-a-controller/287/3)
+
+### Events in Javascript
+* [creating-a-simple-custom-event-system-in-javascript](https://atech.blog/atech/creating-a-simple-custom-event-system-in-javascript)
