@@ -1,6 +1,9 @@
 ### Desktop
-* [progressive-web-apps](https://developers.google.com/web/progressive-web-apps/)
+* [progressive-web-apps/desktop](https://developers.google.com/web/progressive-web-apps/desktop)
 * [goodbye-electron-hello-desktop-pwas](https://medium.com/dailyjs/goodbye-electron-hello-desktop-pwas-f316b8f39882)
+
+### Web
+* [progressive-web-apps](https://developers.google.com/web/progressive-web-apps/)
 
 ### Tools
 * [JavaScript Libraries for Progressive Web Apps](https://workboxjs.org/)
