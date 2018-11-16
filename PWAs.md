@@ -8,6 +8,7 @@
 ### Tools
 * [Workbox](https://workboxjs.org/)
 * [web/tools/lighthouse/](https://developers.google.com/web/tools/lighthouse/)
+* [Puppeteer](https://pptr.dev/)
 
 ### Tutorial
 * [codelabs/your-first-pwapp/](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/)
