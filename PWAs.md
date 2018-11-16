@@ -6,6 +6,7 @@
 * [progressive-web-apps](https://developers.google.com/web/progressive-web-apps/)
 
 ### Tools
+* [chrome-devtools](https://developers.google.com/web/tools/chrome-devtools/)
 * [Workbox](https://workboxjs.org/)
 * [web/tools/lighthouse/](https://developers.google.com/web/tools/lighthouse/)
 * [Puppeteer](https://pptr.dev/)
