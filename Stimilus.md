@@ -1,6 +1,9 @@
 * [stimulus-js-tutorials](https://johnbeatty.co/stimulus-js-tutorials/)
 
-## Documentation
+### Example Code
+* [stimulus-search](https://github.com/mrhead/stimulus-search/tree/master/app/javascript)
+
+### Documentation
 [The Classes and Values APIs](https://github.com/stimulusjs/stimulus/pull/202)
 
 ### Recipes 
