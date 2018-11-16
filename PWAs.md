@@ -16,4 +16,5 @@
 * [codelabs/your-first-pwapp/](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/)
 
 ### Videos
+* [Progressive Web App Summit 2016](https://www.youtube.com/playlist?list=PLNYkxOF6rcIAWWNR_Q6eLPhsyx6VvYjVb)
 * [PWAs: building bridges to mobile, desktop, and native (Google I/O '18)](https://www.youtube.com/watch?v=NITk4kXMQDw)
