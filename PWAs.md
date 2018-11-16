@@ -1,4 +1,5 @@
 ### Desktop
+* [progressive-web-apps](https://developers.google.com/web/progressive-web-apps/)
 * [goodbye-electron-hello-desktop-pwas](https://medium.com/dailyjs/goodbye-electron-hello-desktop-pwas-f316b8f39882)
 
 ### Tools
