@@ -1,3 +1,5 @@
+### Desktop
+* [goodbye-electron-hello-desktop-pwas](https://medium.com/dailyjs/goodbye-electron-hello-desktop-pwas-f316b8f39882)
 
 ### Tools
 * [JavaScript Libraries for Progressive Web Apps](https://workboxjs.org/)
