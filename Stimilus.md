@@ -3,6 +3,7 @@
 ### Example Code
 * [stimulus-search](https://github.com/mrhead/stimulus-search/tree/master/app/javascript)
 * [stimulus-flatpickr](https://github.com/adrienpoly/stimulus-flatpickr)
+* [Open source projects](https://github.com/stimulusjs/stimulus/network/dependents)
 
 ### Documentation
 [The Classes and Values APIs](https://github.com/stimulusjs/stimulus/pull/202)
