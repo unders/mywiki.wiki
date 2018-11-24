@@ -1,5 +1,5 @@
 ## Spec
-* [server-sent-events](https://html.spec.whatwg.org/multipage/server-sent-events.html#server-sent-events))
+* [server-sent-events](https://html.spec.whatwg.org/multipage/server-sent-events.html#server-sent-events)
 
 ## Polyfill
 * [event-source-polyfill](https://www.npmjs.com/package/event-source-polyfill)
