@@ -1,4 +1,5 @@
-
+### Way of working
+* [a-successful-git-branching-model](https://nvie.com/posts/a-successful-git-branching-model/)
 
 ## Browse git
 * [cgit](https://git.zx2c4.com/cgit/about/)
