@@ -20,5 +20,5 @@ xxx
 #### DigitalOcean
 xxx
 
-## Specialisations
+## Server Specialisations
 * [Go Blog Engine](https://github.com/unders/mywiki/wiki/Go-Blog-Engine)
