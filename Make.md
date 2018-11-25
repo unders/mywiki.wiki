@@ -15,6 +15,7 @@
 * [building-with-make](https://deviceready.net/building-with-make)
 
 ### GO
+* [Make file for generating Go binary](https://github.com/benbjohnson/genesis/blob/master/Makefile)
 * [advent-2017/make/](https://blog.gopheracademy.com/advent-2017/make/)
 * [2016/05/31/go-make.html](https://unwiredcouch.com/2016/05/31/go-make.html)
 * [a-makefile-for-golang-cli-tools](https://ariejan.net/2015/10/03/a-makefile-for-golang-cli-tools/)
