@@ -6,8 +6,8 @@ xxx
 ### Server
 xxx
 
-### Platforms
-xxx
+## Platforms
+xx
 
 #### GCP / Firebase
 xxx
