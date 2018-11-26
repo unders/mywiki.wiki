@@ -19,6 +19,8 @@ xxx
 ### i18n
  *  [internationalization-i18n-go](https://phraseapp.com/blog/posts/internationalization-i18n-go/)
 
+### DB
+* [dgraph-io/badger](https://github.com/dgraph-io/badger)
 
 ## Platforms
 xx
