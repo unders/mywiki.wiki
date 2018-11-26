@@ -4,7 +4,7 @@
 xxx
 
 ### Assets
-
+* [minify](https://github.com/tdewolff/minify)
 
 ## Server
 xxx
