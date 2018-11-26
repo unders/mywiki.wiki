@@ -4,6 +4,7 @@
 xxx
 
 ### Assets
+* [Packr is a simple solution for bundling static assets inside of Go binaries](https://github.com/gobuffalo/packr/tree/master/v2)
 * [minify](https://github.com/tdewolff/minify)
 
 ## Server
