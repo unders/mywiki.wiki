@@ -5,5 +5,8 @@
 ### Tools
 * [gosec](https://github.com/securego/gosec)
 
+### Packages
+* [saltpack](https://github.com/keybase/saltpack)
+
 ### Code
 * [cryptopasta](https://github.com/gtank/cryptopasta)
