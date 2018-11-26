@@ -16,6 +16,10 @@ xxx
 * [transactional-email-templates](https://postmarkapp.com/transactional-email-templates)
 * [postmark-templates](https://github.com/wildbit/postmark-templates)
 
+### i18n
+ *  [internationalization-i18n-go](https://phraseapp.com/blog/posts/internationalization-i18n-go/)
+
+
 ## Platforms
 xx
 
