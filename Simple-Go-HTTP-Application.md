@@ -12,6 +12,9 @@ xxx
 xxx
 
 #### Mail
+* [Hermes - generates clean, responsive HTML e-mails](https://github.com/matcornic/hermes)
+* [transactional-email-templates](https://postmarkapp.com/transactional-email-templates)
+* [postmark-templates](https://github.com/wildbit/postmark-templates)
 
 ## Platforms
 xx
