@@ -1,3 +1,6 @@
+### Specification
+* [draft-ietf-oauth-json-web-token](https://self-issued.info/docs/draft-ietf-oauth-json-web-token.html)
+
 ### Articles
 * [JWT Intoduction](https://jwt.io/introduction/)
 
