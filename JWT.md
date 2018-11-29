@@ -7,5 +7,8 @@
 ## Go
 * [dgrijalvajwt-go](https://github.com/dgrijalva/jwt-go)
 
+### GCP
+* [gcp-jwt-go](https://github.com/someone1/gcp-jwt-go)
+
 ### Against
 * [2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid](https://paragonie.com/blog/2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid)
