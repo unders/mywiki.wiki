@@ -1,5 +1,5 @@
 ### Articles
-* [JWT Intruduction](https://jwt.io/introduction/)
+* [JWT Intoduction](https://jwt.io/introduction/)
 
 ### Code
 * [etcd auth jwt](https://github.com/coreos/etcd/blob/master/auth/jwt.go)
