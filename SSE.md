@@ -10,6 +10,7 @@
 
 ## Go
 * [peterhellberg/sseclient](https://github.com/peterhellberg/sseclient)
+* [writing-a-server-sent-events-server-in-go](https://robots.thoughtbot.com/writing-a-server-sent-events-server-in-go)
 
 ### Dart
 * [dart-eventsource](https://github.com/stevenroose/dart-eventsource)
