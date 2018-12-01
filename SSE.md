@@ -13,3 +13,6 @@
 
 ### Dart
 * [dart-eventsource](https://github.com/stevenroose/dart-eventsource)
+
+### Articles
+* [server-sent-events](https://streamdata.io/blog/server-sent-events/)
