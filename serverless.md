@@ -6,6 +6,9 @@
 ### Tools
 - Cloud build - for CI/CD
 
+### Cloud Functions
+* [cloud-functions-pro-tips-building-idempotent-functions](https://cloud.google.com/blog/products/serverless/cloud-functions-pro-tips-building-idempotent-functions)
+
 ### Continuous Delivery (not needed, see Cloud build)
 * [solutions/continuous-delivery](https://cloud.google.com/solutions/continuous-delivery/)
 * [container-registry/docs/continuous-delivery](https://cloud.google.com/container-registry/docs/continuous-delivery)
