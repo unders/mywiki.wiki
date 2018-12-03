@@ -7,6 +7,7 @@
 - Cloud build - for CI/CD
 
 ### Cloud Functions
+* [cloud-functions-pro-tips-using-retries-to-build-reliable-serverless-systems](https://cloud.google.com/blog/products/serverless/cloud-functions-pro-tips-using-retries-to-build-reliable-serverless-systems)
 * [cloud-functions-pro-tips-building-idempotent-functions](https://cloud.google.com/blog/products/serverless/cloud-functions-pro-tips-building-idempotent-functions)
 
 ### Continuous Delivery (not needed, see Cloud build)
