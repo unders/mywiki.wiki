@@ -1,0 +1,1 @@
+* [advent-2018/mage-best-practices](https://blog.gopheracademy.com/advent-2018/mage-best-practices/)
