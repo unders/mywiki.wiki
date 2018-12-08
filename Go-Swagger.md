@@ -3,3 +3,4 @@
 
 ### Swagger
 * [swagger-golang](https://www.ribice.ba/swagger-golang/)
+* [serving-swaggerui-golang](https://www.ribice.ba/serving-swaggerui-golang/)
