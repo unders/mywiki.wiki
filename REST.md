@@ -11,6 +11,9 @@
 ### Guideline
 * [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines/blob/master/Guidelines.md)
 
+### RFC
+* [The Prefer Header](https://tools.ietf.org/html/rfc7240)
+
 ### grpc
 * [gRPC with REST and Open APIs](http://www.grpc.io/posts/coreos)
 
