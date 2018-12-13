@@ -12,6 +12,7 @@
 * [nima/export/export-to-flutter](https://docs.2dimensions.com/support/nima/export/export-to-flutter)
 
 ### Flutter on Desktop
+* [google/flutter-desktop-embedding](https://github.com/google/flutter-desktop-embedding)
 * [feather-apps - Mobile Apps That Run on the Desktop](https://feather-apps.com/)
 
 ## Flutter CI/CD
