@@ -1,6 +1,11 @@
 ### Payment
 * https://squareup.com/us/en/flutter
 
+### Release 1.0
+* [2018/12/flutter-10-googles-portable-ui-toolkit](https://developers.googleblog.com/2018/12/flutter-10-googles-portable-ui-toolkit.html)
+
+### Flare & Flutter
+* [A vector design and animation tool](https://medium.com/2dimensions/flare-launch-d524067d34d8)
 
 ### Flutter on Desktop
 * [feather-apps - Mobile Apps That Run on the Desktop](https://feather-apps.com/)
