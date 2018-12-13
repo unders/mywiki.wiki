@@ -5,6 +5,7 @@
 * [2018/12/flutter-10-googles-portable-ui-toolkit](https://developers.googleblog.com/2018/12/flutter-10-googles-portable-ui-toolkit.html)
 
 ### Flare & Flutter
+* [Flare flutter-support](https://medium.com/2dimensions/flutter-support-e808cd947e9c)
 * [A vector design and animation tool](https://medium.com/2dimensions/flare-launch-d524067d34d8)
 
 ### Flutter on Desktop
