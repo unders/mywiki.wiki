@@ -8,6 +8,9 @@
 * [Flare flutter-support](https://medium.com/2dimensions/flutter-support-e808cd947e9c)
 * [A vector design and animation tool](https://medium.com/2dimensions/flare-launch-d524067d34d8)
 
+### Nima & FLutter
+* [nima/export/export-to-flutter](https://docs.2dimensions.com/support/nima/export/export-to-flutter)
+
 ### Flutter on Desktop
 * [feather-apps - Mobile Apps That Run on the Desktop](https://feather-apps.com/)
 
