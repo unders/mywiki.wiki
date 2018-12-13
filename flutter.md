@@ -4,6 +4,11 @@
 ### Release 1.0
 * [2018/12/flutter-10-googles-portable-ui-toolkit](https://developers.googleblog.com/2018/12/flutter-10-googles-portable-ui-toolkit.html)
 
+### Learn
+* [docs/resources/videos](https://flutter.io/docs/resources/videos)
+* [docs/cookbook](https://flutter.io/docs/cookbook)
+* [docs/codelabs](https://flutter.io/docs/codelabs)
+
 ### Flare & Flutter
 * [Flare flutter-support](https://medium.com/2dimensions/flutter-support-e808cd947e9c)
 * [A vector design and animation tool](https://medium.com/2dimensions/flare-launch-d524067d34d8)
