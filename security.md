@@ -1,3 +1,6 @@
+### Articles
+* [Everything you should know about certificates and PKI but are too afraid to ask](https://smallstep.com/blog/everything-pki.html()
+
 ### CA - certificate-authorities
 * [will-certificate-authorities-become-targets-for-dmca-takedowns](https://medium.com/@mattholt/will-certificate-authorities-become-targets-for-dmca-takedowns-7d111275897a#.z08edd40b)
 
