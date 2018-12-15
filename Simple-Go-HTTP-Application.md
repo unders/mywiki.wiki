@@ -40,6 +40,7 @@ xxx
 * [2018/08/web-performance-made-easy](https://developers.google.com/web/updates/2018/08/web-performance-made-easy)
 
 #### Tools
+* [Google web/tools/](https://developers.google.com/web/tools/)
 * [lighthouse/](https://developers.google.com/web/tools/lighthouse/)
 * [redbot](https://redbot.org/)
 * [webpagetest](https://www.webpagetest.org/)
