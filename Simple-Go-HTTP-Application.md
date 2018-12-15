@@ -46,6 +46,7 @@ xxx
 * [webpagetest](https://www.webpagetest.org/)
 * [tools.pingdom](https://tools.pingdom.com/)
 * [webspeedtest](https://webspeedtest.cloudinary.com/)
+* [pagespeed/insights/](https://developers.google.com/speed/pagespeed/insights/)
 
 ## Test
 * [HTTP server test pattern](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
