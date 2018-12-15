@@ -35,7 +35,16 @@ xxx
 xxx
 
 ## Performance
+
+#### Articles
+* [2018/08/web-performance-made-easy](https://developers.google.com/web/updates/2018/08/web-performance-made-easy)
+
+#### Tools
+* [lighthouse/](https://developers.google.com/web/tools/lighthouse/)
 * [redbot](https://redbot.org/)
+* [webpagetest](https://www.webpagetest.org/)
+* [tools.pingdom](https://tools.pingdom.com/)
+* [webspeedtest](https://webspeedtest.cloudinary.com/)
 
 ## Test
 * [HTTP server test pattern](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
