@@ -2,5 +2,5 @@
 * Dashboard
 * Health
 * Reverse proxy 
-* Service Discovery
+* Service Discovery (Docker, k8s, etc...)
 * cli for generating stuff: passwords...
