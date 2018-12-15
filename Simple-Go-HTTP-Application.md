@@ -34,6 +34,9 @@ xxx
 #### DigitalOcean
 xxx
 
+## Performance
+* [redbot](https://redbot.org/)
+
 ## Test
 * [HTTP server test pattern](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
 
