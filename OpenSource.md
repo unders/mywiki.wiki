@@ -4,3 +4,8 @@
 * Reverse proxy 
 * Service Discovery (Docker, k8s, etc...)
 * cli for generating stuff: passwords...
+
+### Supervision
+* Docker
+* k8s
+* Systemd
