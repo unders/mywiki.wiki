@@ -2,6 +2,7 @@
 
 ## Frontend
 * [stimulusjs](https://stimulusjs.org/)
+* [turbolinks](https://github.com/turbolinks/turbolinks)
 
 
 ### Assets
