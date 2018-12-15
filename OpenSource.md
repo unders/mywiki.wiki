@@ -9,3 +9,6 @@
 * Docker
 * k8s
 * Systemd
+
+### Configuration
+* [hashicorp/hcl2](https://github.com/hashicorp/hcl2)
