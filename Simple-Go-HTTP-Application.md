@@ -31,6 +31,9 @@ xxx
 #### DigitalOcean
 xxx
 
+## Test
+* [HTTP server test pattern](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
+
 
 ## Server Specialisations
 * [Go Blog Engine](https://github.com/unders/mywiki/wiki/Go-Blog-Engine)
