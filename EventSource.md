@@ -16,12 +16,18 @@ currentState  = foldl(applyEvent, initial state, events)
 
 
 ### Request Handling
+* Order service
 ```
-Order service
 pastEvents = eventStore.findEvents(entityId)
 o := order.New()
 o.applyEvents(pastEvents)
 newEvents = processCmd(order.SomeCommand)
 o.applyEvents(newEvents)
 eventStore.saveEvents(newEvents)  - optimistic locking
+```
+
+### Subscription
+* Order Service
+```
+eventStore.subscribe(eventTypes)
 ```
