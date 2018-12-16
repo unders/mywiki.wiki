@@ -1,4 +1,5 @@
-### Event Source table
+### Event Store
+Event store = Database + Message Broker
 ```
 Entity id    Entity type    Event id   Event Type        Event data
       101          Order          99   OrderCreated      Serialized Aggregate Order Data
