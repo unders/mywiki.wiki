@@ -5,6 +5,9 @@ Entity id    Entity type    Event id   Event Type        Event data
       101          Order          99   OrderCreated      Serialized Aggregate Order Data
       101          Order         100   OrderApproved     Serialized Aggregate Order Data
 ```
+* Save Aggregate Events
+* Get aggregate Events by entity id
+* Subscribe to events (Event Type)
 
 ### Snapshot
 Periodically snapshot to avoid loading all events
