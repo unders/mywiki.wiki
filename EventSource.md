@@ -7,3 +7,4 @@ Entity id    Entity type    Event id   Event Type        Event data
 
 
 Snapshot
+Periodically snapshot to avoid loading all events
