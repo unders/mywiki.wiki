@@ -3,5 +3,7 @@ Event Source table
 Entity id    Entity type    Event id   Event Type        Event data
       101          Order          99   OrderCreated      Serialized Aggregate Order Data
       101          Order         100   OrderApproved     Serialized Aggregate Order Data
-
 ```
+
+
+Snapshot
