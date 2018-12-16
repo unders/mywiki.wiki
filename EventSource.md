@@ -27,7 +27,7 @@ eventStore.saveEvents(newEvents)  - optimistic locking
 ```
 
 ### Subscription
-* Order Service
+Event Store publishing Events consumed by other services
 ```
 eventStore.subscribe(eventTypes)
 ```
