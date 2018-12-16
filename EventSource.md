@@ -13,3 +13,15 @@ Periodically snapshot to avoid loading all events
 ```
 currentState  = foldl(applyEvent, initial state, events)
 ```
+
+
+### Request Handling
+```
+Order service
+pastEvents = eventStore.findEvents(entityId)
+o := order.New()
+o.applyEvents(pastEvents)
+newEvents = processCmd(order.SomeCommand)
+o.applyEvents(newEvents)
+eventStore.saveEvents(newEvents)  - optimistic locking
+```
