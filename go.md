@@ -4,6 +4,7 @@
 
 ### HTTP Client
 * [HTTP Client Problems](https://github.com/bradfitz/exp-httpclient/blob/master/problems.md)
+* [HTTP Client Presentation](https://docs.google.com/presentation/d/e/2PACX-1vTTFQjMSxai7TvhBJgkJf4K3RrT3tJrP7KUQ3rZB8e4UL7grCnxQh7o4yYYvyYugnkcfVwvTrwA23B0/pub?start=false&loop=false&delayms=3000&slide=id.g4a0d0719ed_0_7)
 
 ### Conferences
 * [go/wiki/Conferences](https://github.com/golang/go/wiki/Conferences)
