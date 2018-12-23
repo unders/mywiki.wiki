@@ -2,6 +2,9 @@
  * [Simple Go Handler](https://gist.github.com/unders/c8ec1892b6d6a23f5544acc0014b66cc)
  * [Simple HTTP Server](https://gist.github.com/unders/8331b3cb7cd91ad7ea9864610436aecd)
 
+### HTTP Client
+* [HTTP Client Problems](https://github.com/bradfitz/exp-httpclient/blob/master/problems.md)
+
 ### Conferences
 * [go/wiki/Conferences](https://github.com/golang/go/wiki/Conferences)
 
