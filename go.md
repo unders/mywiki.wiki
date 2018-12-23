@@ -32,6 +32,7 @@
 * [saltpack](https://github.com/keybase/saltpack)
 * [bine Go Tor lib](https://github.com/cretz/bine)
 * [asciigraph](https://github.com/guptarohit/asciigraph)
+* [cheynewallace/tabby](https://github.com/cheynewallace/tabby)
 
 ## DB
 * [dgraph-io/badger](https://github.com/dgraph-io/badger)
