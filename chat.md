@@ -1,3 +1,6 @@
+### Decentralized chat
+* [w3.org/TR/activitypub/](https://www.w3.org/TR/activitypub/)
+
 ### chat
 * [hibox](https://hibox.co/)
 * [friends](http://moose-team.github.io/friends/)
