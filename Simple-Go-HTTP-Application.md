@@ -14,6 +14,9 @@
 ## Server
 xxx
 
+### Articles
+* [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
+
 #### Mail
 * [Hermes - generates clean, responsive HTML e-mails](https://github.com/matcornic/hermes)
 * [transactional-email-templates](https://postmarkapp.com/transactional-email-templates)
