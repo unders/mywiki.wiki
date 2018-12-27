@@ -6,7 +6,7 @@
 * [web-perf-101](https://3perf.com/talks/web-perf-101/)
 
 
-### Assets
+#### Assets
 * [Packr - bundles static assets inside of Go binaries (use for HTML templates)](https://github.com/gobuffalo/packr/tree/master/v2)
 * [genesis  - bundle static assets (for JS and CSS files)](https://github.com/benbjohnson/genesis)
 * [minify](https://github.com/tdewolff/minify)
@@ -14,7 +14,7 @@
 ## Server
 xxx
 
-### Articles
+#### Articles
 * [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
 
 #### Mail
@@ -22,10 +22,10 @@ xxx
 * [transactional-email-templates](https://postmarkapp.com/transactional-email-templates)
 * [postmark-templates](https://github.com/wildbit/postmark-templates)
 
-### i18n
+#### i18n
  *  [internationalization-i18n-go](https://phraseapp.com/blog/posts/internationalization-i18n-go/)
 
-### DB
+#### DB
 * [dgraph-io/badger](https://github.com/dgraph-io/badger)
 
 ## Platforms
