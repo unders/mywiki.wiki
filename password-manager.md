@@ -1,6 +1,10 @@
 
+
 * [gopass](https://www.gopass.pw/)
 * [why-i-love-password-managers](https://medium.com/@shehackspurple/why-i-love-password-managers-14dad739ea79)
+
+### Enpass
+* [enpass](https://www.enpass.io/features/)
 
 ### lesspass
 * [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2)
