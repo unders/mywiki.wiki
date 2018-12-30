@@ -1,4 +1,7 @@
-### Design PAtterns
+### SVG
+* [vectorlogo](https://www.vectorlogo.zone/)
+
+### Design Patterns
 * [inclusive-components.design](https://inclusive-components.design/)
 
 ## Guides
