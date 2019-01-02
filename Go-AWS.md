@@ -6,3 +6,6 @@
 ### SAM CLI
 * [aws-sam-cli](https://github.com/awslabs/aws-sam-cli)
 * [installation](https://github.com/awslabs/aws-sam-cli/blob/develop/docs/installation.rst)
+
+### Lambda
+* [announcing-go-support-for-aws-lambda](https://aws.amazon.com/blogs/compute/announcing-go-support-for-aws-lambda/)
