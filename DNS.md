@@ -1,5 +1,11 @@
 
+### Cloudflare
+* [announcing-1111](https://blog.cloudflare.com/announcing-1111/)
+* [community - reliability/1111](https://community.cloudflare.com/c/reliability/1111)
+* [Setting Up 1.1.1.1](https://developers.cloudflare.com/1.1.1.1/setting-up-1.1.1.1/)
+* [DNS Performance Analytics and Comparison](https://www.dnsperf.com/#!dns-resolvers)
 
+### Links
 * [DNS eBook.pdf ](http://pages.catchpoint.com/rs/005-RHC-551/images/DNS%20eBook.pdf)
 * [DNS basics](https://support.google.com/a/answer/48090?hl=en)
 * [DNS articles](https://www.petekeen.net/dns)
