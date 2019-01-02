@@ -2,6 +2,7 @@
 * [awesome-golang-security](https://github.com/guardrailsio/awesome-golang-security)
 * [generating-secure-random-numbers-crypto-rand](https://blog.questionable.services/article/generating-secure-random-numbers-crypto-rand/)
 * [crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
+* [12-best-practices-for-user-account](https://cloud.google.com/blog/products/gcp/12-best-practices-for-user-account)
 
 ## HTTP Headers
 * [unrolled/secure](https://github.com/unrolled/secure)
