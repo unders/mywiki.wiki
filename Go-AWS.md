@@ -9,3 +9,4 @@
 
 ### Lambda
 * [announcing-go-support-for-aws-lambda](https://aws.amazon.com/blogs/compute/announcing-go-support-for-aws-lambda/)
+* [2018/10/build-alexa-skill-golang-aws-lambda](https://www.thepolyglotdeveloper.com/2018/10/build-alexa-skill-golang-aws-lambda/)
