@@ -1,6 +1,10 @@
 #### AWS Cloud Development Kit (AWS CDK)
 https://awslabs.github.io/aws-cdk/
 
+### DynamoDB
+* [dynamodb-single-table-relational-modeling](https://www.trek10.com/blog/dynamodb-single-table-relational-modeling/)
+* [AWS re:Invent 2018: Amazon DynamoDB Deep Dive: Advanced Design Patterns for DynamoDB (DAT401)](https://www.youtube.com/watch?v=HaEPXoXVf2k)
+
 
 ### Stuff
 * [awsgeek](https://www.awsgeek.com/)
