@@ -1,3 +1,5 @@
+## 1Password
+* [command-line-getting-started](https://support.1password.com/command-line-getting-started/)
 
 
 * [gopass](https://www.gopass.pw/)
