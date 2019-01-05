@@ -1,7 +1,8 @@
 ## 1Password
 * [command-line-getting-started](https://support.1password.com/command-line-getting-started/)
+* [integrate_ansible_vault_with_1password_commandline](https://beberlei.de/2019/01/05/integrate_ansible_vault_with_1password_commandline.html)
 
-
+### gopass
 * [gopass](https://www.gopass.pw/)
 * [why-i-love-password-managers](https://medium.com/@shehackspurple/why-i-love-password-managers-14dad739ea79)
 
