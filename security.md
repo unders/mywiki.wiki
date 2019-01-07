@@ -1,5 +1,6 @@
 ### HTTPS
 * [mkcert - mkcert is a simple tool for making locally-trusted development certificates.](https://github.com/FiloSottile/mkcert)
+[mkcert-valid-https-certificates-for-localhost](https://blog.filippo.io/mkcert-valid-https-certificates-for-localhost/)
 
 ### Articles
 * [Everything you should know about certificates and PKI but are too afraid to ask](https://smallstep.com/blog/everything-pki.html)
