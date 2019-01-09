@@ -1,4 +1,5 @@
 ### Web
+* [state-of-grpc-web](https://grpc.io/blog/state-of-grpc-web)
 * [grpc-web-is-going-ga](https://www.cncf.io/blog/2018/10/24/grpc-web-is-going-ga/)
 
 ### Proxy
