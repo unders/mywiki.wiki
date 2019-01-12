@@ -1,3 +1,6 @@
+### Serverless
+* [serverless templates](https://github.com/serverless/serverless/tree/master/lib/plugins/create/templates)
+
 ### SAM
 * [aws-sam-golang-example](https://github.com/cpliakas/aws-sam-golang-example)
 * [getting-started-with-aws-sam-cli-and-golang](https://blog.rowanudell.com/getting-started-with-aws-sam-cli-and-golang/)
