@@ -1,5 +1,6 @@
 ### Serverless
 * [serverless templates](https://github.com/serverless/serverless/tree/master/lib/plugins/create/templates)
+* [framework-example-golang-lambda-support](https://serverless.com/blog/framework-example-golang-lambda-support/)
 
 ### SAM
 * [aws-sam-golang-example](https://github.com/cpliakas/aws-sam-golang-example)
