@@ -1,6 +1,6 @@
 ### Google App Engine
 * [How do I use Cloudflare's SSL for Google AppEngine?](https://support.cloudflare.com/hc/en-us/articles/200170486-How-do-I-use-CloudFlare-s-SSL-for-Google-AppEngine-)
-* [What do the SSL options mean?](https://support.cloudflare.com/hc/en-us/articles/200170416-What-do-the-SSL-options-mean-)
+* [What do the SSL options mean? Use: Full SSL (Strict)](https://support.cloudflare.com/hc/en-us/articles/200170416-What-do-the-SSL-options-mean-)
 * [standard/go111/securing-custom-domains-with-ssl](https://cloud.google.com/appengine/docs/standard/go111/securing-custom-domains-with-ssl)
 * [go111/mapping-custom-domains](https://cloud.google.com/appengine/docs/standard/go111/mapping-custom-domains)
 
