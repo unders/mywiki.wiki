@@ -1,0 +1,2 @@
+### Google
+* [tell-me-more-internet-of-things-part-2-google-cloud-iot-cost-and-value-comparison](https://medium.com/coinmonks/tell-me-more-internet-of-things-part-2-google-cloud-iot-cost-and-value-comparison-38bfb20d94e1)
