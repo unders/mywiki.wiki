@@ -1,6 +1,7 @@
 ### Authentication
-* [Cloud Identity for Customers 
-and PartnersBE](https://cloud.google.com/identity-cp/)
+* [Cloud Identity for Customers Partners
+(CICP)](https://cloud.google.com/identity-cp/)
+* [identity-and-authentication-the-google-cloud-way](https://cloud.google.com/blog/products/identity-security/identity-and-authentication-the-google-cloud-way)
 
 ### Links
 * [Go 1.11 Runtime Environment](https://cloud.google.com/appengine/docs/standard/go111/runtime?authuser=1)
