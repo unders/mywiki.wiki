@@ -3,6 +3,7 @@
 (CICP)](https://cloud.google.com/identity-cp/)
 * [identity-and-authentication-the-google-cloud-way](https://cloud.google.com/blog/products/identity-security/identity-and-authentication-the-google-cloud-way)
 * [firebaseui-web](https://github.com/firebase/firebaseui-web/tree/master/demo)
+* [custom-claims](https://firebase.google.com/docs/auth/admin/custom-claims)
 
 ### Links
 * [Go 1.11 Runtime Environment](https://cloud.google.com/appengine/docs/standard/go111/runtime?authuser=1)
