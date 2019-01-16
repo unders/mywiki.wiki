@@ -6,6 +6,7 @@
 ### Best practices
 * [Tips](https://cloud.google.com/functions/docs/bestpractices/tips)
 * [Testing](https://cloud.google.com/functions/docs/bestpractices/testing)
+* [Retry Functions](https://cloud.google.com/functions/docs/bestpractices/retries)
 
 ### Cold Starts
 * [improving-cloud-function-cold-start-time (JavaScript)](https://medium.com/@duhroach/improving-cloud-function-cold-start-time-2eb6f5700f6)
