@@ -1,4 +1,5 @@
 ### General
+* [Quickstart](https://cloud.google.com/functions/docs/quickstart#functions-update-install-gcloud-go)
 * [cloud-functions-go-1-11-is-now-a-supported-language](https://cloud.google.com/blog/products/application-development/cloud-functions-go-1-11-is-now-a-supported-language)
 * [Metadata](https://godoc.org/cloud.google.com/go/functions/metadata)
 * [Hacker news about Go FCP Functions](https://news.ycombinator.com/item?id=18922696)
