@@ -6,6 +6,9 @@
 * [Tips](https://cloud.google.com/functions/docs/bestpractices/tips)
 * [Testing](https://cloud.google.com/functions/docs/bestpractices/testing)
 
+### Cold Starts
+* [improving-cloud-function-cold-start-time (JavaScript)](https://medium.com/@duhroach/improving-cloud-function-cold-start-time-2eb6f5700f6)
+
 
 ### Video
 * [Cloud Functions Cold Boot Time (Cloud Performance Atlas)](https://www.youtube.com/watch?v=IOXrwFqR6kY)
