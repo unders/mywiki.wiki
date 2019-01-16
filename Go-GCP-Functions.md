@@ -1,0 +1,1 @@
+* [Metadata](https://godoc.org/cloud.google.com/go/functions/metadata)
