@@ -3,6 +3,8 @@
 * [Metadata](https://godoc.org/cloud.google.com/go/functions/metadata)
 * [Hacker news about Go FCP Functions](https://news.ycombinator.com/item?id=18922696)
 * [functions/quotas](https://cloud.google.com/functions/quotas)
+* [functions/docs/env-var](https://cloud.google.com/functions/docs/env-var)
+* [securing/function-identity](https://cloud.google.com/functions/docs/securing/function-identity)
 
 ### Best practices
 * [Tips](https://cloud.google.com/functions/docs/bestpractices/tips)
