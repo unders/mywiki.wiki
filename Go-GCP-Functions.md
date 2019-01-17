@@ -1,3 +1,6 @@
+### Code
+* [google-cloud-functions-go-examples](https://github.com/kelseyhightower/google-cloud-functions-go-examples)
+
 ### General
 * [Quickstart](https://cloud.google.com/functions/docs/quickstart#functions-update-install-gcloud-go)
 * [cloud-functions-go-1-11-is-now-a-supported-language](https://cloud.google.com/blog/products/application-development/cloud-functions-go-1-11-is-now-a-supported-language)
