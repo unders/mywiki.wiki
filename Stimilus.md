@@ -1,3 +1,6 @@
+### Best Practicies
+* [advice-request-stimulus-webpack-best-practices-bundle-splitting-for-multi-page-ssr-site](https://discourse.stimulusjs.org/t/advice-request-stimulus-webpack-best-practices-bundle-splitting-for-multi-page-ssr-site/612/5)
+
 ### Libs
 * [stimawesome](https://stimawesome.com/)
 
