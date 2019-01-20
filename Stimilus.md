@@ -1,5 +1,6 @@
 ### Best Practicies
 * [advice-request-stimulus-webpack-best-practices-bundle-splitting-for-multi-page-ssr-site](https://discourse.stimulusjs.org/t/advice-request-stimulus-webpack-best-practices-bundle-splitting-for-multi-page-ssr-site/612/5)
+* [controller-initialized-twice-when-visiting-from-a-turbolinks-page](https://discourse.stimulusjs.org/t/controller-initialized-twice-when-visiting-from-a-turbolinks-page/17/4)
 
 ### Libs
 * [stimawesome](https://stimawesome.com/)
