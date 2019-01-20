@@ -8,6 +8,9 @@
 ### radio aggregator
 * [radio indymedia](http://radio.indymedia.org/)
 
+### Wordpress hosting alternative
+* [Pressable](https://pressable.com/)
+
 ### Static Website Engine
 * [StaticWebsite](https://github.com/unders/mywiki/wiki/StaticWebsite)
 * [theme & functions](http://randsinrepose.com/books/)
