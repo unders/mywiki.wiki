@@ -18,6 +18,8 @@
 ### Cold Starts
 * [improving-cloud-function-cold-start-time (JavaScript)](https://medium.com/@duhroach/improving-cloud-function-cold-start-time-2eb6f5700f6)
 
+### Articles
+* [image-resizing-with-go-and-cloud-functions](https://medium.com/@didil/image-resizing-with-go-and-cloud-functions-792a47e6473d)
 
 ### Video
 * [Cloud Functions Cold Boot Time (Cloud Performance Atlas)](https://www.youtube.com/watch?v=IOXrwFqR6kY)
