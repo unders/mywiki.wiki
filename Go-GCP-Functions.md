@@ -1,5 +1,6 @@
 ### Code
 * [google-cloud-functions-go-examples](https://github.com/kelseyhightower/google-cloud-functions-go-examples)
+* [go-func-example](https://github.com/theyakka/go-func-example)
 
 ### General
 * [Quickstart](https://cloud.google.com/functions/docs/quickstart#functions-update-install-gcloud-go)
