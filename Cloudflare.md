@@ -16,3 +16,4 @@
 
 ### Workers
 * [Edge Cache HTML](https://github.com/cloudflare/worker-examples/tree/master/examples/edge-cache-html)
+* [introducing-the-workers-cache-api-giving-you-control-over-how-your-content-is-cached](https://blog.cloudflare.com/introducing-the-workers-cache-api-giving-you-control-over-how-your-content-is-cached/)
