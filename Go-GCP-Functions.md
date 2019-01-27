@@ -22,7 +22,7 @@
 ### Articles
 * [image-resizing-with-go-and-cloud-functions](https://medium.com/@didil/image-resizing-with-go-and-cloud-functions-792a47e6473d)
 * [go mod and shared folder with cloud functions](https://medium.com/yakka/cloud-functions-in-go-94c1014a6fe4)
-* [google-cloud-functions-in-go](https://pliutau.com/google-cloud-functions-in-go/
+* [google-cloud-functions-in-go](https://pliutau.com/google-cloud-functions-in-go/)
 
 ### Video
 * [Cloud Functions Cold Boot Time (Cloud Performance Atlas)](https://www.youtube.com/watch?v=IOXrwFqR6kY)
