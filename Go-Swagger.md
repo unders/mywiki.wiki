@@ -2,6 +2,7 @@
 * [Specification](https://swagger.io/specification/)
 
 ### Generate
+* [goswagger](https://goswagger.io/)
 * [Generate Swagger from Go Code](https://goswagger.io/generate/spec.html)
 * [golang-and-openapi-how-to-create-documentation-for-your-rest-api-services](http://bigk.me/swagger/golang/go/2017/07/30/golang-and-openapi-how-to-create-documentation-for-your-rest-api-services/)
 
