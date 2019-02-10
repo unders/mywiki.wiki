@@ -1,3 +1,10 @@
+### Definition
+* No management of server hosts or server processes
+* Self auto-scale and auto-provision based on load
+* Costs based on price usage
+* Performance capabilities defined in terms other than host size/count
+* Implicit high availability
+
 ### Appengine standard
 * [go-1-11-is-now-available-on-app-engine](https://cloud.google.com/blog/products/application-development/go-1-11-is-now-available-on-app-engine)
 * [go111/go-differences](https://cloud.google.com/appengine/docs/standard/go111/go-differences)
