@@ -1,5 +1,6 @@
 ### Code
 * [google-cloud-functions-go-examples](https://github.com/kelseyhightower/google-cloud-functions-go-examples)
+* [GoogleCloudPlatform Tips](https://github.com/GoogleCloudPlatform/golang-samples/tree/master/functions/tips)
 * [go-func-example](https://github.com/theyakka/go-func-example)
 
 ### General
