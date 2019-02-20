@@ -1,0 +1,1 @@
+* [Securing Container Workloads on AWS Fargate - AWS Online Tech Talks](https://www.youtube.com/watch?v=PkR2hu1HCCY)
