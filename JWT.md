@@ -17,3 +17,7 @@
 
 ### Against
 * [2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid](https://paragonie.com/blog/2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid)
+
+### Other tokens
+* [Branca Token - spec](https://github.com/tuupola/branca-spec)
+* [](https://github.com/hako/branca)
