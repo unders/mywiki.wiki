@@ -40,6 +40,9 @@
 * [The canonical spec for ulid ](https://github.com/ulid/spec)
 * [asciigraph](https://github.com/guptarohit/asciigraph)
 
+### More libs
+* [awesome-go](https://awesome-go.com/)
+
 ## DB
 * [dgraph-io/badger](https://github.com/dgraph-io/badger)
 
