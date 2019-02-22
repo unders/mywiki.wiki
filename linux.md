@@ -1,4 +1,5 @@
 ### Window Manager
+* [i3wm](https://i3wm.org/docs/userguide.html)
 * [Sway](https://swaywm.org/)
 
 ### Firewall
