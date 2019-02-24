@@ -1,6 +1,7 @@
 ### Window Manager
 * [i3wm](https://i3wm.org/docs/userguide.html)
 * [Youtube - 003-i3fyra](https://github.com/budlabs/youtube/tree/master/letslinux/003-i3fyra)
+* [setupi3](https://github.com/bookercodes/setupi3)
 * [Sway](https://swaywm.org/)
 
 ### Firewall
