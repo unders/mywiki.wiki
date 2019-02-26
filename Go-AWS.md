@@ -3,6 +3,9 @@
 * [framework-example-golang-lambda-support](https://serverless.com/blog/framework-example-golang-lambda-support/)
 * [aws/aws-lambda-go - events](https://github.com/aws/aws-lambda-go/tree/master/events)
 
+### DynamoDB
+* [dynamo](https://github.com/guregu/dynamo)
+
 ### SAM
 * [aws-sam-golang-example](https://github.com/cpliakas/aws-sam-golang-example)
 * [getting-started-with-aws-sam-cli-and-golang](https://blog.rowanudell.com/getting-started-with-aws-sam-cli-and-golang/)
