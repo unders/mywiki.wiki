@@ -4,6 +4,9 @@
 * [setupi3](https://github.com/bookercodes/setupi3)
 * [Sway](https://swaywm.org/)
 
+### Software
+* [software that rocks](https://suckless.org/rocks/)
+
 ### Firewall
 * [Gufw Firewall](http://gufw.org/)
 
