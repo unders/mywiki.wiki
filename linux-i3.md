@@ -5,4 +5,5 @@
 ## Linux for Windows
 * [i3-windows/](https://www.brianketelsen.com/i3-windows/)
 * [MobaXterm X server and SSH client](https://mobaxterm.mobatek.net/)
+
 I went back to the X Server settings and chose “Windowed Mode: X11 Server constrained to a single window”.
