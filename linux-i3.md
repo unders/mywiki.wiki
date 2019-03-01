@@ -7,4 +7,5 @@
 * [MobaXterm X server and SSH client](https://mobaxterm.mobatek.net/)
 
 I went back to the X Server settings and chose “Windowed Mode: X11 Server constrained to a single window”.
-This article was created in neovim for Linux, running on a zsh shell inside i3 window manager running in a MobaXTerm X Server on a Windows 10 laptop.
+
+This article was created in `neovim` for `Linux`, running on a `zsh` shell inside `i3` window manager running in a `MobaXTerm X Server` on a `Windows 10` laptop.
