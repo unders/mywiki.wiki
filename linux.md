@@ -6,6 +6,7 @@
 
 ### Software
 * [software that rocks](https://suckless.org/rocks/)
+* [ranger](https://ranger.github.io/documentation.html)
 
 ### Firewall
 * [Gufw Firewall](http://gufw.org/)
