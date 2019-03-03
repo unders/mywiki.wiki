@@ -1,6 +1,7 @@
 * [i3-starterpack](https://github.com/addy-dclxvi/i3-starterpack)
 * [Luke's Auto-Rice Bootstrapping Scripts](https://github.com/lukesmithxyz/larbs)
 * [bketelsen/dotfiles](https://github.com/bketelsen/dotfiles)
+* [My dotfiles (deployed by LARBS)](https://github.com/LukeSmithxyz/voidrice)
 
 ## Linux for Windows
 * [i3-windows/](https://www.brianketelsen.com/i3-windows/)
