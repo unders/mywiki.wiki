@@ -51,6 +51,7 @@
 * [youmightnotneedjs](http://youmightnotneedjs.com/)
 
 ### Learn
+* [/neat-stuff-with-html-css](https://medium.com/@itzikpop/neat-stuff-with-html-css-82a29fb8e14f)
 * [presentation/modern-layouts-getting-out-our-ruts](http://jensimmons.com/presentation/modern-layouts-getting-out-our-ruts)
 
 ## Colors
