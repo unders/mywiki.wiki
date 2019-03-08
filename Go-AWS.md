@@ -3,6 +3,7 @@
 * [serverless templates](https://github.com/serverless/serverless/tree/master/lib/plugins/create/templates)
 * [framework-example-golang-lambda-support](https://serverless.com/blog/framework-example-golang-lambda-support/)
 * [aws/aws-lambda-go - events](https://github.com/aws/aws-lambda-go/tree/master/events)
+* [go-programming-model.html](https://docs.aws.amazon.com/lambda/latest/dg/go-programming-model.html)
 
 ### DynamoDB
 * [dynamo](https://github.com/guregu/dynamo)
