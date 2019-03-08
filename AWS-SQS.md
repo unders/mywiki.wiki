@@ -6,6 +6,9 @@
 * [SQS Pricing](https://aws.amazon.com/sqs/pricing/)
 * [configure-aws-sqs-messages-to-trigger-lambda-function](https://cabbagetech.blog/2018/08/09/configure-aws-sqs-messages-to-trigger-lambda-function/)
 
+### Duplication
+* [using-many-consumers-in-sqs-queue](https://stackoverflow.com/questions/37472129/using-many-consumers-in-sqs-queue#38290017)
+
 ### Go
 * [lambda-go-how-to-create-deployment-package](https://docs.aws.amazon.com/lambda/latest/dg/lambda-go-how-to-create-deployment-package.html)
 * [go-programming-model](https://docs.aws.amazon.com/lambda/latest/dg/go-programming-model.html)
