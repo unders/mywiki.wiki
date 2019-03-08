@@ -1,3 +1,6 @@
 * [aws-lambda-sqs-serverless-integration](https://serverless.com/blog/aws-lambda-sqs-serverless-integration/)
 * [aws-lambda-adds-amazon-simple-queue-service-to-supported-event-sources](https://aws.amazon.com/blogs/aws/aws-lambda-adds-amazon-simple-queue-service-to-supported-event-sources/)
 * [API_ReceiveMessage.html](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_ReceiveMessage.html)
+
+### SQS -> Lambda
+* Just as a quick note here, our Lambda function timeout has to be lower than the queue’s visibility timeout in order to create the event mapping from SQS to Lambda.
