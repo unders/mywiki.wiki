@@ -1,1 +1,2 @@
 * [aws-lambda-sqs-serverless-integration](https://serverless.com/blog/aws-lambda-sqs-serverless-integration/)
+* [aws-lambda-adds-amazon-simple-queue-service-to-supported-event-sources](https://aws.amazon.com/blogs/aws/aws-lambda-adds-amazon-simple-queue-service-to-supported-event-sources/)
