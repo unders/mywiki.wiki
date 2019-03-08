@@ -1,0 +1,1 @@
+* [aws-lambda-sqs-serverless-integration](https://serverless.com/blog/aws-lambda-sqs-serverless-integration/)
