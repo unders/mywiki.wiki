@@ -2,10 +2,9 @@
 * [aws-lambda-adds-amazon-simple-queue-service-to-supported-event-sources](https://aws.amazon.com/blogs/aws/aws-lambda-adds-amazon-simple-queue-service-to-supported-event-sources/)
 * [with-sqs-create-package](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs-create-package.html)
 * [Using AWS Lambda with Amazon SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html)
-
-* [API_ReceiveMessage.html]
-(https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_ReceiveMessage.html)
+* [API_ReceiveMessage.html](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_ReceiveMessage.html)
 * [SQS Pricing](https://aws.amazon.com/sqs/pricing/)
+* [configure-aws-sqs-messages-to-trigger-lambda-function](https://cabbagetech.blog/2018/08/09/configure-aws-sqs-messages-to-trigger-lambda-function/)
 
 ### Go
 * [lambda-go-how-to-create-deployment-package](https://docs.aws.amazon.com/lambda/latest/dg/lambda-go-how-to-create-deployment-package.html)
