@@ -7,6 +7,7 @@
 * [configure-aws-sqs-messages-to-trigger-lambda-function](https://cabbagetech.blog/2018/08/09/configure-aws-sqs-messages-to-trigger-lambda-function/)
 * [Simple Queue Service API Reference](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/Welcome.html)
 * [Amazon Simple Queue Service API Reference](https://docs.aws.amazon.com/cli/latest/reference/sqs/index.html)
+* [API_SendMessage](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_SendMessage.html)
 
 ### Duplication
 * [using-many-consumers-in-sqs-queue](https://stackoverflow.com/questions/37472129/using-many-consumers-in-sqs-queue#38290017)
