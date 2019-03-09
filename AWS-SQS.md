@@ -36,3 +36,4 @@
 *  This attribute specifies the limit on bytes that an Amazon SQS message can contain. Set this limit to a value between 1,024 bytes (1 KB), and 262,144 bytes (256 KB)
 * However, there is a 120,000 limit for the number of inflight messages for a standard queue
 * At-Least-Once Delivery – A message is delivered at least once, but occasionally more than one copy of a message is delivered.
+* For example, if the latency from an Amazon EC2-based client to Amazon SQS in the same region averages 20 ms, the maximum throughput from a single thread over a single connection averages 50 TPS.
