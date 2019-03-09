@@ -1,0 +1,1 @@
+* [new-amazon-dynamodb-transactions](https://aws.amazon.com/blogs/aws/new-amazon-dynamodb-transactions/)
