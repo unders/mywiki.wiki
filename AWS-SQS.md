@@ -46,3 +46,10 @@
 * delay queue allows the user to set a default delay on a queue such that delivery of all messages enqueued is postponed for that time duration
 * Each message receives a system-assigned message ID that SQS returns to with the SendMessage response.
 * Consumer should delete the message within the Visibility timeout. If the consumer fails to delete the message before the visibility timeout expires, the message is visible again for other consumers.
+* Pricing adds insult to the injury of performance in these services.
+If we wanted to scale this application to 1 million messages a second,
+the SQS request rate alone would cost $1,584 per hour. Note that this
+does not account for the Lambda execution costs. T
+
+### Papers
+* [p119-hellerstein-cidr19](http://cidrdb.org/cidr2019/papers/p119-hellerstein-cidr19.pdf)
