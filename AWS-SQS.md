@@ -9,6 +9,7 @@
 * [Amazon Simple Queue Service API Reference](https://docs.aws.amazon.com/cli/latest/reference/sqs/index.html)
 * [API_SendMessage](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_SendMessage.html)
 * [CommonErrors.html](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/CommonErrors.html)
+* [sqs-client-side-buffering-request-batching](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-client-side-buffering-request-batching.html)
 
 ### Duplication
 * [using-many-consumers-in-sqs-queue](https://stackoverflow.com/questions/37472129/using-many-consumers-in-sqs-queue#38290017)
