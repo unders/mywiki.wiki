@@ -12,6 +12,7 @@
 * [sqs-client-side-buffering-request-batching](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-client-side-buffering-request-batching.html)
 * [FAQ](https://aws.amazon.com/sqs/faqs/)
 * [sqs-server-side-encryption](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-server-side-encryption.html)
+* [amazon-sqs-java-extended-client-lib](https://github.com/awslabs/amazon-sqs-java-extended-client-lib)
 
 ### Duplication
 * [using-many-consumers-in-sqs-queue](https://stackoverflow.com/questions/37472129/using-many-consumers-in-sqs-queue#38290017)
