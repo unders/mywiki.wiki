@@ -39,3 +39,4 @@
 * For example, if the latency from an Amazon EC2-based client to Amazon SQS in the same region averages 20 ms, the maximum throughput from a single thread over a single connection averages 50 TPS.
 * For example, by default, instances of the AWS SDK for Java AmazonSQSClient class maintain at most 50 connections to Amazon SQS.
 * Batching performs more work during each round trip to the service (for example, when you send multiple messages with a single SendMessageBatch request). 
+* Because ReceiveMessage can process 10 messages at a time, there is no ReceiveMessageBatch action.
