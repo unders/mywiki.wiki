@@ -24,3 +24,4 @@
 * Standard queues provide at-least-once delivery, which means that each message is delivered at least once.
 *  By grouping messages into batches, you can reduce your Amazon SQS costs.
 * Instead of trying to process failing messages until they expire, it is better to move them to a dead-letter queue after a few processing attempts.
+* Typical latencies for SendMessage, ReceiveMessage, and DeleteMessage API requests are in the tens or low hundreds of milliseconds.
