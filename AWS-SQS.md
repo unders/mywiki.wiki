@@ -17,6 +17,7 @@
 * [sqs-how-it-works](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-how-it-works.html)
 * [sqs-s3-messages](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-s3-messages.html)
 * [sqs-throughput-horizontal-scaling-and-batching](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-throughput-horizontal-scaling-and-batching.html)
+* [aws-sqs-simple-queue-service](https://mylearningsonline.com/aws-services/aws-sqs-simple-queue-service/)
 
 ### Duplication
 * [using-many-consumers-in-sqs-queue](https://stackoverflow.com/questions/37472129/using-many-consumers-in-sqs-queue#38290017)
