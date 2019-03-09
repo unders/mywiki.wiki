@@ -43,3 +43,4 @@
 * Because each round trip carries more work, batch requests make more efficient use of threads and connections, improving throughput.
 * You can use batched Amazon SQS actions to send, receive, or delete up to 10 messages at a time. Because Amazon SQS charges by the request, batching can substantially reduce your costs.
 * delay queue allows the user to set a default delay on a queue such that delivery of all messages enqueued is postponed for that time duration
+* Each message receives a system-assigned message ID that SQS returns to with the SendMessage response.
