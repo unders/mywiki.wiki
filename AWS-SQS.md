@@ -41,3 +41,4 @@
 * Batching performs more work during each round trip to the service (for example, when you send multiple messages with a single SendMessageBatch request). 
 * Because ReceiveMessage can process 10 messages at a time, there is no ReceiveMessageBatch action.
 * Because each round trip carries more work, batch requests make more efficient use of threads and connections, improving throughput.
+* You can use batched Amazon SQS actions to send, receive, or delete up to 10 messages at a time. Because Amazon SQS charges by the request, batching can substantially reduce your costs.
