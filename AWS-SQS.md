@@ -16,3 +16,4 @@
 ### SQS -> Lambda
 * Just as a quick note here, our Lambda function timeout has to be lower than the queue’s visibility timeout in order to create the event mapping from SQS to Lambda.
 * Standard queues provide at-least-once delivery, which means that each message is delivered at least once.
+*  By grouping messages into batches, you can reduce your Amazon SQS costs.
