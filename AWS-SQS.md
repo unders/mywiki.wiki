@@ -40,3 +40,4 @@
 * For example, by default, instances of the AWS SDK for Java AmazonSQSClient class maintain at most 50 connections to Amazon SQS.
 * Batching performs more work during each round trip to the service (for example, when you send multiple messages with a single SendMessageBatch request). 
 * Because ReceiveMessage can process 10 messages at a time, there is no ReceiveMessageBatch action.
+* Because each round trip carries more work, batch requests make more efficient use of threads and connections, improving throughput.
