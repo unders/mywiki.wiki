@@ -54,3 +54,4 @@ does not account for the Lambda execution costs. T
 ### Papers
 * [p119-hellerstein-cidr19](http://cidrdb.org/cidr2019/papers/p119-hellerstein-cidr19.pdf)
 * [2019/02/goodbye-docker-and-thanks-for-all-fish](https://technodrone.blogspot.com/2019/02/goodbye-docker-and-thanks-for-all-fish.html)
+* [azure-container-service-will-retire-on-january-31-2020](https://azure.microsoft.com/en-us/updates/azure-container-service-will-retire-on-january-31-2020/)
