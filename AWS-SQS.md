@@ -62,3 +62,6 @@ does not account for the Lambda execution costs. T
 * [KUBERNETES ENGINE](https://cloud.google.com/kubernetes-engine/)
 * [Amazon Elastic Container Service for Kubernetes (Amazon EKS)](https://aws.amazon.com/eks/)
 * [Alibabacloud - kubernetes](https://www.alibabacloud.com/product/kubernetes)
+
+### Cloud Agnostic
+* [gcdk-whats-new-in-march-2019](https://blog.golang.org/gcdk-whats-new-in-march-2019)
