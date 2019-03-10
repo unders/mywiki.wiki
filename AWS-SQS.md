@@ -66,3 +66,4 @@ does not account for the Lambda execution costs. T
 ### Cloud Agnostic
 * [gcdk-whats-new-in-march-2019](https://blog.golang.org/gcdk-whats-new-in-march-2019)
 * [samples/guestbook](https://github.com/google/go-cloud/tree/master/samples/guestbook)
+* [Building Go Applications for the Open Cloud (Cloud Next '18)](https://www.youtube.com/watch?v=_2ZwhvIkgek)
