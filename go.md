@@ -33,6 +33,7 @@
 * [go-proxies/](https://roberto.selbach.ca/go-proxies/)
 
 ### Libs
+* [go-asciibot](https://github.com/mattes/go-asciibot)
 * [saltpack](https://github.com/keybase/saltpack)
 * [bine Go Tor lib](https://github.com/cretz/bine)
 * [asciigraph](https://github.com/guptarohit/asciigraph)
