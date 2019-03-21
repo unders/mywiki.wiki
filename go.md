@@ -132,6 +132,7 @@
 * [go-web-development](https://kev.inburke.com/kevin/go-web-development/)
 
 ### Desktop
+* [Fyne](https://fyne.io/#features)
 * [webview](https://github.com/zserge/webview)
 * [go-astilectron](https://github.com/asticode/go-astilectron)
 * [alexflint/gallium](https://github.com/alexflint/gallium)
