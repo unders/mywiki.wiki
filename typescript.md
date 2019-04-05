@@ -1,4 +1,5 @@
 ### Release
+* [announcing-typescript-3-4](https://devblogs.microsoft.com/typescript/announcing-typescript-3-4/)
 * [2018/01/31/announcing-typescript-2-7](https://blogs.msdn.microsoft.com/typescript/2018/01/31/announcing-typescript-2-7/)
 
 ### Doc
