@@ -16,6 +16,7 @@ xxx
 
 #### Articles
 * [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
+* [go-dependency-injection-with-wire](https://blog.drewolson.org/go-dependency-injection-with-wire)
 
 #### Mail
 * [Hermes - generates clean, responsive HTML e-mails](https://github.com/matcornic/hermes)
