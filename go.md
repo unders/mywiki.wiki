@@ -32,6 +32,9 @@
 * [using-go-modules-with-vendor-support-on-travis-ci](https://arslan.io/2018/08/26/using-go-modules-with-vendor-support-on-travis-ci/)
 * [go-proxies/](https://roberto.selbach.ca/go-proxies/)
 
+### Wire
+* [go-dependency-injection-with-wire](https://blog.drewolson.org/go-dependency-injection-with-wire)
+
 ### Libs
 * [nlopes/slack](https://github.com/nlopes/slack)
 * [go-asciibot](https://github.com/mattes/go-asciibot)
