@@ -16,6 +16,7 @@
 * [master/doc/health-checking.md](https://github.com/grpc/grpc/blob/master/doc/health-checking.md)
 
 ## Go
+* [grpc/grpc-go](https://github.com/grpc/grpc-go)
 * [2016/05/24/practical-golang-using-protobuffs](https://jacobmartins.com/2016/05/24/practical-golang-using-protobuffs/)
 
 ## Tutorial
