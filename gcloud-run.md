@@ -9,6 +9,9 @@
 ### CI/CD
 * [continuous-deployment](https://cloud.google.com/run/docs/continuous-deployment)
 
+### Locally
+* [testing/local](https://cloud.google.com/run/docs/testing/local)
+
 ### Logs
 * [logging#container-logs](https://cloud.google.com/run/docs/logging#container-logs)
 
