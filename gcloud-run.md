@@ -3,8 +3,11 @@
 ### Firebase
 * [Doc hosting/cloud-run](https://firebase.google.com/docs/hosting/cloud-run)
 
-## GCP Services
+### GCP Services
 * [using-gcp-services](https://cloud.google.com/run/docs/using-gcp-services)
+
+### CI/CD
+* [continuous-deployment](https://cloud.google.com/run/docs/continuous-deployment)
 
 ### Logs
 * [logging#container-logs](https://cloud.google.com/run/docs/logging#container-logs)
