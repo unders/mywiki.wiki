@@ -5,6 +5,7 @@
 
 ### GCP Services
 * [using-gcp-services](https://cloud.google.com/run/docs/using-gcp-services)
+* [tutorials/pubsub#run_pubsub_dockerfile-go](https://cloud.google.com/run/docs/tutorials/pubsub#run_pubsub_dockerfile-go)
 
 ### CI/CD
 * [continuous-deployment](https://cloud.google.com/run/docs/continuous-deployment)
