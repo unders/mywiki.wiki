@@ -16,4 +16,5 @@ All exceptions that include a stack trace in Stackdriver Error Reporting-support
 
 ### Void
 * [Tips](https://cloud.google.com/run/docs/tips)
+* [Quotas](https://cloud.google.com/run/quotas)
 * [Pricing](https://cloud.google.com/run/pricing)
