@@ -3,6 +3,9 @@
 ### Firebase
 * [Doc hosting/cloud-run](https://firebase.google.com/docs/hosting/cloud-run)
 
+### Logs
+* [logging#container-logs](https://cloud.google.com/run/docs/logging#container-logs)
+
 ### Error
 All exceptions that include a stack trace in Stackdriver Error Reporting-supported languages, and that are sent to stdout, stderr, or to other logs, are automatically visible.
 * [docs/error-reporting](https://cloud.google.com/run/docs/error-reporting)
