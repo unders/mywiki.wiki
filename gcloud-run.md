@@ -7,6 +7,9 @@
 All exceptions that include a stack trace in Stackdriver Error Reporting-supported languages, and that are sent to stdout, stderr, or to other logs, are automatically visible.
 * [docs/error-reporting](https://cloud.google.com/run/docs/error-reporting)
 
+### Performance
+* [run_tips_global_scope-go](https://cloud.google.com/run/docs/tips#run_tips_global_scope-go)
+
 
 ### Concurrency
 * [configuring/concurrency](https://cloud.google.com/run/docs/configuring/concurrency)
