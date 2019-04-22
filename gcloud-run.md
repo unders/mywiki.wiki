@@ -1,4 +1,5 @@
-
+### FAQ
+* [cloud-run-faq](https://github.com/ahmetb/cloud-run-faq)
 
 ### Firebase
 * [Doc hosting/cloud-run](https://firebase.google.com/docs/hosting/cloud-run)
