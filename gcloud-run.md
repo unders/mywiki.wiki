@@ -14,6 +14,10 @@
 ### CI/CD
 * [continuous-deployment](https://cloud.google.com/run/docs/continuous-deployment)
 
+### Scheduling
+* [scheduling-firebase-cloud-functions-with-cloud-scheduler](https://medium.com/@pascalluther/scheduling-firebase-cloud-functions-with-cloud-scheduler-b5ec22ace683)
+* [cron-cloud-functions-for-firebase](https://medium.com/@jthegedus/cron-cloud-functions-for-firebase-724728b1683a)
+
 ### Locally
 * [testing/local](https://cloud.google.com/run/docs/testing/local)
 
