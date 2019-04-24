@@ -1,0 +1,1 @@
+* [payments/checkout - new version](hhttps://stripe.com/docs/payments/checkout)
