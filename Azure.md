@@ -1,0 +1,1 @@
+* [announcing-the-azure-functions-premium-plan-for-enterprise-serverless-workloads](https://azure.microsoft.com/en-us/blog/announcing-the-azure-functions-premium-plan-for-enterprise-serverless-workloads/)
