@@ -1,1 +1,1 @@
-* [payments/checkout - new version](hhttps://stripe.com/docs/payments/checkout)
+* [payments/checkout - new version](https://stripe.com/docs/payments/checkout)
