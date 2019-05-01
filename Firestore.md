@@ -12,6 +12,7 @@
 ### Other
 * [distributed counters](https://firebase.google.com/docs/firestore/solutions/counters)
 * [2019/03/increment-server-side-cloud-firestore](https://firebase.googleblog.com/2019/03/increment-server-side-cloud-firestore.html)
+* [firebase-gcloud-relationship](https://firebase.google.com/docs/projects/learn-more#firebase-cloud-relationship)
 * [expanding-the-cloud-firestore-beta-to-more-users](https://cloud.google.com/blog/products/gcp/expanding-the-cloud-firestore-beta-to-more-users)
 * [GCP - firestore docs](https://cloud.google.com/firestore/)
 * [gcp/expanding-the-cloud-firestore-beta-to-more-users](https://cloud.google.com/blog/products/gcp/expanding-the-cloud-firestore-beta-to-more-users)
