@@ -5,6 +5,9 @@
 * [stackoverflow](https://stackoverflow.com/questions/tagged/google-cloud-firestore+firebase)
 * [support](https://firebase.google.com/support/)
 
+### Video
+* [Building Amazing Apps With Cloud Firestore](https://cloud.withgoogle.com/next/sf/sessions?session=DBS305)
+
 ### Cloud run
 * [hosting/cloud-run](https://firebase.google.com/docs/hosting/cloud-run)
 * [2019/04/firebase-hosting-and-cloud-run](https://firebase.googleblog.com/2019/04/firebase-hosting-and-cloud-run.html)
