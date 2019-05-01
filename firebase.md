@@ -1,3 +1,6 @@
+### Code
+* [firebase/quickstart-js](https://github.com/firebase/quickstart-js)
+
 ### TypeScript
 * [how-to-use-puppeteer-on-firebase-cloud-functions](https://angularfirebase.com/lessons/how-to-use-puppeteer-on-firebase-cloud-functions/)
 * [2018/01/why-you-should-use-typescript-for](https://firebase.googleblog.com/2018/01/why-you-should-use-typescript-for.html)
