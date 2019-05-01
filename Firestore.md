@@ -3,6 +3,7 @@
 
 ### Support
 * [stackoverflow](https://stackoverflow.com/questions/tagged/google-cloud-firestore+firebase)
+* [support](https://firebase.google.com/support/)
 
 ### Other
 * [2019/03/increment-server-side-cloud-firestore](https://firebase.googleblog.com/2019/03/increment-server-side-cloud-firestore.html)
