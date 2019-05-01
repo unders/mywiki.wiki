@@ -6,6 +6,7 @@
 * [support](https://firebase.google.com/support/)
 
 ### Cloud run
+* [hosting/cloud-run](https://firebase.google.com/docs/hosting/cloud-run)
 * [2019/04/firebase-hosting-and-cloud-run](https://firebase.googleblog.com/2019/04/firebase-hosting-and-cloud-run.html)
 
 ### Other
