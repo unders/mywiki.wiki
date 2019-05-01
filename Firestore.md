@@ -5,6 +5,9 @@
 * [stackoverflow](https://stackoverflow.com/questions/tagged/google-cloud-firestore+firebase)
 * [support](https://firebase.google.com/support/)
 
+### Cloud run
+* [2019/04/firebase-hosting-and-cloud-run](https://firebase.googleblog.com/2019/04/firebase-hosting-and-cloud-run.html)
+
 ### Other
 * [distributed counters](https://firebase.google.com/docs/firestore/solutions/counters)
 * [2019/03/increment-server-side-cloud-firestore](https://firebase.googleblog.com/2019/03/increment-server-side-cloud-firestore.html)
