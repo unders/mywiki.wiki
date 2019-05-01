@@ -6,8 +6,12 @@
 * [support](https://firebase.google.com/support/)
 
 ### Other
+* [distributed counters](https://firebase.google.com/docs/firestore/solutions/counters)
 * [2019/03/increment-server-side-cloud-firestore](https://firebase.googleblog.com/2019/03/increment-server-side-cloud-firestore.html)
 * [expanding-the-cloud-firestore-beta-to-more-users](https://cloud.google.com/blog/products/gcp/expanding-the-cloud-firestore-beta-to-more-users)
 * [GCP - firestore docs](https://cloud.google.com/firestore/)
 * [gcp/expanding-the-cloud-firestore-beta-to-more-users](https://cloud.google.com/blog/products/gcp/expanding-the-cloud-firestore-beta-to-more-users)
 * [firebase-firestore-unique-constraints](https://medium.com/@jqualls/firebase-firestore-unique-constraints-d0673b7a4952)
+
+### Limits
+ * 1 QPS
