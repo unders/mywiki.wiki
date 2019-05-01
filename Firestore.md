@@ -23,3 +23,4 @@
 
 ### Limits
  * 1 QPS
+ * London & frankfurt
