@@ -1,3 +1,6 @@
+### Code
+* [GoogleChromeLabs/squoosh/](https://github.com/GoogleChromeLabs/squoosh/)
+
 ### Checklist
 * [progressive-web-apps/checklist](https://developers.google.com/web/progressive-web-apps/checklist)
 
