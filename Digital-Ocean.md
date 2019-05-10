@@ -4,7 +4,7 @@
 ### CDN / Spaces
 * [custom-subdomains-for-spaces-cdn-endpoints/](https://blog.digitalocean.com/custom-subdomains-for-spaces-cdn-endpoints/)
 
-[spaces-now-includes-cdn](https://blog.digitalocean.com/spaces-now-includes-cdn/)
+* [spaces-now-includes-cdn](https://blog.digitalocean.com/spaces-now-includes-cdn/)
 * [rolling-your-own-cdn-build-a-3-continent-cdn-for-25-in-1-hour](http://www.scalescale.com/rolling-your-own-cdn-build-a-3-continent-cdn-for-25-in-1-hour/)
 
 ### K8s
