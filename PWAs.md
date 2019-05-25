@@ -1,3 +1,6 @@
+### Playlist
+* [Why build PWAs](https://www.youtube.com/playlist?list=PLNYkxOF6rcIAvsHlT44x-Kve2lG8CrDip)
+
 ### Code
 * [GoogleChromeLabs/squoosh/](https://github.com/GoogleChromeLabs/squoosh/)
 
