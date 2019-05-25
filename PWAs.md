@@ -11,6 +11,9 @@
 * [progressive-web-apps/desktop](https://developers.google.com/web/progressive-web-apps/desktop)
 * [goodbye-electron-hello-desktop-pwas](https://medium.com/dailyjs/goodbye-electron-hello-desktop-pwas-f316b8f39882)
 
+### IOS
+* [Configuring Web Applications](https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
+
 ### Web
 * [progressive-web-apps](https://developers.google.com/web/progressive-web-apps/)
 
