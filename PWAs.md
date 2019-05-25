@@ -26,8 +26,13 @@
 * [web/tools/lighthouse/](https://developers.google.com/web/tools/lighthouse/)
 * [Puppeteer](https://pptr.dev/)
 
+
 ### Tutorial
 * [codelabs/your-first-pwapp/](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/)
+
+### Research papers
+* [An Analysis of Progressive Web App
+Features When the Means of Web Access is not a Web Browser](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/94181cd63583b60835d2db9869d9a194bab308ed.pdf)
 
 ### Videos
 * [Progressive Web App Summit 2016](https://www.youtube.com/playlist?list=PLNYkxOF6rcIAWWNR_Q6eLPhsyx6VvYjVb)
