@@ -12,6 +12,7 @@
 * [progressive-web-apps](https://developers.google.com/web/progressive-web-apps/)
 
 ### Tools
+* [pwacompat](https://github.com/GoogleChromeLabs/pwacompat)
 * [web.dev](https://web.dev/)
 * [chrome-devtools](https://developers.google.com/web/tools/chrome-devtools/)
 * [Workbox](https://workboxjs.org/)
