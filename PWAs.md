@@ -14,6 +14,7 @@
 ### IOS
 * [Configuring Web Applications](https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
 * [About Apple URL Schemes](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/Introduction/Introduction.html#//apple_ref/doc/uid/TP40007899)
+* [progressive-web-app-progress-in-ios-12-2-beta-1-build](https://medium.com/dev-channel/progressive-web-app-progress-in-ios-12-2-beta-1-build-16e5181f-a18cd05ca361)
 
 ### Web
 * [progressive-web-apps](https://developers.google.com/web/progressive-web-apps/)
