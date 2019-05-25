@@ -13,6 +13,7 @@
 
 ### IOS
 * [Configuring Web Applications](https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
+* [About Apple URL Schemes](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/Introduction/Introduction.html#//apple_ref/doc/uid/TP40007899)
 
 ### Web
 * [progressive-web-apps](https://developers.google.com/web/progressive-web-apps/)
