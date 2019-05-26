@@ -15,6 +15,7 @@
 
 #### Blog
 * [logical-fallacies-in-programming/](https://artur-martsinkovskyi.github.io/2018/logical-fallacies-in-programming/)
+* [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com/)
 * [signalvnoise](https://m.signalvnoise.com/)
 * [Native - Photos](https://native-demo.squarespace.com/)
 * [Hugo Creative Portfolio Theme](https://themes.gohugo.io/theme/hugo-creative-portfolio-theme)
