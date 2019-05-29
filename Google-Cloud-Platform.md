@@ -1,6 +1,9 @@
 ### Which Platform?
 * [2017/07/choosing-the-right-compute-option-in-GCP-a-decision-tree](https://cloudplatform.googleblog.com/2017/07/choosing-the-right-compute-option-in-GCP-a-decision-tree.html)
 
+### Overview
+* [building-the-cloud-native-future-at-google-cloud](https://cloud.google.com/blog/products/containers-kubernetes/building-the-cloud-native-future-at-google-cloud)
+
 ### Tutorials
 * [cloud-encrypt-with-kms](https://codelabs.developers.google.com/codelabs/cloud-encrypt-with-kms/index.html?index=..%2F..%2Findex#0)
 * [KMS -customer-managed-encryption](https://cloud.google.com/compute/docs/disks/customer-managed-encryption?hl=en/)
