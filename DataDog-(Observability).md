@@ -26,6 +26,7 @@
 * [2018/03/how-google-uses-opencensus-internally](https://opensource.googleblog.com/2018/03/how-google-uses-opencensus-internally.html)
 * [projects/list/cloud](https://opensource.google.com/projects/list/cloud)
 * [exporters](https://opencensus.io/exporters/supported-exporters/go/)
+* [integrations/google_cloud/](https://opencensus.io/integrations/google_cloud/)
 
 ### Video
 * [Visualizing Distributed Systems with Statemaps - Bryan Cantrill, Joyent](https://www.youtube.com/watch?v=U4E0QxzswQc&feature=youtu.be)
