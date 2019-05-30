@@ -1,6 +1,11 @@
 ### Challanges
 * [yuri-shkuro-on-observability-challenges-in-microservices-and-cloud-native-applications](https://hub.packtpub.com/yuri-shkuro-on-observability-challenges-in-microservices-and-cloud-native-applications/)
+##### Metrics
+It goes like this: “Once upon a time…something bad happened. The end.” How do you like this story? 
 
+Metrics, or stats, are numerical measures recorded by the application, such as counters, gauges, or timers. Metrics are very cheap to collect, since numeric values can be easily aggregated to reduce the overhead of transmitting that data to the monitoring system. They are also fairly accurate, which is why they are very useful for the actual monitoring (as the dictionary defines it) and alerting.
+
+Yet the same capacity for aggregation is what makes metrics ill-suited for explaining the pathological behavior of the application. **By aggregating data, we are throwing away all the context we had about the individual transactions**.
 
 ### Tracing
 * [opentracing](https://opentracing.io/)
