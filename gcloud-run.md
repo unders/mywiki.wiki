@@ -36,6 +36,9 @@ All exceptions that include a stack trace in Stackdriver Error Reporting-support
 ### Concurrency
 * [configuring/concurrency](https://cloud.google.com/run/docs/configuring/concurrency)
 
+### Video
+* [Run Containers on GCP's Serverless Infrastructure (Cloud Next '19)](https://www.youtube.com/watch?time_continue=12&v=xVuuvZkYiNM)
+
 ### Void
 * [API](https://cloud.google.com/run/docs/reference/rest/)
 * [Tips](https://cloud.google.com/run/docs/tips)
