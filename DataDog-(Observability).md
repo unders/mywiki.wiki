@@ -5,6 +5,9 @@
 * [opentracing](https://opentracing.io/)
 
 
+### DataDog
+* [instrument-opencensus-opentracing-and-openmetrics](https://www.datadoghq.com/blog/instrument-opencensus-opentracing-and-openmetrics/)
+
 ### Books
 * [mastering-distributed-tracing](https://www.packtpub.com/networking-and-servers/mastering-distributed-tracing)
 
