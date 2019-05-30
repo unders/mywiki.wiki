@@ -1,6 +1,9 @@
 ### Tracing
 * [opentracing](https://opentracing.io/)
 
+### Opentracing
+* [Go code example](https://github.com/opentracing-contrib/examples/blob/master/go/trivial.go)
+
 ### Opencensus
 * [instrument-opencensus-opentracing-and-openmetrics/](https://www.datadoghq.com/blog/instrument-opencensus-opentracing-and-openmetrics/)
 * [2018/03/how-google-uses-opencensus-internally](https://opensource.googleblog.com/2018/03/how-google-uses-opencensus-internally.html)
