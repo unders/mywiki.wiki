@@ -7,6 +7,7 @@
 
 ### DataDog
 * [instrument-opencensus-opentracing-and-openmetrics](https://www.datadoghq.com/blog/instrument-opencensus-opentracing-and-openmetrics/)
+* [trace_sampling_and_storage](https://docs.datadoghq.com/tracing/guide/trace_sampling_and_storage/)
 
 ### Books
 * [mastering-distributed-tracing](https://www.packtpub.com/networking-and-servers/mastering-distributed-tracing)
