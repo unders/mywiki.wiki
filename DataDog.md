@@ -1,3 +1,7 @@
+### Challanges
+* [yuri-shkuro-on-observability-challenges-in-microservices-and-cloud-native-applications](https://hub.packtpub.com/yuri-shkuro-on-observability-challenges-in-microservices-and-cloud-native-applications/)
+
+
 ### Tracing
 * [opentracing](https://opentracing.io/)
 
