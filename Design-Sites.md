@@ -14,6 +14,7 @@
 * [mideastshuffle](https://mideastshuffle.com/)
 
 #### Blog
+* [2019-mastering-distributed-tracing](https://www.shkuro.com/books/2019-mastering-distributed-tracing/)
 * [logical-fallacies-in-programming/](https://artur-martsinkovskyi.github.io/2018/logical-fallacies-in-programming/)
 * [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com/)
 * [signalvnoise](https://m.signalvnoise.com/)
