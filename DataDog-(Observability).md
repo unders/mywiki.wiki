@@ -16,6 +16,7 @@
 * [Go code example](https://github.com/opentracing-contrib/examples/blob/master/go/trivial.go)
 * [Tracing for Go stdlib](https://github.com/opentracing-contrib/go-stdlib)
 * [take-opentracing-for-a-hotrod-ride-f6e3141f7941](https://medium.com/opentracing/take-opentracing-for-a-hotrod-ride-f6e3141f7941)
+* [supported-tracers](https://opentracing.io/docs/supported-tracers/)
 
 ### Opencensus
 * [instrument-opencensus-opentracing-and-openmetrics/](https://www.datadoghq.com/blog/instrument-opencensus-opentracing-and-openmetrics/)
