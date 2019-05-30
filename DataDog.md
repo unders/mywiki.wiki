@@ -1,6 +1,9 @@
 ### Tracing
 * [opentracing](https://opentracing.io/)
 
+### Books
+* [mastering-distributed-tracing](https://www.packtpub.com/networking-and-servers/mastering-distributed-tracing)
+
 ### Opentracing
 * [specification](https://opentracing.io/specification/)
 * [Go code example](https://github.com/opentracing-contrib/examples/blob/master/go/trivial.go)
