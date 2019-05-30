@@ -2,6 +2,7 @@
 * [opentracing](https://opentracing.io/)
 
 ### Opentracing
+* [specification](https://opentracing.io/specification/)
 * [Go code example](https://github.com/opentracing-contrib/examples/blob/master/go/trivial.go)
 * [Tracing for Go stdlib](https://github.com/opentracing-contrib/go-stdlib)
 
