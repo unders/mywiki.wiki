@@ -7,6 +7,9 @@ Metrics, or stats, are numerical measures recorded by the application, such as c
 
 Yet the same capacity for aggregation is what makes metrics ill-suited for explaining the pathological behavior of the application. **By aggregating data, we are throwing away all the context we had about the individual transactions**.
 
+##### Logs
+In order to reconstruct the flight of the request from the many log streams, we need powerful logs aggregation technology and a **distributed context propagation capability** to tag all those logs in different processes with a **unique request id** that we can use to stitch those requests together. **We might as well be using the real distributed tracing infrastructure at this point!** Yet even after tagging the logs with a unique request id, we still cannot assemble them into an accurate sequence, because the timestamps from different servers are generally not comparable due to clock skews.
+
 ### Tracing
 * [opentracing](https://opentracing.io/)
 
