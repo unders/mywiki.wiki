@@ -17,4 +17,4 @@
 * [cryptopasta](https://github.com/gtank/cryptopasta)
 
 ### Video
-* [](https://www.youtube.com/watch?v=9e2gRtzemGo)
+* [Going Secure with Go - GopherCon SG 2019](https://www.youtube.com/watch?v=9e2gRtzemGo)
