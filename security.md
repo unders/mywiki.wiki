@@ -1,3 +1,7 @@
+### Kali Linux
+* [Kali - Advanced Penetration Testing Distribution](https://www.kali.org/)
+
+
 ### HTTPS
 * [mkcert - mkcert is a simple tool for making locally-trusted development certificates.](https://github.com/FiloSottile/mkcert)
 [mkcert-valid-https-certificates-for-localhost](https://blog.filippo.io/mkcert-valid-https-certificates-for-localhost/)
