@@ -15,6 +15,7 @@
 
 ### Mail
 * [sendgrid-email-automation-with-google-firestore-functions](https://medium.com/google-cloud/sendgrid-email-automation-with-google-firestore-functions-30afcf7ac7aa?__s=eichnfa2q6pxdzxpkpdu)
+* [generating-email-action-links-with-the-firebase-admin-sdk](https://medium.com/firebase-developers/generating-email-action-links-with-the-firebase-admin-sdk-4b9d5e2cf914)
 
 ### Redux / React
 * [Redux server rendering](http://redux.js.org/docs/recipes/ServerRendering.html)
