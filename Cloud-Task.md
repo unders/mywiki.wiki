@@ -1,1 +1,2 @@
 * [cloud-tasks-for-every-http-target](https://medium.com/google-cloud/cloud-tasks-for-every-http-target-7f057c122957)
+* [automatic-oidc-using-cloud-scheduler-tasks-and-pubsub-to-make-authenticated-calls-to-cloud-run](https://medium.com/google-cloud/automatic-oidc-using-cloud-scheduler-tasks-and-pubsub-to-make-authenticated-calls-to-cloud-run-de9e7e9cec3f)
