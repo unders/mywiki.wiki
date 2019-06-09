@@ -5,6 +5,9 @@
 ### YouTube Tools
 * [tubertools](http://tubertools.com/)
 
+### Ipad pro
+* [iPad Pro — A new way to host your own podcast — Apple](https://www.youtube.com/watch?v=lStdWKDZuWI)
+
 ### Bossjock for Ipad
 * [Audio Technica ATR 2100 USB mic into Bossjock podcast app for iOS](https://www.youtube.com/watch?v=B9yc1CN1fxE)
 
