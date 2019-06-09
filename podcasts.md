@@ -9,6 +9,7 @@
 * [iPad Pro — A new way to host your own podcast — Apple](https://www.youtube.com/watch?v=lStdWKDZuWI)
 * [How to Mobile Podcast with the Zoom H6 on an iPad](https://www.youtube.com/watch?v=N9OaWQ1vIoU)
 * [Anchor iPad App Released - A New Way to Make Podcasts with Ease!](https://www.youtube.com/watch?v=dmXfSsqeWk4)
+* [The Ultimate Travel Podcast Setup](https://www.youtube.com/watch?v=qOJLbc0R3wI)
 
 ### Bossjock for Ipad
 * [Audio Technica ATR 2100 USB mic into Bossjock podcast app for iOS](https://www.youtube.com/watch?v=B9yc1CN1fxE)
