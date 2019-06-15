@@ -42,6 +42,7 @@ xxx
 ## Performance
 
 #### Articles
+* [Architecting Mobile Web Apps (Google I/O'19) (Initial HTML page)](https://youtu.be/NwY6jkohseg?t=744)
 * [2018/08/web-performance-made-easy](https://developers.google.com/web/updates/2018/08/web-performance-made-easy)
 
 #### Tools
