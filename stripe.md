@@ -1,1 +1,8 @@
+
+
+## Firebase
+* [Code example](https://github.com/firebase/functions-samples/blob/Node-8/stripe/functions/index.js#L61-L78)
+* [go-serverless-manage-payments-in-your-apps-with-cloud-functions-for-firebase](https://medium.com/firebase-developers/go-serverless-manage-payments-in-your-apps-with-cloud-functions-for-firebase-3528cfad770)
+
+## link
 * [payments/checkout - new version](https://stripe.com/docs/payments/checkout)
