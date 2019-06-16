@@ -1,6 +1,10 @@
 ### Security rules
 * [protobuf-rules-gen](https://github.com/FirebaseExtended/protobuf-rules-gen)
 * [security/test-rules-emulator](https://firebase.google.com/docs/firestore/security/test-rules-emulator)
+* [Controlling Data Access Using Firebase Auth Custom Claims (Firecasts)](https://www.youtube.com/watch?v=3hj_r_N0qMs)
+* [How to Build a Secure App in Firebase (Firebase Pro Series)](https://www.youtube.com/watch?v=oFlHzF5U-HA)
+* [solutions/role-based-access](https://firebase.google.com/docs/firestore/solutions/role-based-access)
+
 
 ### DataModel
 * [firestore-data-model](https://medium.com/@serverlessguru/firestore-data-model-817ea99bf323)
