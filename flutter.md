@@ -1,5 +1,6 @@
 ### Web
 * [flutter.dev/web](https://flutter.dev/web)
+* [Flutter for web samples](https://flutter.github.io/samples/)
 
 ### Payment
 * https://squareup.com/us/en/flutter
