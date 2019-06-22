@@ -1,0 +1,1 @@
+* [wsl-2-is-now-available-in-windows-insiders](https://devblogs.microsoft.com/commandline/wsl-2-is-now-available-in-windows-insiders/)
