@@ -8,6 +8,9 @@
 ### Firebase
 * [Doc hosting/cloud-run](https://firebase.google.com/docs/hosting/cloud-run)
 
+### Cloud Storage
+* [storage/docs/pubsub-notifications](https://cloud.google.com/storage/docs/pubsub-notifications)
+
 ### Static site
 * [static site - put it behind firebase](https://medium.com/@maurycek/how-to-run-a-static-site-on-google-cloud-run-345713ca4b40)
 
