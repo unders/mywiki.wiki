@@ -2,6 +2,9 @@
 * [cloud-run-faq](https://github.com/ahmetb/cloud-run-faq)
 * [cloud-run-bringing-serverless-to-containers](https://cloud.google.com/blog/products/serverless/cloud-run-bringing-serverless-to-containers)
 
+### Articles
+* [3-cool-cloud-run-features-that-developers-love-and-that-you-will-too](https://cloud.google.com/blog/products/serverless/3-cool-cloud-run-features-that-developers-love-and-that-you-will-too)
+
 ### Firebase
 * [Doc hosting/cloud-run](https://firebase.google.com/docs/hosting/cloud-run)
 
