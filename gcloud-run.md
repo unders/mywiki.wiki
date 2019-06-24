@@ -6,7 +6,7 @@
 * [Doc hosting/cloud-run](https://firebase.google.com/docs/hosting/cloud-run)
 
 ### Static site
-*[static site - put it behind firebase](https://medium.com/@maurycek/how-to-run-a-static-site-on-google-cloud-run-345713ca4b40)
+* [static site - put it behind firebase](https://medium.com/@maurycek/how-to-run-a-static-site-on-google-cloud-run-345713ca4b40)
 
 ### GCP Services
 * [using-gcp-services](https://cloud.google.com/run/docs/using-gcp-services)
