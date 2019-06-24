@@ -20,6 +20,7 @@
 ### Pubsub
 * [pubsub#integrating-pubsub](https://cloud.google.com/run/docs/tutorials/pubsub#integrating-pubsub)
 * [tutorials/pubsub#run_pubsub_dockerfile-go](https://cloud.google.com/run/docs/tutorials/pubsub#run_pubsub_dockerfile-go)
+* [pubsub/docs/publisher](https://cloud.google.com/pubsub/docs/publisher)
 
 ### CI/CD
 * [continuous-deployment](https://cloud.google.com/run/docs/continuous-deployment)
