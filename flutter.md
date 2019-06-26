@@ -1,6 +1,8 @@
 ### Web
 * [flutter.dev/web](https://flutter.dev/web)
 * [Flutter for web samples](https://flutter.github.io/samples/)
+* [Flutter: a Portable UI Framework for Mobile, Web, Embedded, and Desktop](https://developers.googleblog.com/2019/05/Flutter-io19.html)
+* [real wordl exmpaple](https://www.nytimes.com/games/prototype/kenken#/)
 
 ### Payment
 * https://squareup.com/us/en/flutter
