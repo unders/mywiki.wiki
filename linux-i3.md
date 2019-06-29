@@ -1,3 +1,7 @@
+## Pop_OS!
+* [install-pop-theme](https://pop.system76.com/docs/install-pop-theme/)
+
+## Links
 * [i3-starterpack](https://github.com/addy-dclxvi/i3-starterpack)
 * [Luke's Auto-Rice Bootstrapping Scripts](https://github.com/lukesmithxyz/larbs)
 * [bketelsen/dotfiles](https://github.com/bketelsen/dotfiles)
