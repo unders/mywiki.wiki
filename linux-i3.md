@@ -21,6 +21,7 @@
 ### Videos
 * [Tiling Window Management and i3wm config additions](https://www.youtube.com/watch?v=GKviflL9XeI)
 * [i3wm: Jump Start (1/3)](https://www.youtube.com/watch?v=j1I63wGcvU4)
+* [sxiv: The Suckless Image Viewer for GNU/Linux](https://www.youtube.com/watch?v=GYW9i_u5PYs)
 
 ### Dell XPS 13 (Developer Edition: Ubuntu)
 * By it
