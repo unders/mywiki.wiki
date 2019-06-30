@@ -8,6 +8,9 @@
 * [bketelsen/dotfiles](https://github.com/bketelsen/dotfiles)
 * [My dotfiles (deployed by LARBS)](https://github.com/LukeSmithxyz/voidrice)
 
+### Videos
+* [Tiling Window Management and i3wm config additions](https://www.youtube.com/watch?v=GKviflL9XeI)
+
 ## Linux for Windows
 * [i3-windows/](https://www.brianketelsen.com/i3-windows/)
 * [MobaXterm X server and SSH client](https://mobaxterm.mobatek.net/)
