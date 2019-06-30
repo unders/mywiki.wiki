@@ -16,6 +16,7 @@
 
 ## Programs
 * [Surf browser](http://troubleshooters.com/linux/surf.htm)
+* [File browser](https://github.com/gokcehan/lf/wiki/Tutorial)
 
 ### Videos
 * [Tiling Window Management and i3wm config additions](https://www.youtube.com/watch?v=GKviflL9XeI)
