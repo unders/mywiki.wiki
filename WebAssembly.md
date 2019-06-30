@@ -4,6 +4,7 @@
 
 
 ### Library
+* [wasmbrowsertest test inside the browser](https://github.com/agnivade/wasmbrowsertest)
 * [godom](https://github.com/siongui/godom/tree/master/wasm)
 
 ### Tutorial
