@@ -18,6 +18,7 @@
 * [Surf browser](http://troubleshooters.com/linux/surf.htm)
 * [File browser](https://github.com/gokcehan/lf/wiki/Tutorial)
 * [feh is an X11 image viewer aimed mostly at console users.](https://feh.finalrewind.org/)
+* [Lukes programs](https://lukesmith.xyz/programs.html)
 
 ### Videos
 * [Tiling Window Management and i3wm config additions](https://www.youtube.com/watch?v=GKviflL9XeI)
