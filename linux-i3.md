@@ -3,6 +3,7 @@
 
 ## Config
 * [Lukes config - LARBS](https://larbs.xyz/)
+* [Lukes config on Github](https://github.com/lukesmithxyz/larbs)
 
 
 ## Links
