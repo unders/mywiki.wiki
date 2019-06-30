@@ -20,12 +20,14 @@
 * [feh is an X11 image viewer aimed mostly at console users.](https://feh.finalrewind.org/)
 * [Lukes programs](https://lukesmith.xyz/programs.html)
 
+
 ### Videos
 * [Tiling Window Management and i3wm config additions](https://www.youtube.com/watch?v=GKviflL9XeI)
 * [i3wm: Jump Start (1/3)](https://www.youtube.com/watch?v=j1I63wGcvU4)
 * [Regolith Linux - Combining Ubuntu With i3](https://www.youtube.com/watch?v=B1Suas9OtqU)
 * [sxiv: The Suckless Image Viewer for GNU/Linux](https://www.youtube.com/watch?v=GYW9i_u5PYs)
 * [NEWSBOAT](https://www.youtube.com/watch?v=dUFCRqs822w)
+* [An Intro to R Markdown](https://www.youtube.com/watch?v=4J5a0JWIF-0)
 * [Easy, No BS Slide Presentations with SENT! (suckless)](https://www.youtube.com/watch?v=aCLCl96eNaI)
 
 ### Dell XPS 13 (Developer Edition: Ubuntu)
