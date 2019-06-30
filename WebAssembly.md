@@ -2,6 +2,8 @@
 * [compiling-go-to-webassembly](https://www.sitepen.com/blog/compiling-go-to-webassembly/)
 
 
+### Library
+* [godom](https://github.com/siongui/godom/tree/master/wasm)
 
 ### Tutorial
 * [frontend-programming-in-go - many tutorials dom manipulations](https://siongui.github.io/2017/12/04/frontend-programming-in-go/)
