@@ -17,6 +17,11 @@
 * [Tiling Window Management and i3wm config additions](https://www.youtube.com/watch?v=GKviflL9XeI)
 * [i3wm: Jump Start (1/3)](https://www.youtube.com/watch?v=j1I63wGcvU4)
 
+### Dell XPS 13 (Developer Edition: Ubuntu)
+* By it
+* Install Pop_OS! theme
+* Install [regolith-linux](https://regolith-linux.org/) (installation option 2)
+
 ## Linux for Windows
 * [i3-windows/](https://www.brianketelsen.com/i3-windows/)
 * [MobaXterm X server and SSH client](https://mobaxterm.mobatek.net/)
