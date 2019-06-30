@@ -25,6 +25,7 @@
 * [i3wm: Jump Start (1/3)](https://www.youtube.com/watch?v=j1I63wGcvU4)
 * [Regolith Linux - Combining Ubuntu With i3](https://www.youtube.com/watch?v=B1Suas9OtqU)
 * [sxiv: The Suckless Image Viewer for GNU/Linux](https://www.youtube.com/watch?v=GYW9i_u5PYs)
+* [NEWSBOAT](https://www.youtube.com/watch?v=dUFCRqs822w)
 
 ### Dell XPS 13 (Developer Edition: Ubuntu)
 * By it
