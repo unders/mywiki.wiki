@@ -26,6 +26,7 @@
 * [Regolith Linux - Combining Ubuntu With i3](https://www.youtube.com/watch?v=B1Suas9OtqU)
 * [sxiv: The Suckless Image Viewer for GNU/Linux](https://www.youtube.com/watch?v=GYW9i_u5PYs)
 * [NEWSBOAT](https://www.youtube.com/watch?v=dUFCRqs822w)
+* [Easy, No BS Slide Presentations with SENT! (suckless)](https://www.youtube.com/watch?v=aCLCl96eNaI)
 
 ### Dell XPS 13 (Developer Edition: Ubuntu)
 * By it
