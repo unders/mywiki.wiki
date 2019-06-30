@@ -5,6 +5,8 @@
 ### Compiler
 * [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
 
+### Goland
+* [Configuring-GoLand-for-WebAssembly](https://github.com/golang/go/wiki/Configuring-GoLand-for-WebAssembly)
 
 ### Library
 * [wasmbrowsertest test inside the browser](https://github.com/agnivade/wasmbrowsertest)
