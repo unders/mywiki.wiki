@@ -14,6 +14,9 @@
 * [bketelsen/dotfiles](https://github.com/bketelsen/dotfiles)
 * [My dotfiles (deployed by LARBS)](https://github.com/LukeSmithxyz/voidrice)
 
+## Programs
+* [Surf browser](http://troubleshooters.com/linux/surf.htm)
+
 ### Videos
 * [Tiling Window Management and i3wm config additions](https://www.youtube.com/watch?v=GKviflL9XeI)
 * [i3wm: Jump Start (1/3)](https://www.youtube.com/watch?v=j1I63wGcvU4)
