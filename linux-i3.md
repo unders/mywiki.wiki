@@ -1,6 +1,10 @@
 ## Pop_OS!
 * [install-pop-theme](https://pop.system76.com/docs/install-pop-theme/)
 
+## Config
+* [Lukes config - LARBS](https://larbs.xyz/)
+
+
 ## Links
 * [My Linux links](https://github.com/unders/mywiki/wiki/linux)
 * [i3-starterpack](https://github.com/addy-dclxvi/i3-starterpack)
