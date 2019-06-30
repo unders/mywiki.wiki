@@ -16,6 +16,8 @@
 * [webpack-golang-wasm-async-loader](https://github.com/aaronpowell/webpack-golang-wasm-async-loader)
 * [gobridge.go](https://github.com/aaronpowell/webpack-golang-wasm-async-loader/blob/master/gobridge/gobridge.go)
 
+### Videos
+* [LondonGophers 15/08/2018: Johan Brandhorst - Get Going with WebAssembly](https://www.youtube.com/watch?v=iTrx0BbUXI4)
 
 ## Awesome WebAssembly
 * [mbasso/awesome-wasm](https://github.com/mbasso/awesome-wasm)
