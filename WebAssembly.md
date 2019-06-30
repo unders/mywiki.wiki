@@ -15,3 +15,7 @@
 * [2019-02-04-golang-wasm-1-introduction](https://www.aaron-powell.com/posts/2019-02-04-golang-wasm-1-introduction/)
 * [webpack-golang-wasm-async-loader](https://github.com/aaronpowell/webpack-golang-wasm-async-loader)
 * [gobridge.go](https://github.com/aaronpowell/webpack-golang-wasm-async-loader/blob/master/gobridge/gobridge.go)
+
+
+## Awesome WebAssembly
+* [mbasso/awesome-wasm](https://github.com/mbasso/awesome-wasm)
