@@ -32,6 +32,7 @@
 * [Easy, No BS Slide Presentations with SENT! (suckless)](https://www.youtube.com/watch?v=aCLCl96eNaI)
 * [Easy Screencasting and Webcamming with ffmpeg in Linux](https://www.youtube.com/watch?v=386Z2yeQ5fo)
 * [budalabs - rofi setup](https://www.youtube.com/watch?v=Sa9SWMvAMIU)
+* [vi mod editing on command line](https://www.youtube.com/watch?v=907AB_E_REc&list=PLt6-rPpOpkb3XKwdUoLtUhCqkMbyqomba&index=33)
 
 ### Dell XPS 13 (Developer Edition: Ubuntu)
 * By it
