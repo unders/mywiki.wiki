@@ -29,6 +29,7 @@
 * [NEWSBOAT](https://www.youtube.com/watch?v=dUFCRqs822w)
 * [An Intro to R Markdown](https://www.youtube.com/watch?v=4J5a0JWIF-0)
 * [Easy, No BS Slide Presentations with SENT! (suckless)](https://www.youtube.com/watch?v=aCLCl96eNaI)
+* [Easy Screencasting and Webcamming with ffmpeg in Linux](https://www.youtube.com/watch?v=386Z2yeQ5fo)
 
 ### Dell XPS 13 (Developer Edition: Ubuntu)
 * By it
