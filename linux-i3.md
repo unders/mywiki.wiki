@@ -4,6 +4,7 @@
 ## Config
 * [Lukes config - LARBS](https://larbs.xyz/)
 * [Lukes config on Github](https://github.com/lukesmithxyz/larbs)
+* [i3wm-on-librem-laptops-and-pureos](https://forums.puri.sm/t/i3wm-on-librem-laptops-and-pureos/4359)
 
 
 ## Links
