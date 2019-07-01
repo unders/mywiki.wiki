@@ -6,6 +6,9 @@
 * [Lukes config on Github](https://github.com/lukesmithxyz/larbs)
 * [i3wm-on-librem-laptops-and-pureos](https://forums.puri.sm/t/i3wm-on-librem-laptops-and-pureos/4359)
 
+## HiDPI
+* [HGow to fix linux programs](https://wiki.archlinux.org/index.php/HiDPI)
+
 
 ## Links
 * [My Linux links](https://github.com/unders/mywiki/wiki/linux)
