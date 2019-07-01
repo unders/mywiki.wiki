@@ -38,7 +38,7 @@
 * [vi mod editing on command line](https://www.youtube.com/watch?v=907AB_E_REc&list=PLt6-rPpOpkb3XKwdUoLtUhCqkMbyqomba&index=33)
 
 ### Dell XPS 13 (Developer Edition: Ubuntu)
-* By it
+* By it [Dell XPS](https://pilot.search.dell.com/xps%2013%20ubuntu)
 * Install Pop_OS! theme
 * Install [regolith-linux](https://regolith-linux.org/) (installation option 2)
 
