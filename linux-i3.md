@@ -6,6 +6,9 @@
 * [Lukes config on Github](https://github.com/lukesmithxyz/larbs)
 * [i3wm-on-librem-laptops-and-pureos](https://forums.puri.sm/t/i3wm-on-librem-laptops-and-pureos/4359)
 
+## Monitor
+* [PD2710QC](https://www.benq.com/en/monitor/designer/pd2710qc.html)
+
 ## HiDPI
 * [HGow to fix linux programs](https://wiki.archlinux.org/index.php/HiDPI)
 
