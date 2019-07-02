@@ -7,6 +7,7 @@
 * [i3wm-on-librem-laptops-and-pureos](https://forums.puri.sm/t/i3wm-on-librem-laptops-and-pureos/4359)
 
 ## Monitor
+* [Bildskärmen Dell 24: P2418D](https://www.dell.com/sv-se/shop/accessories/apd/210-amps)
 * [s24h850](https://www.samsung.com/uk/monitors/monitor-s24h850-ls24h850qfuxen/)
 * [PD2710QC](https://www.benq.com/en/monitor/designer/pd2710qc.html)
 
