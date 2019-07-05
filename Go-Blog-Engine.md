@@ -4,6 +4,9 @@
 * [bw theme](https://xyproto.github.io/splash/docs/bw.html)
 * [vs theme](https://xyproto.github.io/splash/docs/vs.html)
 
+### Server
+* [HTTP middleware for Go that facilitates some quick security wins.](https://github.com/unrolled/secure)
+
 #### DB
 
 ### Linting
