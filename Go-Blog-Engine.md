@@ -6,6 +6,8 @@
 
 #### DB
 
+### Linting
+* [golangci-lint](https://github.com/golangci/golangci-lint)
 
 #### Default Theme
 * [cupper example site](https://www.ale-lang.org/docstring/add/)
