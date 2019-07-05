@@ -8,6 +8,7 @@
 
 ### Linting
 * [golangci-lint](https://github.com/golangci/golangci-lint)
+* [securego/gosec](https://github.com/securego/gosec)
 
 #### Default Theme
 * [cupper example site](https://www.ale-lang.org/docstring/add/)
