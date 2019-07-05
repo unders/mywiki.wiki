@@ -26,3 +26,4 @@
 * [generating-secure-random-numbers-crypto-rand](https://blog.questionable.services/article/generating-secure-random-numbers-crypto-rand/)
 * [posts/internationalization-i18n-go](https://phraseapp.com/blog/posts/internationalization-i18n-go/)
 * [blog/http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
+* [Web Performance 101](https://3perf.com/talks/web-perf-101/)
