@@ -10,6 +10,9 @@
 * [golangci-lint](https://github.com/golangci/golangci-lint)
 * [securego/gosec](https://github.com/securego/gosec)
 
+### Release
+* [goreleaser](https://goreleaser.com/)
+
 #### Default Theme
 * [cupper example site](https://www.ale-lang.org/docstring/add/)
 * [cupper-hugo-theme](https://github.com/zwbetz-gh/cupper-hugo-theme)
