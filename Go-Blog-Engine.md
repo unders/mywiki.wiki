@@ -19,3 +19,6 @@
 #### Default Theme
 * [cupper example site](https://www.ale-lang.org/docstring/add/)
 * [cupper-hugo-theme](https://github.com/zwbetz-gh/cupper-hugo-theme)
+
+### Good Reads
+* [crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
