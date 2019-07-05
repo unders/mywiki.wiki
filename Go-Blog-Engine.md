@@ -12,6 +12,9 @@
 ### Server
 * ??
 
+### SLL
+* [achieving-perfect-ssl-labs-score-with-go](https://blog.bracebin.com/achieving-perfect-ssl-labs-score-with-go)
+
 ### Application Server
 * [HTTP middleware for Go that facilitates some quick security wins.](https://github.com/unrolled/secure)
 
