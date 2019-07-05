@@ -8,6 +8,7 @@
 * [HTTP middleware for Go that facilitates some quick security wins.](https://github.com/unrolled/secure)
 
 #### DB
+* [timshannon/bolthold](https://github.com/timshannon/bolthold)
 
 ### Linting
 * [golangci-lint](https://github.com/golangci/golangci-lint)
