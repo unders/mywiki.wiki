@@ -6,6 +6,7 @@
 
 ### Web Frontend
 * [turbolinks/turbolinks](https://github.com/turbolinks/turbolinks)
+* [stimulusjs](https://stimulusjs.org/)
 
 
 ### Server
