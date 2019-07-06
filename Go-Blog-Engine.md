@@ -48,6 +48,7 @@
 * Receive email (or in other ways) notifications
 * RSS page
 * Send out a newsletter (connect to an external service)
+* 2FA sign in
 
 ### Good Reads
 * [crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
