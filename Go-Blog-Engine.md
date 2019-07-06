@@ -26,6 +26,9 @@
 * [golangci-lint](https://github.com/golangci/golangci-lint)
 * [securego/gosec](https://github.com/securego/gosec)
 
+### Systemd
+* [2018-systemd-golang-socket-activation](https://vincent.bernat.ch/en/blog/2018-systemd-golang-socket-activation)
+
 ### Release
 * [goreleaser](https://goreleaser.com/)
 
