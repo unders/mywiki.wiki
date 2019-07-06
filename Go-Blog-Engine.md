@@ -50,7 +50,8 @@
 * RSS page
 * Send out a newsletter (connect to an external service)
 * 2FA sign in
-* Analytics? [see](https://matomo.org/)
+* Analytics? See [matomo](https://matomo.org/)
+* Video, see [2018-self-hosted-videos](https://vincent.bernat.ch/en/blog/2018-self-hosted-videos)
 
 ### Good Reads
 * [crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
