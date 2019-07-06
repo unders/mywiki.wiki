@@ -28,7 +28,7 @@
 
 ### Systemd
 * [2017-systemd-golang](https://vincent.bernat.ch/en/blog/2017-systemd-golang)
-* [2018-systemd-golang-socket-activation](https://vincent.bernat.ch/en/blog/2018-systemd-golang-socket-activation)
+* [2018-systemd-golang-socket-activation - zero-downtime deployment](https://vincent.bernat.ch/en/blog/2018-systemd-golang-socket-activation)
 * [go-systemd/](https://github.com/coreos/go-systemd/)
 * [socket-activation.html](http://0pointer.de/blog/projects/socket-activation.html)
 
