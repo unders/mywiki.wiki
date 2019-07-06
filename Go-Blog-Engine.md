@@ -42,6 +42,13 @@
 * [cupper example site](https://www.ale-lang.org/docstring/add/)
 * [cupper-hugo-theme](https://github.com/zwbetz-gh/cupper-hugo-theme)
 
+
+### Features
+* Add comments to a post
+* Receive email (or in other ways) notifications
+* RSS page
+* Send out a newsletter (connect to an external service)
+
 ### Good Reads
 * [crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
 * [generating-secure-random-numbers-crypto-rand](https://blog.questionable.services/article/generating-secure-random-numbers-crypto-rand/)
