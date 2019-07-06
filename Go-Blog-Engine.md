@@ -44,6 +44,10 @@
 * [cupper-hugo-theme](https://github.com/zwbetz-gh/cupper-hugo-theme)
 
 
+
+### Security
+* [](https://content-security-policy.com/)
+
 ### Features
 * Add comments to a post
 * Receive email (or in other ways) notifications
