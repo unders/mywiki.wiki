@@ -4,6 +4,9 @@
 * [bw theme](https://xyproto.github.io/splash/docs/bw.html)
 * [vs theme](https://xyproto.github.io/splash/docs/vs.html)
 
+#### Formula
+* [katex](https://katex.org/)
+
 ### Web Frontend
 * [turbolinks/turbolinks](https://github.com/turbolinks/turbolinks)
 * [stimulusjs](https://stimulusjs.org/)
