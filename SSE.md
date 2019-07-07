@@ -9,6 +9,7 @@
 * [sse-websockets-data-flow-http2](https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/)
 
 ## Go
+* [golang-html5-sse-example](https://github.com/kljensen/golang-html5-sse-example)
 * [peterhellberg/sseclient](https://github.com/peterhellberg/sseclient)
 * [writing-a-server-sent-events-server-in-go](https://robots.thoughtbot.com/writing-a-server-sent-events-server-in-go)
 
