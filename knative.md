@@ -1,0 +1,1 @@
+* [knative-serving-0-7](https://medium.com/google-cloud/knative-serving-0-7-96e6d7be463e)
