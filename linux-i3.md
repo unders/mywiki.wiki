@@ -28,6 +28,7 @@
 * [feh is an X11 image viewer aimed mostly at console users.](https://feh.finalrewind.org/)
 * [Lukes programs](https://lukesmith.xyz/programs.html)
 * [SpaceFM is a multi-panel tabbed file and desktop manager](https://ignorantguru.github.io/spacefm/)
+* [A simple and modern eBook viewer](https://johnfactotum.github.io/foliate/)
 
 
 ### Videos
