@@ -86,6 +86,7 @@ How do we we solve this on iPhone and Android?
 * [Zopa - Simple loans. Smart investments.](https://www.zopa.com/)
 
 ## Bookmark
+* [Pinbord 2019/07/i_cant_stop_winning/](https://blog.pinboard.in/2019/07/i_cant_stop_winning/)
 * [extension-boilerplate](https://github.com/EmailThis/extension-boilerplate)
 * [geekmarks](https://github.com/dimonomid/geekmarks)
 * [pinboard](https://pinboard.in/recent/)
