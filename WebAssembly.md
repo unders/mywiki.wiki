@@ -4,6 +4,7 @@
 
 ### Compiler
 * [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
+* [hyper-efficient-front-end-development-with-web-assembly-using-go-and-llvm](https://medium.com/@richardanaya/hyper-efficient-front-end-development-with-web-assembly-using-go-and-llvm-8e6a1ccdd2bc)
 
 ### Goland
 * [Configuring-GoLand-for-WebAssembly](https://github.com/golang/go/wiki/Configuring-GoLand-for-WebAssembly)
