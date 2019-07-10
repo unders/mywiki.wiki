@@ -12,6 +12,7 @@
 * [golang-html5-sse-example](https://github.com/kljensen/golang-html5-sse-example)
 * [peterhellberg/sseclient](https://github.com/peterhellberg/sseclient)
 * [writing-a-server-sent-events-server-in-go](https://robots.thoughtbot.com/writing-a-server-sent-events-server-in-go)
+* [hy-is-golang-http-responsewriter-execution-being-delayed](https://stackoverflow.com/questions/48267616/why-is-golang-http-responsewriter-execution-being-delayed/48270817#48270817)
 
 ### Dart
 * [dart-eventsource](https://github.com/stevenroose/dart-eventsource)
