@@ -7,6 +7,7 @@
 * [hyper-efficient-front-end-development-with-web-assembly-using-go-and-llvm](https://medium.com/@richardanaya/hyper-efficient-front-end-development-with-web-assembly-using-go-and-llvm-8e6a1ccdd2bc)
 
 * [tiny-go-to-webassembly-5168)](https://dev.to/sendilkumarn/tiny-go-to-webassembly-5168)
+* [create-dev-s-offline-page-with-tiny-go-and-webassembly-9n6](https://dev.to/sendilkumarn/create-dev-s-offline-page-with-tiny-go-and-webassembly-9n6)
 
 ### Goland
 * [Configuring-GoLand-for-WebAssembly](https://github.com/golang/go/wiki/Configuring-GoLand-for-WebAssembly)
