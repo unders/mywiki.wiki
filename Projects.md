@@ -71,7 +71,8 @@ How do we we solve this on iPhone and Android?
 * Name: pompom
 * iPhone and Android app
 
-### Newslist
+### Newsletter
+* [newsletter and mailing list manager with a modern dashboard](https://github.com/knadh/listmonk)
 * [serverless.email](https://serverless.email/issues/40)
 
 ### Funding
