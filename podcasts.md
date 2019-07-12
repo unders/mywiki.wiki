@@ -1,5 +1,5 @@
 ### Youtuber
-* [Krystal Lora](Thttps://www.youtube.com/channel/UC2KZP_Rv4C_3iMHlZYcdE4A)
+* [Krystal Lora](https://www.youtube.com/channel/UC2KZP_Rv4C_3iMHlZYcdE4A)
 
 ### Hosting
 * [libsyn](https://www.libsyn.com/)
