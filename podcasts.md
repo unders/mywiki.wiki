@@ -93,6 +93,9 @@
 ### Apps
 * [Videohub app - videohubapp](https://videohubapp.com/)
 
+### Music
+* [The Best Music for Your YouTube Videos](https://www.musicbed.com/subscription/youtube)
+
 ### Videos
 * [Zoom H6 Complete setup tutorial for podcasting, podcast recording](https://www.youtube.com/watch?v=23Yw7ejDaMc)
 * [Zoom H6: The Perfect Podcasting Interface](https://www.youtube.com/watch?v=V1cKMxNbBW4)
