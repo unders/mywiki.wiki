@@ -68,6 +68,7 @@ How do we we solve this on iPhone and Android?
 * [otechie - Sell Technical Support](https://otechie.com/)
 * [Open Collective](https://docs.opencollective.com/help/collectives)
 * [has-your-open-source-community-raised-money-heres-how-to-spend-it](https://medium.com/open-collective/has-your-open-source-community-raised-money-heres-how-to-spend-it-3e9dd957dad)
+* [displaying-a-sponsor-button-in-your-repository](https://help.github.com/en/articles/displaying-a-sponsor-button-in-your-repository)
 
 ## Supporting Content 
 * [steemit](https://steemit.com/)
