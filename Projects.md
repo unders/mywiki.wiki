@@ -67,6 +67,7 @@ How do we we solve this on iPhone and Android?
 * [tidelift](https://tidelift.com/)
 * [otechie - Sell Technical Support](https://otechie.com/)
 * [Open Collective](https://docs.opencollective.com/help/collectives)
+* [has-your-open-source-community-raised-money-heres-how-to-spend-it](https://medium.com/open-collective/has-your-open-source-community-raised-money-heres-how-to-spend-it-3e9dd957dad)
 
 ## Supporting Content 
 * [steemit](https://steemit.com/)
