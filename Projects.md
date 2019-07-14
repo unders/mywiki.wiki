@@ -63,6 +63,7 @@ How do we we solve this on iPhone and Android?
 
 ## URL shortner
 * [bitly](https://bitly.com/)
+* [smarturl](https://manage.smarturl.it)
 
 ## API provider
 * [EasyPost is a flexible, modern API that makes it easy to add shipping and tracking to your app](https://www.easypost.com/products.html)
