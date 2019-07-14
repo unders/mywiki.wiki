@@ -63,9 +63,13 @@ How do we we solve this on iPhone and Android?
 ## API provider
 * [EasyPost is a flexible, modern API that makes it easy to add shipping and tracking to your app](https://www.easypost.com/products.html)
 
-## Supporting 
+## Supporting Open source
+* [tidelift](https://tidelift.com/)
+
+## Supporting Content 
 * [steemit](https://steemit.com/)
 * [liberapay](https://en.liberapay.com/unders/)
+* [Patreon](https://www.patreon.com/)
 
 ### Pomodoro
 * Name: pompom
