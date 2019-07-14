@@ -74,6 +74,7 @@ How do we we solve this on iPhone and Android?
 * [liberapay](https://en.liberapay.com/unders/)
 * [liberapay-is-in-trouble](https://medium.com/liberapay-blog/liberapay-is-in-trouble-b58b40714d82)
 * [Patreon](https://www.patreon.com/)
+* [ko-fi](https://ko-fi.com/)
 
 ### Pomodoro
 * Name: pompom
