@@ -65,6 +65,7 @@ How do we we solve this on iPhone and Android?
 
 ## Supporting Open source
 * [tidelift](https://tidelift.com/)
+* [otechie - Sell Technical Support](https://otechie.com/)
 
 ## Supporting Content 
 * [steemit](https://steemit.com/)
