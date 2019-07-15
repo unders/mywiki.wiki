@@ -23,6 +23,7 @@
 * [simplecast](https://simplecast.com/)
 * [acast](https://www.acast.com/podcasters)
 * [stitcher](https://www.stitcher.com/)
+* [overcast.fm](https://overcast.fm/skeptics_faq)
 
 ### Load testing using lambda
 * [goad](https://github.com/goadapp/goad)
