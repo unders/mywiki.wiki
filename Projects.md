@@ -11,7 +11,7 @@
 ### Wordpress hosting alternative
 * [Pressable](https://pressable.com/)
 
-## Service Provider
+### Service Provider
 * [Embedly makes it easy to display, control and measure third party content in your application or website.](https://embed.ly/)
 
 ### Static Website Engine
