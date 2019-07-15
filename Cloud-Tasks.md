@@ -1,0 +1,1 @@
+* [Announcing HTTP targets for Cloud Tasks, with OAuth/OpenID connect authentication](https://cloud.google.com/blog/products/application-development/announcing-http-targets-for-cloud-tasks-with-oauthopenid-connect-authentication)
