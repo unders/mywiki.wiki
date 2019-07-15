@@ -13,6 +13,9 @@
 ### Machine learning
 * [Google - machine-learning/crash-course/](https://developers.google.com/machine-learning/crash-course/)
 
+### INterview 
+* [courses/coding-interview-essentials](https://class.interviewaccelerator.com/courses/coding-interview-essentials)
+
 ### React
 * [react-nanodegree--nd019](https://www.udacity.com/course/react-nanodegree--nd019)
 
