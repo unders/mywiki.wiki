@@ -1,5 +1,6 @@
 ### Ping
 * [Ping](https://apex.sh/ping/)
+* [uptimerobot](https://uptimerobot.com/pricing)
 
 ### Health Service
 * [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks)
