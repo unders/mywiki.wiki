@@ -4,5 +4,6 @@
 ## Offline wallet
 * [armory-advanced-features/offline-wallets](https://www.bitcoinarmory.com/tutorials/armory-advanced-features/offline-wallets/)
 
-### Intro
+### Introduction
+* [du-maste-veta](https://bitcoin.org/sv/du-maste-veta)
 * [sakra-din-planbok](https://bitcoin.org/sv/sakra-din-planbok)
