@@ -7,6 +7,7 @@
 ### Introduction
 * [du-maste-veta](https://bitcoin.org/sv/du-maste-veta)
 * [sakra-din-planbok](https://bitcoin.org/sv/sakra-din-planbok)
+* [skydda-din-integritet](https://bitcoin.org/sv/skydda-din-integritet)
 
 ### Skatteregler
 * [andratillgangar/kryptovalutor](https://skatteverket.se/privat/skatter/vardepapper/andratillgangar/kryptovalutor.4.15532c7b1442f256bae11b60.html)
