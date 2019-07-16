@@ -12,3 +12,4 @@
 ### Skatteregler
 * [andratillgangar/kryptovalutor](https://skatteverket.se/privat/skatter/vardepapper/andratillgangar/kryptovalutor.4.15532c7b1442f256bae11b60.html)
 * [naringsverksamhet](https://skatteverket.se/privat/skatter/vardepapper/andratillgangar/kryptovalutor.4.15532c7b1442f256bae11b60.html#naringsverksamhet)
+* [regler-for-dig-som-vill-handla-med-bitcoin](https://www.ageras.se/blogg/regler-for-dig-som-vill-handla-med-bitcoin)
