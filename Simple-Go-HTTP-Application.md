@@ -64,6 +64,9 @@ xxx
 * [HTTP server test pattern](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
 * [httpcheck](https://github.com/ivpusic/httpcheck)
 
+### Deploy
+* [pressly/sup](https://github.com/pressly/sup)
+
 ### Packages
 * [Buffalo packages](https://github.com/gobuffalo/buffalo/blob/master/SHOULDERS.md)
 
