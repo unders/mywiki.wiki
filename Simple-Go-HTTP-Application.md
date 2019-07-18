@@ -68,6 +68,7 @@
 ## Test
 * [HTTP server test pattern](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
 * [httpcheck](https://github.com/ivpusic/httpcheck)
+* [golangci-lint](https://github.com/golangci/golangci-lint)
 
 ### Deploy
 * [pressly/sup](https://github.com/pressly/sup)
