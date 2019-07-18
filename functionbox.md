@@ -1,6 +1,10 @@
 ### Law
 * [digitalajuristerna](https://digitalajuristerna.se/prislista-avtal-till-fasta-priser/)
 
+## Collaboration
+* [basecamp - team](https://basecamp.com/)
+* [trello - work todo](https://trello.com/)
+
 ## Links
 * [why-funding-open-source-is-hard-652b7055569d](https://hackernoon.com/why-funding-open-source-is-hard-652b7055569d)
 
