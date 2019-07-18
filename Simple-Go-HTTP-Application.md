@@ -15,7 +15,7 @@
 
 
 ## Server
-xxx
+* [serving-https](https://pocketgophers.com/serving-https/)
 
 #### Articles
 * [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
