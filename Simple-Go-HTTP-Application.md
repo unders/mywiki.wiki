@@ -62,6 +62,7 @@ xxx
 
 ## Test
 * [HTTP server test pattern](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
+* [httpcheck](https://github.com/ivpusic/httpcheck)
 
 
 ## Server Specialisations
