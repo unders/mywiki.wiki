@@ -41,13 +41,15 @@
 
 #### DigitalOcean
  * [Using Systemd with Podman containers](https://podman.io/blogs/2018/09/13/systemd.html)
-* [podman-generate-systemd](https://www.mankier.com/1/podman-generate-systemd)
+ * [podman-generate-systemd](https://www.mankier.com/1/podman-generate-systemd)
+* [2018-systemd-golang-socket-activation](https://vincent.bernat.ch/en/blog/2018-systemd-golang-socket-activation)
 
 ## Performance
 
 #### Articles
 * [Architecting Mobile Web Apps (Google I/O'19) (Initial HTML page)](https://youtu.be/NwY6jkohseg?t=744)
 * [2018/08/web-performance-made-easy](https://developers.google.com/web/updates/2018/08/web-performance-made-easy)
+* [2017-systemd-golang](https://vincent.bernat.ch/en/blog/2017-systemd-golang)
 
 #### Tools
 * [web.dev](https://web.dev/)
