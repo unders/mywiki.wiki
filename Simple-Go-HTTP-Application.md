@@ -41,6 +41,7 @@ xxx
 
 #### DigitalOcean
  * [Using Systemd with Podman containers](https://podman.io/blogs/2018/09/13/systemd.html)
+* [podman-generate-systemd](https://www.mankier.com/1/podman-generate-systemd)
 
 ## Performance
 
