@@ -7,9 +7,10 @@
 
 
 #### Assets
-* [Packr - bundles static assets inside of Go binaries (use for HTML templates)](https://github.com/gobuffalo/packr/tree/master/v2)
-* [genesis  - bundle static assets (for JS and CSS files)](https://github.com/benbjohnson/genesis)
 * [minify](https://github.com/tdewolff/minify)
+ * *** [Packr - bundles static assets inside of Go binaries (use for HTML templates)](https://github.com/gobuffalo/packr/tree/master/v2)
+ * *** [genesis  - bundle static assets (for JS and CSS files)](https://github.com/benbjohnson/genesis)
+
 
 ## Server
 xxx
