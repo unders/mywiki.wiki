@@ -51,6 +51,7 @@ xxx
 
 #### Tools
 * [web.dev](https://web.dev/)
+* [Google Web](https://developers.google.com/web/)
 * [Google web/tools/](https://developers.google.com/web/tools/)
 * [lighthouse/](https://developers.google.com/web/tools/lighthouse/)
 * [redbot](https://redbot.org/)
