@@ -45,6 +45,7 @@
  * [podman-generate-systemd](https://www.mankier.com/1/podman-generate-systemd)
  * [2018-systemd-golang-socket-activation](https://vincent.bernat.ch/en/blog/2018-systemd-golang-socket-activation)
  * [coreos/go-systemd](https://github.com/coreos/go-systemd/)
+* [socket-activation.html](http://0pointer.de/blog/projects/socket-activation.html)
 
 ## Performance
 
