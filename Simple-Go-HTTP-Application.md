@@ -43,7 +43,8 @@
 #### DigitalOcean
  * [Using Systemd with Podman containers](https://podman.io/blogs/2018/09/13/systemd.html)
  * [podman-generate-systemd](https://www.mankier.com/1/podman-generate-systemd)
-* [2018-systemd-golang-socket-activation](https://vincent.bernat.ch/en/blog/2018-systemd-golang-socket-activation)
+ * [2018-systemd-golang-socket-activation](https://vincent.bernat.ch/en/blog/2018-systemd-golang-socket-activation)
+ * [coreos/go-systemd](https://github.com/coreos/go-systemd/)
 
 ## Performance
 
