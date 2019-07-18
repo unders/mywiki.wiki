@@ -17,6 +17,7 @@
 
 ## Server
 * [serving-https](https://pocketgophers.com/serving-https/)
+* [ssltest](https://www.ssllabs.com/ssltest/)
 
 #### Articles
 * [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
@@ -64,6 +65,7 @@
 * [tools.pingdom](https://tools.pingdom.com/)
 * [webspeedtest](https://webspeedtest.cloudinary.com/)
 * [pagespeed/insights/](https://developers.google.com/speed/pagespeed/insights/)
+* [ssltest](https://www.ssllabs.com/ssltest/)
 
 ## Test
 * [HTTP server test pattern](https://medium.com/@pierreprinetti/a-pattern-for-go-tests-3468b51535)
