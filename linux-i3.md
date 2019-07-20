@@ -1,6 +1,9 @@
 ## Pop_OS!
 * [install-pop-theme](https://pop.system76.com/docs/install-pop-theme/)
 
+### Themes
+* [themes](https://b00merang.weebly.com/themes.html)
+
 ## Config
 * [Lukes config - LARBS](https://larbs.xyz/)
 * [Lukes config on Github](https://github.com/lukesmithxyz/larbs)
