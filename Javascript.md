@@ -19,6 +19,9 @@
 #### Testing
 * [facebook jest](https://facebook.github.io/jest/)
 
+### Error Handling
+* [async-await-error-handling-in-javascript (Go error style)](http://thecodebarbarian.com/async-await-error-handling-in-javascript.html)
+
 ### Frameworks
 * [stimulusjs](https://stimulusjs.org/)
 
