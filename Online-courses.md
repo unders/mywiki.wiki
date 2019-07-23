@@ -2,6 +2,7 @@
 * [coursera - developing-apps-gcp](https://www.coursera.org/specializations/developing-apps-gcp)
 * [cloudacademy - Google Cloud Platform Training Library](https://cloudacademy.com/library/google/)
 * [apigee-api-gcp](https://www.coursera.org/specializations/apigee-api-gcp)
+* [security-google-cloud-platform](https://www.coursera.org/specializations/security-google-cloud-platform)
 
 
 ### GCP
