@@ -14,8 +14,10 @@
 * [saltpack](https://github.com/keybase/saltpack)
 * [Tink](https://github.com/google/tink/blob/master/docs/GOLANG-HOWTO.md)
 
+
 ### Code
 * [cryptopasta](https://github.com/gtank/cryptopasta)
 
 ### Video
 * [Going Secure with Go - GopherCon SG 2019](https://www.youtube.com/watch?v=9e2gRtzemGo)
+* [Tink Video](https://www.youtube.com/watch?v=pqev9r3rUJs&t=9665)
