@@ -12,6 +12,7 @@
 
 ### Packages
 * [saltpack](https://github.com/keybase/saltpack)
+* [Tink](https://github.com/google/tink/blob/master/docs/GOLANG-HOWTO.md)
 
 ### Code
 * [cryptopasta](https://github.com/gtank/cryptopasta)
