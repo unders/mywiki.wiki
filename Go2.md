@@ -1,0 +1,1 @@
+* [go2draft-contracts.md](https://go.googlesource.com/proposal/+/master/design/go2draft-contracts.md)
