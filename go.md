@@ -44,6 +44,7 @@
 * [cheynewallace/tabby](https://github.com/cheynewallace/tabby)
 * [The canonical spec for ulid ](https://github.com/ulid/spec)
 * [asciigraph](https://github.com/guptarohit/asciigraph)
+* [goconf](https://godoc.org/github.com/dlintw/goconf)
 
 ### More libs
 * [awesome-go](https://awesome-go.com/)
