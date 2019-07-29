@@ -4,3 +4,8 @@
 * [dataplaneapi](https://github.com/haproxytech/dataplaneapi/blob/master/README.md)
 * [haproxy-2-0-and-beyond](https://www.haproxy.com/blog/haproxy-2-0-and-beyond/)
 * [hacker news discussion](https://news.ycombinator.com/item?id=20197907)
+
+
+## Alternatives
+* [wedge -  a caddy fork](https://github.com/WedgeServer/wedge)
+* [traefik](https://github.com/containous/traefik)
