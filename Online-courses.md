@@ -2,6 +2,7 @@
 * [certification](https://cloud.google.com/certification/)
 * [certification/apigee-api-engineer](https://cloud.google.com/certification/apigee-api-engineer)
 * [certification/cloud-security-engineer](https://cloud.google.com/certification/cloud-security-engineer)
+* [certification/mobile-web-specialist/](https://developers.google.com/training/certification/mobile-web-specialist/)
 * [certification/cloud-developer](https://cloud.google.com/certification/cloud-developer)
 * [certification/cloud-architect](https://cloud.google.com/certification/cloud-architect)
 
