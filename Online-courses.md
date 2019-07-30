@@ -1,6 +1,7 @@
 ### GCP Certifications
 * [certification](https://cloud.google.com/certification/)
 * [certification/apigee-api-engineer](https://cloud.google.com/certification/apigee-api-engineer)
+* [certification/cloud-developer](https://cloud.google.com/certification/cloud-developer)
 * [certification/cloud-architect](https://cloud.google.com/certification/cloud-architect)
 
 ### GCP programs
