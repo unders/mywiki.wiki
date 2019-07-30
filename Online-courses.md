@@ -1,3 +1,6 @@
+### GCP Certifications
+* [certification](https://cloud.google.com/certification/)
+
 ### GCP programs
 * [coursera - developing-apps-gcp](https://www.coursera.org/specializations/developing-apps-gcp)
 * [cloudacademy - Google Cloud Platform Training Library](https://cloudacademy.com/library/google/)
