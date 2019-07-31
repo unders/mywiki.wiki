@@ -2,6 +2,9 @@
 * [cloud-run-faq](https://github.com/ahmetb/cloud-run-faq)
 * [cloud-run-bringing-serverless-to-containers](https://cloud.google.com/blog/products/serverless/cloud-run-bringing-serverless-to-containers)
 
+### Security
+* [berglas - examples/cloudrun/go](https://github.com/GoogleCloudPlatform/berglas/tree/master/examples/cloudrun/go)
+
 ### Articles
 * [google-cloud-run-deep-dive-understanding-the-apis-part-1](https://www.jhanley.com/google-cloud-run-deep-dive-understanding-the-apis-part-1/)
 * [google-cloud-run-deep-dive-understanding-the-apis-part-2](https://www.jhanley.com/google-cloud-run-deep-dive-understanding-the-apis-part-2/)
