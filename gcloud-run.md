@@ -4,6 +4,7 @@
 
 ### Security
 * [berglas - examples/cloudrun/go](https://github.com/GoogleCloudPlatform/berglas/tree/master/examples/cloudrun/go)
+* [GoogleCloudPlatform/berglas](https://github.com/GoogleCloudPlatform/berglas)
 
 ### Articles
 * [google-cloud-run-deep-dive-understanding-the-apis-part-1](https://www.jhanley.com/google-cloud-run-deep-dive-understanding-the-apis-part-1/)
