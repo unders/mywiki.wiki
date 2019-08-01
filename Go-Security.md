@@ -11,6 +11,7 @@
 * [gosec](https://github.com/securego/gosec)
 
 ### Packages
+* [go-playground/form](https://github.com/go-playground/form)
 * [saltpack](https://github.com/keybase/saltpack)
 * [Tink](https://github.com/google/tink/blob/master/docs/GOLANG-HOWTO.md)
 
