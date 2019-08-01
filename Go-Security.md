@@ -12,6 +12,7 @@
 
 ### Packages
 * [go-playground/form](https://github.com/go-playground/form)
+* [go-playground/validator](https://github.com/go-playground/validator)
 * [saltpack](https://github.com/keybase/saltpack)
 * [Tink](https://github.com/google/tink/blob/master/docs/GOLANG-HOWTO.md)
 
