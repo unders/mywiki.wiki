@@ -1,5 +1,7 @@
 ### Secure Git
 * [encrypted-git-for-everyone](https://keybase.io/blog/encrypted-git-for-everyone)
+
+### Go lib
 * [src-d/go-git](https://github.com/src-d/go-git)
 
 ### Way of working
