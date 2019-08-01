@@ -1,3 +1,6 @@
+### Secure Git
+* [encrypted-git-for-everyone](https://keybase.io/blog/encrypted-git-for-everyone)
+
 ### Way of working
 * [a-successful-git-branching-model](https://nvie.com/posts/a-successful-git-branching-model/)
 
