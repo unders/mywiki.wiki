@@ -1,6 +1,11 @@
 ### Secure Git
 * [encrypted-git-for-everyone](https://keybase.io/blog/encrypted-git-for-everyone)
 
+### Gitea
+* [Gitea - A painless self-hosted Git service](https://gitea.io/en-us/)
+* [Gitea ](https://gitea.com/)
+* [gitea/tea - A command line tool to interact with Gitea servers](https://gitea.com/gitea/tea)
+
 ### Go lib
 * [src-d/go-git](https://github.com/src-d/go-git)
 
