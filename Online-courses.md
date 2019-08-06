@@ -12,6 +12,9 @@
 * [apigee-api-gcp](https://www.coursera.org/specializations/apigee-api-gcp)
 * [security-google-cloud-platform](https://www.coursera.org/specializations/security-google-cloud-platform)
 
+### GCP Coursera
+* [api-security-apigee-gcp](https://www.coursera.org/learn/api-security-apigee-gcp)
+* [onprem-upgrade-apigee-gcp](https://www.coursera.org/learn/onprem-upgrade-apigee-gcp)
 
 ### GCP
 * [google-cloud-certifications-study-and-pass-any-of-the-3-exams](https://medium.com/@blasetta/google-cloud-certifications-study-and-pass-any-of-the-3-exams-f2b310364ebc)
