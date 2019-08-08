@@ -10,6 +10,9 @@
 ### Tools
 * [gosec](https://github.com/securego/gosec)
 
+### SSL
+* [go-acme/lego](https://github.com/go-acme/lego)
+
 ### Packages
 * [go-playground/form](https://github.com/go-playground/form)
 * [go-playground/validator](https://github.com/go-playground/validator)
