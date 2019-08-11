@@ -1,3 +1,6 @@
+### Bundling
+* [@pika/web • Run npm dependencies directly in the browser. No Browserify, Webpack or import maps required.](https://github.com/pikapkg/web)
+
 ### Performance
 * [Web Performance 101](https://3perf.com/talks/web-perf-101/)
 * [Webpack guides/code-splitting](https://webpack.js.org/guides/code-splitting/)
