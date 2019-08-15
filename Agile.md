@@ -1,5 +1,5 @@
 ## Agility - What to do
-* Find put where you are
+* Find out where you are
 * Take small steps towards your goal
 * Adjust your understanding based on what you learned
 * Repeat 
