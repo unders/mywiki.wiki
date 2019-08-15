@@ -42,6 +42,7 @@ Use one of Kent Beck most important values:
 * [Architecture](https://gist.github.com/unders/d223c060eaaddb91cea1)
 * [Go Proverbs](https://go-proverbs.github.io)
 * [Links about good software development](https://gist.github.com/unders/9987720)
+* [Law of Demeter](https://gist.github.com/unders/2ee2c860e4ebce07d114)
 
 ***
 
