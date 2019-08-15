@@ -23,6 +23,11 @@ Use one of Kent Beck most important values:
 * Agile is not what you do.
 * Agility is how you do it.
 
+## Let’s develop with agility
+ * You aren’t an agile programmer—you’re a programmer who programs with agility.
+ * You don’t work on an agile team—your team exhibits agility.
+ * You don’t use agile tools—you use tools that enhance your agility.
+
 ## Source
 * [Dave Thomas @ GOTO Conference 2014](https://youtu.be/zNvmjPzdqKc?t=1694)
 * [Agile is Dead (Long Live Agility)](https://pragdave.me/blog/2014/03/04/time-to-kill-agile.html)
