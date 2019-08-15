@@ -6,7 +6,7 @@ Apply this 4 steps:
 * Adjust your understanding based on what you learned
 * Repeat 
 
-And of course, you have to apply this recursively all the way down to everything you do; from the highest organisation structure stuff and right down to how you name your variables.
+And of course, you have to apply this recursively all the way down to everything you do; from the highest organisational structure stuff and right down to how you name your variables.
 
 ## Agility - How to Do It
 * When faced with two or more alternatives that deliver roughly the same value, take the path that makes future changes easier
