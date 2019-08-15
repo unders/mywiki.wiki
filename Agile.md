@@ -24,7 +24,7 @@ Use one of Kent Beck most important values:
 * Agility is how you do it.
 
 ## Source
-* []()
+* [Dave Thomas 2014](https://youtu.be/zNvmjPzdqKc?t=1694)
 
 ***
 
