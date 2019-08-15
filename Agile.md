@@ -35,6 +35,11 @@ Use one of Kent Beck most important values:
 
 ***
 
+## More on Software Development
+* [E Manifesto - Software Development](https://gist.github.com/unders/fae797460739f85797ed)
+
+***
+
 
 ### Kanban
 * [Crisp kanban](http://www.crisp.se/gratis-material-och-guider/kanban)
