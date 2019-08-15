@@ -39,6 +39,7 @@ Use one of Kent Beck most important values:
 * [E Manifesto - Software Development](https://gist.github.com/unders/fae797460739f85797ed)
 * [SOLID Principles](https://gist.github.com/unders/f615b3679ba568710bc4c9e7fc1ddce7)
 * [gopresentation.slide ](https://gist.github.com/unders/f5abf5dba78acc35e1c2ed52b30309d2)
+* [Architecture](https://gist.github.com/unders/d223c060eaaddb91cea1)
 * [Go Proverbs](https://go-proverbs.github.io)
 * [Links about good software development](https://gist.github.com/unders/9987720)
 
