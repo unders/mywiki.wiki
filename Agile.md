@@ -11,13 +11,17 @@ And of course, you have to apply this recursively all the way down to everything
 ## Agility - How to Do It
 * When faced with two or more alternatives that deliver roughly the same value, take the path that makes future changes easier
 
-## How to fix Agile
+## The fix
 Use one of Kent Beck most important values: Courage.
 
 ## Courage
 * Stand up to fear-mongers
 * You already have the values - use them to create practices
 * Get feedback, refine, repeat...
+
+## Note
+* Agile is not what you do.
+* Agility is how you do it.
 
 ## Source
 * []()
