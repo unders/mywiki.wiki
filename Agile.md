@@ -58,6 +58,10 @@ Use one of Kent Beck most important values:
 * independently replaceable
 * independently upgradable
 
+#### How to achieve this
+* via a library
+* via a service
+
 ***
 
 
