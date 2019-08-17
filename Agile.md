@@ -46,6 +46,10 @@ Use one of Kent Beck most important values:
 * [Law of Demeter](https://gist.github.com/unders/2ee2c860e4ebce07d114)
 
 ***
+### Architecture
+* [CQRS](https://www.martinfowler.com/bliki/CQRS.html)
+
+***
 
 
 ### Kanban
