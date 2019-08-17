@@ -87,6 +87,11 @@ Use one of Kent Beck most important values:
 
 ***
 
+### Reason to send a message
+* Event -  Something has happened
+* Command - I want the system to do something 
+* Query - I want to know something
+***
 
 ### Kanban
 * [Crisp kanban](http://www.crisp.se/gratis-material-och-guider/kanban)
