@@ -47,7 +47,7 @@ Use one of Kent Beck most important values:
 
 ***
 ### Architecture
-* [CQRS](https://www.martinfowler.com/bliki/CQRS.html)
+* [CQRS - Command Query Responsibility Segregation](https://www.martinfowler.com/bliki/CQRS.html)
 
 ***
 
