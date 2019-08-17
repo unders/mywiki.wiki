@@ -53,6 +53,12 @@ Use one of Kent Beck most important values:
 ### Microservices
 > Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure. -- Melvyn Conway, 1967
 
+1. Componentization via Services
+2. Organized around Business Capabilities
+3. Products not Projects
+4. Smart endpoints and dumb pipes
+ ... 
+
 * [microservices](https://www.martinfowler.com/articles/microservices.html)
 
 ***
