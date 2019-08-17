@@ -48,6 +48,7 @@ Use one of Kent Beck most important values:
 ***
 ### Architecture
 * [CQRS - Command Query Responsibility Segregation](https://www.martinfowler.com/bliki/CQRS.html)
+* [cqrs-task-based-uis-event-sourcing-agh](http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/)
 
 ***
 
