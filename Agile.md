@@ -88,7 +88,10 @@ Use one of Kent Beck most important values:
 ***
 
 ### Reason to send a message
-* Event -  Something has happened
+* Event -  Something has happened 
+  * data change
+  * deadline passing
+  * or anything else that is relevant in the domain
 * Command - I want the system to do something 
 * Query - I want to know something
 ***
