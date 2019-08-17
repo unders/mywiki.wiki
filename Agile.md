@@ -34,6 +34,10 @@ Use one of Kent Beck most important values:
 * [Principles - Manifesto for Agile Software Development](https://agilemanifesto.org/principles.html)
 
 ***
+### Agile @ Spotify
+* [Scaling Agile @ Spotify with Henrik Kniberg](https://www.youtube.com/watch?v=jyZEikKWhAU)
+
+***
 
 ### More on Software Development
 * [E Manifesto - Software Development](https://gist.github.com/unders/fae797460739f85797ed)
