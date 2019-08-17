@@ -51,6 +51,8 @@ Use one of Kent Beck most important values:
 * [cqrs-task-based-uis-event-sourcing-agh](http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/)
 ***
 ### Microservices
+> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure. -- Melvyn Conway, 1967
+
 * [microservices](https://www.martinfowler.com/articles/microservices.html)
 
 ***
