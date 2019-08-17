@@ -35,6 +35,10 @@ Use one of Kent Beck most important values:
 
 ***
 ### Agile @ Spotify
+ 1. Squad - team
+ 2. Tribe - stam (squad grouped by a business capability)
+ 3. Chapter - Knowledge sharing & personal development (inside a tribe a cross squads...)
+ 4. Guild - skrå - area of interest inside the company a cross tribes
 * [Scaling Agile @ Spotify with Henrik Kniberg](https://www.youtube.com/watch?v=jyZEikKWhAU)
 
 ***
