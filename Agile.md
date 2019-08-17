@@ -92,7 +92,13 @@ Use one of Kent Beck most important values:
   * data change
   * deadline passing
   * or anything else that is relevant in the domain
-* Command - I want the system to do something 
+* Command - I want the system to do something
+  * Request a side effect
+     * change application state
+     * send email
+  * Exactly one destination
+  * OK / NOK reply
+    * Maybe some data
 * Query - I want to know something
 ***
 
