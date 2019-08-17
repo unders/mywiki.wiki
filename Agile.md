@@ -54,7 +54,6 @@ Use one of Kent Beck most important values:
 
 ***
 
-***
 ### Component
 * independently replaceable
 * independently upgradable
