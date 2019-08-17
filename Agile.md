@@ -59,6 +59,7 @@ Use one of Kent Beck most important values:
 4. Smart endpoints and dumb pipes
  ... 
 
+* [VIDEO: YOW! Nights March 2016 Martin Fowler - Microservices](https://www.youtube.com/watch?v=Irlw-LGIJO4)
 * [microservices](https://www.martinfowler.com/articles/microservices.html)
 
 ***
