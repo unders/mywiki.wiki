@@ -51,6 +51,7 @@ Use one of Kent Beck most important values:
 * [cqrs-task-based-uis-event-sourcing-agh](http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/)
 ***
 ### Microservices
+* [microservices](https://www.martinfowler.com/articles/microservices.html)
 
 ***
 
