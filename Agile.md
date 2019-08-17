@@ -73,6 +73,10 @@ Use one of Kent Beck most important values:
 * via a service
 
 ***
+### API
+* [fault-tolerance-in-a-high-volume-distributed-system](https://medium.com/netflix-techblog/fault-tolerance-in-a-high-volume-distributed-system-91ab4faae74a)
+
+***
 
 
 ### Kanban
