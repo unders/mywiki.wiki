@@ -7,8 +7,7 @@
 ### flog aka FastLog
 * .../flog
 * .../
-* .../flog/lfmt (format and return io.Reader)
-* .../flog/mw (middleware for context)
+* .../flog/lfmt (format a message)
 
 #### flog.go
 ```
@@ -27,6 +26,7 @@ type Formater interface {
    String(msg string) *Formater
    Int(msg int) *Formater
    Err(err error) *Formater
+   Context(ctx context.Context) *Formater
 
   # io.Reader interface
   Read(p []byte) (n int, err error)
