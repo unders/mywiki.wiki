@@ -9,18 +9,21 @@
 * .../
 * .../flog/fmtl (format a message)
 
-#### logn.go
+### fmtl.go
 ```
-type Logger interface {
-   Write(r io.Reader)
-}
-
 type Severity string
 
 const (
        Info Severity = "INFO"
        ...
 )
+```
+#### logn.go
+```
+type Logger interface {
+   Write(r io.Reader)
+}
+
 
 type Formater interface {
    Severity(s Severity) *fmtl.Format
