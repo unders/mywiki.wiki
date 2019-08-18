@@ -13,6 +13,8 @@
 ```
 type Log interface {
    Event(r io.Reader)
+   Flush() error
+   Close() error
 }
 
 type Severity string
