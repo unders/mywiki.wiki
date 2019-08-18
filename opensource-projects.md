@@ -12,7 +12,7 @@
 #### flog.go
 ```
 type Log interface {
-   Log(r io.Reader)
+   Event(r io.Reader)
 }
 
 type Severity string
@@ -31,6 +31,11 @@ type Formater interface {
   # io.Reader interface
   Read(p []byte) (n int, err error)
 }
+```
+
+### Example
+```
+log.Event(lfmt.Severity(flog.Critical).Err(err))
 ```
 
 #### See zerolog
