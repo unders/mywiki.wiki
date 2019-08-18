@@ -4,7 +4,7 @@
 * HTTP Reverse Proxy
 
 
-### logn - Log now
+### Log Now - logn
 * .../logn
 * .../
 * .../flog/fmtl (format a message)
