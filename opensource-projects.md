@@ -4,29 +4,30 @@
 * HTTP Reverse Proxy
 
 
-### flog aka FastLog
-* .../flog
+### logn - Log now
+* .../logn
 * .../
-* .../flog/lfmt (format a message)
+* .../flog/fmtl (format a message)
 
-#### flog.go
+#### logn.go
 ```
-type Log interface {
-   Event(r io.Reader)
+type Logger interface {
+   Write(r io.Reader)
 }
 
 type Severity string
 
 const (
        Info Severity = "INFO"
+       ...
 )
 
 type Formater interface {
-   Severity(s Severity) *Formater
-   String(msg string) *Formater
-   Int(msg int) *Formater
-   Err(err error) *Formater
-   Context(ctx context.Context) *Formater
+   Severity(s Severity) *fmtl.Format
+   String(msg string) *fmtl.Format
+   Int(msg int) *fmtl.Format
+   Err(err error) *ftml.Format
+   Context(ctx context.Context) *fmtl.Format
 
   # io.Reader interface
   Read(p []byte) (n int, err error)
@@ -35,7 +36,7 @@ type Formater interface {
 
 ### Example
 ```
-log.Event(lfmt.Severity(flog.Critical).Err(err))
+log.Write(fmtl.Severity(fmtl.Critical).Err(err))
 ```
 
 #### See zerolog
