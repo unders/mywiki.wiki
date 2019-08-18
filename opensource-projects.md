@@ -6,7 +6,6 @@
 
 ### Log Now - logn
 * .../logn
-* .../
 * .../flog/fmtl (format a message)
 
 ### fmtl.go
