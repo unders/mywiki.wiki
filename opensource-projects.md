@@ -13,13 +13,22 @@
 #### flog.go
 ```
 type Log interface {
-   Log(severity Severity, r io.Reader)
+   Log(r io.Reader)
 }
 
-type Formater interface { 
+type Severity string
+
+const (
+       Info Severity = "INFO"
+)
+
+type Formater interface {
+   Severity(s Severity) *Formater
    String(msg string) *Formater
    Int(msg int) *Formater
    Err(err error) *Formater
+
+  Read(p []byte) (n int, err error)
 }
 ```
 
