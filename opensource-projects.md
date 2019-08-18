@@ -13,6 +13,6 @@
 #### flog.go
 ```
 type Log interface {
-   Log(severity Severity, log io.Reader)
+   Log(severity Severity, r io.Reader)
 }
 ```
