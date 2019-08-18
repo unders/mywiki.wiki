@@ -15,4 +15,20 @@
 type Log interface {
    Log(severity Severity, r io.Reader)
 }
+
+type Formater interface { 
+   String(msg string) *Formater
+   Int(msg int) *Formater
+   Err(err error) *Formater
+}
+```
+
+#### See zerolog
+````
+log.Info().
+    Str("foo", "bar").
+    Dict("dict", zerolog.Dict().
+        Str("bar", "baz").
+        Int("n", 1),
+    ).Msg("hello world")
 ```
