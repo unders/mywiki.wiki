@@ -28,6 +28,7 @@ type Formater interface {
    Int(msg int) *Formater
    Err(err error) *Formater
 
+  # io.Reader interface
   Read(p []byte) (n int, err error)
 }
 ```
