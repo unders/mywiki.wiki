@@ -4,7 +4,7 @@
 * HTTP Reverse Proxy
 
 
-### log
+### flog aka FastLog
 * .../flog
 * .../
 * .../flog/lfmt (format and return io.Reader)
