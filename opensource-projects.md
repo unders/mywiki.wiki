@@ -34,6 +34,7 @@ type Formater interface {
 ```
 
 #### See zerolog
+* [rs/zerolog](https://github.com/rs/zerolog)
 ````
 log.Info().
     Str("foo", "bar").
