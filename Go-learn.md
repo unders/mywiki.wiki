@@ -18,6 +18,7 @@
 * [defer-panic-and-recover](https://blog.golang.org/defer-panic-and-recover)
 * [json-and-go](https://blog.golang.org/json-and-go)
 * [godoc-documenting-go-code](https://blog.golang.org/godoc-documenting-go-code)
+* [error-handling-and-go](https://blog.golang.org/error-handling-and-go)
 
 ***
 ### Experienced
