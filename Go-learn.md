@@ -51,6 +51,7 @@
 ***
 ### Stay updated
 * [Golang Weekly](https://golangweekly.com/)
+* [Go Time podcast](https://changelog.com/gotime)
 
 ***
 ### Code
