@@ -59,6 +59,10 @@
 * go test -race
 
 ***
+### Packages
+* [google/uuid](https://github.com/google/uuid)
+
+***
 ### Stay updated
 * [Golang Weekly](https://golangweekly.com/)
 * [Go Time podcast](https://changelog.com/gotime)
