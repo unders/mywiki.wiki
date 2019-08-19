@@ -46,6 +46,9 @@
 * [pkg/testing](https://golang.org/pkg/testing/)
 * [httpexpect - End-to-end HTTP and REST API testing for Go.](https://github.com/gavv/httpexpect)
 ***
+### Profiling
+* [Profiling & Optimizing in Go](https://github.com/bradfitz/talk-yapc-asia-2015/blob/master/talk.md)
+***
 ### Linting
 * [gosec](https://github.com/securego/gosec)
 * [golangci-lint](https://github.com/golangci/golangci-lint)
