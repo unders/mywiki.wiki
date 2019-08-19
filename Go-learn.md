@@ -1,19 +1,6 @@
 ### Help
 * [Ask questions](https://golang.org/help/)
 ***
-### Documentation
-* [Overview](https://golang.org/doc/)
-* [Standard library](https://golang.org/pkg/)
-
-***
-### Tools
-* [go fmt](https://blog.golang.org/go-fmt-your-code)
-
-***
-### Stay updated
-* [Golang Weekly](https://golangweekly.com/)
-
-***
 ### Intro
 * [A Tour of Go in the browser](https://tour.golang.org/welcome/1)
 * [Installing Go](https://golang.org/doc/install)
@@ -35,5 +22,19 @@
 * [high-performance-go-workshop](https://dave.cheney.net/high-performance-go-workshop/gophercon-2019.html)
 
 ***
+### Documentation
+* [Overview](https://golang.org/doc/)
+* [Standard library](https://golang.org/pkg/)
+
+***
+### Tools
+* [go fmt](https://blog.golang.org/go-fmt-your-code)
+
+***
+### Stay updated
+* [Golang Weekly](https://golangweekly.com/)
+
+***
+
 ### Good Articles
 * [xxx](xxx)
