@@ -30,6 +30,7 @@
 ***
 ### Tools
 * [gofmt](https://golang.org/cmd/gofmt/)
+* [gosec](https://github.com/securego/gosec)
 
 
 ***
