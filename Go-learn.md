@@ -16,6 +16,7 @@
 ***
 ### Experienced
 * [Effective Go](https://golang.org/doc/effective_go.html)
+* [race_detector](https://golang.org/doc/articles/race_detector.html)
 
 
 *** 
@@ -38,6 +39,8 @@
 ### Linting
 * [gosec](https://github.com/securego/gosec)
 * [golangci-lint](https://github.com/golangci/golangci-lint)
+* go vet
+* go test -race
 
 ***
 ### Stay updated
