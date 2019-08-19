@@ -15,6 +15,7 @@
 
 ***
 ### Experienced
+* [Go Proverbs](https://go-proverbs.github.io/)
 * [Effective Go](https://golang.org/doc/effective_go.html)
 * [race_detector](https://golang.org/doc/articles/race_detector.html)
 
