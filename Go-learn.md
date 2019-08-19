@@ -39,4 +39,4 @@
 ***
 
 ### Good Articles
-* [xxx](xxx)
+* [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
