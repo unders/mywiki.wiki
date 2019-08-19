@@ -13,6 +13,7 @@
 ***
 ### Beginner
 * [How to Write Go Code](https://golang.org/doc/code.html)
+* [package-management-with-go-modules-the-pragmatic-guide](https://medium.com/@adiach3nko/package-management-with-go-modules-the-pragmatic-guide-c831b4eaaf31)
 
 ***
 ### Experienced
