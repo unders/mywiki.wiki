@@ -39,6 +39,9 @@
 * [Golang Weekly](https://golangweekly.com/)
 
 ***
+### Code
+* [Input validation: decode, modify, validate, scrub](https://github.com/go-playground/mold/blob/v2/_examples/full/main.go)
 
+***
 ### Good Articles
 * [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
