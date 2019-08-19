@@ -53,6 +53,7 @@
 ### Linting
 * [gosec](https://github.com/securego/gosec)
 * [golangci-lint](https://github.com/golangci/golangci-lint)
+* [go-tools - Staticcheck – a collection of static analysis tools for working with Go code](https://github.com/dominikh/go-tools)
 * go vet
 * go test -race
 
