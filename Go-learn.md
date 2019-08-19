@@ -30,10 +30,13 @@
 ***
 ### Tools
 * [gofmt](https://golang.org/cmd/gofmt/)
-* [gosec](https://github.com/securego/gosec)
 * [Tink - A multi-language, cross-platform library that provides cryptographic APIs that are secure](https://github.com/google/tink/blob/master/docs/GOLANG-HOWTO.md)
 * [Pretty print Tables and more in golang!](https://github.com/jedib0t/go-pretty)
 
+***
+### Linting
+* [gosec](https://github.com/securego/gosec)
+* [golangci-lint](https://github.com/golangci/golangci-lint)
 
 ***
 ### Stay updated
