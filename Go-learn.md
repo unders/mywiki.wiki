@@ -2,7 +2,8 @@
 * [Ask questions](https://golang.org/help/)
 ***
 ### Documentation
-* [Doc](https://golang.org/doc/)
+* [Overview](https://golang.org/doc/)
+* [Standard library](https://golang.org/pkg/)
 
 ***
 ### Intro
