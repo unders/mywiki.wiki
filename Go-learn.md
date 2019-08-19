@@ -86,7 +86,7 @@
 * [Input validation: decode, modify, validate, scrub](https://github.com/go-playground/mold/blob/v2/_examples/full/main.go)
 * [Sort](https://golang.org/src/sort/sort.go)
 * [How to make use of mutual TLS authentication in Go](https://github.com/levigross/go-mutual-tls)
-* [access-control](https://github.com/OWASP/Go-SCP/blob/master/src/access-control/URL.go)
+* [session-management](https://github.com/OWASP/Go-SCP/blob/master/src/session-management/session.go)
 
 ***
 ### Good Articles
