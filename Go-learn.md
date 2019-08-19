@@ -20,6 +20,7 @@
 * [godoc-documenting-go-code](https://blog.golang.org/godoc-documenting-go-code)
 * [error-handling-and-go](https://blog.golang.org/error-handling-and-go)
 * [go-maps-in-action](https://blog.golang.org/go-maps-in-action)
+* [Writing Web Applications - a Wiki](https://golang.org/doc/articles/wiki/)
 
 ***
 ### Experienced
