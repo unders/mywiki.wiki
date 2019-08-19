@@ -32,6 +32,7 @@
 * [gofmt](https://golang.org/cmd/gofmt/)
 * [Tink - A multi-language, cross-platform library that provides cryptographic APIs that are secure](https://github.com/google/tink/blob/master/docs/GOLANG-HOWTO.md)
 * [Pretty print Tables and more in golang!](https://github.com/jedib0t/go-pretty)
+* [Mage - Mage is a make/rake-like build tool using Go.](https://magefile.org/)
 
 ***
 ### Linting
