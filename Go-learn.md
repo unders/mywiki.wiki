@@ -9,6 +9,7 @@
 * [A Tour of Go in the browser](https://tour.golang.org/welcome/1)
 * [Installing Go](https://golang.org/doc/install)
 * [Installing extra Go versions](https://golang.org/doc/install#extra_versions)
+* [Editor plugins and IDEs](https://golang.org/doc/editors.html)
 * [Go by Example](https://gobyexample.com)
 
 ***
