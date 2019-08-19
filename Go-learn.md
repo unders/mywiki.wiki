@@ -14,6 +14,10 @@
 ### Beginner
 * [How to Write Go Code](https://golang.org/doc/code.html)
 * [package-management-with-go-modules-the-pragmatic-guide](https://medium.com/@adiach3nko/package-management-with-go-modules-the-pragmatic-guide-c831b4eaaf31)
+* [go-slices-usage-and-internals](https://blog.golang.org/go-slices-usage-and-internals)
+* [defer-panic-and-recover](https://blog.golang.org/defer-panic-and-recover)
+* [json-and-go](https://blog.golang.org/json-and-go)
+* [godoc-documenting-go-code](https://blog.golang.org/godoc-documenting-go-code)
 
 ***
 ### Experienced
