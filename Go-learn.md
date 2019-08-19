@@ -60,6 +60,7 @@
 ### Profiling
 * [Profiling & Optimizing in Go](https://github.com/bradfitz/talk-yapc-asia-2015/blob/master/talk.md)
 ***
+
 ### Linting
 * [gosec](https://github.com/securego/gosec)
 * [golangci-lint](https://github.com/golangci/golangci-lint)
@@ -72,6 +73,9 @@
 * [google/uuid](https://github.com/google/uuid)
 
 ***
+### Security
+* [Mutual TLS authentication in Go](http://www.levigross.com/2015/11/21/mutual-tls-authentication-in-go/)
+***
 ### Stay updated
 * [Golang Weekly](https://golangweekly.com/)
 * [Go Time podcast](https://changelog.com/gotime)
@@ -80,6 +84,7 @@
 ### Code
 * [Input validation: decode, modify, validate, scrub](https://github.com/go-playground/mold/blob/v2/_examples/full/main.go)
 * [Sort](https://golang.org/src/sort/sort.go)
+* [How to make use of mutual TLS authentication in Go](https://github.com/levigross/go-mutual-tls)
 
 ***
 ### Good Articles
