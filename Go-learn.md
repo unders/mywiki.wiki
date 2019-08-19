@@ -60,6 +60,7 @@
 ***
 ### Code
 * [Input validation: decode, modify, validate, scrub](https://github.com/go-playground/mold/blob/v2/_examples/full/main.go)
+* [Sort](https://golang.org/src/sort/sort.go)
 
 ***
 ### Good Articles
