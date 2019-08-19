@@ -10,6 +10,10 @@
 * [go fmt](https://blog.golang.org/go-fmt-your-code)
 
 ***
+### Stay updated
+* [Golang Weekly](https://golangweekly.com/)
+
+***
 ### Intro
 * [A Tour of Go in the browser](https://tour.golang.org/welcome/1)
 * [Installing Go](https://golang.org/doc/install)
