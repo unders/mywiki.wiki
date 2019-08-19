@@ -1,6 +1,10 @@
 ### Help
 * [Ask questions](https://golang.org/help/)
 ***
+### Documentation
+* [Doc](https://golang.org/doc/)
+
+***
 ### Intro
 * [A Tour of Go in the browser](https://tour.golang.org/welcome/1)
 * [Installing Go](https://golang.org/doc/install)
