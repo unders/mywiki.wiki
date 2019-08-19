@@ -40,6 +40,7 @@
 ***
 ### Testing
 * [pkg/testing](https://golang.org/pkg/testing/)
+* [httpexpect - End-to-end HTTP and REST API testing for Go.](https://github.com/gavv/httpexpect)
 ***
 ### Linting
 * [gosec](https://github.com/securego/gosec)
