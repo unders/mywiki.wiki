@@ -29,6 +29,7 @@
 ### Documentation
 * [Overview](https://golang.org/doc/)
 * [Standard library](https://golang.org/pkg/)
+* [Package builtin](https://golang.org/pkg/builtin/)
 * [Go Tools](https://gotools.org/)
 
 ***
