@@ -7,6 +7,7 @@
 * [Installing extra Go versions](https://golang.org/doc/install#extra_versions)
 * [Editor plugins and IDEs](https://golang.org/doc/editors.html)
 * [Go by Example](https://gobyexample.com)
+* [learnxinyminutes - Go](https://learnxinyminutes.com/docs/go/)
 * [go fmt](https://blog.golang.org/go-fmt-your-code)
 
 ***
