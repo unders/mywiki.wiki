@@ -100,3 +100,7 @@
 * [Go articles](https://golang.org/doc/#articles)
 * [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
 * [internationalization-i18n-go](https://phrase.com/blog/posts/internationalization-i18n-go/)
+
+*** 
+### Online books
+* [golangbootcamp](http://www.golangbootcamp.com/book/)
