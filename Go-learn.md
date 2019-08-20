@@ -85,11 +85,13 @@
 * [bluemonday - a fast golang HTML sanitizer ](https://github.com/microcosm-cc/bluemonday)
 * [xid](https://github.com/rs/xid)
 * [google/wire](https://github.com/google/wire)
+* [unrolled/secure](https://github.com/unrolled/secure)
 * [awesome-go](https://awesome-go.com/)
 
 ***
 ### Security
 * [Mutual TLS authentication in Go](http://www.levigross.com/2015/11/21/mutual-tls-authentication-in-go/)
+
 ***
 ### Stay updated
 * [Golang Weekly](https://golangweekly.com/)
