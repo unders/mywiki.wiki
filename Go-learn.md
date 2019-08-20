@@ -91,6 +91,7 @@
 * [google/wire](https://github.com/google/wire)
 * [unrolled/secure](https://github.com/unrolled/secure)
 * [Tiny WebSocket library for Go.](https://github.com/gobwas/ws)
+* [go-echarts](https://github.com/chenjiandongx/go-echarts)
 * [awesome-go](https://awesome-go.com/)
 
 ***
