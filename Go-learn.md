@@ -23,6 +23,7 @@
 * [Writing Web Applications - a Wiki](https://golang.org/doc/articles/wiki/)
 * [how-to-write-benchmarks-in-go](https://dave.cheney.net/2013/06/30/how-to-write-benchmarks-in-go)
 * [CodeReviewComments](https://github.com/golang/go/wiki/CodeReviewComments)
+* [go-walkthrough](https://medium.com/go-walkthrough)
 ***
 ### Experienced
 * [Go Proverbs](https://go-proverbs.github.io/)
