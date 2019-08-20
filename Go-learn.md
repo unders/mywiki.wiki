@@ -86,6 +86,7 @@
 * [xid](https://github.com/rs/xid)
 * [google/wire](https://github.com/google/wire)
 * [unrolled/secure](https://github.com/unrolled/secure)
+* [Tiny WebSocket library for Go.](https://github.com/gobwas/ws)
 * [awesome-go](https://awesome-go.com/)
 
 ***
