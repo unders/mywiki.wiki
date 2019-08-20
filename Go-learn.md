@@ -66,6 +66,7 @@
 * [golangci-lint](https://github.com/golangci/golangci-lint)
 * [go-tools - Staticcheck – a collection of static analysis tools for working with Go code](https://github.com/dominikh/go-tools)
 * [depscheck](https://github.com/divan/depscheck)
+* [go-carpet](https://github.com/msoap/go-carpet)
 * go vet
 * go test -race
 
