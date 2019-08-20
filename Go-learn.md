@@ -62,6 +62,7 @@
 * [httpexpect - End-to-end HTTP and REST API testing for Go.](https://github.com/gavv/httpexpect)
 * [simple-test-coverage-with-go-1-2](https://dave.cheney.net/2013/11/14/more-simple-test-coverage-in-go-1-2)
 * [stress-test-your-go-packages](https://dave.cheney.net/2013/06/19/stress-test-your-go-packages)
+* [advanced-testing-with-go](https://speakerdeck.com/mitchellh/advanced-testing-with-go)
 ***
 ### Profiling
 * [Profiling & Optimizing in Go](https://github.com/bradfitz/talk-yapc-asia-2015/blob/master/talk.md)
