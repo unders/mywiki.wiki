@@ -21,7 +21,7 @@
 * [error-handling-and-go](https://blog.golang.org/error-handling-and-go)
 * [go-maps-in-action](https://blog.golang.org/go-maps-in-action)
 * [Writing Web Applications - a Wiki](https://golang.org/doc/articles/wiki/)
-
+* [how-to-write-benchmarks-in-go](https://dave.cheney.net/2013/06/30/how-to-write-benchmarks-in-go)
 ***
 ### Experienced
 * [Go Proverbs](https://go-proverbs.github.io/)
