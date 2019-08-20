@@ -35,6 +35,7 @@
 ### Advanced
 * [high-performance-go-workshop](https://dave.cheney.net/high-performance-go-workshop/gophercon-2019.html)
 * [OWASP - Go programming language secure coding practices guide](https://github.com/OWASP/Go-SCP)
+* [stress-test-your-go-packages](https://dave.cheney.net/2013/06/19/stress-test-your-go-packages)
 
 ***
 ### Documentation
