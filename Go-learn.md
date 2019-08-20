@@ -114,6 +114,7 @@
 * [http-method-spoofing](https://www.alexedwards.net/blog/http-method-spoofing)
 * [internationalization-i18n-go](https://phrase.com/blog/posts/internationalization-i18n-go/)
 * [quick-security-wins-in-golang](https://blog.rapid7.com/2016/07/13/quick-security-wins-in-golang/)
+* [simple-flash-messages-in-golang](https://www.alexedwards.net/blog/simple-flash-messages-in-golang)
 
 *** 
 ### Online books
