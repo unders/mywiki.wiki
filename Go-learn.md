@@ -35,7 +35,7 @@
 ### Advanced
 * [high-performance-go-workshop](https://dave.cheney.net/high-performance-go-workshop/gophercon-2019.html)
 * [OWASP - Go programming language secure coding practices guide](https://github.com/OWASP/Go-SCP)
-* [stress-test-your-go-packages](https://dave.cheney.net/2013/06/19/stress-test-your-go-packages)
+
 
 ***
 ### Documentation
@@ -58,6 +58,8 @@
 * [testing.slide](https://talks.golang.org/2014/testing.slide)
 * [pkg/testing](https://golang.org/pkg/testing/)
 * [httpexpect - End-to-end HTTP and REST API testing for Go.](https://github.com/gavv/httpexpect)
+* [simple-test-coverage-with-go-1-2](https://dave.cheney.net/2013/10/07/simple-test-coverage-with-go-1-2)
+* [stress-test-your-go-packages](https://dave.cheney.net/2013/06/19/stress-test-your-go-packages)
 ***
 ### Profiling
 * [Profiling & Optimizing in Go](https://github.com/bradfitz/talk-yapc-asia-2015/blob/master/talk.md)
