@@ -54,6 +54,7 @@
 * [Pretty print Tables and more in golang!](https://github.com/jedib0t/go-pretty)
 * [Mage - Mage is a make/rake-like build tool using Go.](https://magefile.org/)
 * [minify](https://github.com/tdewolff/minify)
+[goreleaser](https://github.com/goreleaser/goreleaser)
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
 
 
