@@ -27,6 +27,7 @@
 * [Go Proverbs](https://go-proverbs.github.io/)
 * [Effective Go](https://golang.org/doc/effective_go.html)
 * [race_detector](https://golang.org/doc/articles/race_detector.html)
+* [Race detector](https://blog.golang.org/race-detector)
 * [context talk](https://go-talks.appspot.com/github.com/dkondratovych/golang-ua-meetup/go-context/ctx.slide)
 
 
