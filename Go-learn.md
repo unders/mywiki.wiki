@@ -80,6 +80,7 @@
 ### Packages
 * [google/uuid](https://github.com/google/uuid)
 * [bluemonday - a fast golang HTML sanitizer ](https://github.com/microcosm-cc/bluemonday)
+* [xid](https://github.com/rs/xid)
 
 ***
 ### Security
