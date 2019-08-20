@@ -55,6 +55,7 @@
 * [Mage - Mage is a make/rake-like build tool using Go.](https://magefile.org/)
 * [minify](https://github.com/tdewolff/minify)
 [goreleaser](https://github.com/goreleaser/goreleaser)
+* [an-overview-of-go-tooling](https://www.alexedwards.net/blog/an-overview-of-go-tooling)
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
 
 
