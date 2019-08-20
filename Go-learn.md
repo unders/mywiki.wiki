@@ -104,3 +104,4 @@
 *** 
 ### Online books
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
+* [golang-book](http://www.golang-book.com/)
