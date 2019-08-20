@@ -56,6 +56,7 @@
 * [minify](https://github.com/tdewolff/minify)
 [goreleaser](https://github.com/goreleaser/goreleaser)
 * [an-overview-of-go-tooling](https://www.alexedwards.net/blog/an-overview-of-go-tooling)
+* [go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
 
 
