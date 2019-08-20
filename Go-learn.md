@@ -22,6 +22,7 @@
 * [go-maps-in-action](https://blog.golang.org/go-maps-in-action)
 * [Writing Web Applications - a Wiki](https://golang.org/doc/articles/wiki/)
 * [how-to-write-benchmarks-in-go](https://dave.cheney.net/2013/06/30/how-to-write-benchmarks-in-go)
+* [CodeReviewComments](https://github.com/golang/go/wiki/CodeReviewComments)
 ***
 ### Experienced
 * [Go Proverbs](https://go-proverbs.github.io/)
