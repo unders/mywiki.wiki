@@ -1,0 +1,1 @@
+* [GCP Hosting Options](https://cloud.google.com/hosting-options/)
