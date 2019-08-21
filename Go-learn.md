@@ -1,5 +1,6 @@
 ### Help
 * [Ask questions](https://golang.org/help/)
+* [Go Brand](https://blog.golang.org/go-brand)
 ***
 ### Intro
 * [A Tour of Go in the browser](https://tour.golang.org/welcome/1)
