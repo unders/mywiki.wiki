@@ -120,6 +120,7 @@
 * [quick-security-wins-in-golang](https://blog.rapid7.com/2016/07/13/quick-security-wins-in-golang/)
 * [simple-flash-messages-in-golang](https://www.alexedwards.net/blog/simple-flash-messages-in-golang)
 * [1m-go-websockets](https://github.com/eranyanay/1m-go-websockets)
+* [Uploading files to #AWS S3 using Go](https://paulbradley.org/gos3/)
 
 *** 
 ### Online books
