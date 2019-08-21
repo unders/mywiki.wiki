@@ -94,6 +94,7 @@
 * [Tiny WebSocket library for Go.](https://github.com/gobwas/ws)
 * [go-echarts](https://github.com/chenjiandongx/go-echarts)
 * [go-pbmoney](https://github.com/google/go-pbmoney)
+* [certmagic - Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and renewal](https://github.com/mholt/certmagic)
 * [awesome-go](https://awesome-go.com/)
 
 ***
