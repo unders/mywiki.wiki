@@ -102,6 +102,7 @@
 ### Stay updated
 * [Golang Weekly](https://golangweekly.com/)
 * [Go Time podcast](https://changelog.com/gotime)
+* [Conference list](https://github.com/golang/go/wiki/Conferences)
 
 ***
 ### Code
