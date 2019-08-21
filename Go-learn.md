@@ -92,6 +92,7 @@
 * [unrolled/secure](https://github.com/unrolled/secure)
 * [Tiny WebSocket library for Go.](https://github.com/gobwas/ws)
 * [go-echarts](https://github.com/chenjiandongx/go-echarts)
+* [go-pbmoney](https://github.com/google/go-pbmoney)
 * [awesome-go](https://awesome-go.com/)
 
 ***
