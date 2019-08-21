@@ -2,6 +2,7 @@
 * [how-to-properly-store-bitcoins-and-other-cryptocurrencies](https://medium.com/@nellsonx/how-to-properly-store-bitcoins-and-other-cryptocurrencies-14e0db1910d)
 
 ### Hardware
+* [jubiterwallet](https://www.jubiterwallet.com/)
 * [keevowallet](https://keevowallet.com/)
 * [Trezor wallet](https://doc.satoshilabs.com/trezor-faq/overview.html#which-coins-are-currently-supported)
 * [Ledger](https://www.ledger.fr/)
