@@ -42,7 +42,7 @@
 ### Payment
 * [Stripe connect](https://stripe.com/connect)
 * [mangopay](https://www.mangopay.com/legal-notices/)
-[gocardless](https://gocardless.com/sv-se/)
+* [gocardless](https://gocardless.com/sv-se/)
 
 ### Facebook
 USP: create a distributed Facebook.
