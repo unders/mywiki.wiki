@@ -102,6 +102,10 @@
 * [Mutual TLS authentication in Go](http://www.levigross.com/2015/11/21/mutual-tls-authentication-in-go/)
 
 ***
+### Go 2
+* [go2draft-contracts](https://go.googlesource.com/proposal/+/master/design/go2draft-contracts.md)
+
+***
 ### Stay updated
 * [Golang Weekly](https://golangweekly.com/)
 * [Go Time podcast](https://changelog.com/gotime)
@@ -125,6 +129,7 @@
 * [Uploading files to #AWS S3 using Go](https://paulbradley.org/gos3/)
 
 *** 
+
 ### Online books
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
 * [golang-book](http://www.golang-book.com/)
