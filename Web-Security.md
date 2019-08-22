@@ -1,5 +1,5 @@
 ### Web authentication
-* [webauthn.io](https://webauthn.io)
+* [webauthn.io- A demo of the WebAuthn specification](https://webauthn.io)
 * [2019-08-21-github-supports-webauthn-for-security-keys](https://github.blog/2019-08-21-github-supports-webauthn-for-security-keys/)
 
 ### Web Auth Code
