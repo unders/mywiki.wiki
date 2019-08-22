@@ -6,6 +6,7 @@
 ### Web Auth Code
 * [Web Auth Github packages](https://github.com/topics/webauthn)
 * [github/webauthn-json](https://github.com/github/webauthn-json/)
+* [WebAuthn (FIDO2) server library written in Go](https://github.com/duo-labs/webauthn)
 
 ### Security Keys
 * [Google Security Keys](https://landing.google.com/advancedprotection/)
