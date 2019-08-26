@@ -62,6 +62,7 @@ Use one of Kent Beck most important values:
 * [cqrs-task-based-uis-event-sourcing-agh](http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/)
 ***
 ### Design
+* [Agile modeling Artifacts](http://agilemodeling.com/artifacts/)
 * [Class, Responsibility, and Collaboration Cards - CRC Cards](http://c2.com/doc/oopsla89/paper.html)
 ***
 
