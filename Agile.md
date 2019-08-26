@@ -127,3 +127,7 @@ Use one of Kent Beck most important values:
 * [limitedwipsociety](http://limitedwipsociety.ning.com/)
 
 ### Scrum
+
+***
+### Book
+* [Agile Modeling](http://www.ambysoft.com/books/agileModeling.html)
