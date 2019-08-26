@@ -1,0 +1,1 @@
+* [node-12-functions-on-cloud-run](https://medium.com/google-cloud/node-12-functions-on-cloud-run-d891dd93c7c8)
