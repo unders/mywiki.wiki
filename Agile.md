@@ -68,6 +68,8 @@ Use one of Kent Beck most important values:
 ### Requirements
 * [System Use Cases: An Agile Introduction](http://www.agilemodeling.com/artifacts/systemUseCase.htm)
 
+***
+
 ### Microservices
 > Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure. -- Melvyn Conway, 1967
 
