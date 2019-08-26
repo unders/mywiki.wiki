@@ -1,5 +1,6 @@
 ### 12 factor
 * [a-dozen-reasons-why-cloud-run-complies-with-the-twelve-factor-app-methodology](https://cloud.google.com/blog/products/serverless/a-dozen-reasons-why-cloud-run-complies-with-the-twelve-factor-app-methodology)
+* [Endpoints and Cloud run](https://cloud.google.com/endpoints/docs/openapi/get-started-cloud-run)
 
 ### FAQ
 * [cloud-run-faq](https://github.com/ahmetb/cloud-run-faq)
