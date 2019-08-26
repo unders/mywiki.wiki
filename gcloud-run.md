@@ -1,3 +1,6 @@
+### 12 factor
+* [a-dozen-reasons-why-cloud-run-complies-with-the-twelve-factor-app-methodology](https://cloud.google.com/blog/products/serverless/a-dozen-reasons-why-cloud-run-complies-with-the-twelve-factor-app-methodology)
+
 ### FAQ
 * [cloud-run-faq](https://github.com/ahmetb/cloud-run-faq)
 * [cloud-run-bringing-serverless-to-containers](https://cloud.google.com/blog/products/serverless/cloud-run-bringing-serverless-to-containers)
