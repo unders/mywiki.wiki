@@ -68,6 +68,7 @@ Use one of Kent Beck most important values:
 ### Requirements
 * [Agile Requirements Modeling](http://agilemodeling.com/essays/agileRequirements.htm)
 * [Requirements Envisioning: An Agile Core Practice](http://agilemodeling.com/essays/initialRequirementsModeling.htm)
+* [Business Rules](http://agilemodeling.com/artifacts/businessRule.htm)
 * [Technical (Non-Functional) Requirements](http://agilemodeling.com/artifacts/technicalRequirement.htm)
 * [Constraints](http://agilemodeling.com/artifacts/constraint.htm)
 * [Essential (Abstract) Use Cases: An Agile Introduction](http://agilemodeling.com/artifacts/essentialUseCase.htm)
