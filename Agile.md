@@ -42,6 +42,9 @@ Use one of Kent Beck most important values:
 * [Scaling Agile @ Spotify with Henrik Kniberg](https://www.youtube.com/watch?v=jyZEikKWhAU)
 
 ***
+### Org Patterns
+* [OrgPatterns-patlets.html](http://www.svilendobrev.com/rabota/orgpat/OrgPatterns-patlets.html)
+***
 
 ### More on Software Development
 * [E Manifesto - Software Development](https://gist.github.com/unders/fae797460739f85797ed)
