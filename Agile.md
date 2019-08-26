@@ -66,7 +66,12 @@ Use one of Kent Beck most important values:
 ***
 
 ### Requirements
+* [Essential (Abstract) Use Cases: An Agile Introduction](http://agilemodeling.com/artifacts/essentialUseCase.htm)
 * [System Use Cases: An Agile Introduction](http://www.agilemodeling.com/artifacts/systemUseCase.htm)
+
+***
+### Testing
+* [http://agilemodeling.com/artifacts/acceptanceTests.htm](http://agilemodeling.com/artifacts/acceptanceTests.htm)
 
 ***
 
