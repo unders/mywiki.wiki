@@ -61,6 +61,9 @@ Use one of Kent Beck most important values:
 * [CQRS - Command Query Responsibility Segregation](https://www.martinfowler.com/bliki/CQRS.html)
 * [cqrs-task-based-uis-event-sourcing-agh](http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/)
 ***
+### Design
+* [Class, Responsibility, and Collaboration Cards - CRC Cards](http://c2.com/doc/oopsla89/paper.html)
+***
 ### Microservices
 > Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure. -- Melvyn Conway, 1967
 
