@@ -14,3 +14,9 @@
 
 ### Payments
 * [Authorize.Net](https://www.authorize.net)
+
+
+***
+### Books
+* [UML Diagrams for Chapter 6 of Analysis
+Patterns](https://martinfowler.com/apsupp/apchap6.pdf)
