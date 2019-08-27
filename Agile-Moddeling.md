@@ -1,0 +1,1 @@
+* [bank-account-domain-diagram-example](https://www.uml-diagrams.org/examples/bank-account-domain-diagram-example.html)
