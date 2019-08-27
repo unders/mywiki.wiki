@@ -23,3 +23,4 @@
 ### Books
 * [UML Diagrams for Chapter 6 of Analysis
 Patterns](https://martinfowler.com/apsupp/apchap6.pdf)
+* [Model-Driven Design Using Business Patterns](http://phruby.com/book/index.html)
