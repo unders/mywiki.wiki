@@ -16,6 +16,9 @@
 * [Authorize.Net](https://www.authorize.net)
 
 
+### Diagram Templates
+* [Visio Stencil and Template for UML 2.5](http://softwarestencils.com/uml/index.html)
+
 ***
 ### Books
 * [UML Diagrams for Chapter 6 of Analysis
