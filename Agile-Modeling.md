@@ -5,3 +5,4 @@
 
 ### UML Requirements
 * [business-use-case](https://www.uml-diagrams.org/use-case.html#business-use-case)
+* [online-shopping-credit-cards-use-cases-example](https://www.uml-diagrams.org/examples/online-shopping-credit-cards-use-cases-example.html)
