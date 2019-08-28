@@ -97,6 +97,7 @@
 * [certmagic - Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and renewal](https://github.com/mholt/certmagic)
 * [awesome-go](https://awesome-go.com/)
 * [Athens dependencies](https://github.com/gomods/athens/blob/master/SHOULDERS.md)
+* [Buffalo dependencies](https://github.com/gobuffalo/buffalo/blob/master/SHOULDERS.md
 
 ***
 ### Security
