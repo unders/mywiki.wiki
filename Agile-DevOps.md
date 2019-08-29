@@ -5,6 +5,7 @@
 
 ### Articles
 * [how-implement-hypothesis-driven-development](https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development)
+* [Stevey's Google Platforms Rant](https://gist.github.com/chitchcock/1281611/9621c8859db00bf08b98212a109fa2dec4c6d601)
 
 ### Books
 * [Site Reliability Engineering](https://landing.google.com/sre/books/)
