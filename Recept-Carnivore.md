@@ -23,7 +23,7 @@ timjan (ej färsk tillagat enligt länken:
 * [the-healthiest-pizza-in-the-world](https://www.drberg.com/blog/the-healthiest-pizza-in-the-world)
 
 ### Såser
-* [Rödvinssås](https://www.koket.se/sverigesmasterkock/leif-mannerstrom/rodvinssas/)
+* [Rödvinssås funkar med Hasselbackspotatis](https://www.koket.se/sverigesmasterkock/leif-mannerstrom/rodvinssas/)
 
 
 ### Temperatur
