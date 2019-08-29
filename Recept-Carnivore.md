@@ -3,6 +3,10 @@
 * [Hasselbackspotatis](https://www.koket.se/hasselbackspotatis-2)
 * [estragon-dragon-vinager](https://blogg.land.se/trahopsochkarlek/mat-dryck/estragon-dragon-vinager/)
 
+### Gorgonzolaspäckad Oxfile
+* [Gorgonzolaspäckad Oxfilé](https://www.koket.se/leif_mannerstrom/huvudratter/vilt/gorgonzolaspackad_file/)
+* [Hasselbackspotatis](https://www.koket.se/hasselbackspotatis-2)
+
 ### Rostas (ej provat)
 * [Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
 
@@ -13,6 +17,7 @@ Ca 600 g rostas
 2 vitlöksklyftor
 timjan (ej färsk tillagat enligt länken:
 * [Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
+
 
 
 ### Temperatur
