@@ -103,6 +103,7 @@
 ***
 ### Security
 * [Mutual TLS authentication in Go](http://www.levigross.com/2015/11/21/mutual-tls-authentication-in-go/)
+* [exposing-go-on-the-internet](https://blog.gopheracademy.com/advent-2016/exposing-go-on-the-internet/)
 
 
 ***
