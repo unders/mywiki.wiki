@@ -119,6 +119,7 @@
 * [Sort](https://golang.org/src/sort/sort.go)
 * [How to make use of mutual TLS authentication in Go](https://github.com/levigross/go-mutual-tls)
 * [session-management](https://github.com/OWASP/Go-SCP/blob/master/src/session-management/session.go)
+* [google/go-github](https://github.com/google/go-github)
 
 ***
 ### Good Articles
