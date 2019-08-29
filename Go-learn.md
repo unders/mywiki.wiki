@@ -95,6 +95,7 @@
 * [go-echarts](https://github.com/chenjiandongx/go-echarts)
 * [go-pbmoney](https://github.com/google/go-pbmoney)
 * [certmagic - Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and renewal](https://github.com/mholt/certmagic)
+* [mkcert is a simple tool for making locally-trusted development certificates. ](https://github.com/FiloSottile/mkcert)
 * [awesome-go](https://awesome-go.com/)
 * [Athens dependencies](https://github.com/gomods/athens/blob/master/SHOULDERS.md)
 * [Buffalo dependencies](https://github.com/gobuffalo/buffalo/blob/master/SHOULDERS.md
