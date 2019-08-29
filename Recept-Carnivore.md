@@ -18,7 +18,8 @@ Ca 600 g rostas
 timjan (ej färsk tillagat enligt länken:
 * [Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
 
-### Pizza 
+### Pizza
+2 cups == 4.7 dl
 * [the-healthiest-pizza-in-the-world](https://www.drberg.com/blog/the-healthiest-pizza-in-the-world)
 
 
