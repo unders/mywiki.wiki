@@ -4,14 +4,15 @@
 * [estragon-dragon-vinager](https://blogg.land.se/trahopsochkarlek/mat-dryck/estragon-dragon-vinager/)
 
 ### Rostas (ej provat)
-[Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
+* [Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
 
 ### Egen Rosts
+Detta blev gott
 Ca 600 g rostas
 2 msk olivolja
 2 vitlöksklyftor
 timjan (ej färsk tillagat enligt länken:
-[Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
+* [Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
 
 
 ### Temperatur
