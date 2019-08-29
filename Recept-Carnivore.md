@@ -22,6 +22,8 @@ timjan (ej färsk tillagat enligt länken:
 2 cups == 4.7 dl
 * [the-healthiest-pizza-in-the-world](https://www.drberg.com/blog/the-healthiest-pizza-in-the-world)
 
+### Såser
+* [Rödvinssås](https://www.koket.se/sverigesmasterkock/leif-mannerstrom/rodvinssas/)
 
 
 ### Temperatur
