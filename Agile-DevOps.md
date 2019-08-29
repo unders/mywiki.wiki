@@ -1,5 +1,7 @@
 ### Start Here
 * [Google DevOps Solutions](https://cloud.google.com/devops/)
+* [SRE book](https://landing.google.com/sre/sre-book/toc/index.html)
+* [SRE workbook](https://landing.google.com/sre/workbook/toc/)
 
 ### Articles
 * [how-implement-hypothesis-driven-development](https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development)
