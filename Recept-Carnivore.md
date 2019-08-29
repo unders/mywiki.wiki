@@ -3,7 +3,16 @@
 * [Hasselbackspotatis](https://www.koket.se/hasselbackspotatis-2)
 * [estragon-dragon-vinager](https://blogg.land.se/trahopsochkarlek/mat-dryck/estragon-dragon-vinager/)
 
-### Rostas
+### Rostas (ej provat)
+[Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
+
+### Egen Rosts
+Ca 600 g rostas
+2 msk olivolja
+2 vitlöksklyftor
+timjan (ej färsk tillagat enligt länken:
+[Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
+
 
 ### Temperatur
 * [tillaga/steka-kott](https://www.gardssallskapet.se/kottguiden/tillaga/steka-kott/)
