@@ -98,11 +98,12 @@
 * [mkcert is a simple tool for making locally-trusted development certificates. ](https://github.com/FiloSottile/mkcert)
 * [awesome-go](https://awesome-go.com/)
 * [Athens dependencies](https://github.com/gomods/athens/blob/master/SHOULDERS.md)
-* [Buffalo dependencies](https://github.com/gobuffalo/buffalo/blob/master/SHOULDERS.md
+* [Buffalo dependencies](https://github.com/gobuffalo/buffalo/blob/master/SHOULDERS.md)
 
 ***
 ### Security
 * [Mutual TLS authentication in Go](http://www.levigross.com/2015/11/21/mutual-tls-authentication-in-go/)
+
 
 ***
 ### Go 2
@@ -131,6 +132,7 @@
 * [simple-flash-messages-in-golang](https://www.alexedwards.net/blog/simple-flash-messages-in-golang)
 * [1m-go-websockets](https://github.com/eranyanay/1m-go-websockets)
 * [Uploading files to #AWS S3 using Go](https://paulbradley.org/gos3/)
+* [the-complete-guide-to-golang-net-http-timeouts](https://blog.cloudflare.com/the-complete-guide-to-golang-net-http-timeouts/)
 
 *** 
 
