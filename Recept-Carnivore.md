@@ -23,6 +23,9 @@ Detta blev gott
 * 2 vitlöksklyftor
 * timjan (ej färsk tillagat enligt länken:
 * [Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
+
+### Smörburgare med cheddar i salladswrap
+* [Smörburgare med cheddar i salladswrap](https://www.dietdoctor.com/se/recept/smorburgare-med-cheddar-i-salladswrap)
 ***
 ## Chicken
 
@@ -36,7 +39,7 @@ Detta blev gott
 ## Pizza
 
 ### Botten
-* [lchf-blomkalspizza - mozarella, gul lök, salami,  oregano eller basilika](https://www.dietdoctor.com/se/recept/lchf-blomkalspizza-med-marinerad-kronartskocka)
+* [lchf-blomkalspizza - mozarella, gul lök, salami, svarta oliver, grön paprika, nötfärs oregano eller basilika](https://www.dietdoctor.com/se/recept/lchf-blomkalspizza-med-marinerad-kronartskocka)
 * 2 cups == 4.7 dl
 * [the-healthiest-pizza-in-the-world](https://www.drberg.com/blog/the-healthiest-pizza-in-the-world)
 
