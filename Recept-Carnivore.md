@@ -10,6 +10,10 @@
 ### Rostas (ej provat)
 * [Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
 
+### Korta revbenspjäll
+* [peposo-dellimpruneta-making-bad-beef](https://foodwishes.blogspot.com/2017/11/a.html)
+* [blomkalsmos](https://www.dietdoctor.com/se/recept/blomkalsmos)
+
 ### Egen Rosts
 Detta blev gott
 Ca 600 g rostas
