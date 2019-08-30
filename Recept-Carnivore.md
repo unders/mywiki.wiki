@@ -35,7 +35,7 @@ Detta blev gott
 ***
 ## Pizza
 
-### Pizza
+### Botten
 * 2 cups == 4.7 dl
 * [the-healthiest-pizza-in-the-world](https://www.drberg.com/blog/the-healthiest-pizza-in-the-world)
 
