@@ -1,5 +1,6 @@
 ### Web
-* [state-of-grpc-web](https://grpc.io/blog/state-of-grpc-web)
+* [jbrandhorst.com - state-of-grpcweb](https://jbrandhorst.com/post/state-of-grpcweb/)
+* [grpc.io - state-of-grpc-web](https://grpc.io/blog/state-of-grpc-web)
 * [grpc-web-is-going-ga](https://www.cncf.io/blog/2018/10/24/grpc-web-is-going-ga/)
 * [grpc/grpc-web](https://github.com/grpc/grpc-web)
 
