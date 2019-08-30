@@ -1,1 +1,1 @@
-* [ebiten](https://github.com/hajimehoshi/ebiten)
+* [ebiten - A dead simple 2D game library in Go ](https://github.com/hajimehoshi/ebiten)
