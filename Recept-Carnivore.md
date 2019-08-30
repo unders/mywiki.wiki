@@ -11,7 +11,7 @@
 * [Rödvinsmarinerad rostas med potatissallad och örtsås](https://www.gardssallskapet.se/kottguiden/recept/rodvinsmarinerad-rostas-med-potatissallad-och-ortsas)
 
 ### Korta revbenspjäll
-* [peposo-dellimpruneta-making-bad-beef](https://foodwishes.blogspot.com/2017/11/a.html)
+* [peposo-dellimpruneta-making-bad-beef](https://foodwishes.blogspot.com/2017/11/peposo-dellimpruneta-making-bad-beef.html)
 * [blomkalsmos](https://www.dietdoctor.com/se/recept/blomkalsmos)
 
 ### Egen Rosts
