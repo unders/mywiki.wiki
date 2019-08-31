@@ -6,3 +6,4 @@
 ### Articles
 * [Introduction to CRC Cards](http://www.openloop.com/education/classes/umn_98/umn_cpp/crc.htm)
 * [crcModeling.pdf](http://www.uml.org.cn/UMLApplication/pdf/crcModeling.pdf)
+* [CRC-Harmful_SPoP.pdf](https://people.cs.umu.se/jubo/Papers/CRC-Harmful_SPoP.pdf)
