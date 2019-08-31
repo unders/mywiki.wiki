@@ -1,5 +1,5 @@
 
-### Context (Subject in UML)
+### Subject
 Subject (sometimes called a system boundary) is presented by a rectangle with subject's name, associated keywords and stereotypes in the top left corner. Use cases applicable to the subject are located inside the rectangle and actors - outside of the system boundary.
 ![subject](https://www.uml-diagrams.org/use-case-diagrams/subject.png)
 * **Business Model Subject** - Use cases could be used to model some business to analyse business processes, recognize the problems being experienced, determine the opportunities to better serve customers.
