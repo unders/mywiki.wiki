@@ -1,9 +1,10 @@
 
-## Context (Subject in UML)
+### Context (Subject in UML)
 Subject (sometimes called a system boundary) is presented by a rectangle with subject's name, associated keywords and stereotypes in the top left corner. Use cases applicable to the subject are located inside the rectangle and actors - outside of the system boundary.
 ![subject](https://www.uml-diagrams.org/use-case-diagrams/subject.png)
 
-### Articles
+***
+#### Articles
 * [UseCase](https://www.uml-diagrams.org/use-case.html)
 * [UseCase Actor](https://www.uml-diagrams.org/use-case-actor.html)
 * [UseCase Subject](https://www.uml-diagrams.org/use-case-subject.html)
