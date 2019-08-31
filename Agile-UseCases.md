@@ -14,3 +14,4 @@ Subject (sometimes called a system boundary) is presented by a rectangle with su
 * [UseCase Subject](https://www.uml-diagrams.org/use-case-subject.html)
 * [ATMExample/UseCases.html](http://www.math-cs.gordon.edu/courses/cs211/ATMExample/UseCases.html)
 * [online-shopping-credit-cards-use-cases-example.html](https://www.uml-diagrams.org/examples/online-shopping-credit-cards-use-cases-example.html)
+* [use-case_2_0_jan11.pdf](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
