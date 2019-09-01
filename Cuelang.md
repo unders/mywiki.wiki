@@ -7,6 +7,7 @@
 ### Documentation
 * [Package pkg define CUE standard packages.](https://godoc.org/cuelang.org/go/pkg)
 * [cue command reference](https://github.com/cuelang/cue/blob/master/doc/cmd/cue.md)
+* [Docs](https://cuelang.org/docs/)
 
 ### Go
 * [integrations/go/](https://cuelang.org/docs/integrations/go/)
