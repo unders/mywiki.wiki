@@ -14,5 +14,8 @@
 * [The Logic of CUE](https://cuelang.org/docs/concepts/logic/)
 * [Docs](https://cuelang.org/docs/)
 
+### Examples
+* [kubernetes/manual/services/cloud.cue](https://github.com/cuelang/cue/blob/e5d8d09b3ba2e4f48c84a3b5da2acbf0716379bf/doc/tutorial/kubernetes/manual/services/cloud.cue)
+
 ### Go
 * [integrations/go/](https://cuelang.org/docs/integrations/go/)
