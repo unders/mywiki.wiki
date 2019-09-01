@@ -5,6 +5,7 @@
 * [CUE Tutorial](https://github.com/cuelang/cue/blob/master/doc/tutorial/basics/Readme.md)
 
 ### OpenAPI
+* [integrations/openapi/](https://cuelang.org/docs/integrations/openapi/)
 * [usecases/datadef/](https://cuelang.org/docs/usecases/datadef/)
 
 ### Documentation
