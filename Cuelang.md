@@ -5,6 +5,7 @@
 * [CUE Tutorial](https://github.com/cuelang/cue/blob/master/doc/tutorial/basics/Readme.md)
 
 ### Documentation
+* [Package pkg define CUE standard packages.](https://godoc.org/cuelang.org/go/pkg)
 * [cue command reference](https://github.com/cuelang/cue/blob/master/doc/cmd/cue.md)
 
 ### Go
