@@ -18,6 +18,16 @@ A feature tends to be a “higher-level” objective than a requirement – and 
 **Feature example**
 * 1-Click Ordering
 
+That is that Use Case diagrams shows features and not Use Cases
+
+
+### Use Cases
+> A use case is a series of related interactions between a user (or more generally, an “actor”) and a system that enables the user to achieve a goal.
+
+To phrase this definition in another way, a use case describes the system’s behavior as it responds to a series of related requests from an actor.
+
+Use cases are perhaps the best way to capture functional requirements of a system.
+
 ### UML Subject
 Subject (sometimes called a system boundary) is presented by a rectangle with subject's name, associated keywords and stereotypes in the top left corner. Use cases applicable to the subject are located inside the rectangle and actors - outside of the system boundary.
 ![subject](https://www.uml-diagrams.org/use-case-diagrams/subject.png)
