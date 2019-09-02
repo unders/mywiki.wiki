@@ -10,6 +10,7 @@ Subject (sometimes called a system boundary) is presented by a rectangle with su
 ***
 ### Templates
 * [use-case-template-example-requirements-management-basics](http://pmblog.accompa.com/2009/10/08/use-case-template-example-requirements-management-basics/)
+* [templates/usecase-template.doc](http://accompa.s3.amazonaws.com/templates/usecase-template.doc)
 ***
 #### Articles
 * [UseCase](https://www.uml-diagrams.org/use-case.html)
