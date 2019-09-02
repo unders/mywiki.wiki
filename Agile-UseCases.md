@@ -8,6 +8,9 @@ Subject (sometimes called a system boundary) is presented by a rectangle with su
 ***
 ### UML Actor
 ***
+### Templates
+* [use-case-template-example-requirements-management-basics](http://pmblog.accompa.com/2009/10/08/use-case-template-example-requirements-management-basics/)
+***
 #### Articles
 * [UseCase](https://www.uml-diagrams.org/use-case.html)
 * [UseCase Actor](https://www.uml-diagrams.org/use-case-actor.html)
@@ -15,3 +18,4 @@ Subject (sometimes called a system boundary) is presented by a rectangle with su
 * [ATMExample/UseCases.html](http://www.math-cs.gordon.edu/courses/cs211/ATMExample/UseCases.html)
 * [online-shopping-credit-cards-use-cases-example.html](https://www.uml-diagrams.org/examples/online-shopping-credit-cards-use-cases-example.html)
 * [use-case_2_0_jan11.pdf](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
+* [use-case-diagram/examples/use-case-class-registration](https://www.smartdraw.com/use-case-diagram/examples/use-case-class-registration/)
