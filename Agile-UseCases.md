@@ -2,6 +2,7 @@
 > A requirement is a capability that a product must possess or something a product must do in order to ultimately satisfy a customer need.
 
 A requirement tends to be more granular, and is usually written with the implementation in mind. Those who consume requirements tend to be engineers or technical audience.
+
 **Requirement example related to the "1-Click Ordering" feature**
 
 ### What is a feature
