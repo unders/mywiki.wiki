@@ -2,11 +2,14 @@
 > A requirement is a capability that a product must possess or something a product must do in order to ultimately satisfy a customer need.
 
 A requirement tends to be more granular, and is usually written with the implementation in mind. Those who consume requirements tend to be engineers or technical audience.
+**Requirement example related to the "1-Click Ordering" feature**
 
 ### What is a feature
 > A feature is a set of related requirements that allows the user to satisfy a business objective or need.
 
 A feature tends to be a “higher-level” objective than a requirement – and is usually more focused on business needs rather than implementation.
+**Feature example**
+* 1-Click Ordering
 
 ### UML Subject
 Subject (sometimes called a system boundary) is presented by a rectangle with subject's name, associated keywords and stereotypes in the top left corner. Use cases applicable to the subject are located inside the rectangle and actors - outside of the system boundary.
