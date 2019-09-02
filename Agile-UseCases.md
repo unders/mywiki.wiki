@@ -4,11 +4,17 @@
 A requirement tends to be more granular, and is usually written with the implementation in mind. Those who consume requirements tend to be engineers or technical audience.
 
 **Requirement example related to the "1-Click Ordering" feature**
+* User shall be able to activate 1-click ordering within his account
+* User shall be able to deactivate 1-click ordering within his account
+* User shall be able to order books with just 1 click
+* …
+* User shall be able to “Undo” his 1-click order for a period of 30 minutes from the time he placed such an order
 
 ### What is a feature
 > A feature is a set of related requirements that allows the user to satisfy a business objective or need.
 
 A feature tends to be a “higher-level” objective than a requirement – and is usually more focused on business needs rather than implementation.
+
 **Feature example**
 * 1-Click Ordering
 
