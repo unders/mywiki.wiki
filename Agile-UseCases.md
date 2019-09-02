@@ -6,7 +6,7 @@ A feature tends to be a “higher-level” objective than a requirement – and 
 **Feature example**
 * 1-Click Ordering
 
-That is that Use Case diagrams shows features and not Use Cases
+Therefore Use Case diagrams shows features and not Use Cases...
 
 ### What is a requirement
 > A requirement is a capability that a product must possess or something a product must do in order to ultimately satisfy a customer need.
