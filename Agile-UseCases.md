@@ -1,3 +1,13 @@
+### What is a feature
+> A feature is a set of related requirements that allows the user to satisfy a business objective or need.
+
+A feature tends to be a “higher-level” objective than a requirement – and is usually more focused on business needs rather than implementation.
+
+**Feature example**
+* 1-Click Ordering
+
+That is that Use Case diagrams shows features and not Use Cases
+
 ### What is a requirement
 > A requirement is a capability that a product must possess or something a product must do in order to ultimately satisfy a customer need.
 
@@ -10,15 +20,7 @@ A requirement tends to be more granular, and is usually written with the impleme
 * …
 * User shall be able to “Undo” his 1-click order for a period of 30 minutes from the time he placed such an order
 
-### What is a feature
-> A feature is a set of related requirements that allows the user to satisfy a business objective or need.
 
-A feature tends to be a “higher-level” objective than a requirement – and is usually more focused on business needs rather than implementation.
-
-**Feature example**
-* 1-Click Ordering
-
-That is that Use Case diagrams shows features and not Use Cases
 
 
 ### Use Cases
