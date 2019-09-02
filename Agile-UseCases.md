@@ -1,3 +1,5 @@
+### What is a requirement
+A requirement is a capability that a product must possess or something a product must do in order to ultimately satisfy a customer need.
 
 ### UML Subject
 Subject (sometimes called a system boundary) is presented by a rectangle with subject's name, associated keywords and stereotypes in the top left corner. Use cases applicable to the subject are located inside the rectangle and actors - outside of the system boundary.
