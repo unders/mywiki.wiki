@@ -20,3 +20,7 @@ Subject (sometimes called a system boundary) is presented by a rectangle with su
 * [online-shopping-credit-cards-use-cases-example.html](https://www.uml-diagrams.org/examples/online-shopping-credit-cards-use-cases-example.html)
 * [use-case_2_0_jan11.pdf](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
 * [use-case-diagram/examples/use-case-class-registration](https://www.smartdraw.com/use-case-diagram/examples/use-case-class-registration/)
+
+***
+#### Books
+* [Writing-Effective-Cases-Alistair-Cockburn](https://www.amazon.com/Writing-Effective-Cases-Alistair-Cockburn/dp/0201702258/)
