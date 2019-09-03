@@ -1,3 +1,6 @@
+### Go Releases
+* [Go 1.13 Release Notes](https://golang.org/doc/go1.13)
+
 ### Gists
  * [Simple Go Handler](https://gist.github.com/unders/c8ec1892b6d6a23f5544acc0014b66cc)
  * [Simple HTTP Server](https://gist.github.com/unders/8331b3cb7cd91ad7ea9864610436aecd)
