@@ -8,3 +8,7 @@
 
 #### Principle #3
 * When you first UNDERSTAND the MESSAGE you will unconsciously ACQUIRE the Language
+
+
+### Source
+* [How to learn any language in six months | Chris Lonsdale | TEDxLingnanUniversity](https://www.youtube.com/watch?)v=d0yGdNEWdn0
