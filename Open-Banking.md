@@ -15,6 +15,7 @@
 
 #### SEB
 * [SEB’s Developer Portal is now available!](https://sebgroup.com/developer)
+* [API documentation](https://developer.sebgroup.com/products)
 
 ***
 ### Companies
