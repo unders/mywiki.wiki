@@ -1,4 +1,4 @@
-### 5 principles of rapid Language Acquisition
+## 5 principles of rapid Language Acquisition
 #### Principle #1
 * Focus on language content that is relevant to you
 #### Principle #2
