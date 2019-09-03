@@ -17,6 +17,9 @@
 * [SEB’s Developer Portal is now available!](https://sebgroup.com/developer)
 * [API documentation](https://developer.sebgroup.com/products)
 
+### Klarna
+* [openbanking.klarna](https://docs.openbanking.klarna.com)
+
 ***
 ### Companies
 * [erplybooks](https://www.erplybooks.com/api/)
