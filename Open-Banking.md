@@ -10,6 +10,9 @@
 * [Swedbank Openbanking API](https://www.swedbank.com/openbanking.html)
 
 ***
+### Companies
+* [erplybooks](https://www.erplybooks.com/api/)
+***
 ### Mastecard
 * [Lighthouse Development Program (LDP)](https://www.mclighthouse.com/projects)
 
