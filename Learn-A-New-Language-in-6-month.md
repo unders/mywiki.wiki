@@ -6,7 +6,9 @@
 #### Principle #2
 * Use your New Language as a Tool to Communicate From Day 1
 
-#### Principle #3
+### kfjfk
+
+#### Principle #4
 * When you first UNDERSTAND the MESSAGE you will unconsciously ACQUIRE the Language
 
 
