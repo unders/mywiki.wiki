@@ -20,6 +20,7 @@
 ### Klarna
 * [klarna-open-banking](https://www.klarna.com/se/foretag/products/klarna-open-banking/)
 * [openbanking.klarna](https://docs.openbanking.klarna.com)
+* [full_list_of_supported_banks.pdf](https://x.klarnacdn.net/kob-bank-connectivity/full_list_of_supported_banks.pdf)
 
 ***
 ### Companies
