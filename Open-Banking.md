@@ -7,9 +7,14 @@
 
 ***
 ### APIs
+
+#### Swedbank
 * [Swedbank Openbanking API](https://www.swedbank.com/openbanking.html)
 * [Swedbank Openbanking Go live](https://www.swedbank.com/openbanking/golive.html)
 * [Swedbank Openbanking API PDF](https://online.swedbank.se/ConditionsEarchive/download?bankid=1111&id=WEBDOC-PRODE24296774)
+
+#### SEB
+* [SEB’s Developer Portal is now available!](https://sebgroup.com/developer)
 
 ***
 ### Companies
