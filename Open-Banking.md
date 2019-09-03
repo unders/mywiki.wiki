@@ -18,6 +18,7 @@
 * [API documentation](https://developer.sebgroup.com/products)
 
 ### Klarna
+* [klarna-open-banking](https://www.klarna.com/se/foretag/products/klarna-open-banking/)
 * [openbanking.klarna](https://docs.openbanking.klarna.com)
 
 ***
