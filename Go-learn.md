@@ -133,6 +133,7 @@
 
 ## Container
 * [distroless/base](https://github.com/GoogleContainerTools/distroless/tree/master/base)
+* [2019/03/joan-lopez-de-la-franca-beltran-dockerization-of-go](https://www.dotconferences.com/2019/03/joan-lopez-de-la-franca-beltran-dockerization-of-go)
 
 ***
 ### Good Articles
