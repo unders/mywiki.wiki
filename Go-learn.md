@@ -124,6 +124,7 @@
 * [How to make use of mutual TLS authentication in Go](https://github.com/levigross/go-mutual-tls)
 * [session-management](https://github.com/OWASP/Go-SCP/blob/master/src/session-management/session.go)
 * [google/go-github](https://github.com/google/go-github)
+* [erning/gorun](https://github.com/erning/gorun)
 
 ## gRPC
 * [gogo/grpc-example](https://github.com/gogo/grpc-example)
