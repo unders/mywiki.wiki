@@ -5,6 +5,7 @@
 * Tortilla chips
 
 ### Middag
+* [Pizza Sauce Recipe - Chef John's Secret Pizza Sauce Recipe](https://www.youtube.com/watch?v=9IcEyz5kAww&list=PLzqlg80JdM_Ux2MaqKh67jses9Y6R9kWj&index=9)
 * Pizza
 
 
