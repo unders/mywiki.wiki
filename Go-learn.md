@@ -59,6 +59,7 @@
 * [an-overview-of-go-tooling](https://www.alexedwards.net/blog/an-overview-of-go-tooling)
 * [go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
+* [erning/gorun](https://github.com/erning/gorun)
 
 
 ***
@@ -124,7 +125,7 @@
 * [How to make use of mutual TLS authentication in Go](https://github.com/levigross/go-mutual-tls)
 * [session-management](https://github.com/OWASP/Go-SCP/blob/master/src/session-management/session.go)
 * [google/go-github](https://github.com/google/go-github)
-* [erning/gorun](https://github.com/erning/gorun)
+
 
 ## gRPC
 * [gogo/grpc-example](https://github.com/gogo/grpc-example)
