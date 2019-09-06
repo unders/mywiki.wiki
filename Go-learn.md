@@ -125,6 +125,9 @@
 * [session-management](https://github.com/OWASP/Go-SCP/blob/master/src/session-management/session.go)
 * [google/go-github](https://github.com/google/go-github)
 
+## gRPC
+* [gogo/grpc-example](https://github.com/gogo/grpc-example)
+
 ***
 ### Good Articles
 * [Go articles](https://golang.org/doc/#articles)
