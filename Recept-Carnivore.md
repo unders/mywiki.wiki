@@ -1,6 +1,7 @@
 ### Lördag
 #### Förrätt
 * [Classic Guacamole Recipe - How to Make Guacamole Like a Guacamaster](https://www.youtube.com/watch?v=SOb4_IUt3SM&list=PLzqlg80JdM_Ux2MaqKh67jses9Y6R9kWj&index=6&t=0s)
+* [classic-guacamole-how-to-make-guacamole](https://foodwishes.blogspot.com/2016/09/classic-guacamole-how-to-make-guacamole.html)
 * Tortilla chips
 
 ### Middag
