@@ -50,3 +50,11 @@ eventStore.subscribe(eventTypes)
 * The dark side of Event sourcing: Managing data conversion - Michiel Overeen
 * Effective Aggregate Design Part 1: Modeling a Single Aggregate - Vaughn Vernon
 * Exploring CQRS and Event Sourcing (Microsoft) - patterns and practices. 
+
+
+### More info
+* [](https://eventstore.org/docs/)
+
+### GregYoung 8 CQRS Class
+* [GregYoung 8 CQRS Class - Video](https://www.youtube.com/watch?v=whCk1Q87_ZI)
+* [CQRS Documents](https://cqrs.wordpress.com/documents/)
