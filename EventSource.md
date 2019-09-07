@@ -65,6 +65,9 @@ eventStore.subscribe(eventTypes)
 * Projections: HandleUserCreated, HandleUserOnboarded, HandleUserOnboarded
 * User Aggregate: Represents the user at the time of the last event read
 
+##### Read Model
+`readModel = Stream.Of(events).LeftFold(handlers)`
+
 ##### Papers
 * Versioning in an Event Sourced system - Gregory Young
 * The dark side of Event sourcing: Managing data conversion - Michiel Overeen
