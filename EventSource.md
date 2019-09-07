@@ -64,6 +64,7 @@ eventStore.subscribe(eventTypes)
 * events: UserCreated, UserOnboarded, UserRelocated
 * Projections: HandleUserCreated, HandleUserOnboarded, HandleUserOnboarded
 * User Aggregate: Represents the user at the time of the last event read,
+
 ##### Read Model
 `readModel = Stream.Of(events).LeftFold(handlers)`,
 but you may not need a read model, depending on your strategy for storing events:
@@ -83,8 +84,8 @@ aggregate :=  readAggregateFromStream(
     fromStartOfStream,
     handlers
 )
-
 ```
+Since an event is in past tense and we should be able to reapply handlers forever, that means that the handler cannot have any side effects; that stuff must be handler somewhere else...
 
 
 ##### Papers
