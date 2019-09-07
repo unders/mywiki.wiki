@@ -57,4 +57,3 @@ eventStore.subscribe(eventTypes)
 
 ### GregYoung 8 CQRS Class
 * [GregYoung 8 CQRS Class - Video](https://www.youtube.com/watch?v=whCk1Q87_ZI)
-* [CQRS Documents](https://cqrs.wordpress.com/documents/)
