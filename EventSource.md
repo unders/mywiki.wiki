@@ -63,8 +63,23 @@ eventStore.subscribe(eventTypes)
 * stream: user-xxx
 * events: UserCreated, UserOnboarded, UserRelocated
 * Projections: HandleUserCreated, HandleUserOnboarded, HandleUserOnboarded
-* User Aggregate: Represents the user at the time of the last event read
+* User Aggregate: Represents the user at the time of the last event read,
+```
+GET users/B -> User Microservice ->
+handlers = {
+  "UserCreated", (current, event) => {},
+  "UserOnboarded", (current, event) => {},
+  "UserRelocated", (current, event) => {},
+}
+aggregate :=  readAggregateFromStream(
+    "user",
+    "B",
+    {},
+    fromStartOfStream,
+    handlers
+)
 
+```
 ##### Read Model
 `readModel = Stream.Of(events).LeftFold(handlers)`,
 but you may not need a read model, depending on your strategy for storing events:
