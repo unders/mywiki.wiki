@@ -54,6 +54,7 @@ eventStore.subscribe(eventTypes)
 
 ### More info
 * [eventstore docs](https://eventstore.org/docs/)
+* [Martin Fowler - EventSourcing](https://martinfowler.com/eaaDev/EventSourcing.html)
 
 ### GregYoung 8 CQRS Class
 * [GregYoung 8 CQRS Class - Video](https://www.youtube.com/watch?v=whCk1Q87_ZI)
