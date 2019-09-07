@@ -66,7 +66,10 @@ eventStore.subscribe(eventTypes)
 * User Aggregate: Represents the user at the time of the last event read
 
 ##### Read Model
-`readModel = Stream.Of(events).LeftFold(handlers)`
+`readModel = Stream.Of(events).LeftFold(handlers)`,
+but you may not need a read model, depending on your strategy for storing events:
+* Maybe all events of an aggregate type in a  single stream? 
+* Better: One stream per aggregate: User-A, User-B, ...
 
 ##### Papers
 * Versioning in an Event Sourced system - Gregory Young
