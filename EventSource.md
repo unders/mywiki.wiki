@@ -53,7 +53,7 @@ eventStore.subscribe(eventTypes)
 
 
 ### More info
-* [](https://eventstore.org/docs/)
+* [eventstore docs](https://eventstore.org/docs/)
 
 ### GregYoung 8 CQRS Class
 * [GregYoung 8 CQRS Class - Video](https://www.youtube.com/watch?v=whCk1Q87_ZI)
