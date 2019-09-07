@@ -39,3 +39,5 @@ eventStore.subscribe(eventTypes)
 ### Talks
 
 #### [Event Sourcing You are doing it wrong by David Schmitz](https://www.youtube.com/watch?v=GzrZworHpIk)
+##### Summary
+* ES + DDD == 💜
