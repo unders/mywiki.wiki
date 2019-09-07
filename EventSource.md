@@ -88,6 +88,11 @@ aggregate :=  readAggregateFromStream(
 Since an event is in past tense and we should be able to reapply handlers forever, that means that the handler cannot have any side effects; that stuff must be handler somewhere else...
 
 
+##### How do we write data
+* A Use Case example: Only withdraw money, if the bank accounts holds enough money.
+  ** Events: MoneyDeposited, MoneyWithdrawn, 
+The correctness of the business result depends on the order of events.
+
 ##### Papers
 * Versioning in an Event Sourced system - Gregory Young
 * The dark side of Event sourcing: Managing data conversion - Michiel Overeen
