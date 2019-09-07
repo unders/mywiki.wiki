@@ -35,3 +35,8 @@ Event Store publishing Events consumed by other services
 ```
 eventStore.subscribe(eventTypes)
 ```
+
+### Talks
+
+##### Event Sourcing You are doing it wrong by David Schmitz
+* [Event Sourcing You are doing it wrong by David Schmitz](https://www.youtube.com/watch?v=GzrZworHpIk)
