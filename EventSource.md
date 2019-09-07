@@ -41,3 +41,12 @@ eventStore.subscribe(eventTypes)
 #### [Event Sourcing You are doing it wrong by David Schmitz](https://www.youtube.com/watch?v=GzrZworHpIk)
 ##### Summary
 * ES + DDD == 💜
+* Needs more upfront design
+* Not enough books
+* Avoid frameworks
+
+##### Papers
+* Versioning in an Event Sourced system - Gregory Young
+* The dark side of Event sourcing: Managing data conversion - Michiel Overeen
+* Effective Aggregate Design Part 1: Modeling a Single Aggregate - Vaughn Vernon
+* Exploring CQRS and Event Sourcing (Microsoft) - patterns and practices. 
