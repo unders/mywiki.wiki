@@ -89,8 +89,10 @@ Since an event is in past tense and we should be able to reapply handlers foreve
 
 
 ##### How do we write data
-* A Use Case example: Only withdraw money, if the bank accounts holds enough money.
-  ** Events: MoneyDeposited, MoneyWithdrawn, 
+
+ * A Use Case example: Only withdraw money, if the bank accounts holds enough money.
+  ** Events: MoneyDeposited, MoneyWithdrawn
+
 The correctness of the business result depends on the order of events.
 
 ##### Papers
