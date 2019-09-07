@@ -135,3 +135,6 @@ Use one of Kent Beck most important values:
 ***
 ### Book
 * [Agile Modeling](http://www.ambysoft.com/books/agileModeling.html)
+
+### Videos
+* [GOTO 2017 • Patterns of Effective Teams • Dan North](https://www.youtube.com/watch?v=lvs7VEsQzKY&list=PLzqlg80JdM_UkXUVyn13dLP15hxvJR8Up&index=2&t=38s)
