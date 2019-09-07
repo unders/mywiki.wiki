@@ -45,6 +45,19 @@ eventStore.subscribe(eventTypes)
 * Not enough books
 * Avoid frameworks
 
+##### When building event sourced system, we allways use:
+* Domain Driven Design
+* Event Driven Architecture 
+* Distributed Systems
+
+##### Technical Level
+* Events
+* Streams - events is stored in streams as data and event type, ordered in creation order
+* EventStore (a database) - stream are stored in an event store using unique identifiers
+* Projections -  Drives current state from stream of events
+* Aggregate - Projections build aggregates
+* Read Model - Aggregates can be stored in a read model.
+
 ##### Papers
 * Versioning in an Event Sourced system - Gregory Young
 * The dark side of Event sourcing: Managing data conversion - Michiel Overeen
