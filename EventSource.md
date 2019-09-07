@@ -51,17 +51,24 @@ eventStore.subscribe(eventTypes)
 * Distributed Systems
 
 ##### Technical Level
-* Events
+* Event Payload - each event has a payload
+* Events - belongs to a stream
 * Streams - events is stored in streams as data and event type, ordered in creation order
 * EventStore (a database) - stream are stored in an event store using unique identifiers
 * Projections -  Drives current state from stream of events
 * Aggregate - Projections build aggregates
 * Read Model - Aggregates can be stored in a read model.
 
+##### Example
+* stream: user-xxx
+* events: UserCreated, UserOnboarded, UserRelocated
+* Projections: HandleUserCreated, HandleUserOnboarded, HandleUserOnboarded
+* User Aggregate: Represents the user at the time of the last event read
+
 ##### Papers
 * Versioning in an Event Sourced system - Gregory Young
 * The dark side of Event sourcing: Managing data conversion - Michiel Overeen
-* Effective Aggregate Design Part 1: Modeling a Single Aggregate - Vaughn Vernon
+* Effective Aggregate Design Part 1: Modelling a Single Aggregate - Vaughn Vernon
 * Exploring CQRS and Event Sourcing (Microsoft) - patterns and practices. 
 
 
