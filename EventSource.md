@@ -100,6 +100,7 @@ PUT accounts/1234 -> Account Microservice ->
 events = executeBusinessLogic(...)
 emitEvents('account', '1234', events, lastVersionNumber)
 ```
+Since `executeBusinessLogic` can contain side effects, how do we solve it? We must lock the stream...?   
 
 
 ##### Papers
