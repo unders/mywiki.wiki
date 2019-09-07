@@ -90,10 +90,17 @@ Since an event is in past tense and we should be able to reapply handlers foreve
 
 ##### How do we write data
 
- * A Use Case example: Only withdraw money, if the bank accounts holds enough money.
-  ** Events: MoneyDeposited, MoneyWithdrawn
+ * A Use Case example: Only withdraw money, if the bank accounts holds enough money; events: MoneyDeposited, MoneyWithdrawn
 
 The correctness of the business result depends on the order of events.
+The **aggregate** is responsible for enforcing business invariants -> the aggregate is a transaction boundary.
+```
+PUT accounts/1234 -> Account Microservice ->
+{ aggregate, lastVersionNumber} = readAggregateFromStream(...)
+events = executeBusinessLogic(...)
+emitEvents('account', '1234', events, lastVersionNumber)
+```
+
 
 ##### Papers
 * Versioning in an Event Sourced system - Gregory Young
