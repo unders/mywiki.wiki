@@ -96,6 +96,7 @@ The correctness of the business result depends on the order of events.
 The **aggregate** is responsible for enforcing business invariants -> the aggregate is a transaction boundary.
 ```
 PUT accounts/1234 -> Account Microservice ->
+
 { aggregate, lastVersionNumber} = readAggregateFromStream(...)
 events = executeBusinessLogic(...)
 emitEvents('account', '1234', events, lastVersionNumber)
