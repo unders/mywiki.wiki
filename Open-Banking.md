@@ -25,6 +25,7 @@
 ***
 ### Companies
 * [erplybooks](https://www.erplybooks.com/api/)
+* [pingidentity](https://www.pingidentity.com/en/initiatives/open-banking.html)
 ***
 ### Mastecard
 * [Lighthouse Development Program (LDP)](https://www.mclighthouse.com/projects)
