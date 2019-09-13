@@ -87,6 +87,10 @@
 * go test -race
 
 ***
+### CI/CD
+* [github-actions-golang](https://github.com/mvdan/github-actions-golang)
+
+***
 ### Packages
 * [google/uuid](https://github.com/google/uuid)
 * [bluemonday - a fast golang HTML sanitizer ](https://github.com/microcosm-cc/bluemonday)
