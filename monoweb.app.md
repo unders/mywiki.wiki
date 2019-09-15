@@ -10,6 +10,6 @@
 * [tdewolff/minify](https://github.com/tdewolff/minify)
 
 ### Links
-* [Go Learn](xx)
+* [Go Learn](https://github.com/unders/mywiki/wiki/Go-learn)
 * [Go](https://github.com/unders/mywiki/wiki/go)
 * [Go Security](https://github.com/unders/mywiki/wiki/Go-Security)
