@@ -28,6 +28,9 @@
 ### Assets
 * [tdewolff/minify](https://github.com/tdewolff/minify)
 
+### CI/DI
+* [mvdan/github-actions-golang](https://github.com/mvdan/github-actions-golang)
+
 ### Help
 * [Installing extra Go versions](https://golang.org/doc/install#extra_versions)
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
