@@ -10,6 +10,7 @@
 
 ### Mod
 * [psampaz/go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
+* [divan/depscheck](https://github.com/divan/depscheck)
 
 ### Tools
 
@@ -19,6 +20,7 @@
 
 ### Test
 * [gavv/httpexpect](https://github.com/gavv/httpexpect)
+* [msoap/go-carpet](https://github.com/msoap/go-carpet)
 
 
 
