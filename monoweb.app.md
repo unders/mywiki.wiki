@@ -26,6 +26,7 @@
 
 ### Lint
 * [securego/gosec](https://github.com/securego/gosec)
+* [Staticcheck](https://github.com/dominikh/go-tools)
 
 ### Assets
 * [tdewolff/minify](https://github.com/tdewolff/minify)
