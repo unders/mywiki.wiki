@@ -1,7 +1,19 @@
+### Frontend
+
 ### Input Data
 * [go-playground/form](https://github.com/go-playground/form)
 * [go-playground/mold](https://github.com/go-playground/mold)
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
+
+### DB
+
+### Tools
+* [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
+
+### Test
+* [gavv/httpexpect](https://github.com/gavv/httpexpect)
+
+
 
 ### Lint
 * [securego/gosec](https://github.com/securego/gosec)
