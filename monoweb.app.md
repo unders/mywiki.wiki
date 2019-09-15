@@ -1,5 +1,5 @@
 ### Input Data
-* [go-playground/form](github.com/go-playground/form)
+* [go-playground/form](https://github.com/go-playground/form)
 * [go-playground/mold](https://github.com/go-playground/mold)
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
 
