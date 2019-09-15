@@ -1,7 +1,7 @@
 ### Input Data
 * [go-playground/form](github.com/go-playground/form)
 * [go-playground/mold](https://github.com/go-playground/mold)
-* [go-playground/validator.v9](gopkg.in/go-playground/validator.v9)
+* [go-playground/validator.v9](https://github.com/go-playground/validator)
 
 ### Lint
 * [securego/gosec](https://github.com/securego/gosec)
