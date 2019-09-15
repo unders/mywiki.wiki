@@ -15,6 +15,7 @@
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
 * [Mage](https://magefile.org)
 * [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
+* [jedib0t/go-pretty](https://github.com/jedib0t/go-pretty)
 
 ### Test
 * [gavv/httpexpect](https://github.com/gavv/httpexpect)
