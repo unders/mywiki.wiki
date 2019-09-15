@@ -12,7 +12,7 @@
 * [psampaz/go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
 
 ### Tools
-* [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
+
 * [Mage](https://magefile.org)
 * [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
 * [jedib0t/go-pretty](https://github.com/jedib0t/go-pretty)
@@ -27,6 +27,10 @@
 
 ### Assets
 * [tdewolff/minify](https://github.com/tdewolff/minify)
+
+### Help
+* [Installing extra Go versions](https://golang.org/doc/install#extra_versions)
+* [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
 
 ### Links
 * [Go Learn](https://github.com/unders/mywiki/wiki/Go-learn)
