@@ -1,5 +1,3 @@
-### Release
-* [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
 
 ### Frontend
 
@@ -15,6 +13,8 @@
 
 ### Tools
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
+* [Mage](https://magefile.org)
+* [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
 
 ### Test
 * [gavv/httpexpect](https://github.com/gavv/httpexpect)
