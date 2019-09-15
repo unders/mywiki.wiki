@@ -1,3 +1,6 @@
+### Release
+* [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
+
 ### Frontend
 
 ### Input Data
@@ -6,6 +9,9 @@
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
 
 ### DB
+
+### Mod
+* [psampaz/go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
 
 ### Tools
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
