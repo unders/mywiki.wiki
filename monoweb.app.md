@@ -27,6 +27,7 @@
 ### Lint
 * [securego/gosec](https://github.com/securego/gosec)
 * [Staticcheck](https://github.com/dominikh/go-tools)
+* [golangci/golangci-lint](https://github.com/golangci/golangci-lint)
 
 ### Assets
 * [tdewolff/minify](https://github.com/tdewolff/minify)
@@ -37,6 +38,7 @@
 ### Help
 * [Installing extra Go versions](https://golang.org/doc/install#extra_versions)
 * [how-can-i-track-tool-dependencies-for-a-module](https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module)
+* [testing-go-mod-tidiness-in-ci](https://blog.urth.org/2019/08/13/testing-go-mod-tidiness-in-ci/)
 
 ### Links
 * [Go Learn](https://github.com/unders/mywiki/wiki/Go-learn)
