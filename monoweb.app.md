@@ -17,6 +17,7 @@
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
 
 ### DB
+* [Bolt db Talk by Ben Johnson](https://go-talks.appspot.com/github.com/gophercon/2016-talks/BenJohnson-TheBurgerStack/main.slide)
 
 ### Mod
 * [psampaz/go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
