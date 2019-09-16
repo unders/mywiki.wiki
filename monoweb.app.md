@@ -1,6 +1,6 @@
 
 ### Frontend
-* [https://web.dev/](https://web.dev/)
+* [web.dev](https://web.dev/)
 * [pikapkg/web](https://github.com/pikapkg/web)
 * [web-perf-101](https://3perf.com/talks/web-perf-101/)
 
