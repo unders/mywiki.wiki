@@ -5,6 +5,9 @@
 * [web-perf-101](https://3perf.com/talks/web-perf-101/)
 * [youmightnotneedjquery](http://youmightnotneedjquery.com/)
 
+### SSE
+* [tutorials/eventsource/basics/](https://www.html5rocks.com/en/tutorials/eventsource/basics/)
+
 ### Input Data
 * [go-playground/form](https://github.com/go-playground/form)
 * [go-playground/mold](https://github.com/go-playground/mold)
