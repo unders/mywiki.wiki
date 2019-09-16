@@ -26,12 +26,12 @@
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
 
 ### sidecars
-* Notifier
+* Notifier (Slack, Web, Etc...)
 * Health check
 * Status check
 * Cron job
-* Timer/tick job
-* DB Back up
+* Timer/tick job -> pocesses the event stream, and get feedbacks on how change the speed accordinly...
+* DB back up, do backups as fast as possible.
 
 ### Systemd
 * [coreos/go-systemd](https://github.com/coreos/go-systemd)
