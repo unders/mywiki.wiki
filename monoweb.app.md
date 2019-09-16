@@ -21,6 +21,8 @@
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
 
 ### Systemd
+* [2018-systemd-golang-socket-activation](https://vincent.bernat.ch/en/blog/2018-systemd-golang-socket-activation)
+* [2017-systemd-golang](https://vincent.bernat.ch/en/blog/2017-systemd-golang)
 * [wiki/Software/systemd/](https://www.freedesktop.org/wiki/Software/systemd/)
 * [systemd-socket-activation-in-go](https://www.darkcoding.net/software/systemd-socket-activation-in-go/)
 
