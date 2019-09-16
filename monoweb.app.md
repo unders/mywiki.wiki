@@ -1,6 +1,11 @@
 ### Cli
 * [12-factor-cli-apps](https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46)
 
+### Deploy
+* [sup](https://pressly.github.io/sup/)
+
+
+
 ### Frontend
 * [web.dev](https://web.dev/)
 * [pikapkg/web](https://github.com/pikapkg/web)
@@ -19,6 +24,13 @@
 * [go-playground/form](https://github.com/go-playground/form)
 * [go-playground/mold](https://github.com/go-playground/mold)
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
+
+### sidecars
+* Health check
+* Status check
+* Cron job
+* Timer/tick job
+* DB Back up
 
 ### Systemd
 * [coreos/go-systemd](https://github.com/coreos/go-systemd)
