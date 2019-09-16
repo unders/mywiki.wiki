@@ -26,6 +26,7 @@
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
 
 ### sidecars
+* Notifier
 * Health check
 * Status check
 * Cron job
