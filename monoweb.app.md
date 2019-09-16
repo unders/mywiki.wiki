@@ -34,7 +34,7 @@
 * Status checks
 * Cron jobs: calls endpoints on a specific time
 * DB back up, do backups as fast as possible.
-* Webserver/ReverseProxy: SSL, assets, 
+* caddy/Webserver/ReverseProxy: SSL, assets, 
 
 ### App Server
 
