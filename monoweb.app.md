@@ -25,12 +25,13 @@
 * [go-playground/mold](https://github.com/go-playground/mold)
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
 
-### sidecars
+### Sidecars
+* Ticker -> calls the sidecars so that they do work, tick forward...
+* Event ->  processes the event stream, and get feedbacks on how change the speed accordingly
 * Notifier (Slack, Web, Etc...)
-* Health check
-* Status check
-* Cron job
-* Timer/tick job -> pocesses the event stream, and get feedbacks on how change the speed accordinly...
+* Health checks
+* Status checks
+* Cron jobs: calls endpoints on a specific time
 * DB back up, do backups as fast as possible.
 
 ### Systemd
@@ -39,6 +40,9 @@
 * [2017-systemd-golang](https://vincent.bernat.ch/en/blog/2017-systemd-golang)
 * [wiki/Software/systemd/](https://www.freedesktop.org/wiki/Software/systemd/)
 * [systemd-socket-activation-in-go](https://www.darkcoding.net/software/systemd-socket-activation-in-go/)
+
+### Mail
+* [matcornic/hermes - ](https://github.com/matcornic/hermes)
 
 ### DB
 * [mywiki/boltdb](https://github.com/unders/mywiki/wiki/boltdb)
@@ -49,10 +53,13 @@
 * [divan/depscheck](https://github.com/divan/depscheck)
 
 ### Tools
-
+* [go-callvis/](https://truefurby.github.io/go-callvis/)
 * [Mage](https://magefile.org)
 * [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
 * [jedib0t/go-pretty](https://github.com/jedib0t/go-pretty)
+
+### Moitoring
+* [rtop-monitor](http://www.rtop-monitor.org)
 
 ### Test
 * [gavv/httpexpect](https://github.com/gavv/httpexpect)
