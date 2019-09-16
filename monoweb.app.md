@@ -9,7 +9,8 @@
 * [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 
 ### PWA
-* [progressive-web-application](https://webpack.js.org/guides/progressive-web-application/)
+* [webpack/progressive-web-application](https://webpack.js.org/guides/progressive-web-application/)
+* [web/progressive-web-apps/](https://developers.google.com/web/progressive-web-apps/)
 
 ### SSE
 * [tutorials/eventsource/basics/](https://www.html5rocks.com/en/tutorials/eventsource/basics/)
@@ -18,6 +19,10 @@
 * [go-playground/form](https://github.com/go-playground/form)
 * [go-playground/mold](https://github.com/go-playground/mold)
 * [go-playground/validator.v9](https://github.com/go-playground/validator)
+
+### Systemd
+* [wiki/Software/systemd/](https://www.freedesktop.org/wiki/Software/systemd/)
+* [systemd-socket-activation-in-go](https://www.darkcoding.net/software/systemd-socket-activation-in-go/)
 
 ### DB
 * [mywiki/boltdb](https://github.com/unders/mywiki/wiki/boltdb)
