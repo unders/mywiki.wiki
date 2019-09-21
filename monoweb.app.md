@@ -49,6 +49,7 @@
 ### Mail
 * [matcornic/hermes - ](https://github.com/matcornic/hermes)
 * [transactional-email-templates](https://postmarkapp.com/transactional-email-templates)
+* [postmark-templates](https://github.com/wildbit/postmark-templates)
 
 ### DB
 * [bolthold](https://github.com/timshannon/bolthold)
@@ -86,6 +87,7 @@
 
 ### Assets
 * [tdewolff/minify](https://github.com/tdewolff/minify)
+
 
 ### CI/DI
 * [mvdan/github-actions-golang](https://github.com/mvdan/github-actions-golang)
