@@ -12,6 +12,7 @@
 * [pikapkg/web](https://github.com/pikapkg/web)
 * [web-perf-101](https://3perf.com/talks/web-perf-101/)
 * [youmightnotneedjquery](http://youmightnotneedjquery.com/)
+* [move-from-jquery-to-vanilla-javascript](https://tobiasahlin.com/blog/move-from-jquery-to-vanilla-javascript/)
 * [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 
 ### PWA
