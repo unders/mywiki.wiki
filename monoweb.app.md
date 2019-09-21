@@ -19,6 +19,7 @@
 
 ### Frontend
 * [web.dev](https://web.dev/)
+* [developers.google.com/web/](https://developers.google.com/web/)
 * [mywiki/wiki/Stimulus](https://github.com/unders/mywiki/wiki/Stimulus)
 * [pikapkg/web](https://github.com/pikapkg/web)
 * [web-perf-101](https://3perf.com/talks/web-perf-101/)
