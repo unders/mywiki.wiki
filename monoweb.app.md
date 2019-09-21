@@ -85,7 +85,10 @@
 * [gavv/httpexpect](https://github.com/gavv/httpexpect)
 * [msoap/go-carpet](https://github.com/msoap/go-carpet)
 
-
+### Web Testing
+* [webpagetest](https://www.webpagetest.org/)
+* [tools.pingdom](https://tools.pingdom.com)
+* [webspeedtest.cloudinary](https://webspeedtest.cloudinary.com)
 
 ### Lint
 * [securego/gosec](https://github.com/securego/gosec)
