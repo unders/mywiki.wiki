@@ -26,6 +26,7 @@
 * [web-perf-101](https://3perf.com/talks/web-perf-101/)
 * [youmightnotneedjquery](http://youmightnotneedjquery.com/)
 * [move-from-jquery-to-vanilla-javascript](https://tobiasahlin.com/blog/move-from-jquery-to-vanilla-javascript/)
+* [practical-ways-to-write-better-javascript](https://stackoverflow.blog/2019/09/12/practical-ways-to-write-better-javascript/)
 * [JavaScript-Garden](http://bonsaiden.github.io/JavaScript-Garden/)
 
 ### PWA
