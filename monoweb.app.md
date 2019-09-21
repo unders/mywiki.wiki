@@ -89,6 +89,7 @@
 * [webpagetest](https://www.webpagetest.org/)
 * [tools.pingdom](https://tools.pingdom.com)
 * [webspeedtest.cloudinary](https://webspeedtest.cloudinary.com)
+* [ssltest](https://www.ssllabs.com/ssltest/)
 
 ### Lint
 * [securego/gosec](https://github.com/securego/gosec)
@@ -101,6 +102,11 @@
 
 ### CI/DI
 * [mvdan/github-actions-golang](https://github.com/mvdan/github-actions-golang)
+
+### Language Translations
+* [CLDR](http://cldr.unicode.org/index/downloads)
+* [go-playground/universal-translator](https://github.com/go-playground/universal-translator)
+* [go-playground/locales](https://github.com/go-playground/locales)
 
 ### Help
 * [Installing extra Go versions](https://golang.org/doc/install#extra_versions)
