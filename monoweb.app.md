@@ -50,6 +50,7 @@
 * [matcornic/hermes - ](https://github.com/matcornic/hermes)
 
 ### DB
+* [bolthold](https://github.com/timshannon/bolthold)
 * [mywiki/boltdb](https://github.com/unders/mywiki/wiki/boltdb)
 * [Bolt db Talk by Ben Johnson](https://go-talks.appspot.com/github.com/gophercon/2016-talks/BenJohnson-TheBurgerStack/main.slide)
 
