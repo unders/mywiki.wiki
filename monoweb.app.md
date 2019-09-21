@@ -48,6 +48,7 @@
 
 ### Mail
 * [matcornic/hermes - ](https://github.com/matcornic/hermes)
+* [transactional-email-templates](https://postmarkapp.com/transactional-email-templates)
 
 ### DB
 * [bolthold](https://github.com/timshannon/bolthold)
