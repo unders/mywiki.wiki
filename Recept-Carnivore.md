@@ -47,6 +47,10 @@ Detta blev gott
 
 ### Grilled Greek Chicken – Happy St. Patrick’s Day!
 * [grilled-greek-chicken-happy-st-patricks](https://foodwishes.blogspot.com/2017/03/grilled-greek-chicken-happy-st-patricks.html)
+* [jerk-chicken-wings-classic-jamaican](https://foodwishes.blogspot.com/2014/01/jerk-chicken-wings-classic-jamaican.html)
+
+### Jerk Chicken - Food Wishes
+* [Jerk Chicken Wings - Spicy Jamaican Jerk Hot Wings Recipe](https://www.youtube.com/watch?v=RCqFYhip2Ys&list=PLzqlg80JdM_Ux2MaqKh67jses9Y6R9kWj&index=3&t=0s)
 
 ### Jerk Chicken
 * [jerk-chicken-tareq-taylors-recept](https://www.koket.se/jerk-chicken-tareq-taylors-recept)
