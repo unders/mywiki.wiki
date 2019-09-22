@@ -17,10 +17,10 @@ Outside-in Design Domain Modeling Practices
 ### Functional Mapping
 
 ***
-### Mockups
+### User interaction via Mockups
 
 ***
-### Outside-In-TDD
+### Outside-In TDD/Design
 
 ***
 ### Resources
