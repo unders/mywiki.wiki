@@ -1,5 +1,8 @@
 ### balsamiq
 * [balsamiq tutorials](https://balsamiq.com/tutorials/)
+* [courses/wireframing/](https://balsamiq.com/learn/courses/wireframing/)
+* [courses/ui-design-psychology/](https://balsamiq.com/learn/courses/ui-design-psychology/)
+* [courses/rapid-wireframing/](https://balsamiq.com/learn/courses/rapid-wireframing/)
 
 ### Video
 * [A Case for Outside-In Design - Sandro Mancuso - balsamiq](https://youtu.be/bvie9vl7X6A?t=2664)
