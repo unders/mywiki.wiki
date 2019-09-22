@@ -4,8 +4,8 @@
 ###  
 * Client & Company - (Outside) Real domain / value
 * Functional Areas - Strategic design (business alignment)
-* service ecosystem 
-* service -  Software implementation (delivery mechanisms, use cases, sub-domain models, infrastructure, etc)
+* Service ecosystem 
+* Service -  Software implementation (delivery mechanisms, use cases, sub-domain models, infrastructure, etc)
 * Modules - (Inside) Abstract sub-domain model
 ***
 ### Product box / Product backlog
