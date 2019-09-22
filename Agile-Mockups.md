@@ -4,6 +4,9 @@
 * [courses/ui-design-psychology/](https://balsamiq.com/learn/courses/ui-design-psychology/)
 * [courses/rapid-wireframing/](https://balsamiq.com/learn/courses/rapid-wireframing/)
 
+### Documentation
+* [wireframes/desktop/docs/](https://balsamiq.com/wireframes/desktop/docs/)
+
 ### Sites
 * [uxapprentice](https://www.uxapprentice.com)
 
