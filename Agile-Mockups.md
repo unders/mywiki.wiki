@@ -1,10 +1,10 @@
-### balsamiq
-* [balsamiq tutorials](https://balsamiq.com/tutorials/)
+### Courses
 * [courses/wireframing/](https://balsamiq.com/learn/courses/wireframing/)
 * [courses/ui-design-psychology/](https://balsamiq.com/learn/courses/ui-design-psychology/)
 * [courses/rapid-wireframing/](https://balsamiq.com/learn/courses/rapid-wireframing/)
 
 ### Learn
+* [balsamiq tutorials](https://balsamiq.com/tutorials/)
 * [Learn](https://balsamiq.com/learn/)
 
 ### Documentation
