@@ -14,8 +14,5 @@
 ### Sites
 * [uxapprentice](https://www.uxapprentice.com)
 
-### Books
-* dd
-
 ### Video
 * [A Case for Outside-In Design - Sandro Mancuso - balsamiq](https://youtu.be/bvie9vl7X6A?t=2664)
