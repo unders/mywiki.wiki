@@ -5,6 +5,7 @@
 * [courses/rapid-wireframing/](https://balsamiq.com/learn/courses/rapid-wireframing/)
 
 ### Documentation
+* [docs](https://balsamiq.com/docs/)
 * [wireframes/desktop/docs/](https://balsamiq.com/wireframes/desktop/docs/)
 
 ### Sites
