@@ -9,7 +9,7 @@ Outside-in Design Domain Modeling Practices
 * Modules - (Inside) Abstract sub-domain model
 ***
 ### Product box / Product backlog
-
+Identify High Cohesive Functional Areas (birds-eye view)
 ***
 ### Impact mapping
 
