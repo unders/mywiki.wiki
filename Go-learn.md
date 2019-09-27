@@ -149,6 +149,7 @@
 * [Uploading files to #AWS S3 using Go](https://paulbradley.org/gos3/)
 * [the-complete-guide-to-golang-net-http-timeouts](https://blog.cloudflare.com/the-complete-guide-to-golang-net-http-timeouts/)
 * [how-to-build-websockets-in-go](https://yalantis.com/blog/how-to-build-websockets-in-go/)
+* [Using-Go-instead-of-bash-for-scripts](https://presstige.io/p/Using-Go-instead-of-bash-for-scripts-6b51885c1f6940aeb40476000d0eb0fc)
 
 *** 
 
