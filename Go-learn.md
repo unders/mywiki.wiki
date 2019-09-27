@@ -148,6 +148,7 @@
 * [1m-go-websockets](https://github.com/eranyanay/1m-go-websockets)
 * [Uploading files to #AWS S3 using Go](https://paulbradley.org/gos3/)
 * [the-complete-guide-to-golang-net-http-timeouts](https://blog.cloudflare.com/the-complete-guide-to-golang-net-http-timeouts/)
+* [how-to-build-websockets-in-go](https://yalantis.com/blog/how-to-build-websockets-in-go/)
 
 *** 
 
