@@ -10,6 +10,12 @@ Outside-in Design Domain Modeling Practices
 ***
 ### Product box / Product backlog
 Identify High Cohesive Functional Areas (birds-eye view)
+
+#### Goal
+Identify the most important features of the system and their respective functional areas.
+#### Benefits
+#### Frequency
+#### People involved
 ***
 ### Impact mapping
 
