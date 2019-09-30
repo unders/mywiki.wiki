@@ -24,5 +24,6 @@ Identify High Cohesive Functional Areas (birds-eye view)
 
 ***
 ### Resources
+* [A Case for Outside-In Design - by Sandro Mancuso at JBCNConf'18](https://youtu.be/QP6ltkj4Qik?t=910)
 * [A Case for Outside-In Design - Sandro Mancuso](https://www.youtube.com/watch?v=bvie9vl7X6A)
 
