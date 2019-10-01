@@ -29,7 +29,7 @@ Then start to set the goal.
 
 Goal ->
 
-Tools, Freeplan for mind mapping. 
+Tools, [Freeplane](https://sourceforge.net/projects/freeplane/) for mind mapping. 
 
 From the Product box one can drive the functional areas.
 ***
