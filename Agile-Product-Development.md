@@ -10,6 +10,7 @@ Outside-in Design Domain Modeling Practices
 ***
 ### Product box / Product backlog
 Identify High Cohesive Functional Areas (birds-eye view)
+The Product box represent a vision for the product for the next 6 to 12 month.
 
 #### Goal
 Identify the most important features of the system and their respective functional areas.
@@ -19,7 +20,18 @@ Identify the most important features of the system and their respective function
 #### People involved
 ***
 ### Impact mapping
+Funnel the vision down, image we only have 3 month what do we want to achive by the end of three month.
+Find answer to the following questions:
+* xx 
+* yy
 
+Then start to set the goal.
+
+Goal ->
+
+Tools, Freeplan for mind mapping. 
+
+From the Product box one can drive the functional areas.
 ***
 ### Functional Mapping
 
