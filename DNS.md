@@ -1,3 +1,5 @@
+### DNS Crypt
+* [DNSCrypt/dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy)
 
 ### Cloudflare
 * [announcing-1111](https://blog.cloudflare.com/announcing-1111/)
