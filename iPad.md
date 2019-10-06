@@ -1,1 +1,1 @@
-* Zugu Muse
+* [Zugu Muse](https://www.amazon.com/dp/B07H7VK7K8/)
