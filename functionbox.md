@@ -1,5 +1,5 @@
 ### Site
- *[Design inspiration](https://subsecond.dev)
+ * [Design inspiration](https://subsecond.dev)
 
 ### Law
 * [digitalajuristerna](https://digitalajuristerna.se/prislista-avtal-till-fasta-priser/)
