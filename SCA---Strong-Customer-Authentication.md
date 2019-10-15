@@ -1,0 +1,1 @@
+* [docs/strong-customer-authentication](https://stripe.com/docs/strong-customer-authentication)
