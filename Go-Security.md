@@ -25,5 +25,6 @@
 * [cryptopasta](https://github.com/gtank/cryptopasta)
 
 ### Video
+* [GopherCon 2019: Eric Chiang - PKI for Gophers](https://www.youtube.com/watch?v=VwPQKS9Njv0)
 * [Going Secure with Go - GopherCon SG 2019](https://www.youtube.com/watch?v=9e2gRtzemGo)
 * [Tink Video](https://www.youtube.com/watch?v=pqev9r3rUJs&t=9665)
