@@ -1,6 +1,6 @@
 ### Build Extensions
 * [docs/building-extensions](https://stripe.com/docs/building-extensions)
-* [](https://stripe.com/partners/apps-and-extensions)
+* [apps-and-extensions](https://stripe.com/partners/apps-and-extensions)
 
 ## Firebase
 * [Code example](https://github.com/firebase/functions-samples/blob/Node-8/stripe/functions/index.js#L61-L78)
