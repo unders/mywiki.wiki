@@ -2,6 +2,7 @@
 * [docs/building-extensions](https://stripe.com/docs/building-extensions)
 * [apps-and-extensions](https://stripe.com/partners/apps-and-extensions)
 * [rampreceipts](https://rampreceipts.com)
+* [recipes#notifications](https://stripe.com/docs/recipes#notifications)
 
 ## Firebase
 * [Code example](https://github.com/firebase/functions-samples/blob/Node-8/stripe/functions/index.js#L61-L78)
