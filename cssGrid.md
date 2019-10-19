@@ -1,9 +1,16 @@
+### Can I Use
+* [css-subgrid](https://caniuse.com/#feat=css-subgrid)
+* [grid](https://caniuse.com/#search=grid)
+
 ### Tools
 * [Visual overview](http://grid.malven.co/)
 * [cssgrid](https://cssgrid.cc/)
 
 ### Course
 * [Learn CSS Grid for free](https://scrimba.com/g/gR8PTE)
+
+### Video
+
 
 ### Guides
 * [Grid “fallbacks” and overrides](https://rachelandrew.co.uk/css/cheatsheets/grid-fallbacks)
