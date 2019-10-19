@@ -25,6 +25,7 @@
 * [how-to-write-benchmarks-in-go](https://dave.cheney.net/2013/06/30/how-to-write-benchmarks-in-go)
 * [CodeReviewComments](https://github.com/golang/go/wiki/CodeReviewComments)
 * [go-walkthrough](https://medium.com/go-walkthrough)
+* [go1.13-errors](https://blog.golang.org/go1.13-errors)
 ***
 ### Experienced
 * [Go Proverbs](https://go-proverbs.github.io/)
