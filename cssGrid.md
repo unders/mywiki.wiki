@@ -11,7 +11,7 @@
 * [gridbyexample](https://gridbyexample.com)
 
 ### Video
-
+* [CSS Grid Tutorial | Responsive Crash Course](https://www.youtube.com/watch?v=SPFDLHNm5KQ&app=desktop)
 
 ### Guides
 * [Grid “fallbacks” and overrides](https://rachelandrew.co.uk/css/cheatsheets/grid-fallbacks)
