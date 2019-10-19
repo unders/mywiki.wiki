@@ -12,6 +12,7 @@
 
 ### Video
 * [CSS Grid Tutorial | Responsive Crash Course](https://www.youtube.com/watch?v=SPFDLHNm5KQ&app=desktop)
+* [Basics of CSS grid](https://www.youtube.com/watch?v=FEnRpy9Xfes)
 
 ### Guides
 * [Grid “fallbacks” and overrides](https://rachelandrew.co.uk/css/cheatsheets/grid-fallbacks)
