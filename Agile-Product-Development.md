@@ -32,8 +32,11 @@ Identify the most important features of the system and their respective function
 ### Impact mapping
 Funnel the vision down, image we only have 3 month what do we want to achive by the end of three month.
 Find answer to the following questions:
-* xx 
-* yy
+* What should we build in the next few months?
+* Which features would give us a higher impact?
+* How do we identify bounded contexts and high level architecture?
+* How do we shoe a plan of action to our stakeholders?
+* How do we reduce dependencies and plan for continuous delivery? 
 
 Then start to set the goal.
 
