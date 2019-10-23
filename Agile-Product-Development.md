@@ -78,6 +78,16 @@ Functional Area
 Tools, [Freeplane](https://sourceforge.net/projects/freeplane/) for mind mapping. 
 
 From the Product box one can drive the functional areas.
+
+***
+### User Journey Mapping
+The goal is to understand: 
+* External world (user/system) interactions with our system(s)
+* Business Flows
+* Interactions between functional areas
+* Separation of concerns across functional areas
+* Define which functional areas should become services.
+
 ***
 ### Functional Mapping
 
