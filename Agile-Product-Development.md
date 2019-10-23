@@ -47,8 +47,8 @@ Funnel the vision down, image we only have 3 month what do we want to achive by 
 
 ```
                     GOAL              Actor                Impact/Behaviour              Features
-                    ----              -----                ----------------              ---------
-                 {14 million users} - Fan                - listen to music (media)     - Music player
+                    ----              -----                ----------------              --------- 
+Functional Areas {14 million users} - Fan                - listen to music (media)     - Music player
                                                                                        - Integrate with music sources
                                                                                       
                                                          - Signing up (user profile)   - Register
