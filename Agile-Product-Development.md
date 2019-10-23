@@ -48,7 +48,7 @@ Funnel the vision down, image we only have 3 month what do we want to achive by 
 ```
                     GOAL              Actor                Impact/Behaviour              Features
                     ----              -----                ----------------              --------- 
-Functional Areas {14 million users} - Fan                - listen to music (media)     - Music player
+Functional Areas- {14 million users} - Fan                - listen to music (media)     - Music player
                                                                                        - Integrate with music sources
                                                                                       
                                                          - Signing up (user profile)   - Register
@@ -63,6 +63,16 @@ Functional Areas {14 million users} - Fan                - listen to music (medi
                                                          - Communicate with fans
                                     - 3rd party service
 
+
+Functional Area
+- Meda
+- Profiles
+- Main Feed
+- Activity Feed
+- Awards
+- Comments
+- Analytics
+- Public API
 ```
 
 Tools, [Freeplane](https://sourceforge.net/projects/freeplane/) for mind mapping. 
