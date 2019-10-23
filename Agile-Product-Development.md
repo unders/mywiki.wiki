@@ -31,16 +31,39 @@ Identify the most important features of the system and their respective function
 ***
 ### Impact mapping
 Funnel the vision down, image we only have 3 month what do we want to achive by the end of three month.
-Find answer to the following questions:
+
+#### Find answer to the following questions:
 * What should we build in the next few months?
 * Which features would give us a higher impact?
 * How do we identify bounded contexts and high level architecture?
-* How do we shoe a plan of action to our stakeholders?
+* How do we show a plan of action to our stakeholders?
 * How do we reduce dependencies and plan for continuous delivery? 
 
-Then start to set the goal.
+#### Structure
+1. Goal: What do we want to achieve for the next 3 month?
+2. Actor: Who are the actors (user, systems)? How can these actors contribute for us to achieve this goal?
+3. Impact (behaviour): What behaviour do we want these actors to have to achieve this goal?
+4. Deliverable: What features to we have to build to enable that behaviour
 
-Goal ->
+```
+                    GOAL              Actor                Impact/Behaviour              Features
+                    ----              -----                ----------------              ---------
+                 {14 million users} - Fan                - listen to music (media)     - Music player
+                                                                                       - Integrate with music sources
+                                                                                      
+                                                         - Signing up (user profile)   - Register
+                                                                                       - Login
+
+                                                         - Posting content (main feed) - Photo
+                                                                                       - Video
+                                                                                       - Text
+                                                              
+                                    - Artist             - Sharing exclusive content
+                                                         - Rewarding fans
+                                                         - Communicate with fans
+                                    - 3rd party service
+
+```
 
 Tools, [Freeplane](https://sourceforge.net/projects/freeplane/) for mind mapping. 
 
