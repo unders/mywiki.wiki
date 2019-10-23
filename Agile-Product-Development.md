@@ -15,9 +15,19 @@ The Product box represent a vision for the product for the next 6 to 12 month.
 #### Goal
 Identify the most important features of the system and their respective functional areas.
 #### Benefits
+* Organise the architecture according to functional areas.
+* Help temas and POs to map features to functional areas.
+* Create portfolio level backlog
+* Enable team organisation and planning.
+* Help with the prioritisation of features related to strategic areas.
 
 #### Frequency
+* 1 session every 6 month.
+#### Duration
+* 3 hours
 #### People involved
+* Business and development team
+
 ***
 ### Impact mapping
 Funnel the vision down, image we only have 3 month what do we want to achive by the end of three month.
