@@ -2,6 +2,11 @@
 * [What is open banking](https://www.openbanking.org.uk/customers/what-is-open-banking/)
 
 ***
+### Swagger
+* [Payment preauthorization](https://app.swaggerhub.com/apis/SWIFT-API/payment-preauthorisation/0.2.1)
+* [swift](https://www.swift.com)
+
+***
 ### PSD2
 * [Den 1 maj 2018 uppdaterades betaltjänstlagen i enlighet med EU:s andra direktiv om betaltjänster (PSD2).](https://www.swedbank.se/privat/kort-och-betala/psd2.html)
 
