@@ -1,3 +1,11 @@
+### Beskrivning
+* uppvärmning: 5 minuter rodd; plus kör varje övning med lätta vikter.
+* Vila 2 - 3 minuter mellan varje set.
+* Avbryt setet 1 repetition före fail.
+* 3 set.
+* 5 - 10 repetitioner.
+* Öka med 2.5 - 5kg när du närmar dig 10 repetitioner.
+   
 
 ### Lördag
 * Knäböj: 40
