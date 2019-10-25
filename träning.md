@@ -14,7 +14,8 @@
 
 ### Söndag
 * [Marklyft](https://www.styrkelabbet.se/marklyft/): 30
-* [*Lastdrag](https://www.styrkelabbet.se/latsdrag/): 40
+* [Lastdrag](https://www.styrkelabbet.se/latsdrag/): 40
+  * [eller chins](https://www.styrkelabbet.se/chins/)
 * [Militärpress](https://www.styrkelabbet.se/militarpress/): 25
 
 ### Länkar
