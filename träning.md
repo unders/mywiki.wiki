@@ -13,7 +13,7 @@
 * Skivstångsrodd: 30
 
 ### Söndag
-* Marklyft: 30
+* [Marklyft](https://www.styrkelabbet.se/marklyft/): 30
 * Lastdrag: 40
 * Militärpress: 25
 
