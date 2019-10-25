@@ -15,7 +15,7 @@
 ### Söndag
 * [Marklyft](https://www.styrkelabbet.se/marklyft/): 30
 * [*Lastdrag](https://www.styrkelabbet.se/latsdrag/): 40
-* Militärpress: 25
+* [Militärpress](https://www.styrkelabbet.se/militarpress/): 25
 
 ### Länkar
 * [traningsprogram-bas-styrka](http://xn--trnartt-6wad.nu/traningsprogram-bas-styrka/)
