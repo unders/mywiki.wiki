@@ -9,7 +9,7 @@
 
 ### Lördag
 * Knäböj: 40
-* Bänkpress: 45
+* [Bänkpress](https://www.styrkelabbet.se/bankpress/): 45
 * Skivstångsrodd: 30
 
 ### Söndag
