@@ -8,7 +8,7 @@
    
 
 ### Lördag
-* Knäböj: 40
+* [Knäböj](https://www.styrkelabbet.se/knaboj/): 40
 * [Bänkpress](https://www.styrkelabbet.se/bankpress/): 45
 * Skivstångsrodd: 30
 
