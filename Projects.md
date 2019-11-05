@@ -97,6 +97,7 @@ How do we we solve this on iPhone and Android?
 ### Newsletter
 * [newsletter and mailing list manager with a modern dashboard](https://github.com/knadh/listmonk)
 * [serverless.email](https://serverless.email/issues/40)
+* [convertkit.com](https://convertkit.com)
 
 ### Funding
 * [fundrazr](https://fundrazr.com/pages/how-it-works)
