@@ -1,3 +1,6 @@
+###  Authentication
+[grpc-authentication-with-cloud-run](https://medium.com/google-cloud/grpc-authentication-with-cloud-run-72e4d6c44739)
+
 ### gRPC
 * [Concepts](https://grpc.io/docs/guides/concepts/)
 
