@@ -109,6 +109,7 @@
 * [Buffalo dependencies](https://github.com/gobuffalo/buffalo/blob/master/SHOULDERS.md)
 * [sprig - The Sprig library provides over 70 template functions for Go’s template language.](http://masterminds.github.io/sprig/)
 * [gosimple/slug](https://github.com/gosimple/slug)
+* [GoogleCloudPlatform/functions-framework-go](https://github.com/GoogleCloudPlatform/functions-framework-go)
 
 ***
 ### Security
