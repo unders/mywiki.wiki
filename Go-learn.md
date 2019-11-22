@@ -73,6 +73,7 @@
 * [stress-test-your-go-packages](https://dave.cheney.net/2013/06/19/stress-test-your-go-packages)
 * [advanced-testing-with-go](https://speakerdeck.com/mitchellh/advanced-testing-with-go)
 * [testing-go-mod-tidiness-in-ci](https://blog.urth.org/2019/08/13/testing-go-mod-tidiness-in-ci/)
+* [go-functions-framework](https://medium.com/google-cloud/go-functions-framework-120ace237fe2)
 ***
 ### Profiling
 * [Profiling & Optimizing in Go](https://github.com/bradfitz/talk-yapc-asia-2015/blob/master/talk.md)
