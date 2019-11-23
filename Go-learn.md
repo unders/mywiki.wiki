@@ -158,6 +158,10 @@
 * [Using-Go-instead-of-bash-for-scripts](https://presstige.io/p/Using-Go-instead-of-bash-for-scripts-6b51885c1f6940aeb40476000d0eb0fc)
 
 *** 
+### GCP
+* [google-cloud/go-functions-framework](https://medium.com/google-cloud/go-functions-framework-120ace237fe2)
+
+***
 
 ### Online books
 * [golangbootcamp](http://www.golangbootcamp.com/book/)
