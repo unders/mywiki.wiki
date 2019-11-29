@@ -110,7 +110,7 @@
 * [sprig - The Sprig library provides over 70 template functions for Go’s template language.](http://masterminds.github.io/sprig/)
 * [gosimple/slug](https://github.com/gosimple/slug)
 * [GoogleCloudPlatform/functions-framework-go](https://github.com/GoogleCloudPlatform/functions-framework-go)
-* [markbates/pkger](github.com/markbates/pkger)
+* [markbates/pkger](https://github.com/markbates/pkger)
 
 ***
 ### Security
