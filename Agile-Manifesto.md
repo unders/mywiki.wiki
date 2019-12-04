@@ -1,4 +1,4 @@
-* https://gist.github.com/unders/fae797460739f85797ed
+* [My Manifesto - Software Development](https://gist.github.com/unders/fae797460739f85797ed)
 * https://gist.github.com/unders/d223c060eaaddb91cea1
 * https://gist.github.com/unders/ee211dc1f2756008365f5a01f865d2f0
 * https://gist.github.com/unders/f5abf5dba78acc35e1c2ed52b30309d2
