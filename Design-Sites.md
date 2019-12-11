@@ -55,6 +55,7 @@
 
 #### Small Store
 * [orbitkey](https://www.orbitkey.com/)
+* [carlfriedrik](https://www.carlfriedrik.com/collections/the-carry-on)
 
 #### Store
 * [Galapagos Squarespace](https://galapagos-demo.squarespace.com/)
