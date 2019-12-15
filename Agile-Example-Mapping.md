@@ -14,3 +14,4 @@
 
 ### Reference
 * [Example Mapping Introduction](https://cucumber.io/blog/bdd/example-mapping-introduction/)
+* [Staples-Assorted-Color-Index-Cards](https://www.staples.com/Staples-Assorted-Color-Index-Cards/product_SS1037669)
