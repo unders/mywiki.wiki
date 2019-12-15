@@ -1,5 +1,5 @@
 ## Template
-Example mapping can be done if several sessions. The answers to the outstanding questions and supporting documentation will be added later until all required information is captured.
+Example mapping can be done if several sessions and he answers to the outstanding questions and supporting documentation will be added later until all required information is captured.
 
 ### Goal (Feature, Epic, Story)
 * what value does it give the customer or business
