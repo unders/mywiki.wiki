@@ -14,7 +14,7 @@ Example mapping can be done if several sessions and he answers to the outstandin
 * outstanding questions, ideally to be answered before development starts
 
 ### Documentation
-* Supporting documentation that is required to complete the goal. Could for instance be an API specification.
+* supporting documentation that is required to complete the goal. Could for instance be an API specification.
 
 ## Reference
 * [Example Mapping Introduction](https://cucumber.io/blog/bdd/example-mapping-introduction/)
