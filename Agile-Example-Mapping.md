@@ -1,5 +1,5 @@
 ## Template
-This can be done if several sessions. The answers to the outstanding questions will later be added to and also the supporting documentation until it capture all required information.
+This can be done if several sessions. The answers to the outstanding questions will be added later to and also the supporting documentation until it capture all required information.
 
 ### Goal (Feature, Epic, Story)
 * what value does it give the customer or business
