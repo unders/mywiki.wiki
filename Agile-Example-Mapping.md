@@ -9,6 +9,8 @@ Example mapping can be done if several sessions and he answers to the outstandin
 
 ##### Examples
 * at least one example to illustrate each business rule/acceptance criterion. Ideally, a happy path and sad path for each
+*For example*
+* The one where the customer forgot his receipt
 
 ### Questions
 * outstanding questions, ideally to be answered before development starts
