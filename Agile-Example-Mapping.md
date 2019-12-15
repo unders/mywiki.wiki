@@ -9,9 +9,8 @@ Example mapping can be done if several sessions and he answers to the outstandin
 
 ##### Examples
 * at least one example to illustrate each business rule/acceptance criterion. Ideally, a happy path and sad path for each
-
-**Note**
-* When the outcome (Then) is unclear, you don’t have an example, you have a question. *Solution:* Instead of letting everyone share their opinion about what they think the outcome should be, simply capture the question and move on. Congratulations! You’ve just turned an **unknown unknown** into a **known unknown**. That’s great progress.
+* **Note**
+  * When the outcome (Then) is unclear, you don’t have an example, you have a question. *Solution:* Instead of letting everyone share their opinion about what they think the outcome should be, simply capture the question and move on. Congratulations! You’ve just turned an **unknown unknown** into a **known unknown**. That’s great progress.
 
 ### Questions
 * outstanding questions, ideally to be answered before development starts
