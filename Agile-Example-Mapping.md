@@ -12,6 +12,9 @@
 ### Questions
 * outstanding questions, ideally to be answered before development starts
 
-### Reference
+### Documentation
+* Supporting documentation that is required to complete the goal.
+
+## Reference
 * [Example Mapping Introduction](https://cucumber.io/blog/bdd/example-mapping-introduction/)
 * [Staples-Assorted-Color-Index-Cards](https://www.staples.com/Staples-Assorted-Color-Index-Cards/product_SS1037669)
