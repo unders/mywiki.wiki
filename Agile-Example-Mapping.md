@@ -1,5 +1,5 @@
 
-## Example mapping template
+## Template
 ### Goal
 <what value does it give the customer or business>
 
