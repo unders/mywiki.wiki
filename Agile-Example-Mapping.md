@@ -21,3 +21,4 @@ Example mapping can be done if several sessions and he answers to the outstandin
 ## Reference
 * [Example Mapping Introduction](https://cucumber.io/blog/bdd/example-mapping-introduction/)
 * [Staples-Assorted-Color-Index-Cards](https://www.staples.com/Staples-Assorted-Color-Index-Cards/product_SS1037669)
+* [acceptance-criteria-vs-scenarios](https://lizkeogh.com/2011/06/20/acceptance-criteria-vs-scenarios/)
