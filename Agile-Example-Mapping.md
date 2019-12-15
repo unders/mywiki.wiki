@@ -1,6 +1,6 @@
 
 ## Template
-### Goal (Story)
+### Goal (Feature, Epic, Story)
 * what value does it give the customer or business
 
 ### Rules
