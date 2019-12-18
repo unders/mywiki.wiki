@@ -3,6 +3,7 @@
 * [manypixels.co/gallery/](https://www.manypixels.co/gallery/)
 * [delesign.com/free-designs/graphics](https://delesign.com/free-designs/graphics/?category=illustrations&asset=stripe)
 * [https://freewebillustrations](https://freewebillustrations.com/search/?q=&only-vector=1&no-attribution=1&multi-color=1)
+* [glazestock.com](https://www.glazestock.com)
 
 ### 404
 * [drawkit-error-404-monochrome](https://freewebillustrations.com/drawkit-error-404-monochrome/)
