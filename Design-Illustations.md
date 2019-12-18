@@ -5,6 +5,9 @@
 * [https://freewebillustrations](https://freewebillustrations.com/search/?q=&only-vector=1&no-attribution=1&multi-color=1)
 * [glazestock.com](https://www.glazestock.com)
 
+### Icons
+* [feathericons](https://feathericons.com)
+
 ### 404
 * [drawkit-error-404-monochrome](https://freewebillustrations.com/drawkit-error-404-monochrome/)
 * [404-illustrations](https://www.kapwing.com/404-illustrations)
