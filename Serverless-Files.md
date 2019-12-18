@@ -1,0 +1,1 @@
+* [signed-urls](https://cloud.google.com/storage/docs/access-control/signed-urls)
