@@ -9,3 +9,4 @@
 
 ### 500
 * [illustrations-gallery-bomb-1](https://freewebillustrations.com/illustrations-gallery-bomb-1/)
+* [illustrations-gallery-bug-fixing](https://freewebillustrations.com/illustrations-gallery-bug-fixing/)
