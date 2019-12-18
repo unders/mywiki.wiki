@@ -6,6 +6,7 @@
 
 ### 404
 * [drawkit-error-404-monochrome](https://freewebillustrations.com/drawkit-error-404-monochrome/)
+* [404-illustrations](https://www.kapwing.com/404-illustrations)
 
 ### 500
 * [illustrations-gallery-bomb-1](https://freewebillustrations.com/illustrations-gallery-bomb-1/)
