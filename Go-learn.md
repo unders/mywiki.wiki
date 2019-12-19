@@ -159,6 +159,7 @@
 * [how-to-build-websockets-in-go](https://yalantis.com/blog/how-to-build-websockets-in-go/)
 * [Using-Go-instead-of-bash-for-scripts](https://presstige.io/p/Using-Go-instead-of-bash-for-scripts-6b51885c1f6940aeb40476000d0eb0fc)
 * [introducing-pkger-static-file-embedding-in-go](https://blog.gobuffalo.io/introducing-pkger-static-file-embedding-in-go-1ce76dc79c65)
+* [doc/faq#methods_on_values_or_pointers](https://golang.org/doc/faq#methods_on_values_or_pointers)
 
 *** 
 ### GCP
