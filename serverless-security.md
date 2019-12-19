@@ -7,3 +7,6 @@
 
 ### Encryption at rest
 * [security/encryption-at-rest](https://cloud.google.com/security/encryption-at-rest/)
+
+### Cloud Build
+* [cloud-build/use-encrypted-secrets-credentials](https://cloud.google.com/cloud-build/docs/securing-builds/use-encrypted-secrets-credentials)
