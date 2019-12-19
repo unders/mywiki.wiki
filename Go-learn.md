@@ -111,6 +111,7 @@
 * [gosimple/slug](https://github.com/gosimple/slug)
 * [GoogleCloudPlatform/functions-framework-go](https://github.com/GoogleCloudPlatform/functions-framework-go)
 * [markbates/pkger](https://github.com/markbates/pkger)
+* [x/sync/errgroup](https://godoc.org/golang.org/x/sync/errgroup)
 
 ***
 ### Security
