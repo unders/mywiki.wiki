@@ -1,6 +1,7 @@
 ### Good read
 * [serverless/a-developers-guide-to-new-features-in-cloud-run](https://cloud.google.com/blog/products/serverless/a-developers-guide-to-new-features-in-cloud-run)
 * [awesome-cloudrun](https://github.com/steren/awesome-cloudrun)
+* [GoogleCloudPlatform/cloud-run-samples](https://github.com/GoogleCloudPlatform/cloud-run-samples)
 
 ### 12 factor
 * [a-dozen-reasons-why-cloud-run-complies-with-the-twelve-factor-app-methodology](https://cloud.google.com/blog/products/serverless/a-dozen-reasons-why-cloud-run-complies-with-the-twelve-factor-app-methodology)
