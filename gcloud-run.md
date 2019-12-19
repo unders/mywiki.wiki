@@ -1,3 +1,6 @@
+### Good read
+* [serverless/a-developers-guide-to-new-features-in-cloud-run](https://cloud.google.com/blog/products/serverless/a-developers-guide-to-new-features-in-cloud-run)
+
 ### 12 factor
 * [a-dozen-reasons-why-cloud-run-complies-with-the-twelve-factor-app-methodology](https://cloud.google.com/blog/products/serverless/a-dozen-reasons-why-cloud-run-complies-with-the-twelve-factor-app-methodology)
 * [Endpoints and Cloud run](https://cloud.google.com/endpoints/docs/openapi/get-started-cloud-run)
