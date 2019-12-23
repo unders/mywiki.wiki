@@ -1,3 +1,4 @@
+* [Design tips](https://twitter.com/i/events/994601867987619840)
 * [awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss)
 * [refactoringui](https://refactoringui.com)
 * [Video: steveschoger](https://www.youtube.com/steveschoger)
