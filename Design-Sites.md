@@ -56,6 +56,7 @@
 #### Small Store
 * [orbitkey](https://www.orbitkey.com/)
 * [carlfriedrik](https://www.carlfriedrik.com/collections/the-carry-on)
+* [horizn-studios](https://horizn-studios.com/en/collections/luggage/cabin/products/model-m/marine-green-multi-shell/)
 
 #### Store
 * [Galapagos Squarespace](https://galapagos-demo.squarespace.com/)
