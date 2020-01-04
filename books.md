@@ -1,4 +1,5 @@
 ### Book list
+* [the-forbidden-bookshelf](https://openroadmedia.com/the-forbidden-bookshelf)
 * [jordanbpeterson.com/books/book-list/](https://www.jordanbpeterson.com/books/book-list/)
 * [Jordan_Peterson_Updated_10_2017_Great_Books_Recommended_Books_list](https://www.goodreads.com/list/show/117323.Jordan_Peterson_Updated_10_2017_Great_Books_Recommended_Books_list)
 * [richplanet.net/store/books](https://www.richplanet.net/store/books)
