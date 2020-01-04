@@ -4,6 +4,7 @@
 * [jordanbpeterson.com/books/book-list/](https://www.jordanbpeterson.com/books/book-list/)
 * [Jordan_Peterson_Updated_10_2017_Great_Books_Recommended_Books_list](https://www.goodreads.com/list/show/117323.Jordan_Peterson_Updated_10_2017_Great_Books_Recommended_Books_list)
 * [richplanet.net/store/books](https://www.richplanet.net/store/books)
+* [100-best-economics-books-time](http://www.listmuse.com/100-best-economics-books-time.php)
 
 ### Programming
 * [The Go Programming Language](http://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing-ebook/dp/B0184N7WWS/)
