@@ -1,4 +1,5 @@
 ### Book list
+[jordanbpeterson.com/books/book-list/](https://www.jordanbpeterson.com/books/book-list/)
 * [Jordan_Peterson_Updated_10_2017_Great_Books_Recommended_Books_list](https://www.goodreads.com/list/show/117323.Jordan_Peterson_Updated_10_2017_Great_Books_Recommended_Books_list)
 
 ### Programming
