@@ -1,3 +1,6 @@
+### Book list
+* [Jordan_Peterson_Updated_10_2017_Great_Books_Recommended_Books_list](https://www.goodreads.com/list/show/117323.Jordan_Peterson_Updated_10_2017_Great_Books_Recommended_Books_list)
+
 ### Programming
 * [The Go Programming Language](http://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing-ebook/dp/B0184N7WWS/)
 * [Dart-Programming-Language-Gilad-Bracha](http://www.amazon.com/Dart-Programming-Language-Gilad-Bracha/dp/0321927702/)
