@@ -1,3 +1,6 @@
+### Cloud run endpoints
+* [get-started-cloud-run](https://cloud.google.com/endpoints/docs/openapi/get-started-cloud-run)
+
 ### Good read
 * [serverless/a-developers-guide-to-new-features-in-cloud-run](https://cloud.google.com/blog/products/serverless/a-developers-guide-to-new-features-in-cloud-run)
 * [awesome-cloudrun](https://github.com/steren/awesome-cloudrun)
