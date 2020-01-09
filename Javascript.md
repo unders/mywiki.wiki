@@ -1,4 +1,5 @@
 ### Bundling
+* [snowpack](https://www.snowpack.dev/#snowpack)
 * [@pika/web • Run npm dependencies directly in the browser. No Browserify, Webpack or import maps required.](https://github.com/pikapkg/web)
 
 ### Performance
