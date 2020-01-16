@@ -14,6 +14,9 @@
 ### Wordpress hosting alternative
 * [Pressable](https://pressable.com/)
 
+### File transfer
+* [wetransfer](https://petrabjorstad.wetransfer.com/help)
+
 ### Service Provider
 * [Embedly makes it easy to display, control and measure third party content in your application or website.](https://embed.ly/)
 
