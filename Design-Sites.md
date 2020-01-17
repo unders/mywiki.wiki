@@ -47,6 +47,7 @@
 * [jac-and](https://jac-and.co)
 
 #### News site
+* [decrypt.co](https://decrypt.co/16928/bot-or-not-elon-musk-wants-to-help-save-twitter)
 * [New York Post](http://nypost.com/)
 * [New Republic](https://newrepublic.com/)
 * [Vox](https://www.vox.com/)
