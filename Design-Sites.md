@@ -44,6 +44,7 @@
 * [Aeon](https://aeon.co/)
 * [FiveThirtyEight](https://fivethirtyeight.com/science/)
 * [haaretz](https://www.haaretz.com/)
+* [jac-and](https://jac-and.co)
 
 #### News site
 * [New York Post](http://nypost.com/)
@@ -58,6 +59,7 @@
 * [carlfriedrik](https://www.carlfriedrik.com/collections/the-carry-on)
 * [horizn-studios](https://horizn-studios.com/en/collections/luggage/cabin/products/model-m/marine-green-multi-shell/)
 * [tinkerwatches](https://tinkerwatches.com/products/midnight-limited-edition?variant=20858187382861)
+* [etq-amsterdam](https://www.etq-amsterdam.com)
 
 #### Store
 * [Galapagos Squarespace](https://galapagos-demo.squarespace.com/)
