@@ -4,6 +4,9 @@
 * [pingdom](https://www.pingdom.com/)
 * [freshworks](https://www.freshworks.com/website-monitoring/)
 
+### File Transfer
+* [wetransfer](https://wetransfer.com)
+
 ### Health Service
 * [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks)
 * [healthchecks](https://healthchecks.io/)
