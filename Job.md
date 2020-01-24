@@ -1,3 +1,6 @@
+### Gothenburg
+* [go-backend-full-stack-engineer-sweden](https://careers.sendify.se/jobs/175879-go-backend-full-stack-engineer-sweden)
+
 ### workatastartup
 * [workatastartup - ycombinator](https://www.workatastartup.com/directory)
 
