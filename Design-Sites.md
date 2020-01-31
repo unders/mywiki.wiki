@@ -11,6 +11,9 @@
 * [SRE](https://landing.google.com/sre/)
 
 
+### Filter news
+ * [Apple newsroom](https://www.apple.com/se/newsroom/archive/)
+
 #### One pages
 * [Posse](http://goposse.com/)
 
