@@ -1,3 +1,6 @@
+### Fisk
+* [rimmad-torskrygg-med-brynt-smor-och-pepparrot](https://www.dietdoctor.com/se/recept/rimmad-torskrygg-med-brynt-smor-och-pepparrot)
+
 ### Lördag
 #### Förrätt
 * [Classic Guacamole Recipe - How to Make Guacamole Like a Guacamaster](https://www.youtube.com/watch?v=SOb4_IUt3SM&list=PLzqlg80JdM_Ux2MaqKh67jses9Y6R9kWj&index=6&t=0s)
