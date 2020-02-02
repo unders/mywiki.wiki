@@ -1,5 +1,6 @@
 ### Fisk
 * [rimmad-torskrygg-med-brynt-smor-och-pepparrot](https://www.dietdoctor.com/se/recept/rimmad-torskrygg-med-brynt-smor-och-pepparrot)
+* [fiskgratang-med-kapris-och-broccoli](https://www.dietdoctor.com/se/recept/fiskgratang-med-kapris-och-broccoli)
 
 ### Lördag
 #### Förrätt
