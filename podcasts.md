@@ -1,3 +1,6 @@
+### Gear
+[setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
+
 ### Youtuber
 * [Krystal Lora](https://www.youtube.com/channel/UC2KZP_Rv4C_3iMHlZYcdE4A)
 
