@@ -1,5 +1,6 @@
 ### Gear
 [setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
+* [RODE NTG5 Shotgun Microphone Review](https://www.youtube.com/watch?v=bv1xUShuUY0)
 
 ### Youtuber
 * [Krystal Lora](https://www.youtube.com/channel/UC2KZP_Rv4C_3iMHlZYcdE4A)
