@@ -1,3 +1,7 @@
+### Tips
+* [structuring-go-code-for-google-cloud-functions-the-builder-pattern](https://medium.com/@scottyw/structuring-go-code-for-google-cloud-functions-the-builder-pattern-998f3db170d9)
+* [structuring-go-code-for-google-cloud-functions-root-level-references](https://medium.com/@scottyw/structuring-go-code-for-google-cloud-functions-root-level-references-26eede3d58a3)
+
 ### Code
 * [google-cloud-functions-go-examples](https://github.com/kelseyhightower/google-cloud-functions-go-examples)
 * [GoogleCloudPlatform Tips](https://github.com/GoogleCloudPlatform/golang-samples/tree/master/functions/tips)
