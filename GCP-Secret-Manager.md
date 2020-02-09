@@ -1,0 +1,1 @@
+* [gcp-secret-manager-first-look](https://blog.scalesec.com/gcp-secret-manager-first-look-eaa9b0620da1)
