@@ -1,3 +1,10 @@
+### libs
+* [Redux](https://redux.js.org)
+
+### Redux
+* [Server Rendering](https://redux.js.org/recipes/server-rendering/)
+
+
 ### References
 * [pwa-starter-kit](https://pwa-starter-kit.polymer-project.org)
 * [web.dev:apply-instant-loading-with-prpl](https://web.dev/apply-instant-loading-with-prpl/)
