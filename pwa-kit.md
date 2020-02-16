@@ -10,6 +10,8 @@
 
 ### Tools
 * [web tools](https://developers.google.com/web/tools)
+* [workbox](https://developers.google.com/web/tools/workbox/)
+* [puppeteer](https://developers.google.com/web/tools/puppeteer/)
 * [lighthouse](https://developers.google.com/web/tools/lighthouse/)
 * [mobile friendly](https://search.google.com/test/mobile-friendly)
 
