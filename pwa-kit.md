@@ -14,5 +14,8 @@
 ### Learn 
 * [Udacity Courses](https://developers.google.com/web/shows/udacity)
 
+### Articles
+* [Preventing Mixed Content](https://developers.google.com/web/fundamentals/security/prevent-mixed-content/fixing-mixed-content)
+
 ### Sites
 * [developers.google.com/web](https://developers.google.com/web)
