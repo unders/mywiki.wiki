@@ -4,6 +4,8 @@
 * [JavaScript modules](https://www.chromestatus.com/feature/5365692190687232)
 * [service-workers](https://developers.google.com/web/fundamentals/primers/service-workers)
 
+### Application Shell
+* [Instant Loading Web Apps with an Application Shell Architecture](https://developers.google.com/web/updates/2015/11/app-shell)
 
 ### PWA
 * [Progressive Web Apps](https://developers.google.com/web/progressive-web-apps)
