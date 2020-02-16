@@ -3,6 +3,7 @@
 * [lit-element](https://lit-element.polymer-project.org)
 * [Redux](https://redux.js.org)
 * [Polymer/pwa-helpers](https://github.com/Polymer/pwa-helpers)
+* [snowpack](https://www.snowpack.dev/)
 * [Type Route](https://www.type-route.org/docs/introduction/why-type-route)
 
 ### Redux
