@@ -16,6 +16,8 @@
 * [chrome-devtools](https://developers.google.com/web/tools/chrome-devtools/)
 * [mobile friendly](https://search.google.com/test/mobile-friendly)
 * [Measure- See how well your website performs.](https://web.dev/measure/)
+* [webpagetest](https://www.webpagetest.org)
+* [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
 
 ### Service Worker
 * [serviceworke.rs](https://serviceworke.rs)
