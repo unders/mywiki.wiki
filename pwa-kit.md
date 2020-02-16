@@ -6,6 +6,7 @@
 ### Redux
 * [Server Rendering](https://redux.js.org/recipes/server-rendering/)
 * [a-cartoon-intro-to-redux](https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6)
+* [redux-devtools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 
 
 ### References
