@@ -25,6 +25,9 @@
 ### Service Worker
 * [serviceworke.rs](https://serviceworke.rs)
 
+### Web Components
+* [Intro](https://www.webcomponents.org/introduction)
+
 ### Form
 * [Create Amazing Forms](https://developers.google.com/web/fundamentals/design-and-ux/input/forms)
 
