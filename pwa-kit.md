@@ -14,6 +14,7 @@
 ### Learn 
 * [Udacity Courses](https://developers.google.com/web/shows/udacity)
 * [codelabs:your-first-pwapp](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#0)
+* [codelabs:more courses](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#7)
 
 ### Articles
 * [Preventing Mixed Content](https://developers.google.com/web/fundamentals/security/prevent-mixed-content/fixing-mixed-content)
