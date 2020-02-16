@@ -2,6 +2,7 @@
 * [lit-html](https://lit-html.polymer-project.org)
 * [lit-element](https://lit-element.polymer-project.org)
 * [Redux](https://redux.js.org)
+* [Type Route](https://www.type-route.org/docs/introduction/why-type-route)
 
 ### Redux
 * [Server Rendering](https://redux.js.org/recipes/server-rendering/)
