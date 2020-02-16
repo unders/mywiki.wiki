@@ -32,6 +32,9 @@
 ### Mobile
 * [What Makes a Good Mobile Site?](https://developers.google.com/web/fundamentals/design-and-ux/principles#commerce-and-conversion)
 
+### Credentials
+* [The Credential Management API](https://developers.google.com/web/fundamentals/security/credential-management/)
+
 ### Learn 
 * [Udacity Courses](https://developers.google.com/web/shows/udacity)
 * [Developing Progressive Web Apps (PWAs) Course](https://codelabs.developers.google.com/dev-pwa-training/)
