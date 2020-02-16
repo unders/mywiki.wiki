@@ -34,6 +34,7 @@
 
 ### Learn 
 * [Udacity Courses](https://developers.google.com/web/shows/udacity)
+* [Progressive Web Apps Training](https://developers.google.com/web/ilt/pwa)
 * [codelabs:your-first-pwapp](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#0)
 * [codelabs:Build a PWA using Workbox](https://codelabs.developers.google.com/codelabs/workbox-lab/index.html#0)
 * [codelabs:Adding push notifications to a web app](https://codelabs.developers.google.com/codelabs/push-notifications/index.html#0)
