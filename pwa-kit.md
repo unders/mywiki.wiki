@@ -13,6 +13,7 @@
 * [workbox](https://developers.google.com/web/tools/workbox/)
 * [puppeteer](https://developers.google.com/web/tools/puppeteer/)
 * [lighthouse](https://developers.google.com/web/tools/lighthouse/)
+* [chrome-devtools](https://developers.google.com/web/tools/chrome-devtools/)
 * [mobile friendly](https://search.google.com/test/mobile-friendly)
 
 ### Service Worker
