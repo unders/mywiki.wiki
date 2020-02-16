@@ -13,9 +13,15 @@
 
 ### Learn 
 * [Udacity Courses](https://developers.google.com/web/shows/udacity)
+* [codelabs:your-first-pwapp](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#0)
 
 ### Articles
 * [Preventing Mixed Content](https://developers.google.com/web/fundamentals/security/prevent-mixed-content/fixing-mixed-content)
+* [Progressive Web App Checklist](https://developers.google.com/web/progressive-web-apps/checklist)
+* [Web Push Notifications: Timely, Relevant, and Precise](https://developers.google.com/web/fundamentals/push-notifications/)
+* [The Web App Manifest](https://developers.google.com/web/fundamentals/web-app-manifest/)
+* [Why Performance Matters](https://developers.google.com/web/fundamentals/performance/why-performance-matters)
+* [Service Workers: an Introduction](https://developers.google.com/web/fundamentals/primers/service-workers)
 
 ### Sites
 * [developers.google.com/web](https://developers.google.com/web)
