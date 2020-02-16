@@ -56,6 +56,7 @@
 
 ### Sites
 * [developers.google.com/web](https://developers.google.com/web)
+* [web.dev](https://web.dev)
 
 
 ### HTTP2
