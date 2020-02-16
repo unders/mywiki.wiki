@@ -26,6 +26,7 @@
 * [Add Touch to Your Site](https://developers.google.com/web/fundamentals/design-and-ux/input/touch)
 
 ### Payment
+* [Web Payments Overview](https://developers.google.com/web/fundamentals/payments/)
 * [Stripe: Payment Request Button](https://stripe.com/docs/stripe-js/elements/payment-request-button)
 * [STRIPE ELEMENTS](https://stripe.com/en-se/payments/elements)
 
