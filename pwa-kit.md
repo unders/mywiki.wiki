@@ -10,6 +10,7 @@
 
 ### Tools
 * [lighthouse](https://developers.google.com/web/tools/lighthouse/)
+* [mobile friendly](https://search.google.com/test/mobile-friendly)
 
 ### Service Worker
 * [serviceworke.rs](https://serviceworke.rs)
