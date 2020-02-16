@@ -9,6 +9,7 @@
 * [Progressive Web Apps](https://developers.google.com/web/progressive-web-apps)
 
 ### Tools
+* [web tools](https://developers.google.com/web/tools)
 * [lighthouse](https://developers.google.com/web/tools/lighthouse/)
 * [mobile friendly](https://search.google.com/test/mobile-friendly)
 
