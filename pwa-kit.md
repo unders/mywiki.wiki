@@ -42,6 +42,7 @@
 
 ### Learn 
 * [Udacity Courses](https://developers.google.com/web/shows/udacity)
+* [Firebase Performance Monitoring for web](https://codelabs.developers.google.com/codelabs/firebase-perf-mon-web/#0)
 * [Developing Progressive Web Apps (PWAs) Course](https://codelabs.developers.google.com/dev-pwa-training/)
 * [Progressive Web Apps Training](https://developers.google.com/web/ilt/pwa)
 * [codelabs:your-first-pwapp](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#0)
