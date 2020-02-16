@@ -28,6 +28,7 @@
 * [The Web App Manifest](https://developers.google.com/web/fundamentals/web-app-manifest/)
 * [Why Performance Matters](https://developers.google.com/web/fundamentals/performance/why-performance-matters)
 * [Service Workers: an Introduction](https://developers.google.com/web/fundamentals/primers/service-workers)
+* [Managing multi-regional and multilingual sites](https://support.google.com/webmasters/answer/182192/)
 
 ### Sites
 * [developers.google.com/web](https://developers.google.com/web)
