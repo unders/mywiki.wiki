@@ -1,1 +1,2 @@
 * [secure-cloud-run-cloud-functions-and-app-engine-with-api-key](https://medium.com/google-cloud/secure-cloud-run-cloud-functions-and-app-engine-with-api-key-73c57bededd1)
+* [rate-limit-your-api-usage-with-cloud-endpoints-quotas](https://medium.com/google-cloud/rate-limit-your-api-usage-with-cloud-endpoints-quotas-1270da55d2bf)
