@@ -5,6 +5,7 @@
 * [JWT Intoduction](https://jwt.io/introduction/)
 * [jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid](https://paragonie.com/blog/2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid)
 * [stop-using-jwt-for-sessions](http://cryto.net/~joepie91/blog/2016/06/13/stop-using-jwt-for-sessions/)
+* [jwt-security-nobody-talks-about](https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html)
 
 ### Code
 * [etcd auth jwt](https://github.com/coreos/etcd/blob/master/auth/jwt.go)
