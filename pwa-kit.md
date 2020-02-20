@@ -15,6 +15,9 @@
 * [a-cartoon-intro-to-redux](https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6)
 * [redux-devtools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 
+## Lit-HTML
+* [lit-html-and-lit-element](https://open-wc.org/developing/code-examples.html#lit-html-and-lit-element)
+
 ## Develop without a build
 * [Developing Without a Build: Introduction](https://dev.to/open-wc/developing-without-a-build-1-introduction-26ao)
 * [developing-without-a-build-2-es-dev-server](https://dev.to/open-wc/developing-without-a-build-2-es-dev-server-1cf5)
