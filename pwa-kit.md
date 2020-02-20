@@ -14,6 +14,8 @@
 * [a-cartoon-intro-to-redux](https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6)
 * [redux-devtools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 
+## Develop without a build
+* [Developing Without a Build: Introduction](https://dev.to/open-wc/developing-without-a-build-1-introduction-26ao)
 
 ### References
 * [pwa-starter-kit](https://pwa-starter-kit.polymer-project.org)
