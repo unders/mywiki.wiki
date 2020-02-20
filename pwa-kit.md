@@ -16,6 +16,7 @@
 
 ## Develop without a build
 * [Developing Without a Build: Introduction](https://dev.to/open-wc/developing-without-a-build-1-introduction-26ao)
+* [developing-without-a-build-2-es-dev-server](https://dev.to/open-wc/developing-without-a-build-2-es-dev-server-1cf5)
 
 ### References
 * [pwa-starter-kit](https://pwa-starter-kit.polymer-project.org)
