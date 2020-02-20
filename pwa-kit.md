@@ -4,8 +4,9 @@
 * [Redux](https://redux.js.org)
 * [Polymer/pwa-helpers](https://github.com/Polymer/pwa-helpers)
 * [material-components-web-components](https://github.com/material-components/material-components-web-components)
-* [turbolinks](https://github.com/turbolinks/turbolinks)
+* [es-dev-server](https://open-wc.org/developing/es-dev-server.html)
 * [snowpack](https://www.snowpack.dev/)
+* [turbolinks](https://github.com/turbolinks/turbolinks)
 * [Type Route](https://www.type-route.org/docs/introduction/why-type-route)
 
 ### Redux
