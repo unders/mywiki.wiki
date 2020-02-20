@@ -6,6 +6,7 @@
 * [material-components-web-components](https://github.com/material-components/material-components-web-components)
 * [es-dev-server](https://open-wc.org/developing/es-dev-server.html)
 * [open-wc](https://open-wc.org/)
+* [es-module-shims](https://www.npmjs.com/package/es-module-shims)
 * [snowpack](https://www.snowpack.dev/)
 * [turbolinks](https://github.com/turbolinks/turbolinks)
 * [Type Route](https://www.type-route.org/docs/introduction/why-type-route)
