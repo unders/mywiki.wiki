@@ -9,6 +9,7 @@
 * [es-module-shims](https://www.npmjs.com/package/es-module-shims)
 * [snowpack](https://www.snowpack.dev/)
 * [turbolinks](https://github.com/turbolinks/turbolinks)
+* [vaadin.com/router](https://vaadin.com/router)
 * [Type Route](https://www.type-route.org/docs/introduction/why-type-route)
 
 ### Redux
