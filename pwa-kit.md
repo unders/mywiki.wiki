@@ -34,6 +34,12 @@
 ### Application Shell
 * [Instant Loading Web Apps with an Application Shell Architecture](https://developers.google.com/web/updates/2015/11/app-shell)
 
+
+
+
+### Offline
+[offline-cookbook](https://developers.google.com/web/fundamentals/instant-and-offline/offline-cookbook/)
+
 ### PWA
 * [Progressive Web Apps](https://developers.google.com/web/progressive-web-apps)
 
