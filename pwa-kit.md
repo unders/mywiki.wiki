@@ -18,6 +18,7 @@
 * [redux-devtools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 
 ## Lit-HTML
+* [guide](https://lit-html.polymer-project.org/guide)
 * [lit-html-and-lit-element](https://open-wc.org/developing/code-examples.html#lit-html-and-lit-element)
 * [awesome-lit-html](https://github.com/web-padawan/awesome-lit-html)
 * [lit-html-server](https://www.npmjs.com/package/@popeindustries/lit-html-server)
