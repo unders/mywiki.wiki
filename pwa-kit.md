@@ -19,6 +19,7 @@
 
 ## Lit-HTML
 * [lit-html-and-lit-element](https://open-wc.org/developing/code-examples.html#lit-html-and-lit-element)
+* [awesome-lit-html](https://github.com/web-padawan/awesome-lit-html)
 
 ## Develop without a build
 * [Developing Without a Build: Introduction](https://dev.to/open-wc/developing-without-a-build-1-introduction-26ao)
