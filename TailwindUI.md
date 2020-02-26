@@ -7,3 +7,4 @@
 * [Marketing demo example](https://angry-hypatia-f1529a.netlify.com/)
 * [App demo example](https://tailwindui.com/page-examples/detail-view-01#)
 * [Tailwind UI Video](https://vimeo.com/393580241/82c6d7c5f6)
+* [Purgecss CLI](https://purgecss.com/CLI.html)
