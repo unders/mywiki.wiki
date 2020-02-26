@@ -4,3 +4,6 @@
 * [tailwindcss custom forms](https://tailwindcss-custom-forms.netlify.com/)
 * [refactoringui/heroicons](https://github.com/refactoringui/heroicons)
 * [tailwind-ui-purge-css-example](https://github.com/philippbosch/tailwind-ui-purge-css-example)
+* [Marketing demo example](https://angry-hypatia-f1529a.netlify.com/)
+* [App demo example](https://tailwindui.com/page-examples/detail-view-01#)
+* [Tailwind UI Video](https://vimeo.com/393580241/82c6d7c5f6)
