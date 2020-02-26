@@ -3,3 +3,4 @@
 * [How Tailwind UI Extends Tailwind](https://www.notion.so/How-Tailwind-UI-Extends-Tailwind-2f74104b886c47b3b7a24a65f1d24935)
 * [tailwindcss custom forms](https://tailwindcss-custom-forms.netlify.com/)
 * [refactoringui/heroicons](https://github.com/refactoringui/heroicons)
+* [tailwind-ui-purge-css-example](https://github.com/philippbosch/tailwind-ui-purge-css-example)
