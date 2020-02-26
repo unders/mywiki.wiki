@@ -1,3 +1,6 @@
+### Links
+* [awesome-serverless](https://github.com/anaibol/awesome-serverless)
+
 ### Definition
 * No management of server hosts or server processes
 * Self auto-scale and auto-provision based on load
