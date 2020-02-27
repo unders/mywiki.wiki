@@ -12,3 +12,4 @@
 
 ### TailwindCSS
 * [awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss)
+* [tailwindtemplates](https://tailwindtemplates.io)
