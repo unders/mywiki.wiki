@@ -1,5 +1,6 @@
 ### PWA
 * [pwa-starter-kit](https://pwa-starter-kit.polymer-project.org/)
+* [tools/polymer-json](https://polymer-library.polymer-project.org/3.0/docs/tools/polymer-json)
 
 ### libs
 * [lit-html](https://lit-html.polymer-project.org)
