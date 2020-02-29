@@ -38,6 +38,7 @@
 * [flux-standard-action](https://github.com/redux-utilities/flux-standard-action)
 * [reduxjs/redux-thunk](https://github.com/reduxjs/redux-thunk)
 * [thunks-in-redux-the-basics](https://medium.com/fullstack-academy/thunks-in-redux-the-basics-85e538a3fe60)
+* [rtk-github-issues-example - TypeScript example](https://github.com/reduxjs/rtk-github-issues-example)
 
 ## Lit-HTML
 * [guide](https://lit-html.polymer-project.org/guide)
