@@ -30,6 +30,7 @@
 * [redux-devtools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 * [Redux toolkit example](https://codesandbox.io/s/counter-vanilla-redux-toolkit-sjouq)
 * [Redux DevTools Extension](http://extension.remotedev.io)
+* [Immer - Create the next immutable state by mutating the current one](https://immerjs.github.io/immer/docs/introduction)
 
 ## Lit-HTML
 * [guide](https://lit-html.polymer-project.org/guide)
