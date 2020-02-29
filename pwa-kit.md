@@ -14,6 +14,7 @@
 * [redux-toolkit](https://redux-toolkit.js.org)
 * [Polymer/pwa-helpers](https://github.com/Polymer/pwa-helpers)
 * [tools/polymer-json](https://polymer-library.polymer-project.org/3.0/docs/tools/polymer-json)
+* [reduxjs/redux-thunk](https://github.com/reduxjs/redux-thunk)
 * [material-components-web-components](https://github.com/material-components/material-components-web-components)
 * [es-dev-server](https://open-wc.org/developing/es-dev-server.html)
 * [open-wc](https://open-wc.org/)
@@ -34,6 +35,7 @@
 * [Immer - Create the next immutable state by mutating the current one](https://immerjs.github.io/immer/docs/introduction)
 * [flux-standard-action](https://github.com/redux-utilities/flux-standard-action)
 * [reduxjs/redux-thunk](https://github.com/reduxjs/redux-thunk)
+* [thunks-in-redux-the-basics](https://medium.com/fullstack-academy/thunks-in-redux-the-basics-85e538a3fe60)
 
 ## Lit-HTML
 * [guide](https://lit-html.polymer-project.org/guide)
