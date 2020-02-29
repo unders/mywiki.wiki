@@ -3,6 +3,7 @@
 * [pwa-checklist](https://web.dev/pwa-checklist/)
 * [Fast load times](https://web.dev/fast/)
 * [Preload Critical Assets](https://web.dev/preload-critical-assets/)
+* [Extract Critical Css ](https://web.dev/extract-critical-css/)
 
 
 ### libs
