@@ -4,6 +4,7 @@
 * [Fast load times](https://web.dev/fast/)
 * [Preload Critical Assets](https://web.dev/preload-critical-assets/)
 * [Extract Critical Css ](https://web.dev/extract-critical-css/)
+* [Native Lazy Loading](https://web.dev/native-lazy-loading/)
 
 
 ### libs
