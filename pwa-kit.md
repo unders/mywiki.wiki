@@ -2,6 +2,7 @@
 * [pwa-starter-kit](https://pwa-starter-kit.polymer-project.org/)
 * [pwa-checklist](https://web.dev/pwa-checklist/)
 * [Fast load times](https://web.dev/fast/)
+* [Preload Critical Assets](https://web.dev/preload-critical-assets/)
 
 
 ### libs
