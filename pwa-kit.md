@@ -25,6 +25,7 @@
 * [critical inine CSS](https://github.com/addyosmani/critical)
 
 ### Redux
+* [Image](https://miro.medium.com/max/2880/1*QERgzuzphdQz4e0fNs1CFQ.gif)
 * [Server Rendering](https://redux.js.org/recipes/server-rendering/)
 * [a-cartoon-intro-to-redux](https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6)
 * [redux-devtools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
