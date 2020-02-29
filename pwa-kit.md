@@ -32,6 +32,7 @@
 * [Redux DevTools Extension](http://extension.remotedev.io)
 * [Immer - Create the next immutable state by mutating the current one](https://immerjs.github.io/immer/docs/introduction)
 * [flux-standard-action](https://github.com/redux-utilities/flux-standard-action)
+* [reduxjs/redux-thunk](https://github.com/reduxjs/redux-thunk)
 
 ## Lit-HTML
 * [guide](https://lit-html.polymer-project.org/guide)
