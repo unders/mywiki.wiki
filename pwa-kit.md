@@ -21,6 +21,7 @@
 * [turbolinks](https://github.com/turbolinks/turbolinks)
 * [vaadin.com/router](https://vaadin.com/router)
 * [Type Route](https://www.type-route.org/docs/introduction/why-type-route)
+* [critical inine CSS](https://github.com/addyosmani/critical)
 
 ### Redux
 * [Server Rendering](https://redux.js.org/recipes/server-rendering/)
