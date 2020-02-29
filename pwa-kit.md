@@ -1,13 +1,15 @@
 ### PWA
 * [pwa-starter-kit](https://pwa-starter-kit.polymer-project.org/)
-* [tools/polymer-json](https://polymer-library.polymer-project.org/3.0/docs/tools/polymer-json)
-* [redux-toolkit](https://redux-toolkit.js.org)
+* [pwa-checklist](https://web.dev/pwa-checklist/)
+
 
 ### libs
 * [lit-html](https://lit-html.polymer-project.org)
 * [lit-element](https://lit-element.polymer-project.org)
 * [Redux](https://redux.js.org)
+* [redux-toolkit](https://redux-toolkit.js.org)
 * [Polymer/pwa-helpers](https://github.com/Polymer/pwa-helpers)
+* [tools/polymer-json](https://polymer-library.polymer-project.org/3.0/docs/tools/polymer-json)
 * [material-components-web-components](https://github.com/material-components/material-components-web-components)
 * [es-dev-server](https://open-wc.org/developing/es-dev-server.html)
 * [open-wc](https://open-wc.org/)
