@@ -29,6 +29,7 @@
 * [a-cartoon-intro-to-redux](https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6)
 * [redux-devtools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 * [Redux toolkit example](https://codesandbox.io/s/counter-vanilla-redux-toolkit-sjouq)
+* [Redux DevTools Extension](http://extension.remotedev.io)
 
 ## Lit-HTML
 * [guide](https://lit-html.polymer-project.org/guide)
