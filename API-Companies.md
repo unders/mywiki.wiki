@@ -11,4 +11,4 @@
 * [Auth0](https://auth0.com/)
 
 ## Storage
-* [Box](https://www.box.com/en-gb/home)
+* [Box - Box for G Suite](https://www.box.com/en-gb/home)
