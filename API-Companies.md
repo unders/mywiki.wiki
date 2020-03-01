@@ -18,3 +18,6 @@
 
 ## Communication (SMS, Voice)
 * [Twilio](https://www.twilio.com/)
+
+## Search
+* [Algolia](https://www.algolia.com/)
