@@ -1,6 +1,5 @@
 ### Ping
 * [Apex Ping](https://apex.sh/ping/)
-
 * [uptimerobot](https://uptimerobot.com/pricing)
 * [pingdom](https://www.pingdom.com/)
 * [freshworks](https://www.freshworks.com/website-monitoring/)
