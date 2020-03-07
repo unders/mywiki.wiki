@@ -23,6 +23,7 @@
 * [axios/axios](https://github.com/axios/axios)
 * [turbolinks](https://github.com/turbolinks/turbolinks)
 * [vaadin.com/router](https://vaadin.com/router)
+* [page router](https://github.com/visionmedia/page.js)
 * [Type Route](https://www.type-route.org/docs/introduction/why-type-route)
 * [critical inine CSS](https://github.com/addyosmani/critical)
 
