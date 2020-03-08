@@ -18,6 +18,7 @@
 * [Posse](http://goposse.com/)
 
 #### Personal site
+* [humanwhocodes](https://humanwhocodes.com)
 * [jorjasmith](https://www.jorjasmith.com/)
 * [randsinrepose](http://randsinrepose.com/blog/)
 * [Mark Curtis](http://markcurtis.info/)
