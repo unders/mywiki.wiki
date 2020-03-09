@@ -1,0 +1,2 @@
+* [organize-cloud-functions-for-max-cold-start-performance-and-readability-with-typescript](https://medium.com/firebase-developers/organize-cloud-functions-for-max-cold-start-performance-and-readability-with-typescript-and-9261ee8450f0)
+* [min-functions-cold-start](https://github.com/CodingDoug/min-functions-cold-start)
