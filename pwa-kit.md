@@ -26,6 +26,7 @@
 * [page router](https://github.com/visionmedia/page.js)
 * [Type Route](https://www.type-route.org/docs/introduction/why-type-route)
 * [critical inine CSS](https://github.com/addyosmani/critical)
+* [rev-hash](https://www.npmjs.com/package/rev-hash)
 
 ### Redux
 * [Image](https://miro.medium.com/max/2880/1*QERgzuzphdQz4e0fNs1CFQ.gif)
