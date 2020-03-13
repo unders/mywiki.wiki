@@ -65,6 +65,7 @@
 * [horizn-studios](https://horizn-studios.com/en/collections/luggage/cabin/products/model-m/marine-green-multi-shell/)
 * [tinkerwatches](https://tinkerwatches.com/products/midnight-limited-edition?variant=20858187382861)
 * [etq-amsterdam](https://www.etq-amsterdam.com)
+* [carlfriedrik](https://www.carlfriedrik.com/collections/the-carry-on)
 
 #### Store
 * [Galapagos Squarespace](https://galapagos-demo.squarespace.com/)
