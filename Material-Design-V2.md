@@ -5,6 +5,7 @@
 * [app example: Crane](https://material.io/design/material-studies/crane.html#)
 
 ## Color
+* [theme-editor](https://material.io/resources/theme-editor/)
 * [the-color-system](https://material.io/design/color/the-color-system.html)
 * [color/applying-color-to-ui](https://material.io/design/color/applying-color-to-ui.html)
 
