@@ -13,6 +13,7 @@
 
 ## Docs
 * [htmldom](https://htmldom.dev/)
+* [javascript.info](https://javascript.info/)
 
 ### Crome / puppeteer
 * [puppeteer](https://developers.google.com/web/tools/puppeteer/)
