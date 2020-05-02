@@ -26,6 +26,7 @@
 * [Read Only](https://html5up.net/read-only)
 * [blog.ycombinator](https://blog.ycombinator.com/meet-12-companies-from-the-winter-2018-batch/)
 * [mideastshuffle](https://mideastshuffle.com/)
+* [unherd.com](https://unherd.com/about-unherd/)
 
 #### Blog
 * [jasonlefkowitz](https://jasonlefkowitz.net/)
@@ -36,6 +37,7 @@
 * [Native - Photos](https://native-demo.squarespace.com/)
 * [Hugo Creative Portfolio Theme](https://themes.gohugo.io/theme/hugo-creative-portfolio-theme)
 * [timharford](http://timharford.com/)
+* [unherd.com](https://unherd.com/about-unherd/)
 
 #### Small Company
 * [Border Left](https://borderleft.com/)
@@ -56,6 +58,7 @@
 * [New Republic](https://newrepublic.com/)
 * [Vox](https://www.vox.com/)
 * [The Intercept](https://theintercept.com/)
+* [unherd.com](https://unherd.com/about-unherd/)
 
 #### Campaign
 
