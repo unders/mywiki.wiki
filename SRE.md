@@ -7,7 +7,9 @@ The four golden signals of monitoring are latency, traffic, errors, and saturati
 
 ###### Latency
 ###### Traffic
+* For a web service, this measurement is usually HTTP requests per second
 ###### Errors
+* The rate of requests that fail, either explicitly (e.g., HTTP 500s), implicitly (for example, an HTTP 200 success response, but coupled with the wrong content), or by policy (for example, "If you committed to one-second response times, any request over one second is an error").
 ###### Saturation
 
 ------------------
