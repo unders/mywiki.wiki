@@ -1,3 +1,7 @@
+# Links
+* [GCP - Transparent SLI](https://cloud.google.com/transparent-sli/)
+* [GCP - monitoring](https://cloud.google.com/apis/docs/monitoring)
+
 # SRE Book
 
 ### [6. Monitoring Distributed Systems](https://landing.google.com/sre/sre-book/chapters/monitoring-distributed-systems/)
