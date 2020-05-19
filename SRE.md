@@ -1,3 +1,9 @@
+# SRE Book
+
+* [6. monitoring-distributed-systems](https://landing.google.com/sre/sre-book/chapters/monitoring-distributed-systems/)
+
+
+------------------
 * https://developers.soundcloud.com/blog/alerting-on-slos
 
 # Availability Chart (Rounded)
