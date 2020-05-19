@@ -6,6 +6,7 @@
 The four golden signals of monitoring are latency, traffic, errors, and saturation. If you can only measure four metrics of your user-facing system, focus on these four.
 
 ###### Latency
+* The time it takes to service a request. It’s important to distinguish between the latency of successful requests and the latency of failed requests. 
 ###### Traffic
 * For a web service, this measurement is usually HTTP requests per second
 ###### Errors
