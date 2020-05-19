@@ -1,7 +1,14 @@
 # SRE Book
 
-* [6. monitoring-distributed-systems](https://landing.google.com/sre/sre-book/chapters/monitoring-distributed-systems/)
+### [6. monitoring-distributed-systems](https://landing.google.com/sre/sre-book/chapters/monitoring-distributed-systems/)
 
+#### The Four Golden Signals
+The four golden signals of monitoring are latency, traffic, errors, and saturation. If you can only measure four metrics of your user-facing system, focus on these four.
+
+###### Latency
+###### Traffic
+###### Errors
+###### Saturation
 
 ------------------
 * https://developers.soundcloud.com/blog/alerting-on-slos
