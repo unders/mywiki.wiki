@@ -4,6 +4,10 @@
 * [Transparent SLIs see google cloud the way your application experiences it](https://cloudplatform.googleblog.com/2018/07/transparent-slis-see-google-cloud-the-way-your-application-experiences-it.html)
 * [meeting-reliability-challenges-with-sre-principles](https://cloud.google.com/blog/products/management-tools/meeting-reliability-challenges-with-sre-principles)
 
+# Books
+* [SRE TOC](https://landing.google.com/sre/sre-book/toc/index.html)
+* [SRE Workbook TOC](https://landing.google.com/sre/workbook/toc/)
+
 # SRE Book
 
 ### [6. Monitoring Distributed Systems](https://landing.google.com/sre/sre-book/chapters/monitoring-distributed-systems/)
