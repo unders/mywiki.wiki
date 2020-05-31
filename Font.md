@@ -1,6 +1,10 @@
 * [google-fonts](https://design.google/library/google-fonts/)
 
 
+## Web Safe
+* [cssfontstack](https://www.cssfontstack.com/)
+
+
 ## Variable fonts
 * [caniuse variable-fonts](https://caniuse.com/#feat=variable-fonts)
 * [variable-fonts](https://web.dev/variable-fonts/)
