@@ -6,4 +6,5 @@
 * [variable-fonts](https://web.dev/variable-fonts/)
 
 ## Articles
+* [choosing-web-fonts-beginners-guide](https://design.google/library/choosing-web-fonts-beginners-guide/)
 * [spectral-new-screen-first-typeface](https://design.google/library/spectral-new-screen-first-typeface/)
