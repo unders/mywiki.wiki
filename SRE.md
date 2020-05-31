@@ -2,6 +2,7 @@
 * [GCP - Transparent SLI](https://cloud.google.com/transparent-sli/)
 * [GCP - monitoring](https://cloud.google.com/apis/docs/monitoring)
 * [Transparent SLIs see google cloud the way your application experiences it](https://cloudplatform.googleblog.com/2018/07/transparent-slis-see-google-cloud-the-way-your-application-experiences-it.html)
+* [meeting-reliability-challenges-with-sre-principles](https://cloud.google.com/blog/products/management-tools/meeting-reliability-challenges-with-sre-principles)
 
 # SRE Book
 
