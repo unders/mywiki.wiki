@@ -7,6 +7,7 @@
 
 
 ## Mixer
+* [Köpa hos kjell](https://www.kjell.com/se/produkter/dator/gaming/streaming-tillbehor/rode-rodecaster-pro-produktionsstudio-p57657?&msclkid=1ef6d2d1e8a718ab9b348c37f4f3dc63&utm_source=bing&utm_medium=cpc&utm_campaign=GTA%20%7C%20GMB%20%7C%20PTA&utm_term=rodecaster%20pro&utm_content=Rode%20RodeCaster%20Pro%20produktionsstudio&gclid=CMSXgrCrgeoCFUcIGQodeEEHDA&gclsrc=ds)
 * [Rode Caster Pro](https://www.youtube.com/watch?v=6LXnxSD_Nno&t=40s)
 * [RODECASTER Pro — a Not-so Technical First Impression - Podcasting Equipment](https://youtu.be/ng8ii2LZrGo)
 * [rode.com/rodecasterpro](https://www.rode.com/rodecasterpro)
