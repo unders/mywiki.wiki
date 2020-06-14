@@ -9,6 +9,7 @@
 ## Mixer
 * [Rode Caster Pro](https://www.youtube.com/watch?v=6LXnxSD_Nno&t=40s)
 * [RODECASTER Pro — a Not-so Technical First Impression - Podcasting Equipment](https://youtu.be/ng8ii2LZrGo)
+* [rode.com/rodecasterpro](https://www.rode.com/rodecasterpro)
 
 ### Gear
 [setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
