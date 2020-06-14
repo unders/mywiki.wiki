@@ -12,6 +12,9 @@
 * [RODECASTER Pro — a Not-so Technical First Impression - Podcasting Equipment](https://youtu.be/ng8ii2LZrGo)
 * [rode.com/rodecasterpro](https://www.rode.com/rodecasterpro)
 
+### Publishing
+* [](https://anchor.fm/)
+
 ### Gear
 [setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
 * [RODE NTG5 Shotgun Microphone Review](https://www.youtube.com/watch?v=bv1xUShuUY0)
