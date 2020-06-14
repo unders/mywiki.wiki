@@ -1,6 +1,9 @@
 ## All In One
 * [iPad Pro — A new way to host your own podcast — Apple](https://www.youtube.com/watch?v=lStdWKDZuWI)
 
+## Mic
+* [RODE NTG-2: The BEST Shotgun Mic *FOR THE MONEY* in 2020 (YouTube, Film, Movies, Boom Mic)](https://www.youtube.com/watch?v=G0vrfl9Fcg0)
+
 ### Gear
 [setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
 * [RODE NTG5 Shotgun Microphone Review](https://www.youtube.com/watch?v=bv1xUShuUY0)
