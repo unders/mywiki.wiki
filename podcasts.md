@@ -6,7 +6,7 @@
 
 
 ## Mixer
-* Rode Caster Pro
+* [Rode Caster Pro](https://www.youtube.com/watch?v=6LXnxSD_Nno&t=40s)
 
 ### Gear
 [setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
