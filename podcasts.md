@@ -1,5 +1,6 @@
 ## All In One
 * [iPad Pro — A new way to host your own podcast — Apple](https://www.youtube.com/watch?v=lStdWKDZuWI)
+* [Entire Youtube Studio Setup ON ONE DESK!](https://www.youtube.com/watch?v=WedG8LKO6ks)
 
 ## Mic
 * [RODE NTG-2: The BEST Shotgun Mic *FOR THE MONEY* in 2020 (YouTube, Film, Movies, Boom Mic)](https://www.youtube.com/watch?v=G0vrfl9Fcg0)
