@@ -16,6 +16,9 @@
 * [RODECASTER Pro — a Not-so Technical First Impression - Podcasting Equipment](https://youtu.be/ng8ii2LZrGo)
 * [rode.com/rodecasterpro](https://www.rode.com/rodecasterpro)
 
+### OBS
+* [Mac OBS Setup for streaming with computer audio 2020](https://www.youtube.com/watch?v=1-tnEfV2I_M&t=71s)
+
 ### Publishing
 * [anchor.fm/](https://anchor.fm/)
 
