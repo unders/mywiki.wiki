@@ -18,6 +18,10 @@
 * [rode.com/rodecasterpro](https://www.rode.com/rodecasterpro)
 * [The Rødecaster Pro: Can you record directly to a DSLR?](https://www.youtube.com/watch?v=RDBa2KpTl-U)
 
+## Gear
+* [key-light](https://www.elgato.com/en/gaming/key-light)
+* [cam-link-4k](https://www.elgato.com/en/gaming/cam-link-4k)
+
 ### OBS
 * [Mac OBS Setup for streaming with computer audio 2020](https://www.youtube.com/watch?v=1-tnEfV2I_M&t=71s)
 
