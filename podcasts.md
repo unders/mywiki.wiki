@@ -2,6 +2,7 @@
 * [iPad Pro — A new way to host your own podcast — Apple](https://www.youtube.com/watch?v=lStdWKDZuWI)
 * [Entire Youtube Studio Setup ON ONE DESK!](https://www.youtube.com/watch?v=WedG8LKO6ks)
 
+
 ## Mic
 * [RODE NTG-2: The BEST Shotgun Mic *FOR THE MONEY* in 2020 (YouTube, Film, Movies, Boom Mic)](https://www.youtube.com/watch?v=G0vrfl9Fcg0)
 * [Rode NTG2 Multi-Powered Condenser Shotgun Microphone,Black](https://www.amazon.com/Rode-NTG2-Multi-Powered-Condenser-Microphone/dp/B00093ESSI/)
@@ -15,6 +16,7 @@
 * [Rode Caster Pro](https://www.youtube.com/watch?v=6LXnxSD_Nno&t=40s)
 * [RODECASTER Pro — a Not-so Technical First Impression - Podcasting Equipment](https://youtu.be/ng8ii2LZrGo)
 * [rode.com/rodecasterpro](https://www.rode.com/rodecasterpro)
+* [The Rødecaster Pro: Can you record directly to a DSLR?](https://www.youtube.com/watch?v=RDBa2KpTl-U)
 
 ### OBS
 * [Mac OBS Setup for streaming with computer audio 2020](https://www.youtube.com/watch?v=1-tnEfV2I_M&t=71s)
