@@ -7,6 +7,9 @@
 * [RODE NTG-2: The BEST Shotgun Mic *FOR THE MONEY* in 2020 (YouTube, Film, Movies, Boom Mic)](https://www.youtube.com/watch?v=G0vrfl9Fcg0)
 * [Rode NTG2 Multi-Powered Condenser Shotgun Microphone,Black](https://www.amazon.com/Rode-NTG2-Multi-Powered-Condenser-Microphone/dp/B00093ESSI/)
 
+## Camera
+* [Sony ZV-1 Review: The PERFECT Vlogging Camera is FINALLY here!](https://www.youtube.com/watch?v=OE7PPWygl2I)
+
 ### How to make the video image pop
 * [How To Make A $300 Camera Look Pro!](https://www.youtube.com/watch?v=0wqUWYx3UrY)
 
