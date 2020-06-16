@@ -6,6 +6,9 @@
 * [RODE NTG-2: The BEST Shotgun Mic *FOR THE MONEY* in 2020 (YouTube, Film, Movies, Boom Mic)](https://www.youtube.com/watch?v=G0vrfl9Fcg0)
 * [Rode NTG2 Multi-Powered Condenser Shotgun Microphone,Black](https://www.amazon.com/Rode-NTG2-Multi-Powered-Condenser-Microphone/dp/B00093ESSI/)
 
+### How to make the video image pop
+* [How To Make A $300 Camera Look Pro!](https://www.youtube.com/watch?v=0wqUWYx3UrY)
+
 
 ## Mixer
 * [Köpa hos kjell](https://www.kjell.com/se/produkter/dator/gaming/streaming-tillbehor/rode-rodecaster-pro-produktionsstudio-p57657?&msclkid=1ef6d2d1e8a718ab9b348c37f4f3dc63&utm_source=bing&utm_medium=cpc&utm_campaign=GTA%20%7C%20GMB%20%7C%20PTA&utm_term=rodecaster%20pro&utm_content=Rode%20RodeCaster%20Pro%20produktionsstudio&gclid=CMSXgrCrgeoCFUcIGQodeEEHDA&gclsrc=ds)
@@ -14,7 +17,7 @@
 * [rode.com/rodecasterpro](https://www.rode.com/rodecasterpro)
 
 ### Publishing
-* [](https://anchor.fm/)
+* [anchor.fm/](https://anchor.fm/)
 
 ### Gear
 [setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
