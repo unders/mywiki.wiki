@@ -9,6 +9,7 @@
 
 ## Camera
 * [Sony ZV-1 Review: The PERFECT Vlogging Camera is FINALLY here!](https://www.youtube.com/watch?v=OE7PPWygl2I)
+* [blink-500-rx Dual-Channel Camera-Mountable Wireless Mic Receiver for Cameras](http://www.saramonic.com/product/blink-500-rx/)
 
 ### How to make the video image pop
 * [How To Make A $300 Camera Look Pro!](https://www.youtube.com/watch?v=0wqUWYx3UrY)
