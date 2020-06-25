@@ -1,4 +1,4 @@
-### https://plausible.io/vs-matomo
+### Plausible
 * [plausible](https://plausible.io/vs-matomo)
 
 ### Matomo
