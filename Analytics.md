@@ -1,4 +1,5 @@
 ### Plausible
+* [Demo](https://plausible.io/plausible.io)
 * [data-policy](https://plausible.io/data-policy)
 * [simple-web-analytics](https://plausible.io/simple-web-analytics)
 * [plausible.io/vs-matomo](https://plausible.io/vs-matomo)
