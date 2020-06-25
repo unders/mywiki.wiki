@@ -1,5 +1,5 @@
 ### Plausible
-* [plausible](https://plausible.io/vs-matomo)
+* [simple-web-analytics](https://plausible.io/simple-web-analytics)
 * [plausible.io/vs-matomo](https://plausible.io/vs-matomo)
 
 ### Matomo
