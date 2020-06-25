@@ -1,3 +1,6 @@
+### https://plausible.io/vs-matomo
+* [plausible](https://plausible.io/vs-matomo)
+
 ### Matomo
 * [Matomo](https://matomo.org/)
 
