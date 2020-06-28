@@ -16,6 +16,7 @@
 * [javascript.info](https://javascript.info/)
 
 ## Closure
+* [gettingstarted](https://developers.google.com/closure/library/docs/gettingstarted)
 * [google closure-library](https://google.github.io/closure-library/api/index.html)
 * [Closure Guides](https://developers.google.com/closure/library)
 
