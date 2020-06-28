@@ -17,6 +17,7 @@
 
 ## Closure
 * [gettingstarted](https://developers.google.com/closure/library/docs/gettingstarted)
+* [Closure tools](https://developers.google.com/closure)
 * [google closure-library](https://google.github.io/closure-library/api/index.html)
 * [Closure Guides](https://developers.google.com/closure/library)
 
