@@ -15,6 +15,9 @@
 * [htmldom](https://htmldom.dev/)
 * [javascript.info](https://javascript.info/)
 
+## Libs
+* [google closure-library](https://google.github.io/closure-library/api/index.html)
+
 ### Crome / puppeteer
 * [puppeteer](https://developers.google.com/web/tools/puppeteer/)
 * [puppeteer-examples](https://github.com/GoogleChromeLabs/puppeteer-examples)
