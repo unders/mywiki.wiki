@@ -4,3 +4,4 @@
 * [Getting started](https://www.lua.org/start.html)
 * [Documentation](https://www.lua.org/docs.html)
 * [FAQ](https://www.lua.org/faq.html)
+* [About](https://www.lua.org/about.html)
