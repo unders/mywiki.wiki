@@ -6,3 +6,4 @@
 * [FAQ](https://www.lua.org/faq.html)
 * [About](https://www.lua.org/about.html)
 * [Lua on cell phones](http://lua-users.org/lists/lua-l/2007-11/msg00248.html)
+* [Where Lua Is Used](https://sites.google.com/site/marbux/home/where-lua-is-used)
