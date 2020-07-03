@@ -15,3 +15,6 @@
 
 ### Fonts
 * [2018/02/07/github-system-fonts](http://markdotto.com/2018/02/07/github-system-fonts/)
+* [google-webfonts-helper](https://google-webfonts-helper.herokuapp.com/fonts/merriweather)
+* [fonttools/fonttools](https://github.com/fonttools/fonttools)
+* [www.recursive.design](https://www.recursive.design)
