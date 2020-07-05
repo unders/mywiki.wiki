@@ -12,8 +12,9 @@
 * [sign-in-form-best-practices](https://web.dev/sign-in-form-best-practices/)
 
 
-### Input
+### Inputmode
 * [everything-you-ever-wanted-to-know-about-inputmode](https://css-tricks.com/everything-you-ever-wanted-to-know-about-inputmode/)
+* [inputmodes.com](https://inputmodes.com/)
 
 ### Tools
 * [webpagetest](https://webpagetest.org/)
