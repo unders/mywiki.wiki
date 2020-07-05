@@ -16,5 +16,8 @@
 * [everything-you-ever-wanted-to-know-about-inputmode](https://css-tricks.com/everything-you-ever-wanted-to-know-about-inputmode/)
 * [inputmodes.com](https://inputmodes.com/)
 
+### Web OTP
+* [web-otp](https://web.dev/web-otp/)
+
 ### Tools
 * [webpagetest](https://webpagetest.org/)
