@@ -10,6 +10,7 @@
 
 ### Sign In Form
 * [sign-in-form-best-practices](https://web.dev/sign-in-form-best-practices/)
+* [Firebase web/phone-auth](https://firebase.google.com/docs/auth/web/phone-auth)
 
 
 ### Inputmode
