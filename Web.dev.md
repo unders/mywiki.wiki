@@ -12,5 +12,8 @@
 * [sign-in-form-best-practices](https://web.dev/sign-in-form-best-practices/)
 
 
+### Input
+* [everything-you-ever-wanted-to-know-about-inputmode](https://css-tricks.com/everything-you-ever-wanted-to-know-about-inputmode/)
+
 ### Tools
 * [webpagetest](https://webpagetest.org/)
