@@ -28,6 +28,7 @@
 * [google-analytics-seo](https://plausible.io/blog/google-analytics-seo)
 * [remove-google-analytics](https://plausible.io/blog/remove-google-analytics)
 * [plausible](https://plausible.io/)
+* [plausible/analytics/tree/master/tracker/src](https://github.com/plausible/analytics/tree/master/tracker/src)
 
 ### Static Website Engine
 * [StaticWebsite](https://github.com/unders/mywiki/wiki/StaticWebsite)
