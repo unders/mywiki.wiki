@@ -23,6 +23,11 @@
 ### Service Provider
 * [Embedly makes it easy to display, control and measure third party content in your application or website.](https://embed.ly/)
 
+## Analytics
+* [How to de-Google-ify your site to make it faster and visitor friendly](https://markosaric.com/degoogleify/)
+* [google-analytics-seo](https://plausible.io/blog/google-analytics-seo)
+* [remove-google-analytics](https://plausible.io/blog/remove-google-analytics)
+
 ### Static Website Engine
 * [StaticWebsite](https://github.com/unders/mywiki/wiki/StaticWebsite)
 * [theme & functions](http://randsinrepose.com/books/)
