@@ -2,6 +2,9 @@
 * [BOOKDOWN](https://bookdown.org/)
 * [rstudio/bookdown](https://github.com/rstudio/bookdown)
 
+### Blogdown
+* [Blogdown](https://bookdown.org/yihui/blogdown/)
+
 ### R Markdown
 * [R Markdown from RSstudio](https://rmarkdown.rstudio.com/)
 * [R Markdown lessons](https://rmarkdown.rstudio.com/lesson-1.html)
