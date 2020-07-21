@@ -1,3 +1,6 @@
+### Hus Leverantörer
+* [honka.com - timmerhus/tuuma-40-1a-sv-se/](https://honka.com/se/sv/timmerhus/tuuma-40-1a-sv-se/)
+
 ### Bygga
 * [upcycle-house-en](https://lendager.com/en/architecture/upcycle-house-en/#sub_menu1)
 * [upcycle-house-av-lendager-arkitekter](https://www.designworld.se/upcycle-house-av-lendager-arkitekter/)
