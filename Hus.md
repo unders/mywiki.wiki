@@ -1,5 +1,6 @@
 ### Hus Leverantörer
 * [honka.com - timmerhus/tuuma-40-1a-sv-se/](https://honka.com/se/sv/timmerhus/tuuma-40-1a-sv-se/)
+* [stilscandinavia](https://www.stilscandinavia.com/)
 
 ### Bygga
 * [upcycle-house-en](https://lendager.com/en/architecture/upcycle-house-en/#sub_menu1)
