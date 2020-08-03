@@ -1,5 +1,6 @@
 ### Stripe
-* [Stripe Atlas](https://stripe.com/atlas)
+* [Atlas](https://stripe.com/atlas)
+* [Atlas Docs](https://stripe.com/docs/atlas)
 
 #### Bank
 * [Azlo](https://www.azlo.com/)
