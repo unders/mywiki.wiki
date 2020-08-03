@@ -1,0 +1,1 @@
+* [the-founders-guide-to-stripe-atlas](https://formcake.com/blog/the-founders-guide-to-stripe-atlas)
