@@ -11,3 +11,4 @@
 
 ### Guides
 * [How I Opened A Bank Account In The USA From India: Stripe Atlas Experience](https://www.shoutmeloud.com/open-bank-account-usa-india-stripe-atlas.html)
+* [using-stripe-atlas-to-form-an-llc](https://www.indiehackers.com/post/using-stripe-atlas-to-form-an-llc-3e5ded2dc2)
