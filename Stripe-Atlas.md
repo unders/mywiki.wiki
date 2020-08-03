@@ -7,3 +7,6 @@
 #### FormCake
 * [the-founders-guide-to-stripe-atlas](https://formcake.com/blog/the-founders-guide-to-stripe-atlas)
 * [our-experience-with-stripe-atlas](https://formcake.com/blog/our-experience-with-stripe-atlas)
+
+### Guides
+* [How I Opened A Bank Account In The USA From India: Stripe Atlas Experience](https://www.shoutmeloud.com/open-bank-account-usa-india-stripe-atlas.html)
