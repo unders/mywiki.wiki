@@ -1,6 +1,7 @@
 ### Stripe
 * [Atlas](https://stripe.com/atlas)
 * [Atlas Docs](https://stripe.com/docs/atlas)
+* [atlas Guides](https://stripe.com/en-se/atlas/guides)
 
 #### Bank
 * [Azlo](https://www.azlo.com/)
