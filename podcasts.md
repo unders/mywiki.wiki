@@ -8,6 +8,7 @@
 * [Rode NTG2 Multi-Powered Condenser Shotgun Microphone,Black](https://www.amazon.com/Rode-NTG2-Multi-Powered-Condenser-Microphone/dp/B00093ESSI/)
 
 ## Camera
+* [buy sony_zv_1_digital_camera_with](https://www.bhphotovideo.com/c/product/1572723-REG/sony_zv_1_digital_camera_with.html)
 * [Sony ZV-1 Review: The PERFECT Vlogging Camera is FINALLY here!](https://www.youtube.com/watch?v=OE7PPWygl2I)
 * [blink-500-rx Dual-Channel Camera-Mountable Wireless Mic Receiver for Cameras](http://www.saramonic.com/product/blink-500-rx/)
 * [Blink 500 TX Wireless Clip-On Transmitter with Built-in Microphone & Lavalier for Blink 500 Receivers](http://www.saramonic.com/product/blink-500-tx/)
