@@ -10,5 +10,6 @@
 * [Design patterns](https://twitter.com/i/moments/994601867987619840)
 * [@refactoringui](https://medium.com/@refactoringui)
 
-### CSS
+### Modern layout
 * [one-line-layouts/](https://web.dev/one-line-layouts/)
+* [linelayouts.glitch.me](https://1linelayouts.glitch.me/)
