@@ -9,3 +9,6 @@
 ## How to design om the web
 * [Design patterns](https://twitter.com/i/moments/994601867987619840)
 * [@refactoringui](https://medium.com/@refactoringui)
+
+### CSS
+* [one-line-layouts/](https://web.dev/one-line-layouts/)
