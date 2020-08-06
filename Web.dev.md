@@ -12,6 +12,9 @@
 * [sign-in-form-best-practices](https://web.dev/sign-in-form-best-practices/)
 * [Firebase web/phone-auth](https://firebase.google.com/docs/auth/web/phone-auth)
 
+### Form
+[2018/10/form-design-patterns-excerpt-a-registration-form](https://www.smashingmagazine.com/2018/10/form-design-patterns-excerpt-a-registration-form/)
+
 
 ### Inputmode
 * [everything-you-ever-wanted-to-know-about-inputmode](https://css-tricks.com/everything-you-ever-wanted-to-know-about-inputmode/)
