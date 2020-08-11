@@ -1,3 +1,8 @@
+## Sverige
+
+### Vandring
+* [vandringsresor](https://vandra.se/vandringsresor/sverige/)
+
 * [sierracycling](http://www.sierracycling.com/)
 
 ### Berlin
