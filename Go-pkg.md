@@ -1,0 +1,1 @@
+* [httpmock](https://pkg.go.dev/github.com/jarcoal/httpmock)
