@@ -1,0 +1,1 @@
+* [flytta-till-malta](http://alltommalta.com/flytta-till-malta)
