@@ -112,6 +112,9 @@ How do we we solve this on iPhone and Android?
 * [serverless.email](https://serverless.email/issues/40)
 * [convertkit.com](https://convertkit.com)
 
+## Substack
+* [i-built-a-basic-substack-clone-in](https://technically.substack.com/p/i-built-a-basic-substack-clone-in)
+
 ### Funding
 * [fundrazr](https://fundrazr.com/pages/how-it-works)
 
