@@ -3,6 +3,9 @@
 * [honka.com - timmerhus/tuuma-40-1a-sv-se/](https://honka.com/se/sv/timmerhus/tuuma-40-1a-sv-se/)
 * [stilscandinavia](https://www.stilscandinavia.com/)
 
+### Hus
+* [](https://sverige.willanordic.se/galleriet/hus-galleriet/a3380/)
+
 ### Bygga
 * [upcycle-house-en](https://lendager.com/en/architecture/upcycle-house-en/#sub_menu1)
 * [upcycle-house-av-lendager-arkitekter](https://www.designworld.se/upcycle-house-av-lendager-arkitekter/)
@@ -12,7 +15,7 @@
 * [Goteborg-Orgryte-Torp](http://bostad.skanska.se/bostader-och-projekt/Goteborg-Orgryte-Torp/)
 * [samtliga bostuader i örgryte-torp](http://www.mynewsdesk.com/se/bostads-ab-poseidon/pressreleases/poseidon-bygger-hyresraetter-i-oergryte-torp-1001256)
 
-#### Prsiutveckling
+#### Prisutveckling
 * [global-house-prices](http://www.economist.com/blogs/dailychart/2011/11/global-house-prices)
 
 ### övrigt
