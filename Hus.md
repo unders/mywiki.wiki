@@ -4,7 +4,7 @@
 * [stilscandinavia](https://www.stilscandinavia.com/)
 
 ### Hus
-* [](https://sverige.willanordic.se/galleriet/hus-galleriet/a3380/)
+* [galleriet/hus-galleriet/a3380/](https://sverige.willanordic.se/galleriet/hus-galleriet/a3380/)
 
 ### Bygga
 * [upcycle-house-en](https://lendager.com/en/architecture/upcycle-house-en/#sub_menu1)
