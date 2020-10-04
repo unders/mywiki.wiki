@@ -6,6 +6,9 @@
 ### Hus
 * [galleriet/hus-galleriet/a3380/](https://sverige.willanordic.se/galleriet/hus-galleriet/a3380/)
 
+### Köpa via bolaget
+[se-upp-for-fallgropar-nar-du-later-bolaget-kopa-bostad-at-dig](https://www.privataaffarer.se/articles/2015/09/21/se-upp-for-fallgropar-nar-du-later-bolaget-kopa-bostad-at-dig/)
+
 ### Bygga
 * [upcycle-house-en](https://lendager.com/en/architecture/upcycle-house-en/#sub_menu1)
 * [upcycle-house-av-lendager-arkitekter](https://www.designworld.se/upcycle-house-av-lendager-arkitekter/)
