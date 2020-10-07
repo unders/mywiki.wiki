@@ -3,6 +3,7 @@
 ## Frontend
 * [stimulusjs](https://stimulusjs.org/)
 * [turbolinks](https://github.com/turbolinks/turbolinks)
+* [quicklink](https://github.com/GoogleChromeLabs/quicklink)
 * [webpack](https://webpack.js.org/)
 * [web-perf-101](https://3perf.com/talks/web-perf-101/)
 
