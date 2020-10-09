@@ -1,3 +1,7 @@
+### Playground
+* [introducing-tailwind-play](https://blog.tailwindcss.com/introducing-tailwind-play)
+* [play.tailwindcss](https://play.tailwindcss.com/)
+
 * [Design tips](https://twitter.com/i/events/994601867987619840)
 * [awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss)
 * [refactoringui](https://refactoringui.com)
