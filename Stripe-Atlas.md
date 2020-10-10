@@ -14,6 +14,7 @@
 * [Stripe Platforms](https://stripe.com/en-se/platforms)
 * [Strip Global- Set up local Stripe accounts to take advantage of our local optimized acquiring that gets you maximized acceptance rates, the lowest costs, and no FX/cross-border fees for customers.](https://stripe.com/global)
 * [payments/features](https://stripe.com/en-se/payments/features)
+* [Stripe Billing](https://stripe.com/en-se/billing)
 
 * [payment-methods-guide](https://stripe.com/en-se/payments/payment-methods-guide)
 
