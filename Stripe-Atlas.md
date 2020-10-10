@@ -12,7 +12,8 @@
 
 ### Platforms
 * [Stripe Platforms](https://stripe.com/en-se/platforms)
-* [Strip Global reach](https://stripe.com/global)
+
+* [payment-methods-guide](https://stripe.com/en-se/payments/payment-methods-guide)
 
 ### Guides
 * [How I Opened A Bank Account In The USA From India: Stripe Atlas Experience](https://www.shoutmeloud.com/open-bank-account-usa-india-stripe-atlas.html)
