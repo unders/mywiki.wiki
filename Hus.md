@@ -30,3 +30,6 @@ Tänk på detta när du köper hus](http://www.aftonbladet.se/minekonomi/article
 
 ### Hus att köpa
 * [Anebygruppen 140m2](http://anebygruppen.se/vara-hus/anebyhus/hus/algoritm/)
+
+### Kaxås
+* [projektkaxas](https://projektkaxas.se/)
