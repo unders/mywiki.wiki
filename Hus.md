@@ -33,3 +33,4 @@ Tänk på detta när du köper hus](http://www.aftonbladet.se/minekonomi/article
 
 ### Kaxås
 * [projektkaxas](https://projektkaxas.se/)
+* [kaxasbygden](http://www.kaxasbygden.se/)
