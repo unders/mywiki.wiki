@@ -17,3 +17,4 @@
 
 ### Tools
 * [adamwathan.me/uses/](https://adamwathan.me/uses/)
+* [Sizzy - Browser for Developer](https://sizzy.co/)
