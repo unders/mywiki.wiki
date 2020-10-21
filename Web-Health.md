@@ -1,8 +1,8 @@
-## Frontend tools
+### Frontend tools
 * [layercake.graphics](https://layercake.graphics/)
 
-## Functionality
+### Functionality
 * [healthchecks](https://healthchecks.io/)
 
-## Inspiration
+### Inspiration
 * [plausible](https://plausible.io/)
