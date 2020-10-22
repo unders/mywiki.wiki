@@ -1,6 +1,7 @@
 ### Frontend tools
 * [layercake.graphics](https://layercake.graphics/)
 * [sveltematerialui](https://sveltematerialui.com/demo/card)
+* [madewithsvelte](https://madewithsvelte.com/)
 
 ### Functionality
 * [healthchecks](https://healthchecks.io/)
