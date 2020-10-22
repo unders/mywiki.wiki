@@ -2,6 +2,7 @@
 * [layercake.graphics](https://layercake.graphics/)
 * [sveltematerialui](https://sveltematerialui.com/demo/card)
 * [svelte-materialify](https://svelte-materialify.vercel.app/)
+* [Notus Svelte](https://www.creative-tim.com/learning-lab/tailwind/svelte/alerts/notus?ref=ns-index)
 * [madewithsvelte](https://madewithsvelte.com/)
 
 ### Functionality
