@@ -1,6 +1,7 @@
 ### Frontend tools
 * [layercake.graphics](https://layercake.graphics/)
 * [sveltematerialui](https://sveltematerialui.com/demo/card)
+* [svelte-materialify](https://svelte-materialify.vercel.app/)
 * [madewithsvelte](https://madewithsvelte.com/)
 
 ### Functionality
