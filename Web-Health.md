@@ -2,6 +2,7 @@
 * [layercake.graphics](https://layercake.graphics/)
 * [sveltematerialui](https://sveltematerialui.com/demo/card)
 * [svelte-materialify](https://svelte-materialify.vercel.app/)
+* [Smelte is a UI framework built on top of Svelte and Tailwind CSS using Material Design spec.](https://smelte.netlify.app/)
 * [Notus Svelte](https://www.creative-tim.com/learning-lab/tailwind/svelte/alerts/notus?ref=ns-index)
 * [madewithsvelte](https://madewithsvelte.com/)
 
