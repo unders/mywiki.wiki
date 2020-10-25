@@ -16,7 +16,8 @@
 ### Inspiration
 * [plausible](https://plausible.io/)
 
-
+### API
+* [docs.pingdom.com/api](https://docs.pingdom.com/api/#section/HTTP1.1-Status-Code-Definitions)
 
 ### Features
 
