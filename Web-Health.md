@@ -11,6 +11,7 @@
 * [Pingdom](https://www.pingdom.com/)
 * [uptimerobot](https://uptimerobot.com/#features)
 * [Apex](https://apex.sh/ping/#features)
+* [Pingdom](https://www.pingdom.com/)
 
 ### Inspiration
 * [plausible](https://plausible.io/)
@@ -20,11 +21,32 @@
 ### Features
 
 ```
+- User
+    ! Settings
+    - has_many: Organisation(s); @anderstornqvist; @functionbox.io; 
+    + can create an Organisation;
+
+Organisations
+   ! Settings
+   - has_one: Owner
+   - has_many: Admins (members ??)
+   - has_one: Account
+   - has_many: Projects 
+   + Owner can transfer membership to an admin  
+
 - Account
-  - payment
-  - users
-  - projects
-   - users
-   - pings
-   - checks
+  ! Settings
+  ! CreditCard
+  - has_many: admins
+  
+Projects
+   ! Settings
+   - has_one: owner
+   - has_many: admins
+   - has_many: members
+   - has_many: pings
+   - has_many: checks
+
+
+
 ```
