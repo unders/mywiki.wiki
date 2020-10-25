@@ -39,7 +39,7 @@ Organisations
   ! CreditCard
   - has_many: admins
   
-Projects
+Projects (pingdom.com, what-ever-you-want)
    ! Settings
    - has_one: owner
    - has_many: admins
