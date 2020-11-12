@@ -1,0 +1,1 @@
+* [CSS Clip path maker](https://bennettfeely.com/clippy/)
