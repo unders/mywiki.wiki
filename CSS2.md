@@ -1,5 +1,6 @@
 ### Layout
 * [every-layout](https://every-layout.dev/rudiments/axioms/)
+* [Generate Stack](https://every-layout.dev/layouts/stack/#the-generator)
 
 ### Patterns
 * [Modern CSS Solutions for Old CSS Problems](https://moderncss.dev/)
