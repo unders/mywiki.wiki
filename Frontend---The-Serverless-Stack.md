@@ -5,7 +5,9 @@
 * [recursive PDF](https://www.recursive.design/assets/arrowtype-recursive-sansmono-specimen.pdf)
 * [Recursive  Goole Fonts](https://fonts.google.com/specimen/Recursive#pairings)
 * [Recursive Site](https://www.recursive.design/)
-
+* [font-display](https://developers.google.com/web/updates/2016/02/font-display)
+* [@font-face/font-display ](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display)
+* [css-tricks.com/font-display-masses](https://css-tricks.com/font-display-masses/)
 
 ### Inspiration
 * [htmx](https://htmx.org/)
