@@ -13,6 +13,7 @@
 * [Every Layout ](https://every-layout.dev/)
 
 ### Color
+* [materialpalette.com/indigo/blue](https://www.materialpalette.com/indigo/blue)
 
 ### Inspiration
 * [htmx](https://htmx.org/)
