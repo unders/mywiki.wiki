@@ -9,6 +9,9 @@
 * [@font-face/font-display ](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display)
 * [css-tricks.com/font-display-masses](https://css-tricks.com/font-display-masses/)
 
+### Layout
+* [Every Layout ](https://every-layout.dev/)
+
 ### Color
 
 ### Inspiration
