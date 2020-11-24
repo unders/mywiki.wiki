@@ -14,6 +14,7 @@
 
 ### Color
 * [materialpalette.com/indigo/blue](https://www.materialpalette.com/indigo/blue)
+* [building-your-color-palette](https://refactoringui.com/previews/building-your-color-palette/)
 
 ### Inspiration
 * [htmx](https://htmx.org/)
