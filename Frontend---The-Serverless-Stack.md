@@ -20,6 +20,7 @@
 * [wiki/Web.dev](https://github.com/unders/mywiki/wiki/Web.dev)
 
 ### Tips
+* [7-practical-tips-for-cheating-at-design](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 [Design tips](https://twitter.com/i/events/994601867987619840)
 
 ### Illustraions
