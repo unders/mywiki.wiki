@@ -23,5 +23,8 @@
 * [7-practical-tips-for-cheating-at-design](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 [Design tips](https://twitter.com/i/events/994601867987619840)
 
-### Illustraions
+### Illustrations
 * [Free undraw.co/illustrations](https://undraw.co/illustrations)
+
+### Books
+* [refactoringui.com/book/](https://refactoringui.com/book/)
