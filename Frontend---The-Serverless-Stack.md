@@ -18,3 +18,6 @@
 ### Inspiration
 * [htmx](https://htmx.org/)
 * [wiki/Web.dev](https://github.com/unders/mywiki/wiki/Web.dev)
+
+### Tips
+[Design tips](https://twitter.com/i/events/994601867987619840)
