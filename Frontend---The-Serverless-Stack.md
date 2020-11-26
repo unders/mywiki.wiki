@@ -9,6 +9,7 @@
 * [font-display](https://developers.google.com/web/updates/2016/02/font-display)
 * [@font-face/font-display ](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display)
 * [css-tricks.com/font-display-masses](https://css-tricks.com/font-display-masses/)
+* [how-to-load-fonts-in-a-way-that-fights-fout-and-makes-lighthouse-happy](https://css-tricks.com/how-to-load-fonts-in-a-way-that-fights-fout-and-makes-lighthouse-happy/)
 
 ### Layout
 * [Every Layout ](https://every-layout.dev/)
