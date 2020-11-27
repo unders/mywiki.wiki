@@ -5,6 +5,7 @@
 * [css/system-font-stack](https://css-tricks.com/snippets/css/system-font-stack/)
 * [implementing-system-fonts-on-booking-com-a-lesson-learned](https://booking.design/implementing-system-fonts-on-booking-com-a-lesson-learned-bdc984df627f)
 * [Medium system shock](https://medium.design/system-shock-6b1dc6d6596f)
+* [2015/11/using-system-ui-fonts-practical-guide](https://www.smashingmagazine.com/2015/11/using-system-ui-fonts-practical-guide/)
 * [css-the-use-of-system-fonts](https://medium.com/lgkblog/css-the-use-of-system-fonts-f7a17e6daee8)
 * [system-font.css](https://github.com/jonathantneal/system-font-css/blob/gh-pages/system-font.css)
 
