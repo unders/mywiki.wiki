@@ -3,6 +3,7 @@
 
 ### System Font
 * [css/system-font-stack](https://css-tricks.com/snippets/css/system-font-stack/)
+* [implementing-system-fonts-on-booking-com-a-lesson-learned](https://booking.design/implementing-system-fonts-on-booking-com-a-lesson-learned-bdc984df627f)
 
 ### Font
 * [mywiki/wiki/Font](https://github.com/unders/mywiki/wiki/Font)
