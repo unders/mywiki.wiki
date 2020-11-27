@@ -1,6 +1,9 @@
 
 ### Svelte
 
+### System Font
+* [css/system-font-stack](https://css-tricks.com/snippets/css/system-font-stack/)
+
 ### Font
 * [mywiki/wiki/Font](https://github.com/unders/mywiki/wiki/Font)
 * [recursive PDF](https://www.recursive.design/assets/arrowtype-recursive-sansmono-specimen.pdf)
