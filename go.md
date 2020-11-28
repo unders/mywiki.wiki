@@ -56,6 +56,10 @@
 ## DB
 * [dgraph-io/badger](https://github.com/dgraph-io/badger)
 
+### Search
+* [blevesearch](https://blevesearch.com/)
+* [go-ego/riot](https://github.com/go-ego/riot)
+
 ### Tools
 * [gosec - Golang Security Checker](https://github.com/securego/gosec)
 * [netgraph - A cross platform http sniffer with a web UI](https://github.com/ga0/netgraph)
