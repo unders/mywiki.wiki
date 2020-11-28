@@ -59,6 +59,7 @@
 ### Search
 * [blevesearch](https://blevesearch.com/)
 * [go-ego/riot](https://github.com/go-ego/riot)
+* [x/text/search](https://pkg.go.dev/golang.org/x/text/search)
 
 ### Tools
 * [gosec - Golang Security Checker](https://github.com/securego/gosec)
