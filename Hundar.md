@@ -1,0 +1,1 @@
+* [Italiensk vinthund](https://www.skk.se/sv/hundraser/italiensk-vinthund)
