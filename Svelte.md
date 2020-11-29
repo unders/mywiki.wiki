@@ -1,0 +1,1 @@
+* [svelte/svelte-long.key.pdf](https://github.com/mvolkmann/talks/blob/master/svelte/svelte-long.key.pdf)
