@@ -99,6 +99,7 @@
 ### Podcast gears
 * [Youtube kit](https://kit.com/podcastage/my-youtube-kit)
 * [Voice over gears](https://kit.com/mikedelgaudio)
+* [PatFlynn/iphone-travel-podcast-kit-light](https://kit.co/PatFlynn/iphone-travel-podcast-kit-light)
 
 #### Webcamera
 * [Z CAM E1](http://www.z-cam.com/e1/)
