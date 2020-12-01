@@ -3,6 +3,9 @@
 * [svg-can-do-that](http://slides.com/sdrasner/svg-can-do-that#)
 * [SVG for Complex Responsive Animation](http://slides.com/sdrasner/sfhtml5-17#/)
 
+## Icons
+* [SuperTinyIcons](https://github.com/edent/SuperTinyIcons)
+
 ### Ascii to SVG
 * [asciiflow - Ascii editor](http://asciiflow.com/)
 * [svgbobrus](https://github.com/ivanceras/svgbobrus)
