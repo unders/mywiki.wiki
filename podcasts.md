@@ -5,6 +5,7 @@
 
 ## Mic
 * [Make Your Rode PodMic Sound Like a Shure SM7B for $20](https://www.youtube.com/watch?v=NFzVwl2N0iA)
+* [Rode PodMic Dynamic Mic Review / Test](https://www.youtube.com/watch?v=6FaBq9DLi_U)
 * [RODE NTG-2: The BEST Shotgun Mic *FOR THE MONEY* in 2020 (YouTube, Film, Movies, Boom Mic)](https://www.youtube.com/watch?v=G0vrfl9Fcg0)
 * [Rode NTG2 Multi-Powered Condenser Shotgun Microphone,Black](https://www.amazon.com/Rode-NTG2-Multi-Powered-Condenser-Microphone/dp/B00093ESSI/)
 
