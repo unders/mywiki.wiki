@@ -4,6 +4,9 @@
 ### gRPC
 * [Concepts](https://grpc.io/docs/guides/concepts/)
 
+### JavaScript
+* [package/grpc-web](https://www.npmjs.com/package/grpc-web)
+
 ### Go Server
 * [improbable-eng/go/grpcweb](https://github.com/improbable-eng/grpc-web/tree/master/go/grpcweb)
 
