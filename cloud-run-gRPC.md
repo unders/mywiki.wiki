@@ -4,6 +4,9 @@
 ### gRPC
 * [Concepts](https://grpc.io/docs/guides/concepts/)
 
+### Code
+* [grpc-cloud-run-example](https://github.com/grpc-ecosystem/grpc-cloud-run-example/tree/master/golang)
+
 ### Article
 * [serve-cloud-run-requests-with-grpc-not-just-http](https://cloud.google.com/blog/products/compute/serve-cloud-run-requests-with-grpc-not-just-http)
 * [serverless-grpc-with-cloud-run](https://medium.com/@petomalina/%EF%B8%8Fserverless-grpc-with-cloud-run-bab3622a47da)
