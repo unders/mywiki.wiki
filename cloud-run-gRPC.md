@@ -4,6 +4,9 @@
 ### gRPC
 * [Concepts](https://grpc.io/docs/guides/concepts/)
 
+### Go Server
+* [improbable-eng/go/grpcweb](https://github.com/improbable-eng/grpc-web/tree/master/go/grpcweb)
+
 ### Code
 * [grpc-cloud-run-example](https://github.com/grpc-ecosystem/grpc-cloud-run-example/tree/master/golang)
 
