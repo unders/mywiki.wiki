@@ -3,8 +3,9 @@
 * [honka.com - timmerhus/tuuma-40-1a-sv-se/](https://honka.com/se/sv/timmerhus/tuuma-40-1a-sv-se/)
 * [stilscandinavia](https://www.stilscandinavia.com/)
 
-### Hus
+### Hus Willa Nordic
 * [galleriet/hus-galleriet/a3380/](https://sverige.willanordic.se/galleriet/hus-galleriet/a3380/)
+* [galleriet/hus-galleriet/a3369-2](https://sverige.willanordic.se/galleriet/hus-galleriet/a3369-2/)
 
 ### Köpa via bolaget
 [se-upp-for-fallgropar-nar-du-later-bolaget-kopa-bostad-at-dig](https://www.privataaffarer.se/articles/2015/09/21/se-upp-for-fallgropar-nar-du-later-bolaget-kopa-bostad-at-dig/)
