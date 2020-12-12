@@ -4,3 +4,4 @@
 * [an-introduction-to-nix-shell](https://ghedam.at/15978/an-introduction-to-nix-shell)
 * [nix.dev](https://nix.dev/)
 * [exploring-nix-on-macos](https://www.mathiaspolligkeit.de/dev/exploring-nix-on-macos/)
+* [The best way to store your dotfiles: A bare Git repository](https://www.atlassian.com/git/tutorials/dotfiles)
