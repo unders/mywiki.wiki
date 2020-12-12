@@ -1,1 +1,2 @@
 * [macOS Installation](https://hydra.nixos.org/build/119559243/download/1/manual/#sect-macos-installation)
+* [macos-nix-setup](https://wickedchicken.github.io/post/macos-nix-setup/)
