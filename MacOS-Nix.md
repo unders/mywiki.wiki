@@ -3,3 +3,4 @@
 * [NIX Cheatsheet](https://nixos.wiki/index.php?title=Cheatsheet&useskin=vector)
 * [an-introduction-to-nix-shell](https://ghedam.at/15978/an-introduction-to-nix-shell)
 * [nix.dev](https://nix.dev/)
+* [exploring-nix-on-macos](https://www.mathiaspolligkeit.de/dev/exploring-nix-on-macos/)
