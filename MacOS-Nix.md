@@ -11,6 +11,7 @@
 alias gcloud="docker run -ti --name gcloud-config google/cloud-sdk gcloud"
 docker-pull google/cloud-sdk
 ```
+* [Bash-it/bash-it-docker](https://github.com/Bash-it/bash-it-docker)
 * [dockerize-your-development-environment-for-nodejs](https://klamser.dev/dockerize-your-development-environment-for-nodejs)
 * [docker-exec-how-to-run-a-command-inside-a-docker-image-or-container](https://www.freecodecamp.org/news/docker-exec-how-to-run-a-command-inside-a-docker-image-or-container/)
 
