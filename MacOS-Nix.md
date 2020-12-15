@@ -6,5 +6,11 @@
 * [exploring-nix-on-macos](https://www.mathiaspolligkeit.de/dev/exploring-nix-on-macos/)
 * [The best way to store your dotfiles: A bare Git repository](https://www.atlassian.com/git/tutorials/dotfiles)
 
+### Docker
+```
+alias gcloud="docker run -ti --name gcloud-config google/cloud-sdk gcloud"
+docker-pull google/cloud-sdk
+```
+
 ### MacOS
 * [mywiki/wiki/macbook](https://github.com/unders/mywiki/wiki/macbook)
