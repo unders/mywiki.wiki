@@ -6,6 +6,7 @@
 
 
 ### Articles
+* [Podcasting as infrastructure](https://kodsnack.se/396/)
 * [the-golden-age-of-podcasts-is-coming-to-an-end-7503fb22f533](https://medium.com/@juicelake/the-golden-age-of-podcasts-is-coming-to-an-end-7503fb22f533)
 * [alex-blumberg-matt-lieber-gimlet-spotify-deal-acquisition-peter-kafka-media-podcast-audio-interview](https://www.vox.com/2019/2/7/18214941/alex-blumberg-matt-lieber-gimlet-spotify-deal-acquisition-peter-kafka-media-podcast-audio-interview)
 
