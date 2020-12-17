@@ -1,5 +1,6 @@
 ### tutorials
 * [tutorials](https://www.thebrain.com/support/tutorials)
+* [ios](https://www.thebrain.com/products/ios)
 
 ### Video
 * [thebrain-101](https://www.thebrain.com/support/thebrain-101)
