@@ -11,6 +11,7 @@ xcode-select --install
 ### Nix
 
 ### Development
+* [mac-setup/Homebrew/](https://sourabhbajaj.com/mac-setup/Homebrew/)
 * [Nanobox](https://nanobox.io/)
 
 ### Apps
