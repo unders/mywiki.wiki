@@ -18,7 +18,10 @@ xcode-select --install
 
 * [Nanobox](https://nanobox.io/)
 
-### Apps
+### Command Line Apps
+* [mac-setup/Vim/](https://sourabhbajaj.com/mac-setup/Vim/)
+
+### GUI Apps
 
 ### Guides
 * [mac-setup book](https://sourabhbajaj.com/mac-setup/)
