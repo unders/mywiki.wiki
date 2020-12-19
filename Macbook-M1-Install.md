@@ -9,8 +9,9 @@ xcode-select --install
 
 ## References
 
-### VM
+### VM Parallels
 * [parallels-desktop-apple-silicon-mac](https://www.parallels.com/blogs/parallels-desktop-apple-silicon-mac/)
+* [Installing Arch Linux OS in Parallels Desktop](https://kb.parallels.com/en/124124)
 
 ### Nix
 
