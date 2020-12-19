@@ -1,11 +1,9 @@
-## Guide
-
 ### 1. Apple Command Line Tools
 ```
 xcode-select --install
 ```
 
-### Nix
+### 2. Nix
 
 ### Apps
 
