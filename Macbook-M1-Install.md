@@ -10,8 +10,12 @@ xcode-select --install
 ## References
 ### Nix
 
-### Development
+### Brew
 * [mac-setup/Homebrew/](https://sourabhbajaj.com/mac-setup/Homebrew/)
+* [Homebrew/Cask.html](https://sourabhbajaj.com/mac-setup/Homebrew/Cask.html)
+
+### Development
+
 * [Nanobox](https://nanobox.io/)
 
 ### Apps
