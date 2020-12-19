@@ -8,7 +8,14 @@ xcode-select --install
 
 
 ## References
+
+### VM
+* [parallels-desktop-apple-silicon-mac](https://www.parallels.com/blogs/parallels-desktop-apple-silicon-mac/)
+
 ### Nix
+
+
+
 
 ### Brew
 * [mac-setup/Homebrew/](https://sourabhbajaj.com/mac-setup/Homebrew/)
