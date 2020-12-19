@@ -31,6 +31,7 @@ xcode-select --install
 * [mac-setup/Vim/](https://sourabhbajaj.com/mac-setup/Vim/)
 
 ### GUI Apps
+* [The Brain](https://www.thebrain.com/products/thebrain/)
 
 ### Guides
 * [mac-setup book](https://sourabhbajaj.com/mac-setup/)
