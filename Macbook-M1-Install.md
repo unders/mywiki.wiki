@@ -34,6 +34,7 @@ xcode-select --install
 
 #### VIM
 * [How to Do 90% of What Plugins Do (With Just Vim)](https://youtu.be/XA2WjJbmmoM)
+* [no_plugins.vim](https://github.com/changemewtf/no_plugins/blob/master/no_plugins.vim)
 * [mac-setup/Vim/](https://sourabhbajaj.com/mac-setup/Vim/)
 
 ### GUI Apps
