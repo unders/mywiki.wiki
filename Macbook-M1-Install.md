@@ -39,6 +39,8 @@ xcode-select --install
 * [no_plugins.vim](https://github.com/changemewtf/no_plugins/blob/master/no_plugins.vim)
 * [mac-setup/Vim/](https://sourabhbajaj.com/mac-setup/Vim/)
 * [vim-go-setup](https://tpaschalis.github.io/vim-go-setup/)
+* [vim-tab-madness-buffers-vs-tabs](https://joshldavis.com/2014/04/05/vim-tab-madness-buffers-vs-tabs/)
+* [vim.spf13](https://vim.spf13.com/)
 
 ### GUI Apps
 * [The Brain](https://www.thebrain.com/products/thebrain/)
