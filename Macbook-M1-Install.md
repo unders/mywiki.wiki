@@ -28,6 +28,9 @@ xcode-select --install
 * [Nanobox](https://nanobox.io/)
 
 ### Command Line Apps
+
+#### VIM
+* [How to Do 90% of What Plugins Do (With Just Vim)](https://youtu.be/XA2WjJbmmoM)
 * [mac-setup/Vim/](https://sourabhbajaj.com/mac-setup/Vim/)
 
 ### GUI Apps
