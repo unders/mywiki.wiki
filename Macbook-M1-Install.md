@@ -42,6 +42,9 @@ xcode-select --install
 ### GUI Apps
 * [The Brain](https://www.thebrain.com/products/thebrain/)
 
+### Docker
+* [hub.docker.com/_/archlinux](https://hub.docker.com/_/archlinux)
+
 ### Guides
 * [mac-setup book](https://sourabhbajaj.com/mac-setup/)
 * [Yosemite Installation Guide.md](https://gist.github.com/unders/8e8b1f7943029c54f318)
