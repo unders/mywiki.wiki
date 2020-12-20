@@ -44,6 +44,7 @@ xcode-select --install
 
 ### Docker
 * [hub.docker.com/_/archlinux](https://hub.docker.com/_/archlinux)
+* [archlinux.org/download/](https://archlinux.org/download/)
 
 ### Guides
 * [mac-setup book](https://sourabhbajaj.com/mac-setup/)
