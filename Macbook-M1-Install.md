@@ -41,6 +41,7 @@ xcode-select --install
 * [vim-go-setup](https://tpaschalis.github.io/vim-go-setup/)
 * [vim-tab-madness-buffers-vs-tabs](https://joshldavis.com/2014/04/05/vim-tab-madness-buffers-vs-tabs/)
 * [vim.spf13](https://vim.spf13.com/)
+* [2019-04-24-vim-as-a-go-ide](https://octetz.com/docs/2019/2019-04-24-vim-as-a-go-ide/)
 
 ### GUI Apps
 * [The Brain](https://www.thebrain.com/products/thebrain/)
