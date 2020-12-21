@@ -43,6 +43,7 @@ xcode-select --install
 * [vim.spf13](https://vim.spf13.com/)
 * [2019-04-24-vim-as-a-go-ide](https://octetz.com/docs/2019/2019-04-24-vim-as-a-go-ide/)
 * [minimalist-vim-config-for-svelte-5a5a0e11c4ec](https://medium.com/@JeffLombardJr/minimalist-vim-config-for-svelte-5a5a0e11c4ec)
+* [vimcolors](https://vimcolors.com/?utf8=%E2%9C%93&order=oldest)
 
 ### GUI Apps
 * [The Brain](https://www.thebrain.com/products/thebrain/)
