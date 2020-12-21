@@ -45,6 +45,7 @@ xcode-select --install
 * [minimalist-vim-config-for-svelte-5a5a0e11c4ec](https://medium.com/@JeffLombardJr/minimalist-vim-config-for-svelte-5a5a0e11c4ec)
 * [vimcolors](https://vimcolors.com/?utf8=%E2%9C%93&order=oldest)
 * [vim-setup-for-svelte-development](https://codechips.me/vim-setup-for-svelte-development/)
+* [spacevim/lang/go](https://spacevim.org/layers/lang/go/)
 
 ### GUI Apps
 * [The Brain](https://www.thebrain.com/products/thebrain/)
