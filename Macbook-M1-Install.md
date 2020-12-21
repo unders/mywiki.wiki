@@ -37,6 +37,7 @@ xcode-select --install
 #### VIM
 * [How to Do 90% of What Plugins Do (With Just Vim)](https://youtu.be/XA2WjJbmmoM)
 * [no_plugins.vim](https://github.com/changemewtf/no_plugins/blob/master/no_plugins.vim)
+* [minimal-vim](https://aonemd.me/posts/minimal-vim/)
 * [mac-setup/Vim/](https://sourabhbajaj.com/mac-setup/Vim/)
 * [vim-go-setup](https://tpaschalis.github.io/vim-go-setup/)
 * [vim-tab-madness-buffers-vs-tabs](https://joshldavis.com/2014/04/05/vim-tab-madness-buffers-vs-tabs/)
