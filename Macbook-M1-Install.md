@@ -39,6 +39,7 @@ xcode-select --install
 * [no_plugins.vim](https://github.com/changemewtf/no_plugins/blob/master/no_plugins.vim)
 * [minimal-vim](https://aonemd.me/posts/minimal-vim/)
 * [VIM - Minimal Setup Explained](https://www.guckes.net/vim/setup.html)
+* [how-to-use-vim-for-frontend-development-2020-edition](https://hackernoon.com/how-to-use-vim-for-frontend-development-2020-edition-dac83yyh)
 * [mac-setup/Vim/](https://sourabhbajaj.com/mac-setup/Vim/)
 * [vim-go-setup](https://tpaschalis.github.io/vim-go-setup/)
 * [vim-tab-madness-buffers-vs-tabs](https://joshldavis.com/2014/04/05/vim-tab-madness-buffers-vs-tabs/)
