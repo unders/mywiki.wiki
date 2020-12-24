@@ -30,6 +30,7 @@ xcode-select --install
 * [Nanobox](https://nanobox.io/)
 
 ### Command Line Apps
+* [sc-im](https://github.com/andmarti1424/sc-im)
 
 #### Terminal
 * Tmux ...
