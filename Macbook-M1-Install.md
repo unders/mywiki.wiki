@@ -16,6 +16,7 @@ xcode-select --install
 * [parallels-desktop-apple-silicon-mac](https://www.parallels.com/blogs/parallels-desktop-apple-silicon-mac/)
 * [Installing Arch Linux OS in Parallels Desktop](https://kb.parallels.com/en/124124)
 * [vagrant-parallels/docs/](http://parallels.github.io/vagrant-parallels/docs/)
+* [archlinux Parallels_Desktop](https://wiki.archlinux.org/index.php/Parallels_Desktop)
 
 ### Nix
 
