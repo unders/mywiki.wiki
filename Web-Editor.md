@@ -5,5 +5,6 @@
 * [Collaboration](https://github.com/ProseMirror/website/tree/master/src/collab/)
 
 ## Articles
+* [NYT: Building a real-time collaborative editor with Firestore](https://youtu.be/LEoWPdQh27c)
 * [building-a-text-editor-for-a-digital-first-newsroom](https://open.nytimes.com/building-a-text-editor-for-a-digital-first-newsroom-f1cb8367fc21)
 * [we-built-collaborative-editing-for-our-newsrooms-cms-here-s-how](https://open.nytimes.com/we-built-collaborative-editing-for-our-newsrooms-cms-here-s-how-415618a3ec49)
