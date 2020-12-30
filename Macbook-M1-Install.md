@@ -4,6 +4,7 @@ xcode-select --install
 ```
 
 ### 2. Install 1password
+* https://1password.com/downloads/mac/
 
 ## Multitasking
 * Alt 1: Use Opera workspaces, Tmux & Terminal, Vim & GoLand, Nix and Brew Cask, Nanobox & Docker, in order to do a minimal install on the system.
