@@ -4,6 +4,10 @@
 * [ProseMirror Guide](https://prosemirror.net/docs/guide/)
 * [bangle.dev](https://bangle.dev)
 
+## Svelte
+* [prosemirror-svelte](https://madewithsvelte.com/prosemirror-svelte)
+
+
 ## Cookbook
 * [prosemirror-cookbook](https://github.com/PierBover/prosemirror-cookbook)
 
