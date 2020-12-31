@@ -7,6 +7,7 @@
 * [bangle.dev](https://bangle.dev)
 * [editoria.pub](https://editoria.pub)
 
+
 ## Svelte
 * [prosemirror-svelte](https://madewithsvelte.com/prosemirror-svelte)
 
@@ -21,6 +22,7 @@
 ## Code
 * [Collaboration](https://github.com/ProseMirror/website/tree/master/src/collab/)
 * [svelte-prosemirror-example](https://github.com/PierBover/svelte-prosemirror-example)
+* [prosemirror-typerighter](https://github.com/guardian/prosemirror-typerighter)
 
 ## Articles
 * [NYT: Building a real-time collaborative editor with Firestore](https://youtu.be/LEoWPdQh27c)
