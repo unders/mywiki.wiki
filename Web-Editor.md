@@ -7,6 +7,9 @@
 ## Svelte
 * [prosemirror-svelte](https://madewithsvelte.com/prosemirror-svelte)
 
+## Go
+* [prosemirror-go](https://github.com/cozy/prosemirror-go)
+
 
 ## Cookbook
 * [prosemirror-cookbook](https://github.com/PierBover/prosemirror-cookbook)
