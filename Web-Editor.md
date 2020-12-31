@@ -5,11 +5,12 @@
 * [bangle.dev](https://bangle.dev)
 
 ## Cookbook
-[prosemirror-cookbook](https://github.com/PierBover/prosemirror-cookbook)
+* [prosemirror-cookbook](https://github.com/PierBover/prosemirror-cookbook)
 
 
 ## Code
 * [Collaboration](https://github.com/ProseMirror/website/tree/master/src/collab/)
+* [svelte-prosemirror-example](https://github.com/PierBover/svelte-prosemirror-example)
 
 ## Articles
 * [NYT: Building a real-time collaborative editor with Firestore](https://youtu.be/LEoWPdQh27c)
