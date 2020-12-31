@@ -4,6 +4,9 @@
 * [ProseMirror Guide](https://prosemirror.net/docs/guide/)
 * [bangle.dev](https://bangle.dev)
 
+## Cookbook
+[prosemirror-cookbook](https://github.com/PierBover/prosemirror-cookbook)
+
 
 ## Code
 * [Collaboration](https://github.com/ProseMirror/website/tree/master/src/collab/)
