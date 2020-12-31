@@ -2,7 +2,10 @@
 * [prosemirror](https://prosemirror.net/)
 * [ProseMirror Example](https://prosemirror.net/examples/collab/#edit-Example)
 * [ProseMirror Guide](https://prosemirror.net/docs/guide/)
+
+## Editor
 * [bangle.dev](https://bangle.dev)
+* [editoria.pub](https://editoria.pub)
 
 ## Svelte
 * [prosemirror-svelte](https://madewithsvelte.com/prosemirror-svelte)
