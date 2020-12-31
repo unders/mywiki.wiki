@@ -1,6 +1,7 @@
 ## ProseMirror
 * [prosemirror](https://prosemirror.net/)
 * [ProseMirror Example](https://prosemirror.net/examples/collab/#edit-Example)
+* [bangle.dev](https://bangle.dev)
 
 ## Code
 * [Collaboration](https://github.com/ProseMirror/website/tree/master/src/collab/)
