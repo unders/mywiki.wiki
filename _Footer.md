@@ -1,2 +1,2 @@
-## Take Over The World
-* [Steps](https://github.com/unders/mywiki/wiki/Take-Over-The-World#steps)
+
+* [Take Over The World](https://github.com/unders/mywiki/wiki/Take-Over-The-World#steps)
