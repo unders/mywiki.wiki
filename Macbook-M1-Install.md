@@ -3,13 +3,16 @@
 xcode-select --install
 ```
 
-### Preinstalled
-* Git and vim.
+### 2. Preinstalled
+* Vim
+* Git
 
-### 2. Install 1password
+#### 2.1 Configure Vim
+
+### 3. Install 1password
 * [Download ](https://1password.com/downloads/mac/)
 
-### 3. Install Jetbrains
+### 4. Install Jetbrains
 * [toolbox-app](https://www.jetbrains.com/toolbox-app/)
 
 ## Multitasking
