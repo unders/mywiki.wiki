@@ -6,6 +6,9 @@ xcode-select --install
 ### 2. Install 1password
 * [Download ](https://1password.com/downloads/mac/)
 
+### 3. Install Jetbrains
+* [toolbox-app](https://www.jetbrains.com/toolbox-app/)
+
 ## Multitasking
 * Alt 1: Use Opera workspaces, Tmux & Terminal, Vim & GoLand, Nix and Brew Cask, Nanobox & Docker, in order to do a minimal install on the system.
 * Alt 2: Use VMs; Parallels
