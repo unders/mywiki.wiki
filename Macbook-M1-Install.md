@@ -3,6 +3,9 @@
 xcode-select --install
 ```
 
+### Preinstalled
+* Git and vim.
+
 ### 2. Install 1password
 * [Download ](https://1password.com/downloads/mac/)
 
