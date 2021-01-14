@@ -2,6 +2,7 @@
 * [prefabvilla](https://prefabvilla.se/)
 * [honka.com - timmerhus/tuuma-40-1a-sv-se/](https://honka.com/se/sv/timmerhus/tuuma-40-1a-sv-se/)
 * [stilscandinavia](https://www.stilscandinavia.com/)
+* [dalatrahus](https://dalatrahus.se/projekt/villa-krabban-som-sutteranghus/)
 
 ### Hus Willa Nordic
 * [galleriet/hus-galleriet/a3380/](https://sverige.willanordic.se/galleriet/hus-galleriet/a3380/)
