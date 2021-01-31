@@ -75,6 +75,7 @@ xcode-select --install
 * [archlinux.org/download/](https://archlinux.org/download/)
 * [Bash-it/bash-it-docker](https://github.com/Bash-it/bash-it-docker)
 * [docker-exec-how-to-run-a-command-inside-a-docker-image-or-container](https://www.freecodecamp.org/news/docker-exec-how-to-run-a-command-inside-a-docker-image-or-container/)
+* [dockerize-your-development-environment-for-nodejs](https://klamser.dev/dockerize-your-development-environment-for-nodejs)
 
 ### Guides
 * [mac-setup book](https://sourabhbajaj.com/mac-setup/)
