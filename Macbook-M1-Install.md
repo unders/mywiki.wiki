@@ -22,8 +22,9 @@ git config --list
 * [generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys/)
 
 ````
+ls -al ~/.ssh
 mkdir ~/.ssh
-ssh-keygen -t rsa -C "anders.tornqvist@gmail.com"
+ssh-keygen -t ed25519 -C "anders.tornqvist@gmail.com"
 pbcopy < ~/.ssh/id_rsa.pub
 
 ````
