@@ -11,7 +11,8 @@ xcode-select --install
 ## Git
 http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
 ```
-git config --global core.editor emacs
+git config --list
+git config --global core.editor vim
 git config --list
 ```
 
