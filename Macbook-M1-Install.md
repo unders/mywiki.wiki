@@ -30,11 +30,8 @@ git config --list
 ls -al ~/.ssh
 mkdir ~/.ssh
 ssh-keygen -t ed25519 -C "anders.tornqvist@gmail.com"
-pbcopy < ~/.ssh/id_rsa.pub
-
+pbcopy < ~/.ssh/id_ed25519.pub
 ````
-
-
 
 ### 6. Install Jetbrains
 * [toolbox-app](https://www.jetbrains.com/toolbox-app/)
