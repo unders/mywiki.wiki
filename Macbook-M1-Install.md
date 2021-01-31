@@ -21,6 +21,9 @@ xcode-select --install
 
 ## References
 
+## Git
+* [The best way to store your dotfiles: A bare Git repository](https://www.atlassian.com/git/tutorials/dotfiles)
+
 ### VM Parallels
 * [using-parallels-desktop-for-mac-1-6-0-with-current-linux-distributions](https://arcanesciencelab.wordpress.com/2020/10/18/using-parallels-desktop-for-mac-1-6-0-with-current-linux-distributions/)
 * [parallels-desktop-apple-silicon-mac](https://www.parallels.com/blogs/parallels-desktop-apple-silicon-mac/)
@@ -70,6 +73,8 @@ xcode-select --install
 * [GoInDocker](https://github.com/dimensi0n/goindock)
 * [hub.docker.com/_/archlinux](https://hub.docker.com/_/archlinux)
 * [archlinux.org/download/](https://archlinux.org/download/)
+* [Bash-it/bash-it-docker](https://github.com/Bash-it/bash-it-docker)
+* [docker-exec-how-to-run-a-command-inside-a-docker-image-or-container](https://www.freecodecamp.org/news/docker-exec-how-to-run-a-command-inside-a-docker-image-or-container/)
 
 ### Guides
 * [mac-setup book](https://sourabhbajaj.com/mac-setup/)
