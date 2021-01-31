@@ -7,6 +7,23 @@ xcode-select --install
 * Vim
 * Git
 
+#### 2.1 Git Config
+## Git
+http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+```
+git config --global core.editor emacs
+git config --list
+```
+
+### Generate SSH Keys
+* [generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys/)
+
+````
+mkdir ~/.ssh
+ssh-keygen -t rsa -C "email@example.com"
+pbcopy < ~/.ssh/id_rsa.pub
+
+````
 
 ### 3. Install 1password
 * [Download ](https://1password.com/downloads/mac/)
