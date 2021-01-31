@@ -23,7 +23,7 @@ git config --list
 
 ````
 mkdir ~/.ssh
-ssh-keygen -t rsa -C "email@example.com"
+ssh-keygen -t rsa -C "anders.tornqvist@gmail.com"
 pbcopy < ~/.ssh/id_rsa.pub
 
 ````
