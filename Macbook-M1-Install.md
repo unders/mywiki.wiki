@@ -7,7 +7,7 @@ xcode-select --install
 * Vim
 * Git
 
-### Git Config
+### 3. Git Config
 
 http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
 ```
@@ -18,7 +18,10 @@ git config --global user.email anders.tornqvist@gmail.com
 git config --list
 ```
 
-### SSH  & GitHub 
+### 4. Install 1password
+* [Download ](https://1password.com/downloads/mac/)
+
+### 5. SSH  & GitHub 
 * [generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys/)
 * https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 * https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account
@@ -31,10 +34,9 @@ pbcopy < ~/.ssh/id_rsa.pub
 
 ````
 
-### 3. Install 1password
-* [Download ](https://1password.com/downloads/mac/)
 
-### 4. Install Jetbrains
+
+### 6. Install Jetbrains
 * [toolbox-app](https://www.jetbrains.com/toolbox-app/)
 
 ## Multitasking
