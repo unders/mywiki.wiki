@@ -7,8 +7,6 @@ xcode-select --install
 * Vim
 * Git
 
-#### 2.1 Configure Vim
-* [color scheme](https://raw.githubusercontent.com/vim-scripts/Cleanroom/master/colors/cleanroom.vim)
 
 ### 3. Install 1password
 * [Download ](https://1password.com/downloads/mac/)
