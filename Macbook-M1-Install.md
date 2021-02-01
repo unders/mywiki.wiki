@@ -33,7 +33,10 @@ ssh-keygen -t ed25519 -C "anders.tornqvist@gmail.com"
 pbcopy < ~/.ssh/id_ed25519.pub
 ````
 
-### 6. Install Jetbrains
+### 6. Track Dotfiles
+[Track dotfiles in Git](https://www.atlassian.com/git/tutorials/dotfiles)
+
+### 7. Install Jetbrains
 * [toolbox-app](https://www.jetbrains.com/toolbox-app/)
 
 ## Multitasking
