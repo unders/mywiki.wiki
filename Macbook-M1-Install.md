@@ -62,6 +62,7 @@ pbcopy < ~/.ssh/id_ed25519.pub
 
 
 ### Brew
+* [2021/02/05/homebrew-3.0.0](https://brew.sh/2021/02/05/homebrew-3.0.0/)
 * [mac-setup/Homebrew/](https://sourabhbajaj.com/mac-setup/Homebrew/)
 * [Homebrew/Cask.html](https://sourabhbajaj.com/mac-setup/Homebrew/Cask.html)
 
