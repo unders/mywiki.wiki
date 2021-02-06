@@ -42,6 +42,9 @@ pbcopy < ~/.ssh/id_ed25519.pub
 ### 8. Install Jetbrains
 * [toolbox-app](https://www.jetbrains.com/toolbox-app/)
 
+### 9. Docker
+* [docker-for-mac/apple-m1/](https://docs.docker.com/docker-for-mac/apple-m1/)
+
 ## Multitasking
 * Alt 1: Use Opera workspaces, Tmux & Terminal, Vim & GoLand, Nix and Brew Cask, Nanobox & Docker, in order to do a minimal install on the system.
 * Alt 2: Use VMs; Parallels
