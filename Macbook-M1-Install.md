@@ -18,10 +18,13 @@ git config --global user.email anders.tornqvist@gmail.com
 git config --list
 ```
 
-### 4. Install 1password
+### 4 Github Destop
+* https://desktop.github.com
+
+### 5. Install 1password
 * [Download ](https://1password.com/downloads/mac/)
 
-### 5. SSH  & GitHub 
+### 6. SSH  & GitHub 
 * [generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys/)
 * https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 * https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account
@@ -33,10 +36,10 @@ ssh-keygen -t ed25519 -C "anders.tornqvist@gmail.com"
 pbcopy < ~/.ssh/id_ed25519.pub
 ````
 
-### 6. Track Dotfiles
+### 7. Track Dotfiles
 [Track dotfiles in Git](https://www.atlassian.com/git/tutorials/dotfiles)
 
-### 7. Install Jetbrains
+### 8. Install Jetbrains
 * [toolbox-app](https://www.jetbrains.com/toolbox-app/)
 
 ## Multitasking
