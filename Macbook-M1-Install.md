@@ -37,7 +37,7 @@ pbcopy < ~/.ssh/id_ed25519.pub
 ````
 
 ### 7. Track Dotfiles
-[Track dotfiles in Git](https://www.atlassian.com/git/tutorials/dotfiles)
+* [Track dotfiles in Git](https://www.atlassian.com/git/tutorials/dotfiles)
 
 ### 8. Install Jetbrains
 * [toolbox-app](https://www.jetbrains.com/toolbox-app/)
