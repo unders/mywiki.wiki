@@ -8,6 +8,9 @@
 * [galleriet/hus-galleriet/a3380/](https://sverige.willanordic.se/galleriet/hus-galleriet/a3380/)
 * [galleriet/hus-galleriet/a3369-2](https://sverige.willanordic.se/galleriet/hus-galleriet/a3369-2/)
 
+### Fjällstuga
+* [Branäs](https://www.agenturfast.se/till-salu/beskrivning/CMFRITIDSHUS54ARK1H8AJHCEPV3)
+
 ### Köpa via bolaget
 [se-upp-for-fallgropar-nar-du-later-bolaget-kopa-bostad-at-dig](https://www.privataaffarer.se/articles/2015/09/21/se-upp-for-fallgropar-nar-du-later-bolaget-kopa-bostad-at-dig/)
 
