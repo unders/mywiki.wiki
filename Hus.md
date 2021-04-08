@@ -1,6 +1,7 @@
 ### Idre
 * [Northpark.se](https://northpark.se)
 * [northpark kampanj](https://kampanj.nyheter365.se/northpark/?p=416)
+* [idremountainlodges](https://idremountainlodges.se/)
 
 ### Hus Leverantörer
 * [prefabvilla](https://prefabvilla.se/)
