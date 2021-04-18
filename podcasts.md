@@ -3,6 +3,9 @@
 * [Entire Youtube Studio Setup ON ONE DESK!](https://www.youtube.com/watch?v=WedG8LKO6ks)
 * [Full Youtube Studio on ONE SINGLE STAND!](https://youtu.be/FilRCidYDcw)
 
+## Software
+* [riverside.fm](https://riverside.fm)
+
 
 ## Mic
 * [Make Your Rode PodMic Sound Like a Shure SM7B for $20](https://www.youtube.com/watch?v=NFzVwl2N0iA)
