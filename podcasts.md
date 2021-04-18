@@ -1,6 +1,7 @@
 ## All In One
 * [iPad Pro — A new way to host your own podcast — Apple](https://www.youtube.com/watch?v=lStdWKDZuWI)
 * [Entire Youtube Studio Setup ON ONE DESK!](https://www.youtube.com/watch?v=WedG8LKO6ks)
+* [Full Youtube Studio on ONE SINGLE STAND!](https://youtu.be/FilRCidYDcw)
 
 
 ## Mic
