@@ -1,6 +1,9 @@
 ### Donate / Fundraise
 * [secure.actblue.com](https://secure.actblue.com)
 
+### Hosting
+* [storj.io/node](https://www.storj.io/node)
+
 ### Ping
 * [Apex Ping](https://apex.sh/ping/)
 * [uptimerobot](https://uptimerobot.com/pricing)
