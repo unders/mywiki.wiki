@@ -1,3 +1,6 @@
+### HTML
+* [html-tips](https://markodenic.com/html-tips/)
+
 ### Responsive
 * [Progressive Web App Checklist](https://developers.google.com/web/progressive-web-apps/checklist)
 * [Responsive Web Design Basics](https://developers.google.com/web/fundamentals/design-and-ux/responsive/)
