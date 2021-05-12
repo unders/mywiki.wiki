@@ -5,3 +5,7 @@
 
 #### Tutorial
 * [explained from first principles](https://explained-from-first-principles.com/email/)
+
+
+### Your own Email server
+* [self-hosting-a-mail-server-in-2019-6d29542dadd4](https://medium.com/@stoyanov.veseline/self-hosting-a-mail-server-in-2019-6d29542dadd4)
