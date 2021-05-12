@@ -8,5 +8,6 @@
 
 
 ### Your own Email server
+* [LukeSmithxyz/emailwiz](https://github.com/LukeSmithxyz/emailwiz)
 * [self-hosting-a-mail-server-in-2019-6d29542dadd4](https://medium.com/@stoyanov.veseline/self-hosting-a-mail-server-in-2019-6d29542dadd4)
 * [diy-email-server](https://chubbable.com/diy-email-server)
