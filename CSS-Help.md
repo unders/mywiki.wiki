@@ -1,6 +1,6 @@
 
 ## Grid
-* [The EASIEST way to get started with CSS GRID -- (grid-auto-flow:[ column | row ])](https://youtu.be/_lEkD8IGkwo)
+* [The EASIEST way to get started with CSS GRID -- grid-auto-flow: column | row )](https://youtu.be/_lEkD8IGkwo)
 
 ## Colors
 * [Are you using the WRONG color model in your CSS?](https://youtu.be/Ab9pHqhsfcc)
