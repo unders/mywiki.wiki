@@ -5,6 +5,9 @@
 ## Animate
 * [Animating with CSS Transitions - A look at the transition properties](https://youtu.be/Nloq6uzF8RQ)
 
+## Mobile First
+* [Are you writing responsive CSS the wrong way? -- columns: 20em; column-span: all;](https://youtu.be/0ohtVzCSHqs)
+
 ## Colors
 * [Are you using the WRONG color model in your CSS?](https://youtu.be/Ab9pHqhsfcc)
 
