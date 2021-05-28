@@ -2,6 +2,9 @@
 ## Grid
 * [The EASIEST way to get started with CSS GRID -- grid-auto-flow: column | row ](https://youtu.be/_lEkD8IGkwo)
 
+## Animate
+* [Animating with CSS Transitions - A look at the transition properties](https://youtu.be/Nloq6uzF8RQ)
+
 ## Colors
 * [Are you using the WRONG color model in your CSS?](https://youtu.be/Ab9pHqhsfcc)
 
