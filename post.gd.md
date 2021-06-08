@@ -1,2 +1,3 @@
-### 
-* [post.gd/drudgereport/articles/this-is-the-story-of-my-life](post.gd/drudgereport/articles/this-is-the-story-of-my-life)
+### Links 
+* post.gd/drudgereport/articles/this-is-the-story-of-my-life
+* post.gd/people/anders.tornqvist
