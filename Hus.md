@@ -10,6 +10,7 @@
 * [dalatrahus](https://dalatrahus.se/projekt/villa-krabban-som-sutteranghus/)
 
 ### Hus Willa Nordic
+* [galleriet/hus-galleriet/a3428/](https://sverige.willanordic.se/galleriet/hus-galleriet/a3428/)
 * [galleriet/hus-galleriet/a3380/](https://sverige.willanordic.se/galleriet/hus-galleriet/a3380/)
 * [galleriet/hus-galleriet/a3369-2](https://sverige.willanordic.se/galleriet/hus-galleriet/a3369-2/)
 
