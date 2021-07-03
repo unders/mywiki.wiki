@@ -1,5 +1,6 @@
 ### RSS Reader
 * [feedbin/feedbin](https://github.com/feedbin/feedbin)
+* [theoldreader](https://theoldreader.com/)
 
 ### Donate / Fundraise
 * [secure.actblue.com](https://secure.actblue.com)
