@@ -1,4 +1,5 @@
 ### RSS Reader
+* [feedpress](https://feedpress.com)
 * [feedbin/feedbin](https://github.com/feedbin/feedbin)
 * [theoldreader](https://theoldreader.com/)
 
