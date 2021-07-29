@@ -6,6 +6,9 @@
 ## Software
 * [riverside.fm](https://riverside.fm)
 
+## Camera & Mic
+* [Vlog camera ZV-E10 | Sony](https://youtu.be/_qwMOP4Vnmo) & [ecm-b1m](https://www.sony.se/electronics/kameror-med-utbytbart-objektiv-mikrofoner/ecm-b1m)
+
 
 ## Mic
 * [RODE Wireless GO II: Two Microphones, One Receiver](https://youtu.be/aD7LOYiqKE8)
