@@ -18,6 +18,7 @@
 * [Top 10 Accessories for the SONY ZV1](https://youtu.be/BxLvY3LAL_g)
 
 ## Camera
+* [Vlog camera ZV-E10 | Sony](https://youtu.be/_qwMOP4Vnmo)
 * [getpivo with iPhone](https://getpivo.com/)
 * [buy sony_zv_1_digital_camera_with](https://www.bhphotovideo.com/c/product/1572723-REG/sony_zv_1_digital_camera_with.html)
 * [Sony ZV-1 Review: The PERFECT Vlogging Camera is FINALLY here!](https://www.youtube.com/watch?v=OE7PPWygl2I)
