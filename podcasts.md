@@ -7,7 +7,7 @@
 * [riverside.fm](https://riverside.fm)
 
 ## Camera & Mic
-* [Vlog camera ZV-E10 | Sony](https://youtu.be/_qwMOP4Vnmo) & [ecm-b1m](https://www.sony.se/electronics/kameror-med-utbytbart-objektiv-mikrofoner/ecm-b1m)
+* [Vlog camera ZV-E10 | Sony](https://youtu.be/_qwMOP4Vnmo) & [ecm-b1m](https://www.sony.se/electronics/kameror-med-utbytbart-objektiv-mikrofoner/ecm-b1m) &  [Gible Zhiyun Crane M2 ](https://www.youtube.com/watch?v=oSOSW3dkCCg)
 
 
 ## Mic
