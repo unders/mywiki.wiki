@@ -8,3 +8,4 @@
 * [j9](https://gist.github.com/unders/ffe9284114b7b8c878e690dcd9d7afeb)
 * [Simple HTTP Server](https://gist.github.com/unders/8331b3cb7cd91ad7ea9864610436aecd)
 * [SOLID Go](https://gist.github.com/unders/f615b3679ba568710bc4c9e7fc1ddce7)
+* [Agile Manifesto Summary](https://gist.github.com/unders/ee211dc1f2756008365f5a01f865d2f0)
