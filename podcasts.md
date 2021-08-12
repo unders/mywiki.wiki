@@ -11,6 +11,7 @@
 
 
 ## Mic
+* [Sennheiser_MKH416](https://www.bhphotovideo.com/c/product/79502-REG/Sennheiser_MKH416_P48U3_MKH_416_Short_Shotgun.html)
 * [RODE Wireless GO II: Two Microphones, One Receiver](https://youtu.be/aD7LOYiqKE8)
 * [Make Your Rode PodMic Sound Like a Shure SM7B for $20](https://www.youtube.com/watch?v=NFzVwl2N0iA)
 * [Rode PodMic Dynamic Mic Review / Test](https://www.youtube.com/watch?v=6FaBq9DLi_U)
