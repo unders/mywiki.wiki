@@ -3,6 +3,9 @@
 * [Entire Youtube Studio Setup ON ONE DESK!](https://www.youtube.com/watch?v=WedG8LKO6ks)
 * [Full Youtube Studio on ONE SINGLE STAND!](https://youtu.be/FilRCidYDcw)
 
+## Home office
+* [Mic - Sennheiser Pro Audio MKH416](https://www.amazon.com/gp/product/B00030679K)
+
 ## Software
 * [riverside.fm](https://riverside.fm)
 
