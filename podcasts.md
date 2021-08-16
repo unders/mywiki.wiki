@@ -7,6 +7,7 @@
 * [Mic - Sennheiser Pro Audio MKH416](https://www.amazon.com/gp/product/B00030679K)
 
 ## Software
+* [Ecamm Live](https://www.ecamm.com/mac/ecammlive/)
 * [riverside.fm](https://riverside.fm)
 * [podcast-editing-software](https://riverside.fm/blog/podcast-editing-software)
 
