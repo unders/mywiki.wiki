@@ -5,7 +5,9 @@
 
 ## Home office
 * [Mic - Sennheiser Pro Audio MKH416](https://www.amazon.com/gp/product/B00030679K)
+* [wave-xlr](https://www.elgato.com/en/wave-xlr)
 * [in-Ear Earphones - KZ ZS10 Pro](https://www.amazon.com/dp/B07QKYTGH9)
+* [facecam](https://www.elgato.com/en/facecam)
 
 ## Software
 * [Ecamm Live](https://www.ecamm.com/mac/ecammlive/)
