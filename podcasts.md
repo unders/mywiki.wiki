@@ -10,6 +10,7 @@
 * [in-Ear Earphones - KZ ZS10 Pro](https://www.amazon.com/dp/B07QKYTGH9)
 * [facecam](https://www.elgato.com/en/facecam)
 * [2 * key-light](https://www.elgato.com/en/key-light)
+* [light-strip](https://www.elgato.com/en/light-strip)
 * [twelve-south-hirise-stand-for-macbook](https://www.apple.com/shop/product/HA244ZM/B/twelve-south-hirise-stand-for-macbook)
 
 ## Software
