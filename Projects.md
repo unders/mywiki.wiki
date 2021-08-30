@@ -19,6 +19,7 @@
 * Ping endpoint 
 * Health (200 OK; body: OK); 
 * Scheduler (receive a hash that maps to an scheduler job)
+* Notifications (Integrations, and a Progressive Web app)
 
 ### File Transfer
 * [wetransfer](https://wetransfer.com)
