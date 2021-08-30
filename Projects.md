@@ -15,6 +15,9 @@
 * [pingdom](https://www.pingdom.com/)
 * [freshworks](https://www.freshworks.com/website-monitoring/)
 
+### j9.sh
+* Ping endpoint, Health (200 OK; body: OK); Scheduler (receive a hash that maps to an scheduler job)
+
 ### File Transfer
 * [wetransfer](https://wetransfer.com)
 
