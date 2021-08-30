@@ -20,6 +20,7 @@
 * Health (200 OK; body: OK); 
 * Scheduler (receive a hash that maps to an scheduler job)
 * Notifications (Integrations, and a Progressive Web app)
+* In the Progressive Web app, you can mute notifications - forever or until a date...
 
 ### File Transfer
 * [wetransfer](https://wetransfer.com)
