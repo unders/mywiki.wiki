@@ -6,6 +6,9 @@
 ### Donate / Fundraise
 * [secure.actblue.com](https://secure.actblue.com)
 
+### Boka Bord
+* https://pivo.superbexperience.com
+
 ### Hosting
 * [storj.io/node](https://www.storj.io/node)
 
