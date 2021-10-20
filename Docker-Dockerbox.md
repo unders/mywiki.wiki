@@ -3,6 +3,7 @@
 `dbox`
 ```
 ~/dockerbox
+  - .gitignore
   + bin
       - main.sh 
   + workspace
