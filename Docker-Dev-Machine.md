@@ -7,10 +7,9 @@ Use this Docker images for Work , Scratch (use test for testing stuff), Tools (i
 ```
 ~/dockerbox
   + bin
-      - main.sh
-      + dockerfile  
+      - main.sh 
   + workspace
-  + experimental
+  + dockerfile
 ``` 
 
 # Images
