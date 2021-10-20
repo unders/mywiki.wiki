@@ -14,10 +14,11 @@ DOCKER_BOX_WORKSPACE =~/workspace
 ~/workspace2/bin
 
 ~/.bashrc
-source ~/dockerbox/src/cli/functions.sh
-source ~/dockerbox/src/cli/post.mp.sh
+source ~/.dockerbox/src/cli/dbox.sh
+source ~/.dockerbox/src/cli/post.mp.sh
+``` 
 
-
+```
 ~/dockerbox
   + src  (git repo)
       + cli
@@ -38,9 +39,13 @@ source ~/dockerbox/src/cli/post.mp.sh
   + vault
   + bin
       build.sh symlink to build.sh
- 
-      
-``` 
+```
+
+
+# Commands
+```
+dbox ws list
+```
 
 # Images
 ## Work
