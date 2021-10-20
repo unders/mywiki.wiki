@@ -87,6 +87,7 @@ dbox sveltekit doc
 ## Neovim
 * [Top 5 Neovim 0.5 Plugins for Developers | 2021](https://youtu.be/P9jB7mz2Ax4)
 * [Vim presentations](https://github.com/tjdevries/config_manager/tree/master/presentations)
+* [nvim-lua-guide](https://github.com/nanotee/nvim-lua-guide)
 
 ## Lua
 * [Learn Lua in Y minutes](https://learnxinyminutes.com/docs/lua/)
