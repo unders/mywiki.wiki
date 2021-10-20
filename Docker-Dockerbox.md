@@ -1,18 +1,18 @@
 # Dockerbox  - `dbox`
 
+### Workspaces
+`DOCKER_BOX_WORKSPACES=~/workspaces`
 
-### Workspace
 ```
-DOCKER_BOX_WORKSPACE =~/workspace
-
-~/workspace/vault
-~/workspace/src (git monorepos or repos...)
-~/workspace/bin
-
-~/workspace2/.env - DOCKER_BOX_WORKSPACE =~/workspace2 
-~/workspace2/vault
-~/workspace2/src (git monorepos or repos...)
-~/workspace2/bin
+~/workspaces
+  + <workspace-name>
+     + vault (secure vault)
+     + src (git monorepos or repos...)
+     + bin 
+  + <workspace-name>
+     + vault (secure vault)
+     + src (git monorepos or repos...)
+     + bin
 ```
  
 ### ~/.bashrc
@@ -41,16 +41,18 @@ $ cd dockerbox/bin
          backup (syncthing)
          experimental
       + db
-         workspaces
+         workspaces 
+          <workspace-name>:default 
   + bin
       build.sh
+      env.sh
 ```
 
 
 # `dbox` commands
 ```
 dbox ws list
-dbox ws workspace
+dbox ws <workspace> | $DOCKER_BOX_WORKSPACE
 dbox ws create
 
 dbox deploy (replaces post.mp)
