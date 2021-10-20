@@ -52,11 +52,17 @@ $ cd dockerbox/bin
 
 # `dbox` commands
 ```
+dbox ws 
+dbox ws <workspace>
 dbox ws list
-dbox ws <workspace> | $DOCKER_BOX_WORKSPACE
 dbox ws create
 
-dbox deploy (replaces post.mp)
+dbox deploy
+
+dbox sveltekit
+dbox sveltekit static
+dbox sveltekit blog
+dbox sveltekit doc
 ```
 
 # Images
