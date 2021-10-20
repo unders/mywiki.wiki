@@ -13,9 +13,12 @@ DOCKER_BOX_WORKSPACE =~/workspace
 ~/workspace2/src (git monorepos or repos...)
 ~/workspace2/bin
 
+~/.bashrc
+source ~/dockerbox/bin/functions.sh
+
 ~/dockerbox (git repo)
   + bin
-      main.sh 
+      functions.sh 
   + dockerfile
       base
       workspace
