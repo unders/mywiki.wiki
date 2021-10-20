@@ -27,6 +27,7 @@ $ cd ~/
 $ git clone github.com/dockerbox/dockerbox
 $ cd dockerbox/bin
 
+~/.dockerbox/vault
 ~/dockerbox
   + src  (git repo)
       + functions
@@ -43,7 +44,6 @@ $ cd dockerbox/bin
          experimental
       + db
          workspaces
-  + vault
   + bin
       build.sh
 ```
