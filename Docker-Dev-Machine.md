@@ -12,7 +12,7 @@ Use this Docker images for Work , Scratch (use test for testing stuff), Tools (i
   + dockerfile
    - base
    - experimental
-   - work
+   - workspace
    - tools
 ``` 
 
