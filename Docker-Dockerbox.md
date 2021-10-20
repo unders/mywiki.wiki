@@ -20,6 +20,7 @@ DOCKER_BOX_WORKSPACE =~/workspace
       base
       workspace
       tools
+      backup (syncthing)
       experimental
 ``` 
 
