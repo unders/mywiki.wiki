@@ -5,8 +5,8 @@
 DOCKER_BOX_WORKSPACE =~/workspace
 
 ~/workspace/vault
-~/workspace/project-1
-~/workspace/project-2
+~/workspace/src
+~/workspace/bin
 
 ~/dockerbox (git repo)
   + bin
