@@ -19,6 +19,7 @@ source ~/dockerbox/bin/functions.sh
 ~/dockerbox (git repo)
   + bin
       functions.sh 
+      build.sh 
   + dockerfile
       base
       workspace
