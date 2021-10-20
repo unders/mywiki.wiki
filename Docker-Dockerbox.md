@@ -5,7 +5,7 @@ ENV
 DOCKER_BOX_WORKSPACE=~/workspace
 
 Dir
-~/workspace (default) 
+~/workspace (default if env DOCKER_BOX_WORKSPACE not set) 
 ~/dockerbox
   + bin
       - main.sh 
