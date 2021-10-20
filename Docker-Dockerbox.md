@@ -37,4 +37,5 @@ DOCKER_BOX_WORKSPACE =~/workspace
 
 # Installers
 1. [base docker container bash-it-docker ](https://github.com/Bash-it/bash-it-docker)
+2. [Use Docker compose for mapping workspace](https://docs.docker.com/storage/volumes/)
 2. [webinstall.dev](https://webinstall.dev)
