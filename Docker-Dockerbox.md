@@ -17,9 +17,6 @@ DOCKER_BOX_WORKSPACE =~/workspace
 source ~/dockerbox/src/cli/functions.sh
 source ~/dockerbox/src/cli/post.mp.sh
 
-DOCKER_BOX_WORKSPACES =~/.dockerbox/workspaces
-
-dbox ws list
 
 ~/dockerbox
   + src  (git repo)
@@ -35,6 +32,8 @@ dbox ws list
          tools
          backup (syncthing)
          experimental
+      + db
+         workspaces
 
   + vault
   + bin
