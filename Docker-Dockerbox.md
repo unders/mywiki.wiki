@@ -23,9 +23,11 @@ source ~/dockerbox/src/cmd/post.mp.sh
 
 ### ~/dockerbox
 ```
-git clone github.com/dockerbox/dockerbox
-cd dockerbox
-./src/cmd/init.sh
+$ cd ~/
+$ git clone github.com/dockerbox/dockerbox
+$ cd dockerbox
+$ ./src/cmd/init.sh
+
 ~/dockerbox
   + src  (git repo)
       + cmd
