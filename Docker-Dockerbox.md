@@ -6,6 +6,7 @@
   + bin
       - main.sh 
   + workspace
+  + vault
   + dockerfile
    - base
    - experimental
