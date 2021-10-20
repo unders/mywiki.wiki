@@ -18,7 +18,6 @@ DOCKER_BOX_WORKSPACE =~/workspace
 ### ~/.bashrc
 ```
 source ~/dockerbox/src/functions/dbox.sh
-source ~/dockerbox/src/functions/post.mp.sh
 ```
 
 ### ~/dockerbox
@@ -32,7 +31,6 @@ $ cd dockerbox/bin
   + src  (git repo)
       + functions
           dbox.sh
-          post.mp.sh
       + dockerfile
          slim
          languages
@@ -52,6 +50,10 @@ $ cd dockerbox/bin
 # `dbox` commands
 ```
 dbox ws list
+dbox ws workspace
+dbox ws create
+
+dbox deploy (replaces post.mp)
 ```
 
 # Images
