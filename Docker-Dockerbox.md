@@ -8,6 +8,11 @@ DOCKER_BOX_WORKSPACE =~/workspace
 ~/workspace/src (git monorepos or repos...)
 ~/workspace/bin
 
+~/workspace2/.env - DOCKER_BOX_WORKSPACE =~/workspace2 
+~/workspace2/vault
+~/workspace2/src (git monorepos or repos...)
+~/workspace2/bin
+
 ~/dockerbox (git repo)
   + bin
       main.sh 
