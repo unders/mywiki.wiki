@@ -14,14 +14,16 @@ DOCKER_BOX_WORKSPACE =~/workspace
 ~/workspace2/bin
 
 ~/.bashrc
-source ~/dockerbox/bin/functions.sh
-source ~/dockerbox/bin/post.mp.sh
+source ~/dockerbox/bin/includes/functions.sh
+source ~/dockerbox/bin/includes/post.mp.sh
 
 ~/dockerbox (git repo)
   + bin
-      functions.sh
-      post.mp.sh 
-      build.sh 
+      build.sh
+      + includes 
+          functions.sh
+          post.mp.sh 
+      
   + dockerfile
       base
       workspace
