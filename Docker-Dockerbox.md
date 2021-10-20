@@ -17,11 +17,15 @@ DOCKER_BOX_WORKSPACE =~/workspace
 source ~/dockerbox/src/cli/functions.sh
 source ~/dockerbox/src/cli/post.mp.sh
 
+DOCKER_BOX_WORKSPACES =~/.dockerbox/workspaces
+
+dbox ws list
+
 ~/dockerbox
   + src  (git repo)
       + cli
           build.sh
-          functions.sh
+          dbox.sh
           post.mp.sh
       + dockerfile
          slim
