@@ -17,22 +17,19 @@ DOCKER_BOX_WORKSPACE =~/workspace
  
 ### ~/.bashrc
 ```
-source ~/dockerbox/src/cmd/dbox.sh
-source ~/dockerbox/src/cmd/post.mp.sh
+source ~/dockerbox/src/functions/dbox.sh
+source ~/dockerbox/src/functions/post.mp.sh
 ```
 
 ### ~/dockerbox
 ```
 $ cd ~/
 $ git clone github.com/dockerbox/dockerbox
-$ cd dockerbox
-$ ./src/cmd/init.sh
+$ cd dockerbox/bin
 
 ~/dockerbox
   + src  (git repo)
-      + cmd
-          init.sh
-          build.sh
+      + functions
           dbox.sh
           post.mp.sh
       + dockerfile
@@ -45,10 +42,9 @@ $ ./src/cmd/init.sh
          experimental
       + db
          workspaces
-
   + vault
   + bin
-      build.sh symlink to build.sh
+      build.sh
 ```
 
 
