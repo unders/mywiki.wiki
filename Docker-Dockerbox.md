@@ -2,12 +2,15 @@
 
 `dbox`
 ```
-~/dockerbox
-  .gitignore
+DOCKER_BOX_WORKSPACE =~/workspace
+
+~/workspace/vault
+~/workspace/project-1
+~/workspace/project-2
+
+~/dockerbox (git repo)
   + bin
       main.sh 
-  + workspace
-  + vault
   + dockerfile
       base
       workspace
