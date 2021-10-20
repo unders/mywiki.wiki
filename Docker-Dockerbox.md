@@ -1,10 +1,14 @@
 # Dockerbox
 
 ```
+ENV
+DOCKER_BOX_WORKSPACE=~/workspace
+
+Dir
+~/workspace (default) 
 ~/dockerbox
   + bin
       - main.sh 
-  + workspace
   + dockerfile
    - base
    - experimental
