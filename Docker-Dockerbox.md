@@ -1,5 +1,7 @@
 # Dockerbox  - `dbox`
 
+
+### Workspace
 ```
 DOCKER_BOX_WORKSPACE =~/workspace
 
@@ -11,12 +13,13 @@ DOCKER_BOX_WORKSPACE =~/workspace
 ~/workspace2/vault
 ~/workspace2/src (git monorepos or repos...)
 ~/workspace2/bin
-
-~/.bashrc
+```
+ 
+### ~/.bashrc
 source ~/dockerbox/src/cli/dbox.sh
 source ~/dockerbox/src/cli/post.mp.sh
-``` 
 
+### ~/dockerbox
 ```
 ~/dockerbox
   + src  (git repo)
@@ -41,7 +44,7 @@ source ~/dockerbox/src/cli/post.mp.sh
 ```
 
 
-# Commands
+# `dbox` commands
 ```
 dbox ws list
 ```
