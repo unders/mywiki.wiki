@@ -37,6 +37,7 @@ $ cd dockerbox/bin
          languages
          base
          workspace
+         post.mp
          tools
          backup (syncthing)
          experimental
