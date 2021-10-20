@@ -26,6 +26,7 @@ source ~/dockerbox/bin/includes/post.mp.sh
       
   + dockerfile
       slim
+      languages
       base
       workspace
       tools
