@@ -1,7 +1,10 @@
 # Dockerbox  - `dbox`
 
+### Env
+* `DOCKER_BOX_WORKSPACES=~/workspaces`
+
 ### Workspaces
-`DOCKER_BOX_WORKSPACES=~/workspaces`
+
 
 ```
 ~/workspaces
