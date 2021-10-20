@@ -90,5 +90,6 @@ dbox sveltekit doc
 
 ## Lua
 * [lua_design_principles](https://github.com/tjdevries/config_manager/blob/master/presentations/lua_design_principles/presentation.md)
+* [Programming in Lua (first edition)](https://www.lua.org/pil/contents.html)
 
 # Vim
