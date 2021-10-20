@@ -73,4 +73,7 @@ dbox ws list
 * [goindock](https://github.com/dimensi0n/goindock)
 * [Use Docker compose for mapping workspace as volumes](https://docs.docker.com/storage/volumes/)
 
+## Neovim
+* [Top 5 Neovim 0.5 Plugins for Developers | 2021](https://youtu.be/P9jB7mz2Ax4)
+
 # Vim
