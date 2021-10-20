@@ -25,6 +25,7 @@ source ~/dockerbox/bin/includes/post.mp.sh
           post.mp.sh 
       
   + dockerfile
+      slim
       base
       workspace
       tools
