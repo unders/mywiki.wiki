@@ -1,6 +1,5 @@
-# Dockerbox
+# Dockerbox `dbox`
 
-`dbox`
 ```
 DOCKER_BOX_WORKSPACE =~/workspace
 
