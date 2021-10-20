@@ -2,6 +2,7 @@
 
 ### Env
 * `DOCKER_BOX_WORKSPACES=~/workspaces`
+* `DOCKER_BOX_DEFAULT_WORKSPACE=<workspace-name>`
 
 ### Workspaces
 
@@ -20,7 +21,7 @@
  
 ### ~/.bashrc
 ```
-source ~/dockerbox/src/functions/dbox.sh
+source ~/dockerbox/functions/dbox.sh
 ```
 
 ### ~/dockerbox
@@ -30,22 +31,19 @@ $ git clone github.com/dockerbox/dockerbox
 $ cd dockerbox/bin
 
 ~/.dockerbox/vault
-~/dockerbox
-  + src  (git repo)
-      + functions
-          dbox.sh
-      + dockerfile
-         slim
-         languages
-         base
-         workspace
-         post.mp
-         tools
-         backup (syncthing)
-         experimental
-      + db
-         workspaces 
-          <workspace-name>:default 
+~/dockerbox (git repo)
+    + functions
+        dbox.sh
+    + dockerfile
+        slim
+        languages
+        base
+        workspace
+        dbox
+        tools
+        backup (syncthing)
+        experimental
+          
   + bin
       build.sh
       env.sh
