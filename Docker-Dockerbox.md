@@ -36,4 +36,5 @@ DOCKER_BOX_WORKSPACE =~/workspace
 
 
 # Installers
-1. [webinstall.dev](https://webinstall.dev)
+1. [base docker container bash-it-docker ](https://github.com/Bash-it/bash-it-docker)
+2. [webinstall.dev](https://webinstall.dev)
