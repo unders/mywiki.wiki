@@ -3,16 +3,16 @@
 `dbox`
 ```
 ~/dockerbox
-  - .gitignore
+  .gitignore
   + bin
-      - main.sh 
+      main.sh 
   + workspace
   + vault
   + dockerfile
-   - base
-   - experimental
-   - workspace
-   - tools
+      base
+      experimental
+      workspace
+      tools
 ``` 
 
 # Images
