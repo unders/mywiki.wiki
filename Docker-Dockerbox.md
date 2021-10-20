@@ -14,24 +14,28 @@ DOCKER_BOX_WORKSPACE =~/workspace
 ~/workspace2/bin
 
 ~/.bashrc
-source ~/dockerbox/bin/includes/functions.sh
-source ~/dockerbox/bin/includes/post.mp.sh
+source ~/dockerbox/src/includes/functions.sh
+source ~/dockerbox/src/includes/post.mp.sh
 
 ~/dockerbox (git repo)
+  + src
+      + plugins
+          functions.sh
+          post.mp.sh
+      + dockerfile
+         slim
+         languages
+         base
+         workspace
+         tools
+         backup (syncthing)
+         experimental
+
+  + vault
   + bin
       build.sh
-      + includes 
-          functions.sh
-          post.mp.sh 
+ 
       
-  + dockerfile
-      slim
-      languages
-      base
-      workspace
-      tools
-      backup (syncthing)
-      experimental
 ``` 
 
 # Images
