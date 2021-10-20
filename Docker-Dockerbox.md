@@ -16,8 +16,10 @@ DOCKER_BOX_WORKSPACE =~/workspace
 ```
  
 ### ~/.bashrc
+```
 source ~/dockerbox/src/cli/dbox.sh
 source ~/dockerbox/src/cli/post.mp.sh
+```
 
 ### ~/dockerbox
 ```
