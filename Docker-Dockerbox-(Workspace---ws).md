@@ -45,14 +45,15 @@ source ~/workspace/workspace.sh
 
 # `ws` commands
 ```
-ws help                      - show help  
-ws version                   - show version
+ws help                           - show help  
+ws version                        - show version
 
-ws cd                        - cd to default git project; $WORKSPACE_DEFAULT_PROJECT=<git-project>
-ws cd <git-project>          - cd to specified git project
+ws cd                             - cd to default git project; $WORKSPACE_DEFAULT_PROJECT=<git-project>
+ws cd <git-project>               - cd to specified git project
 
-ws vault                     - store crypted data for each git project
-ws vault -p=<git-project>
+ws vault                          - store crypted data for each git project
+ws vault -p=<git-project>/<path>
+ws vault -p=j9/service/site-name>
 ```
 
 # `dbox` commands inside docker folders
