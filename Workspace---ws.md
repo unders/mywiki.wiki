@@ -16,6 +16,11 @@ source $WORKSPACE/bin/workspace.sh
   + bin (global binaries)
   + vault
   + src
+      + ws
+        + bin
+           mage.go
+        + cmd
+            ws.go
       + shell (git repo)
       + dockerbox (git repo)
          + dockerfile
