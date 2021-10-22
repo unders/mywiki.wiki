@@ -17,9 +17,8 @@ PATH=$WS_WORKSPACE/bin:$PATH
   + src
       + ws
         + bin (magefiles)
-           work.go
-           release.go
-           cmd.go
+           mage.go
+           ws.go
         + pkg
         + cmd
             ws.go
