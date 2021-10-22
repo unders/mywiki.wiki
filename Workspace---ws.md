@@ -1,12 +1,11 @@
 Workspace  - `ws`
 
 ### Env
-* `WORKSPACE=~/workspace`
+* `WS_WORKSPACE=~/workspace`
 
 ### ~/.bashrc
 ```
-PATH=$WORKSPACE/bin:$PATH
-source $WORKSPACE/bin/workspace.sh
+PATH=$WS_WORKSPACE/bin:$PATH
 ```
 
 ### Directory
