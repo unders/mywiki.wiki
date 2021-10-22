@@ -50,13 +50,16 @@ $ cd dockerbox/bin
 ```
 
 
-# `dbox` commands
+# `dbox` commands inside docker computer
 ```
 dbox ws 
 dbox ws <workspace>
 dbox ws list
 dbox ws create
+```
 
+# `dbox` commands inside docker folders
+```
 dbox deploy
 
 dbox sveltekit
