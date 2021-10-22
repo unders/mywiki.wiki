@@ -6,8 +6,6 @@ Workspace  - `ws`
 ### Env
 * `WORKSPACE=~/workspace`
 * `WORKSPACE_DEFAULT_PROJECT=<project-name>`
-
-### Example
 ```
 
 ### ~/.bashrc
