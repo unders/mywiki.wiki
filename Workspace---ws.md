@@ -59,7 +59,7 @@ ws cd <git-project>               - cd to specified git project
 
 ws vault                          - store crypted data for each git project
 ws vault -p=<git-project>/<path>
-ws vault -p=j9/service/site-name>
+ws vault -p=github.com/devbox/j9/service/site-name>
 ws vault -p=github.com/devbox/ws
 ```
 
