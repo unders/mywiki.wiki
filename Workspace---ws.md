@@ -19,6 +19,7 @@ source $WORKSPACE/bin/workspace.sh
       + ws
         + bin
            mage.go
+        + pkg
         + cmd
             ws.go
       + shell (git repo)
