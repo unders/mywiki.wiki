@@ -22,13 +22,14 @@ alias ws='devbox ws'
            mage.go
            ws.go
            install.go
+           valut.go
         + pkg
            + os
            + ws
            + vault
         + cmd
            + devbox 
-              main.go { devbox install, devbox ws }
+              main.go { devbox install, devbox ws, devbox vault, }
       + dockerbox (github.com/unders/dockerbox)
          + dockerfile
             slim (bash-it)
