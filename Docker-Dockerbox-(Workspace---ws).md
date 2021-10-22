@@ -21,6 +21,9 @@ source $WORKSPACE/bin/workspace.sh
          + dockerfile
             slim (bash-it)
             golang
+            lua
+            node
+            deno
             languages
             base
             web
