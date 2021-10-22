@@ -14,8 +14,8 @@ PATH=~/workspaces/bin
   + bin (global binaries)
   + functionbox
        + vault
-       + src (git monorepos or repos...)
-          + dockerbox  
+       + src
+          + dockerbox  (single repo)
              + dockerfile
                 slim
                 languages
@@ -29,6 +29,7 @@ PATH=~/workspaces/bin
                 dbox.sh
                 build.sh
                 env.sh
+          + j9  (monorepo)
   + <hobby>
   + <client-x>
   + <client-y>
