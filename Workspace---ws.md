@@ -8,8 +8,7 @@ Workspace  - `ws`
 ```
 PATH=$DEVBOX_WORKSPACE/bin:$PATH
 
-alias ws=devboxws
-alias devboxinstaller=devboxinstaller
+alias ws='devbox ws'
 ```
 
 ### Directory
@@ -22,15 +21,14 @@ alias devboxinstaller=devboxinstaller
         + bin (magefiles)
            mage.go
            ws.go
-           shell.go
+           installer.go
         + pkg
            + os
            + ws
            + vault
         + cmd
-           + installer (installing programs and working with shell)
-           + ws
-              main.go
+           + devbox 
+              main.go { devbox install, devbox ws }
       + dockerbox (github.com/unders/dockerbox)
          + dockerfile
             slim (bash-it)
