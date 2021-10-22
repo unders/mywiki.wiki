@@ -9,7 +9,7 @@ Workspace  - `ws`
 PATH=$DEVBOX_WORKSPACE/bin:$PATH
 
 alias ws=devboxws
-alias dshell=devboxshell
+alias devboxinstaller=devboxinstaller
 ```
 
 ### Directory
@@ -24,11 +24,11 @@ alias dshell=devboxshell
            ws.go
            shell.go
         + pkg
-           + shell
+           + os
            + ws
            + vault
         + cmd
-           + shell (installing programs and working with shell)
+           + installer (installing programs and working with shell)
            + ws
               main.go
       + dockerbox (github.com/unders/dockerbox)
