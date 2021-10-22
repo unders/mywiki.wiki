@@ -14,7 +14,7 @@ PATH=~/workspaces/bin
   + bin (global binaries)
   + vault
   + src
-      + dockerbox
+      + dockerbox (git repo)
          + dockerfile
             slim (bash-it)
             golang
@@ -29,8 +29,8 @@ PATH=~/workspaces/bin
             dbox.sh
             build.sh
             env.sh
-      + j9
-      + functionbox
+      + j9 (git repo)
+      + functionbox (git repo)
 ```
 
 
