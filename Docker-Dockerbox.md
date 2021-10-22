@@ -9,9 +9,28 @@
 
 ```
 ~/workspaces
+    dockerbox
+       src
+          + functions
+             dbox.sh
+          + dockerfile
+             slim
+             languages
+             base
+             workspace
+             dbox
+             tools
+             backup (syncthing)
+             experimental
+          + cmd
+             build.sh
+             env.sh
+       + bin
+         build.sh symlink to ../src/cmd/build.sh
+         env.sh
   + <your-dockerbox-worspacep-name>
      + vault (secure vault)
-     + src
+     + src (git monorepos or repos...)
         + dockerfile
           <dockerfile-name-1>
           <dockerfile-name-2>          
@@ -29,32 +48,11 @@
  
 ### ~/.bashrc
 ```
-source ~/dockerbox/functions/dbox.sh
+source ~/.dockerbox/functions/dbox.sh
 ```
 
-### ~/dockerbox
-```
-$ cd ~/
-$ git clone github.com/dockerbox/dockerbox
-$ cd dockerbox/bin
 
-~/.dockerbox/vault
-~/dockerbox (git repo)
-    + functions
-        dbox.sh
-    + dockerfile
-        slim
-        languages
-        base
-        workspace
-        dbox
-        tools
-        backup (syncthing)
-        experimental
-          
-  + bin
-      build.sh
-      env.sh
+
 ```
 
 
