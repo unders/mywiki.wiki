@@ -7,11 +7,15 @@ Workspace  - `ws`
 * `WORKSPACE=~/workspace`
 * `WORKSPACE_DEFAULT_PROJECT=<project-name>`
 
-### Workspaces
+### Example
+```
 
-Example
+### ~/.bashrc
 ```
 PATH=~/workspace/bin
+source ~/workspace/workspace.sh
+```
+
 
 ~/workspace
   + bin (global binaries)
@@ -36,44 +40,18 @@ PATH=~/workspace/bin
       + functionbox (git repo)
 ```
 
-
-Structure
-```
-~/workspaces
-  + <your-dockerbox-worspacep-name>
-     + vault (secure vault)
-     + src (git monorepos or repos...)
-        + dockerfile
-          <dockerfile-name-1>
-          <dockerfile-name-2>          
-     + bin
-         build.sh 
-  + <workspace-name>
-     + vault (secure vault)
-     + src (git monorepos or repos...)
-     + bin 
-  + <workspace-name>
-     + vault (secure vault)
-     + src (git monorepos or repos...)
-     + bin
-```
  
-### ~/.bashrc
-```
-source ~/.dockerbox/functions/dbox.sh
-```
 
 
-# `dbox` commands inside computer
+# `ws` commands
 ```
-dbox
-dbox help
-dbox version
+ws help           - show help  
+ws version        - show version
 
-dbox ws 
-dbox ws <workspace>
-dbox ws list
-dbox ws create
+ws                - go to current git project 
+ws <git-project>  - go to git project
+
+ws vault          - store crypted data for each git project   
 ```
 
 # `dbox` commands inside docker folders
