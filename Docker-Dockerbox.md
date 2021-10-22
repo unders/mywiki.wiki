@@ -8,28 +8,30 @@
 
 Example
 ```
+PATH=~/workspaces/bin
+
 ~/workspaces
-  + dbox
+  + bin (global binaries)
+  + functionbox
        + vault
        + src (git monorepos or repos...)
           + dockerbox  
              + dockerfile
-               slim
-               languages
-               base
-               workspace
-               dbox
-               tools
-               backup (syncthing)
-               experimental
-             + cmd
-               dbox.sh
-               build.sh
-               env.sh
-          + bin
-         build.sh symlink to ../src/cmd/build.sh
-         env.sh
-  + <your-dockerbox-worspacep-name>
+                slim
+                languages
+                base
+                workspace
+                dbox
+                tools
+                backup (syncthing)
+                experimental
+             + cmd (code that is or creates CLI programs, but is GITable)
+                dbox.sh
+                build.sh
+                env.sh
+  + <hobby>
+  + <client-x>
+  + <client-y>
 ```
 
 
