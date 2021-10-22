@@ -52,6 +52,10 @@ $ cd dockerbox/bin
 
 # `dbox` commands inside computer
 ```
+dbox
+dbox help
+dbox version
+
 dbox ws 
 dbox ws <workspace>
 dbox ws list
