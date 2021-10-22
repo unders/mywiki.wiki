@@ -6,27 +6,36 @@
 
 ### Workspaces
 
-
+Example
 ```
 ~/workspaces
-  + dockerbox
-       src
-          + dockerfile
-             slim
-             languages
-             base
-             workspace
-             dbox
-             tools
-             backup (syncthing)
-             experimental
-          + cmd
-             dbox.sh
-             build.sh
-             env.sh
-       + bin
+  + dbox
+       + vault
+       + src (git monorepos or repos...)
+          + dockerbox  
+             + dockerfile
+               slim
+               languages
+               base
+               workspace
+               dbox
+               tools
+               backup (syncthing)
+               experimental
+             + cmd
+               dbox.sh
+               build.sh
+               env.sh
+          + bin
          build.sh symlink to ../src/cmd/build.sh
          env.sh
+  + <your-dockerbox-worspacep-name>
+```
+
+
+Structure
+```
+~/workspaces
   + <your-dockerbox-worspacep-name>
      + vault (secure vault)
      + src (git monorepos or repos...)
