@@ -1,14 +1,17 @@
 # Dockerbox  - `dbox`
 
+## New Name
+Workspace  - `ws`
+
 ### Env
-* `DOCKER_BOX_WORKSPACE=~/workspace`
-* `DOCKER_BOX_DEFAULT_PROJECT=<project-name>`
+* `WORKSPACE=~/workspace`
+* `WORKSPACE_DEFAULT_PROJECT=<project-name>`
 
 ### Workspaces
 
 Example
 ```
-PATH=~/workspaces/bin
+PATH=~/workspace/bin
 
 ~/workspace
   + bin (global binaries)
