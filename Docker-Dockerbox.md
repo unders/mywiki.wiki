@@ -63,10 +63,6 @@ source ~/.dockerbox/functions/dbox.sh
 ```
 
 
-
-```
-
-
 # `dbox` commands inside computer
 ```
 dbox
