@@ -17,6 +17,7 @@ source $WORKSPACE/bin/workspace.sh
   + bin (global binaries)
   + vault
   + src
+      + shell (git repo)
       + dockerbox (git repo)
          + dockerfile
             slim (bash-it)
