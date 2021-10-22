@@ -50,7 +50,7 @@ $ cd dockerbox/bin
 ```
 
 
-# `dbox` commands inside docker computer
+# `dbox` commands inside computer
 ```
 dbox ws 
 dbox ws <workspace>
