@@ -22,7 +22,7 @@ alias ws='devbox ws'
            mage.go
            ws.go
            install.go
-           valut.go
+           vault.go
         + pkg
            + os
            + ws
