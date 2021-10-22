@@ -2,6 +2,7 @@ Workspace  - `ws`
 
 ### Env
 * `WS_WORKSPACE=~/workspace`
+* `WS_WORKSPACE_DEFAULT_PROJECT=<git-project>`
 
 ### ~/.bashrc
 ```
