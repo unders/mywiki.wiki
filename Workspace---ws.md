@@ -19,11 +19,14 @@ PATH=$WS_WORKSPACE/bin:$PATH
         + bin (magefiles)
            mage.go
            ws.go
+           shell.go
         + pkg
+           + shell
+           + ws
         + cmd
+           + shell (installing programs and working with shell)
            + ws
               main.go
-      + shell (git repo)
       + dockerbox (git repo)
          + dockerfile
             slim (bash-it)
