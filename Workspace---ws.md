@@ -1,12 +1,15 @@
 Workspace  - `ws`
 
 ### Env
-* `WS_WORKSPACE=~/workspace`
-* `WS_WORKSPACE_DEFAULT_PROJECT=<git-project>`
+* `DEVBOX_WORKSPACE=~/workspace`
+* `DEVBOX_WORKSPACE_DEFAULT_PROJECT=<git-project>`
 
 ### ~/.bashrc
 ```
-PATH=$WS_WORKSPACE/bin:$PATH
+PATH=$DEVBOX_WORKSPACE/bin:$PATH
+
+alias ws=devboxws
+alias dshell=devboxshell
 ```
 
 ### Directory
