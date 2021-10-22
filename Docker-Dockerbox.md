@@ -9,10 +9,8 @@
 
 ```
 ~/workspaces
-    dockerbox
+  + dockerbox
        src
-          + functions
-             dbox.sh
           + dockerfile
              slim
              languages
@@ -23,6 +21,7 @@
              backup (syncthing)
              experimental
           + cmd
+             dbox.sh
              build.sh
              env.sh
        + bin
