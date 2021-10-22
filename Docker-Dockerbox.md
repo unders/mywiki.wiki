@@ -10,29 +10,27 @@ Example
 ```
 PATH=~/workspaces/bin
 
-~/workspaces
+~/workspace
   + bin (global binaries)
-  + functionbox
-       + vault
-       + src
-          + dockerbox  (single repo)
-             + dockerfile
-                slim
-                languages
-                base
-                workspace
-                dbox
-                tools
-                backup (syncthing)
-                experimental
-             + cmd (code that is or creates CLI programs, but is GITable)
-                dbox.sh
-                build.sh
-                env.sh
-          + j9  (monorepo)
-  + <hobby>
-  + <client-x>
-  + <client-y>
+  + vault
+  + src
+      + dockerbox
+         + dockerfile
+            slim (bash-it)
+            golang
+            languages
+            base
+            web
+            dbox
+            tools
+            backup (syncthing)
+            experimental
+         + bin (code that is or creates CLI programs, but is GITable)
+            dbox.sh
+            build.sh
+            env.sh
+      + j9
+      + functionbox
 ```
 
 
