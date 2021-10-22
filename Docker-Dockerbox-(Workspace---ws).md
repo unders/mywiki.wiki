@@ -7,8 +7,8 @@ Workspace  - `ws`
 
 ### ~/.bashrc
 ```
-PATH=~/workspace/bin
-source ~/workspace/workspace.sh
+PATH=$WORKSPACE/bin:$PATH
+source $WORKSPACE/bin/workspace.sh
 ```
 
 ### Directory
