@@ -21,7 +21,7 @@ alias ws='devbox ws'
         + bin (magefiles)
            mage.go
            ws.go
-           installer.go
+           install.go
         + pkg
            + os
            + ws
