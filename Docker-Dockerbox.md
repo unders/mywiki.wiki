@@ -9,6 +9,14 @@
 
 ```
 ~/workspaces
+  + <your-dockerbox-worspacep-name>
+     + vault (secure vault)
+     + src
+        + dockerfile
+          <dockerfile-name-1>
+          <dockerfile-name-2>          
+     + bin
+         build.sh 
   + <workspace-name>
      + vault (secure vault)
      + src (git monorepos or repos...)
