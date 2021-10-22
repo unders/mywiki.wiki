@@ -17,8 +17,10 @@ source $WORKSPACE/bin/workspace.sh
   + vault
   + src
       + ws
-        + bin
-           mage.go
+        + bin (magefiles)
+           work.go
+           release.go
+           cmd.go
         + pkg
         + cmd
             ws.go
