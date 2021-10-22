@@ -15,7 +15,7 @@ PATH=$WS_WORKSPACE/bin:$PATH
   + bin (global binaries)
   + vault
   + src
-      + ws
+      + ws (github.com/devbox/ws)
         + bin (magefiles)
            mage.go
            ws.go
