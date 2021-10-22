@@ -31,7 +31,7 @@ alias dshell=devboxshell
            + shell (installing programs and working with shell)
            + ws
               main.go
-      + dockerbox (git repo)
+      + dockerbox (github.com/unders/dockerbox)
          + dockerfile
             slim (bash-it)
             golang
