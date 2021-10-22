@@ -21,7 +21,8 @@ PATH=$WS_WORKSPACE/bin:$PATH
            ws.go
         + pkg
         + cmd
-            ws.go
+           + ws
+              main.go
       + shell (git repo)
       + dockerbox (git repo)
          + dockerfile
