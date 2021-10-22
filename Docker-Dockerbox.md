@@ -1,8 +1,8 @@
 # Dockerbox  - `dbox`
 
 ### Env
-* `DOCKER_BOX_WORKSPACES=~/workspaces`
-* `DOCKER_BOX_DEFAULT_WORKSPACE=<workspace-name>`
+* `DOCKER_BOX_WORKSPACE=~/workspaces`
+* `DOCKER_BOX_DEFAULT_PROJECT=<project-name>`
 
 ### Workspaces
 
