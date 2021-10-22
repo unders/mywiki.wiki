@@ -11,7 +11,8 @@ PATH=~/workspace/bin
 source ~/workspace/workspace.sh
 ```
 
-
+### Directory
+```
 ~/workspace
   + bin (global binaries)
   + vault
