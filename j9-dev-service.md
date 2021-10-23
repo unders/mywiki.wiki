@@ -14,7 +14,7 @@ alias j9f='j9.faas'
 ```
 
 #### Names
-* `9/dotfiles`, `j9/workspace`, `j9/container`, `j9/edge`, `j9/faas`, 
+* `j9`, `j9/dotfiles`, `j9/workspace`, `j9/container`, `j9/edge`, `j9/faas`, 
 
 
 ### Directory
@@ -23,6 +23,7 @@ alias j9f='j9.faas'
   + bin (global binaries)
   + vault
   + src
+      + j9 (github.com/j9/j9)
       + dotfiles (github.com/j9/dotfiles)
       + devbox (github.com/j9/workspace)
         + bin (magefiles)
