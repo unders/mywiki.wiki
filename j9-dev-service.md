@@ -25,7 +25,7 @@ alias j9f='j9.faas'
   + src
       + j9 (github.com/j9/j9)
       + dotfiles (github.com/j9/dotfiles)
-      + devbox (github.com/j9/workspace)
+      + workspace (github.com/j9/workspace)
         + bin (magefiles)
            mage.go
            ws.go
