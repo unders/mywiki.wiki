@@ -26,7 +26,7 @@ alias j9f='j9.faas'
   + vault
   + src
       + dotfiles (github.com/j9/dotfiles)
-      + devbox (github.com/j9/devbox)
+      + devbox (github.com/j9/workspace)
         + bin (magefiles)
            mage.go
            ws.go
@@ -39,7 +39,7 @@ alias j9f='j9.faas'
         + cmd
            + devbox 
               main.go { devbox install, devbox ws, devbox vault, }
-      + dockerbox (github.com/j9/dockerbox)
+      + container (github.com/j9/container)
          + dockerfile
             slim (bash-it)
             golang
@@ -53,12 +53,11 @@ alias j9f='j9.faas'
             tools
             backup (syncthing)
             experimental
-         + bin (code that is or creates CLI programs, but is GITable)
-            dbox.sh
+         + bin
             build.sh
             env.sh
       + edge (github.com/j9/edge)
-          + web
+          + web  (svelte web apps)
           + faas (API and DB for local development)
       + faas (github.com/j9/faas)
       + j9 (git repo)
@@ -70,26 +69,28 @@ alias j9f='j9.faas'
 
 # `ws` commands
 ```
-ws help                           - show help  
-ws version                        - show version
+j9w help                           - show help  
+j9w version                        - show version
 
-ws cd                             - cd to default git project; $WORKSPACE_DEFAULT_PROJECT=<git-project>
-ws cd <git-project>               - cd to specified git project
+j9w cd                             - cd to default git project; $WORKSPACE_DEFAULT_PROJECT=<git-project>
+j9w cd <git-project>               - cd to specified git project
 
-ws vault                          - store crypted data for each git project
-ws vault -p=<git-project>/<path>
-ws vault -p=github.com/devbox/j9/service/site-name>
-ws vault -p=github.com/devbox/ws
+j9w vault                          - store crypted data for each git project
+j9w vault -p=<git-project>/<path>
+j9w vault -p=github.com/devbox/j9/service/site-name>
+j9w vault -p=github.com/devbox/ws
 ```
 
-# `dbox` commands inside docker folders
+# `j9e` commands inside docker folders
 ```
-dbox deploy
+j9e deploy
 
-dbox sveltekit
-dbox sveltekit static
-dbox sveltekit blog
-dbox sveltekit doc
+j9e web sveltekit
+j9e web sveltekit static
+j9e web sveltekit blog
+j9e web sveltekit doc
+
+j9e faas
 ```
 
 # Images
