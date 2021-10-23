@@ -11,6 +11,11 @@ PATH=$DEVBOX_WORKSPACE/bin:$PATH
 alias ws='devbox ws'
 ```
 
+#### Names
+* `j9/dotfiles`, `j9/devbox`, `j9/dockerbox`, `j9/faas`, 
+* `devbox`
+* `fbox` 
+
 ### Directory
 ```
 ~/workspace
