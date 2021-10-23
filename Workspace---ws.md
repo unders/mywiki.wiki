@@ -54,7 +54,9 @@ alias ws='devbox ws'
             dbox.sh
             build.sh
             env.sh
-      + web (edge) (github.com/devbox/web)
+      + edge (github.com/devbox/web)
+          + web
+          + fass (API and DB for local development)
       + faas (github.com/devbox/faas)
       + j9 (git repo)
       + functionbox (git repo)
