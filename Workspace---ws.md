@@ -17,8 +17,8 @@ alias ws='devbox ws'
   + bin (global binaries)
   + vault
   + src
-      + devbox (github.com/unders/dotfiles)
-      + devbox (github.com/unders/devbox)
+      + devbox (github.com/devbox/dotfiles)
+      + devbox (github.com/devbox/devbox)
         + bin (magefiles)
            mage.go
            ws.go
@@ -31,7 +31,7 @@ alias ws='devbox ws'
         + cmd
            + devbox 
               main.go { devbox install, devbox ws, devbox vault, }
-      + dockerbox (github.com/unders/dockerbox)
+      + dockerbox (github.com/devbox/dockerbox)
          + dockerfile
             slim (bash-it)
             golang
@@ -50,7 +50,7 @@ alias ws='devbox ws'
             build.sh
             env.sh
       + web (edge) (github.com/devbox/web)
-      + fass (github.com/devbox/faas)
+      + faas (github.com/devbox/faas)
       + j9 (git repo)
       + functionbox (git repo)
 ```
