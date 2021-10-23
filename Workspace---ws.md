@@ -12,7 +12,7 @@ alias ws='devbox ws'
 ```
 
 #### Names
-* `j9/dotfiles`, `j9/workspace`, `j9/dockerbox`, `j9/edge` or `j9/web`, `j9/faas`, 
+* `j9d j9/dotfiles`, `j9w j9/workspace`, `j9d j9/dockerbox`, `j9e j9/edge`, `j9f j9/faas`, 
 * `devbox`
 * `fbox` 
 
