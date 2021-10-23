@@ -17,6 +17,7 @@ alias ws='devbox ws'
   + bin (global binaries)
   + vault
   + src
+      + devbox (github.com/unders/dotfiles)
       + devbox (github.com/unders/devbox)
         + bin (magefiles)
            mage.go
