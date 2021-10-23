@@ -48,6 +48,8 @@ alias ws='devbox ws'
             dbox.sh
             build.sh
             env.sh
+      + web ((github.com/devbox/web)
+      + fass ((github.com/devbox/faas))
       + j9 (git repo)
       + functionbox (git repo)
 ```
