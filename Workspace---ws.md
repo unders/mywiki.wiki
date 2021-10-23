@@ -57,11 +57,9 @@ alias j9f='j9.faas'
             build.sh
             env.sh
       + edge (github.com/j9/edge)
-          + web  (svelte web apps)
-          + faas (API and DB for local development)
-      + faas (github.com/j9/faas)
-      + j9 (git repo)
-      + functionbox (git repo)
+          + web  (svelte web apps deployed to Cloudflare Pages and Workers)
+          + faas (API && DB for local development)
+      + faas (github.com/j9/faas) * private
 ```
 
  
