@@ -1,20 +1,23 @@
 Workspace  - `ws`
 
 ### Env
-* `DEVBOX_WORKSPACE=~/workspace`
-* `DEVBOX_WORKSPACE_DEFAULT_PROJECT=<git-project>`
+* `J9_WORKSPACE=~/workspace`
+* `J9_WORKSPACE_DEFAULT_PROJECT=<git-project>`
 
 ### ~/.bashrc
 ```
-PATH=$DEVBOX_WORKSPACE/bin:$PATH
+PATH=$J9_WORKSPACE/bin:$PATH
 
-alias ws='devbox ws'
+alias j9d='j9.dotfiles'
+alias j9w='j9.workspace'
+alias j9c='j9.container'
+alias j9e='j9.edge'
+alias j9f='j9.faas'
 ```
 
 #### Names
-* `j9d j9/dotfiles`, `j9w j9/workspace`, `j9d j9/dockerbox`, `j9e j9/edge`, `j9f j9/faas`, 
-* `devbox`
-* `fbox` 
+* `9/dotfiles`, `j9/workspace`, `j9/container`, `j9/edge`, `j9/faas`, 
+
 
 ### Directory
 ```
