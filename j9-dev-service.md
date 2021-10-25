@@ -59,7 +59,11 @@ alias j9f='j9.faas'
           + web  (svelte web apps deployed to Cloudflare Pages and Workers)
           + faas (API && DB for local development)
       + faas (github.com/j9/faas) * private
-          + deploy 
+          + deploy
+             <app-1>
+                + build
+                + CI
+                + test 
           + service
           + component
       + j9 (github.com/j9/j9)
