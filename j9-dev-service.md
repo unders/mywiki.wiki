@@ -21,7 +21,7 @@ alias j9f='j9.faas'
 ```
 ~/workspace
   + bin (global binaries)
-  + vault
+  + vault (GCP cloud storage, CMEK key..., Github secrets)
   + src
       + dotfiles (github.com/j9/dotfiles)
       + workspace (github.com/j9/workspace)
