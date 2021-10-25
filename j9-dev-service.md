@@ -35,8 +35,8 @@ alias j9f='j9.faas'
            + ws
            + vault
         + cmd
-           + devbox 
-              main.go { devbox install, devbox ws, devbox vault, }
+           + workspace 
+              main.go { workspace install, workspace ws, workspace vault, }
       + container (github.com/j9/container)
          + dockerfile
             slim (bash-it)
