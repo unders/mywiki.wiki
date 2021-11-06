@@ -14,6 +14,12 @@ alias j9w='j9.workspace'
 alias j9c='j9.container'
 alias j9e='j9.edge'
 alias j9f='j9.faas'
+
+alias gbd='funcbox.dotfiles'
+alias fbw='funcbox.workspace'
+alias fbc='funcbox.container'
+alias fbe='funcbox.edge'
+alias fbf='funcbox.faas'
 ```
 
 #### Names
