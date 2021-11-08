@@ -17,14 +17,15 @@ funcbox/webcat/cmd/cloud { gcp, cloudflare}
 funcbox/webcat/cmd/edge
 funcbox/webcat/cmd/rpc
 
+funcbox/webcat/ws/dotfiles
 funcbox/webcat/vault
 funcbox/webcat/docker
-funcbox/webcat/edge/
 funcbox/webcat/cloud/gcp
 funcbox/webcat/cloud/cloudflare{ worker, pages}
+funcbox/webcat/edge/
 funcbox/webcat/net/rpc
 funcbox/webcat/net/rpc.Error
-funcbox/webcat/ws/dotfiles
+
 ```
 
 
