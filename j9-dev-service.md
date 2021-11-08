@@ -31,10 +31,10 @@ funcbox/webcat/ws/dotfiles
 * `WEBCAT_WORKSPACE=~/workspace`
 * `WEBCAT_WORKSPACE_DEFAULT_PROJECT=<git-project>`
 
-
-
 ### ~/.bashrc
 ```
+WEBCAT_WORKSPACE=~/workspace
+WEBCAT_WORKSPACE_DEFAULT_PROJECT=<git-project>
 PATH=$WEBCAT_WORKSPACE/bin:$PATH
 ```
 
