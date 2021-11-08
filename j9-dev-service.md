@@ -11,8 +11,9 @@ funcbox/webcat/cmd/webcat
 funcbox/webcat/cmd/vault
 funcbox/webcat/cmd/docker
 funcbox/webcat/cmd/edge
+funcbox/webcat/cmd/cloud { gcp, cloudflare}
 funcbox/webcat/cmd/rpc
-funcbox/webcat/cmd/ws
+funcbox/webcat/cmd/ws { dotfiles sync, }
 
 funcbox/webcat/net/rpc.Error
 ```
