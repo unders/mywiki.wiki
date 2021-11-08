@@ -27,9 +27,6 @@ funcbox/webcat/net/rpc.Error
 funcbox/webcat/ws/dotfiles
 ```
 
-### Env
-* `WEBCAT_WORKSPACE=~/workspace`
-* `WEBCAT_WORKSPACE_DEFAULT_PROJECT=<git-project>`
 
 ### ~/.bashrc
 ```
