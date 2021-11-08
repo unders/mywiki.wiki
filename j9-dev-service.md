@@ -12,7 +12,7 @@ funcbox/webcat/cmd/webcat
 funcbox/webcat/cmd/webcat/ws { dotfiles sync, }
 funcbox/webcat/cmd/webcat/vault
 funcbox/webcat/cmd/webcat/docker
-funcbox/webcat/cmd/webcat/cloud { gcp, cloudflare}
+funcbox/webcat/cmd/webcat/cloud { gcp, cloudflare, dns}
 funcbox/webcat/cmd/webcat/edge
 funcbox/webcat/cmd/webcat/rpc
 
