@@ -23,8 +23,9 @@ funcbox/webcat/docker
 funcbox/webcat/cloud/gcp
 funcbox/webcat/cloud/cloudflare{ worker, pages}
 funcbox/webcat/edge/
-funcbox/webcat/net/rpc
-funcbox/webcat/net/rpc.Error
+funcbox/webcat/rpc
+funcbox/webcat/rpc.Error
+funcbox/webcat/pkg
 
 ```
 
