@@ -10,6 +10,8 @@ webcat docker
 webcat edge
 webcat rpc
 webcat ws
+funcbox/webcat/net/rpc.Error
+
 
 gocat vault
 gocat docker
