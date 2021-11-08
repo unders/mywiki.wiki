@@ -10,12 +10,12 @@ webcat edge
 webcat rpc
 
 funcbox/webcat/cmd/webcat
-funcbox/webcat/cmd/ws { dotfiles sync, }
-funcbox/webcat/cmd/vault
-funcbox/webcat/cmd/docker
-funcbox/webcat/cmd/cloud { gcp, cloudflare}
-funcbox/webcat/cmd/edge
-funcbox/webcat/cmd/rpc
+funcbox/webcat/cmd/webcat/ws { dotfiles sync, }
+funcbox/webcat/cmd/webcat/vault
+funcbox/webcat/cmd/webcat/docker
+funcbox/webcat/cmd/webcat/cloud { gcp, cloudflare}
+funcbox/webcat/cmd/webcat/edge
+funcbox/webcat/cmd/webcat/rpc
 
 funcbox/webcat/ws/dotfiles
 funcbox/webcat/vault
