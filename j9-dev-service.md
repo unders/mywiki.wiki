@@ -8,7 +8,7 @@ webcat edge
 webcat rpc
 webcat ws
 funcbox/webcat/cmd/webcat
-funcbox/webcat/cmd/ws
+funcbox/webcat/cmd/vault
 funcbox/webcat/cmd/docker
 funcbox/webcat/cmd/edge
 funcbox/webcat/cmd/rpc
