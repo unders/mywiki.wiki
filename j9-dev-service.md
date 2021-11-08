@@ -102,8 +102,8 @@ webcat ws cd <git-project>            - cd to specified git project
 
 webcat vault                          - store crypted data for each git project
 webcat vault -p=<git-project>/<path>
-webcat vault -p=github.com/funcbox/fb/product/<project-name>/project/<project-name>key:value
-webcat vault -p=github.com/funcbox/fb/product/<project-name>/project/<project-name>key:value
+webcat vault -p=github.com/funcbox/fb/product/<product-name>/project/<project-name>key:value
+webcat vault -p=github.com/funcbox/fb/product/<product-name>/project/<project-name>key:value
 ```
 
 # `j9e` commands inside docker folders
