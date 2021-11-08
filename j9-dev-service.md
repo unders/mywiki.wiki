@@ -16,6 +16,13 @@ funcbox/webcat/cmd/rpc
 funcbox/webcat/cmd/ws { dotfiles sync, }
 
 funcbox/webcat/net/rpc.Error
+funcbox/webcat/vault
+funcbox/webcat/docker
+funcbox/webcat/edge/
+funcbox/webcat/cloud/gcp
+funcbox/webcat/cloud/cloudflare{ worker, pages}
+funcbox/webcat/net/rpc
+funcbox/webcat/ws/dotfiles
 ```
 
 ### Env
