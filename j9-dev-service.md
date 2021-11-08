@@ -14,8 +14,8 @@ PATH=$J9_WORKSPACE/bin:$PATH
 alias j9d='j9.dotfiles'
 alias j9w='j9.workspace'
 alias j9c='j9.container'
-alias j9e='j9.edge'
-alias j9f='j9.faas'
+alias j9e='j9.edge'  funcbox/crow
+alias j9f='j9.faas'  funcbox/cat
 
 alias fbd='funcbox.dotfiles'
 alias fbw='funcbox.workspace'
@@ -138,4 +138,6 @@ j9e faas
 * [lua_design_principles](https://github.com/tjdevries/config_manager/blob/master/presentations/lua_design_principles/presentation.md)
 * [Programming in Lua (first edition)](https://www.lua.org/pil/contents.html)
 
-# Vim
+# Links
+* [developers.cloudflare.com/docs-engine](https://developers.cloudflare.com/docs-engine/)
+* [denoflare.dev](https://denoflare.dev)
