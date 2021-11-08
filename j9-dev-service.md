@@ -94,16 +94,16 @@ PATH=$WEBCAT_WORKSPACE/bin:$PATH
 
 # `ws` commands
 ```
-j9w help                           - show help  
-j9w version                        - show version
+webcat help                           - show help  
+webcat version                        - show version
 
-j9w cd                             - cd to default git project; $WORKSPACE_DEFAULT_PROJECT=<git-project>
-j9w cd <git-project>               - cd to specified git project
+webcat ws cd                          - cd to default git project; $WORKSPACE_DEFAULT_PROJECT=<git-project>
+webcat ws cd <git-project>            - cd to specified git project
 
-j9w vault                          - store crypted data for each git project
-j9w vault -p=<git-project>/<path>
-j9w vault -p=github.com/devbox/j9/service/site-name>
-j9w vault -p=github.com/devbox/ws
+webcat vault                          - store crypted data for each git project
+webcat vault -p=<git-project>/<path>
+webcat vault -p=github.com/funcbox/fb/product/<project-name>/key:value
+webcat vault -p=github.com/funcbox/fb/product/<project-name>/key:value
 ```
 
 # `j9e` commands inside docker folders
