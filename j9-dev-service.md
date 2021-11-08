@@ -25,7 +25,7 @@ funcbox/webcat/cloud/cloudflare{ worker, pages}
 funcbox/webcat/edge/
 funcbox/webcat/rpc
 funcbox/webcat/rpc.Error
-funcbox/webcat/pkg
+funcbox/webcat/internal/
 
 ```
 
