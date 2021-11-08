@@ -18,20 +18,6 @@ funcbox/webcat/cmd/rpc
 funcbox/webcat/cmd/ws
 
 funcbox/webcat/net/rpc.Error
-
-
-gocat vault
-gocat docker
-gocat web
-gocat rpc
-gocat ws
-
-netcat vault
-netcat docker
-netcat web
-netcat rpc
-netcat ws
-
 ```
 
 ### Env
