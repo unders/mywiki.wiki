@@ -28,28 +28,15 @@ funcbox/webcat/ws/dotfiles
 ```
 
 ### Env
-* `J9_WORKSPACE=~/workspace`
-* `J9_WORKSPACE_DEFAULT_PROJECT=<git-project>`
+* `WEBCAT_WORKSPACE=~/workspace`
+* `WEBCAT_WORKSPACE_DEFAULT_PROJECT=<git-project>`
+
+
 
 ### ~/.bashrc
 ```
-PATH=$J9_WORKSPACE/bin:$PATH
-
-alias j9d='j9.dotfiles'
-alias j9w='j9.workspace'
-alias j9c='j9.container'
-alias j9e='j9.edge'  funcbox/crow
-alias j9f='j9.faas'  funcbox/cat
-
-alias fbd='funcbox.dotfiles'
-alias fbw='funcbox.workspace'
-alias fbc='funcbox.container'
-alias fbe='funcbox.edge'
-alias fbf='funcbox.faas'
+PATH=$WEBCAT_WORKSPACE/bin:$PATH
 ```
-
-#### Names
-* `j9`, `j9/dotfiles`, `j9/workspace`, `j9/container`, `j9/edge`, `j9/faas`, 
 
 
 ### Directory
