@@ -3,6 +3,28 @@
 * funcbox/crow
 * funcbox/cat/net/rpc
 
+### Example
+```
+webcat vault
+webcat docker
+webcat edge
+webcat rpc
+webcat ws
+
+gocat vault
+gocat docker
+gocat web
+gocat rpc
+gocat ws
+
+netcat vault
+netcat docker
+netcat web
+netcat rpc
+netcat ws
+
+```
+
 ### Env
 * `J9_WORKSPACE=~/workspace`
 * `J9_WORKSPACE_DEFAULT_PROJECT=<git-project>`
