@@ -43,6 +43,9 @@ PATH=$WEBCAT_WORKSPACE/bin:$PATH
   + bin (global binaries)
   + vault (GCP cloud storage, CMEK key..., Github secrets)
   + src
+      + webcat (github.com/funcbox/webcat)
+      + ff (github.com/funcbox/ff) functionbox frotnend
+      + fb (github.com/funcbox/fb) functionbox backend
       + dotfiles (github.com/j9/dotfiles)
       + workspace (github.com/j9/workspace)
         + bin (magefiles)
