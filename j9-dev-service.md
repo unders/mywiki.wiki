@@ -44,6 +44,7 @@ PATH=$WEBCAT_WORKSPACE/bin:$PATH
   + vault (GCP cloud storage, CMEK key..., Github secrets)
   + src
       + webcat (github.com/funcbox/webcat)
+      + portfolio (github.com/funcbox/portfolio {bin, product-name-1, product-name-2, edge, rpc/service, rpc/component, pkg}
       + web (github.com/funcbox/web {bin, product, edge, rpc/service, rpc/component, pkg}
       + edge (github.com/funcbox/edge
       + rpc (github.com/funcbox/rpc) rpc/pkg, rpc/service, rpc/product,  rpc/component
@@ -106,8 +107,8 @@ webcat ws cd <git-project>            - cd to specified git project
 
 webcat vault                          - store crypted data for each git project
 webcat vault -p=<git-project>/<path>
-webcat vault -p=github.com/funcbox/fb/product/<product-name>/project/<project-name>key:value
-webcat vault -p=github.com/funcbox/fb/product/<product-name>/project/<project-name>key:value
+webcat vault -p=github.com/funcbox/portfolio/<product-name>/project/<project-name>key:value
+webcat vault -p=github.com/funcbox/portfolio/<product-name>/project/<project-name>key:value
 ```
 
 # `j9e` commands inside docker folders
