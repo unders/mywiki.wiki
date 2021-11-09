@@ -44,6 +44,7 @@ PATH=$WEBCAT_WORKSPACE/bin:$PATH
   + vault (GCP cloud storage, CMEK key..., Github secrets)
   + src
       + webcat (github.com/funcbox/webcat)
+      + web (github.com/funcbox/web {bin, product, edge, rpc/service, rpc/component, pkg}
       + edge (github.com/funcbox/edge
       + rpc (github.com/funcbox/rpc) rpc/pkg, rpc/service, rpc/product,  rpc/component
       + dotfiles (github.com/j9/dotfiles)
