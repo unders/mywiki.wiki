@@ -45,7 +45,7 @@ PATH=$WEBCAT_WORKSPACE/bin:$PATH
   + src
       + webcat (github.com/funcbox/webcat)
       + edge (github.com/funcbox/edge
-      + fpc (github.com/funcbox/rpc) rpc/pkg, rpc/service, rpc/product,  rpc/component
+      + rpc (github.com/funcbox/rpc) rpc/pkg, rpc/service, rpc/product,  rpc/component
       + dotfiles (github.com/j9/dotfiles)
       + workspace (github.com/j9/workspace)
         + bin (magefiles)
