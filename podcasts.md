@@ -16,6 +16,9 @@
 * [light-strip](https://www.elgato.com/en/light-strip)
 * [twelve-south-hirise-stand-for-macbook](https://www.apple.com/shop/product/HA244ZM/B/twelve-south-hirise-stand-for-macbook)
 
+### More
+* [think-media-live-streaming-studio](https://kit.co/SeanCannell/think-media-live-streaming-studio)
+
 ## Software
 * [Ecamm Live](https://www.ecamm.com/mac/ecammlive/)
 * [riverside.fm](https://riverside.fm)
