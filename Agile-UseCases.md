@@ -1,3 +1,22 @@
+### Use Cases: Application Specific
+#### Create Order
+```
+Data:
+    <customer-id>,              <customer-contact-info>,
+    <Shipment-destination>,     <Shipment-mechanism>,
+    <Payment-information>
+
+Primary Course:
+    1. Order clerk issues "Create Order" command with above data.
+    2. System validates all data.
+    3. System creates order and determines order-id.
+    4. System delivers order-id to clerk.
+
+Exception Course: Validation Error
+   1. System delivers error message to clerk.
+
+```
+
 ### What is a feature
 > A feature is a set of related requirements that allows the user to satisfy a business objective or need.
 
