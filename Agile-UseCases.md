@@ -1,4 +1,6 @@
-### Use Cases: Application Specific
+### Use Cases
+A Use Cases  is application specific.
+
 #### Create Order
 ```
 Data:
