@@ -1,23 +1,7 @@
 ### Use Cases
 A Use Cases  is application specific.
 
-#### Create Order
-```
-Data:
-    <customer-id>,              <customer-contact-info>,
-    <Shipment-destination>,     <Shipment-mechanism>,
-    <Payment-information>
 
-Primary Course:
-    1. Order clerk issues "Create Order" command with above data.
-    2. System validates all data.
-    3. System creates order and determines order-id.
-    4. System delivers order-id to clerk.
-
-Exception Course: Validation Error
-   1. System delivers error message to clerk.
-
-```
 
 
 #### Ivar Jacobson
@@ -42,6 +26,25 @@ funds                                A6 would cause overdraft
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
 * [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
+
+
+#### Create Order
+```
+Data:
+    <customer-id>,              <customer-contact-info>,
+    <Shipment-destination>,     <Shipment-mechanism>,
+    <Payment-information>
+
+Primary Course:
+    1. Order clerk issues "Create Order" command with above data.
+    2. System validates all data.
+    3. System creates order and determines order-id.
+    4. System delivers order-id to clerk.
+
+Exception Course: Validation Error
+   1. System delivers error message to clerk.
+
+```
 
 ### What is a feature
 > A feature is a set of related requirements that allows the user to satisfy a business objective or need.
