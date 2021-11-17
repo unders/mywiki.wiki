@@ -13,10 +13,10 @@ funds                                A6 would cause overdraft
 6. return card                       A7 card stuck 
 7. dispense cash                     A8 cash left behind
                                      etc.
-
-
-
 ```
+
+##### Work Products
+1. A **use-case model** visualizes the requirements as a set of use cases, providing an overall big picture of the system to be built. The model defines the use cases and provides the context for the elaboration of individual use cases.
 
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
