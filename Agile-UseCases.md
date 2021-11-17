@@ -19,6 +19,10 @@ Exception Course: Validation Error
 
 ```
 
+#### Ivar Jacobson
+* [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
+* [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
+
 ### What is a feature
 > A feature is a set of related requirements that allows the user to satisfy a business objective or need.
 
