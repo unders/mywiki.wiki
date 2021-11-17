@@ -21,7 +21,7 @@ funds                                A6 would cause overdraft
 2. **Use cases** are explored by telling stories. Each use case is described by **(1)** a **use-case narrative** that outlines its stories as a set of flows; and **(2)** a set of **test cases** that complete the stories. These can be complemented with a set of special requirements that apply to the whole use case and are often non-functional. These will influence the stories, help assign the right stories to the **use-case slices** for implementation, and, most importantly, define the right **test cases**.
 3. The **use-case model** is complemented by **supporting information**. This captures the definitions of the terms used in the use-case model and when outlining the stories in
 the **use-case narratives**. It also captures any **systemwide requirements** that apply to all of the use cases.
-4. A *use-case realization* can be created to show how the system’s elements collaborate to perform a use case. Think of the **use-case realization** as providing the **“how”** to complement the **use-case narrative’s** **“what.”** Common ways of expressing **use-case realizations** include simple tables,
+4. A **use-case realization** can be created to show how the system’s elements collaborate to perform a use case. Think of the **use-case realization** as providing the **“how”** to complement the **use-case narrative’s** **“what.”** Common ways of expressing **use-case realizations** include simple tables,
 storyboards, or sequence diagrams.
 
 ###### Links
