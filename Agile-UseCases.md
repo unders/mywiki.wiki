@@ -76,7 +76,7 @@ Reading from left to right, you can see that slices have to be **identified and 
 
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
-* [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
+* [Use-Case 2.0 - 2011 - contains the Use case and slices tables](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
 
 
 #### Create Order
