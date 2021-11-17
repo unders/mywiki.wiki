@@ -1,10 +1,4 @@
-### Use Cases
-A Use Cases  is application specific.
-
-
-
-
-#### Ivar Jacobson
+### Ivar Jacobson
 
 ######  Structure of a use-case narrative
 ```
