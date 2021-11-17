@@ -24,15 +24,17 @@ the **use-case narratives**. It also captures any **systemwide requirements** th
 4. A **use-case realization** can be created to show how the system’s elements collaborate to perform a use case. Think of the **use-case realization** as providing the **“how”** to complement the **use-case narrative’s** **“what.”** Common ways of expressing **use-case realizations** include simple tables,
 storyboards, or sequence diagrams.
 
-##### Example
+##### Use-Case example
 The use case below is **“7. Browse and Shop”** from an online shopping application. Slices 1 and 2 of the use case are based on individual stories derived from the basic flow: **“Select and Buy 1 Product”** and **“Select and Buy 100 Products.”** Slice 3
 is based on multiple stories covering the availability of the various support systems involved in the use case.
+
+**The essential properties** for a use case are its **name, state, and priority**. In this case the popular MoSCoW (Must, Should, Could, Would) prioritization scheme has been used. The use cases should also be **estimated**. Here a simple scheme of **assessing relative size and complexity** has been used.
 
 ###### Use-Case: 7. Browse and Shop
 * Priority: Must
 * Release: 1
-* Size: Very Large
-* Complexity: High
+* Size: Very Large (estimated)
+* Complexity: High (estimated)
 
 ###### Use-Case Slice: 7.1 Select and Buy one product
 * Flows: BF
