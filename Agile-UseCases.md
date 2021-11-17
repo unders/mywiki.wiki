@@ -1,8 +1,8 @@
 ### Ivar Jacobson
 
-####  Structure of a use-case narrative
+#####  Structure of a use-case narrative
 
-###### Basic Flow ---------------------------------- Alternative flow
+###### Basic Flow ----------------------------------------- Alternative flow
 ```
 1. insert card                       A1 invalid card          
 2. validate card                     A2 non-standard amount 
