@@ -25,6 +25,9 @@ the **use-case narratives**. It also captures any **systemwide requirements** th
 storyboards, or sequence diagrams.
 
 ##### Example
+The use case below is **“7. Browse and Shop”** from an online shopping application. Slices 1 and 2 of the use case are based on individual stories derived from the basic flow: **“Select and Buy 1 Product”** and **“Select and Buy 100 Products.”** Slice 3
+is based on multiple stories covering the availability of the various support systems involved in the use case.
+
 ###### Use-Case: 7. Browse and Shop
 * Priority: Must
 * Release: 1
@@ -45,6 +48,7 @@ storyboards, or sequence diagrams.
 * Flows: BF, A9, A10, A1, A12
 * Test: Select product, provide information, disconnect each system between
 * Points: 13
+
 
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
