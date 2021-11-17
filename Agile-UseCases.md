@@ -72,6 +72,8 @@ Input (5) -> Preparation (3) - > Development (4) -> System (3)      -> Live
 Scoped                | Prepared Analysed | Implemented      | Verified        
 ```
 
+Reading from left to right, you can see that slices have to be **identified and scoped** before they are **Input** to the team. In this figure the work-in-progress limit is five, and the customers, product owner, or requirements team that are the source of the requirements try to keep five use-case slices ready for implementation at all times.
+
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
 * [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
