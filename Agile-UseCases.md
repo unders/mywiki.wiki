@@ -28,7 +28,11 @@ storyboards, or sequence diagrams.
 The use case below is **“7. Browse and Shop”** from an online shopping application. Slices 1 and 2 of the use case are based on individual stories derived from the basic flow: **“Select and Buy 1 Product”** and **“Select and Buy 100 Products.”** Slice 3
 is based on multiple stories covering the availability of the various support systems involved in the use case.
 
+###### Use-Case
 **The essential properties** for a use case are its **name, state, and priority**. In this case the popular MoSCoW (Must, Should, Could, Would) prioritization scheme has been used. The use cases should also be **estimated**. Here a simple scheme of **assessing relative size and complexity** has been used.
+
+###### Use-Case Slice
+**The essential properties** for a use-case slice are: (1) a list of its stories; (2) references to the use case and the flows that define the stories; (3) references to the tests and test cases that will be used to verify its completion; and (4) an estimate of the work needed to implement and test the slice. In this example the stories are used to name the slice, and the references to the use case are implicit in the slices number and list of flows. The estimates have been added later after consultation with the team. These are the large numbers toward the bottom right of each sticky note.
 
 ###### Use-Case: 7. Browse and Shop
 * Priority: Must
