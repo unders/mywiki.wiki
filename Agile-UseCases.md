@@ -1,7 +1,7 @@
 ### Ivar Jacobson
 
 #####  Structure of a use-case narrative
-The What.
+###### The what.
 
 ###### Basic Flow -------------------------------------- Alternative flow
 ```
