@@ -59,6 +59,9 @@ The use cases and the use-case slices should also be ordered so that the most im
 * Points: 13
 
 
+##### Things to do
+Use-Case 2.0 breaks the work up into a number of **essential activities** that need to be done if the use cases are to provide real value to the team.
+
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
 * [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
