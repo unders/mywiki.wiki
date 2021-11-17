@@ -77,6 +77,9 @@ Reading from left to right, you can see that slices have to be **identified and 
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
 * [Use-Case 2.0 - 2011 - contains the Use case and slices tables](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
+* [books/use-case-modeling-2002](https://usecase.ivarjacobson.com/publications/books/use-case-modeling-2002)
+* [books/essence-software-engineering-2013](https://usecase.ivarjacobson.com/publications/books/essence-software-engineering-2013)
+* [use-case-20-essentialized](https://usecase.ivarjacobson.com/use-case-20-essentialized)
 
 
 #### Create Order
