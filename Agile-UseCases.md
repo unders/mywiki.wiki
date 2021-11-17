@@ -34,6 +34,9 @@ is based on multiple stories covering the availability of the various support sy
 ###### Use-Case Slice
 **The essential properties** for a use-case slice are: (1) a list of its stories; (2) references to the use case and the flows that define the stories; (3) references to the tests and test cases that will be used to verify its completion; and (4) an estimate of the work needed to implement and test the slice. In this example the stories are used to name the slice, and the references to the use case are implicit in the slices number and list of flows. The estimates have been added later after consultation with the team. These are the large numbers toward the bottom right of each sticky note.
 
+###### Ordering
+The use cases and the use-case slices should also be ordered so that the most important ones are addressed first.
+
 ###### Use-Case: 7. Browse and Shop
 * Priority: Must
 * Release: 1
