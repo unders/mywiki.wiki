@@ -24,6 +24,28 @@ the **use-case narratives**. It also captures any **systemwide requirements** th
 4. A **use-case realization** can be created to show how the system’s elements collaborate to perform a use case. Think of the **use-case realization** as providing the **“how”** to complement the **use-case narrative’s** **“what.”** Common ways of expressing **use-case realizations** include simple tables,
 storyboards, or sequence diagrams.
 
+##### Example
+###### Use-Case: 7. Browse and Shop
+* Priority: Must
+* Release: 1
+* Size: Very Large
+* Complexity: High
+
+###### Use-Case Slice: 7.1 Select and Buy one product
+* Flows: BF
+* Test: 1 product, default payment, valid details.
+* Points: 5
+
+###### Use-Case Slice: 7.2 Select and buy 100 products
+* Flows: BF
+* Test: 100 products, default payment, valid details.
+* Points: 5
+
+###### Use-Case Slice: 7.3 Support systems unavailable
+* Flows: BF, A9, A10, A1, A12
+* Test: Select product, provide information, disconnect each system between
+* Points: 13
+
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
 * [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
