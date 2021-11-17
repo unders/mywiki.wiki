@@ -19,7 +19,27 @@ Exception Course: Validation Error
 
 ```
 
+
 #### Ivar Jacobson
+
+######  Structure of a use-case narrative
+```
+Basic Flow                           Alternative flow
+1. insert card                       A1 invalid card          
+2. validate card                     A2 non-standard amount 
+3. select cash withdrawal            A3 receipt required
+4. select account                    A4 insufficient funds in ATM
+5. confirm availability of           A5 insufficient funds in account
+funds                                A6 would cause overdraft 
+6. return card                       A7 card stuck 
+7. dispense cash                     A8 cash left behind
+                                     etc.
+
+
+
+```
+
+###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
 * [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
 
