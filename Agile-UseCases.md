@@ -62,6 +62,8 @@ The use cases and the use-case slices should also be ordered so that the most im
 ##### Things to do
 Use-Case 2.0 breaks the work up into a number of **essential activities** that need to be done if the use cases are to provide real value to the team.
 
+The **Find Actors and Use Cases activity** produces a **use-case model** that identifies the use cases, which will be subsequently sliced. These **use-case slices** will then be prepared by describing the related stories in the use-case narrative and defining the test cases. The slice is analyzed to work out how the system elements will interact to perform the use case, then implemented and tested as a slice. Use-Case 2.0 can be considered a form of **test-driven development, as it creates the test cases for each slice upfront**. Finally, the whole system is tested to ensure that all the slices work together when combined.
+
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
 * [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
