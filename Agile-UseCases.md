@@ -64,6 +64,12 @@ Use-Case 2.0 breaks the work up into a number of **essential activities** that n
 
 The **Find Actors and Use Cases activity** produces a **use-case model** that identifies the use cases, which will be subsequently sliced. These **use-case slices** will then be prepared by describing the related stories in the use-case narrative and defining the test cases. The slice is analyzed to work out how the system elements will interact to perform the use case, then implemented and tested as a slice. Use-Case 2.0 can be considered a form of **test-driven development, as it creates the test cases for each slice upfront**. Finally, the whole system is tested to ensure that all the slices work together when combined.
 
+#### Use-case slices on a Kanban board
+```
+Input (5) ->  Preparation (3)    - >   Development (4)    ->   System (3)          -> Live
+              On-going | Done          On-going | Done         On-going | Done
+```
+
 ###### Links
 * [Use-Case 2.0 final rev3 - 2016](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2.0_final_rev3.pdf)
 * [Use-Case 2.0 - 2011](https://usecase.ivarjacobson.com/sites/default/files/field_iji_file/article/use-case_2_0_jan11.pdf)
