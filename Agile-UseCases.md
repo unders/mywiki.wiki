@@ -66,8 +66,10 @@ The **Find Actors and Use Cases activity** produces a **use-case model** that id
 
 #### Use-case slices on a Kanban board
 ```
-Input (5) -> Preparation (3) - > Development (4) -> System (3)     -> Live
+Input (5) -> Preparation (3) - > Development (4) -> System (3)      -> Live
              On-going | Done     On-going | Done    On-going | Done
+
+Scoped                | Prepared Analysed | Implemented      | Verified        
 ```
 
 ###### Links
