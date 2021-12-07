@@ -12,8 +12,12 @@
     2. Applying knowledge and understanding expressively comprises wisdom or, in other words, it is systematically useable knowledge and understanding.
 
 ### Glossary
-* Why - Varför
-* How - Hur
-* Knowledge - Kunskap, Vetande
-* Understanding - Förståelse, begripa 
-* Wisdom  -  Visdom, Klokhet, Vishet, Förnuft 
+* **Why** - Varför
+* **Who** - Vem
+* **What** - Vad
+* **Where** - Var
+* **When**  - när
+* **How** - Hur
+* **Knowledge** - Kunskap, Vetande
+* **Understanding** - Förståelse, begripa 
+* **Wisdom**  -  Visdom, Klokhet, Vishet, Förnuft 
