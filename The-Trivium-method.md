@@ -14,7 +14,7 @@
 * **Who** - Vem
 * **What** - Vad
 * **Where** - Var
-* **When**  - när
+* **When**  - När
 * **Why** - Varför
 * **How** - Hur
 * **Knowledge** - Kunskap, Vetande
