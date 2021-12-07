@@ -1,12 +1,12 @@
-1. General Grammar - Knowledge
+### General Grammar - Knowledge
     1. Answers the question of the **Who, What, Where, and the When** of a subject. 
     2. Discovering and ordering facts of reality comprises basic, systemic knowledge.
 
-2. Formal Logic - Understanding 
+### Formal Logic - Understanding 
     1. Answers the **Why** of a Subject. 
     2. Developing the faculty of reason in establishing valid [i.e., non-contradictory] relationships among facts is systematic understanding
 
-3. Classic Rhetoric - Wisdom
+### Classic Rhetoric - Wisdom
     1. Provides the **How** of a subject.
     2. Applying knowledge and understanding expressively comprises wisdom or, in other words, it is systematically useable knowledge and understanding.
 
