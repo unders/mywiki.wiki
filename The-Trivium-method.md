@@ -3,12 +3,12 @@
 > Discovering and ordering facts of reality comprises basic, systemic knowledge.
 
 ### 2. Formal Logic - Understanding 
-1. Answers the **Why** of a Subject. 
-2. Developing the faculty of reason in establishing valid [i.e., non-contradictory] relationships among facts is systematic understanding
+> Answers the **Why** of a Subject. 
+> Developing the faculty of reason in establishing valid [i.e., non-contradictory] relationships among facts is systematic understanding
 
 ### 3. Classic Rhetoric - Wisdom
-1. Provides the **How** of a subject.
-2. Applying knowledge and understanding expressively comprises wisdom or, in other words, it is systematically useable knowledge and understanding.
+> Provides the **How** of a subject.
+> Applying knowledge and understanding expressively comprises wisdom or, in other words, it is systematically useable knowledge and understanding.
 
 ### Glossary
 * **Who** - Vem
