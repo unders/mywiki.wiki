@@ -10,7 +10,7 @@
 * [dalatrahus](https://dalatrahus.se/projekt/villa-krabban-som-sutteranghus/)
 
 ### Hus Willa Nordic
-* [hus/a3547](https://willanordic.se/hus/a3547/)
+* [hus/a3547](https://willanordic.se/hus/a3547/), [willaedge on instagram.com](https://www.instagram.com/willaedge/)
 * [hus/a3380/](https://willanordic.se/hus/a3380/)
 
 ### Fjällstuga
