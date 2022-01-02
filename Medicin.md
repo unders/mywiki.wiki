@@ -10,6 +10,7 @@
 
 ## COVID Treatment
 * [treatment-protocol](https://vladimirzelenkomd.com/treatment-protocol/)
+* [early-covid-19-treatment-guidelines-a-practical-approach-to-home-based-care-for-healthy-families](https://worldcouncilforhealth.org/resources/early-covid-19-treatment-guidelines-a-practical-approach-to-home-based-care-for-healthy-families/)
 
 #### Low risk patients
 * Supportive care with fluids, fever control, and rest
