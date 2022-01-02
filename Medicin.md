@@ -4,7 +4,8 @@
 * [Food with zink](http://matkalkyl.se/naringsamnen61.php)
 * [c19zinc](https://c19zinc.com)
 
-### Quercetin 
+### Quercetin
+Quercetin drivs zinc into the cells to stop viral replication.
 * [c19quercetin](https://c19quercetin.com)
 
 ### Cold
