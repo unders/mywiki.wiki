@@ -44,3 +44,4 @@ Quercetin drivs zinc into the cells to stop viral replication.
 * [two-new-studies-show-quercetin-improves-covid-outcomes](https://flybynews.wordpress.com/2021/10/14/two-new-studies-show-quercetin-improves-covid-outcomes/)
 
 ![Early-Treatment-Essentials](https://worldcouncilforhealth.org/wp-content/uploads/2021/09/Early-Treatment-Essentials-1.png)
+![adult-dosaing-chart-scaled](https://worldcouncilforhealth.org/wp-content/uploads/2022/01/WCH-At-Home-Treatment-Guide_01-Jan-2022-adult-dosaing-chart-scaled.jpg)
