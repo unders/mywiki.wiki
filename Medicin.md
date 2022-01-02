@@ -1,3 +1,18 @@
+### COVID Prophylaxis
+* [prophylaxis-protocol](https://vladimirzelenkomd.com/prophylaxis-protocol/)
+
+### COVID Treatment
+* [treatment-protocol](https://vladimirzelenkomd.com/treatment-protocol/)
+
+#### Low risk patients
+* Supportive care with fluids, fever control, and rest
+* Elemental Zinc 50mg 1 time a day for 7 days
+* Vitamin C 1000mg 1 time a day for 7 days
+* Vitamin D3 5000iu 1 time a day for 7 days
+
+###### Optional over the counter options
+* Quercetin 500mg 2 times a day for 7 days or
+* Epigallocatechin-gallate (EGCG) 400mg 1 time a day for 7 days
 
 ### Zink
 * Zink inhibits viral replication [>> 1](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC7365891/).
