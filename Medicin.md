@@ -1,3 +1,5 @@
+[WCH-At-Home-Treatment-Guide_30](https://worldcouncilforhealth.org/wp-content/uploads/2021/09/WCH-At-Home-Treatment-Guide_30-Sept-2021.pdf)
+
 ## COVID Prophylaxis
 * [prophylaxis-protocol](https://vladimirzelenkomd.com/prophylaxis-protocol/)
 
