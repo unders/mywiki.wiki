@@ -2,7 +2,11 @@
 * [prophylaxis-protocol](https://vladimirzelenkomd.com/prophylaxis-protocol/)
 
 ### Protocol for Low and Moderate Risk Patients:
-Elemental Zinc 25mg 1 time a day Vitamin D3 5000iu 1 time a day Vitamin C 1000mg 1 time a day Quercetin 500mg 1 time a day until a safe and efficacious vaccine becomes available If Quercetin is unavailable, then use Epigallocatechin-gallate (EGCG) 400mg 1 time a day.
+* Elemental Zinc 25mg 1 time a day 
+* Vitamin D3 5000iu 1 time a day 
+* Vitamin C 1000mg 1 time a day 
+* Quercetin 500mg 1 time a day
+* If Quercetin is unavailable, then use Epigallocatechin-gallate (EGCG) 400mg 1 time a day.
 
 ## COVID Treatment
 * [treatment-protocol](https://vladimirzelenkomd.com/treatment-protocol/)
