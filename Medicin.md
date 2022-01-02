@@ -1,6 +1,7 @@
 
 ### Zink
-Zink inhibits viral replication [>> 1](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC7365891/).
+* Zink inhibits viral replication [>> 1](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC7365891/).
+* [Food with zink](http://matkalkyl.se/naringsamnen61.php)
 
 ### Cold
 * Ivermectin (IVM) + Zinc
