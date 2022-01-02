@@ -41,3 +41,5 @@ Quercetin drivs zinc into the cells to stop viral replication.
 * [Quercetin and Vitamin C: An Experimental, Synergistic Therapy for the Prevention and Treatment of SARS-CoV-2 Related Disease COVID-19](https://www.frontiersin.org/articles/10.3389/fimmu.2020.01451/full)
 * [Quercetin as an Antiviral Agent Inhibits Influenza A Virus IAV Entry](https://www.mdpi.com/1999-4915/8/1/6)
 * [two-new-studies-show-quercetin-improves-covid-outcomes](https://flybynews.wordpress.com/2021/10/14/two-new-studies-show-quercetin-improves-covid-outcomes/)
+
+![Early-Treatment-Essentials](https://worldcouncilforhealth.org/wp-content/uploads/2021/09/Early-Treatment-Essentials-1.png)
