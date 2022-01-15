@@ -1,0 +1,1 @@
+* [smart-working-mont-blanc](https://www.lemassifcourmayeur.com/en/offers/smart-working-mont-blanc/)
