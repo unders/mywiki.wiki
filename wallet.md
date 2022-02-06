@@ -1,3 +1,10 @@
+## Trezor Suite
+* [How to accept crypto donations effortlessly and securely using Trezor Suite](https://youtu.be/wxzYy6ICH1c)
+* [shop.trezor.io](https://shop.trezor.io)
+* [suite.trezor.io](https://suite.trezor.io)
+* [Bitcoin Playlist](https://youtube.com/playlist?list=PLBTp6wwfQk3hG9cZQWZjj35-pPlVtrfyo)
+
+## Other
 * [encpass.sh](https://github.com/unders/encpass.sh)
 * [how-to-properly-store-bitcoins-and-other-cryptocurrencies](https://medium.com/@nellsonx/how-to-properly-store-bitcoins-and-other-cryptocurrencies-14e0db1910d)
 
