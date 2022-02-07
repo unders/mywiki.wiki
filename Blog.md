@@ -11,3 +11,4 @@
 * [www.samharris.org](https://www.samharris.org)
 * [utteranc.es](https://utteranc.es)
 * [en.m.wikipedia](https://en.m.wikipedia.org/wiki/Rachel_Andrew)
+* [choice.npr.org - GDPR](https://choice.npr.org/index.html)
