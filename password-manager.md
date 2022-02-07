@@ -20,6 +20,10 @@
 ### spectre
 * [spectre.app](https://spectre.app)
 
+### OTP
+* [TOTP: Time-Based One-Time Password Algorithm](https://www.rfc-editor.org/rfc/rfc6238)
+* [HOTP: An HMAC-Based One-Time Password Algorithm](https://www.rfc-editor.org/rfc/rfc4226)
+
 ### Security
 * [Golang gtank/cryptopasta](https://github.com/gtank/cryptopasta)
 * [What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018](https://www.quora.com/What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018)
