@@ -8,3 +8,4 @@
 * [tt.omni.se](https://tt.omni.se/nygamla-atgarder-munskydd-och-halla-avstand/a/y4GVJE)
 * [graphics.reuters.com](https://graphics.reuters.com/world-coronavirus-tracker-and-maps/vaccination-rollout-and-access/)
 * [graphics.reuters.com](https://graphics.reuters.com/world-coronavirus-tracker-and-maps/countries-and-territories/gibraltar/)
+* [www.samharris.org](https://www.samharris.org)
