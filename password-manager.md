@@ -17,6 +17,9 @@
 * [Golang - argon2](https://godoc.org/golang.org/x/crypto/argon2)
 * [Argon2](https://en.wikipedia.org/wiki/Argon2)
 
+### spectre
+* [spectre.app](https://spectre.app)
+
 ### Security
 * [Golang gtank/cryptopasta](https://github.com/gtank/cryptopasta)
 * [What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018](https://www.quora.com/What-is-the-most-reliable-safe-and-efficient-password-hashing-algorithm-as-of-2018)
