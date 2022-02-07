@@ -9,3 +9,5 @@
 * [graphics.reuters.com](https://graphics.reuters.com/world-coronavirus-tracker-and-maps/vaccination-rollout-and-access/)
 * [graphics.reuters.com](https://graphics.reuters.com/world-coronavirus-tracker-and-maps/countries-and-territories/gibraltar/)
 * [www.samharris.org](https://www.samharris.org)
+* [utteranc.es](https://utteranc.es)
+* [en.m.wikipedia](https://en.m.wikipedia.org/wiki/Rachel_Andrew)
