@@ -24,6 +24,7 @@
 * [TOTP: Time-Based One-Time Password Algorithm](https://www.rfc-editor.org/rfc/rfc6238)
 * [HOTP: An HMAC-Based One-Time Password Algorithm](https://www.rfc-editor.org/rfc/rfc4226)
 * [GOTP - The Golang One-Time Password Library](https://github.com/xlzd/gotp)
+* [golang-2-factor-authentication](https://jrstupkadev.medium.com/golang-2-factor-authentication-ce39da4420dd)
 
 ### Security
 * [Golang gtank/cryptopasta](https://github.com/gtank/cryptopasta)
