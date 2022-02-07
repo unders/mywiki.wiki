@@ -13,3 +13,4 @@
 * [en.m.wikipedia](https://en.m.wikipedia.org/wiki/Rachel_Andrew)
 * [choice.npr.org - GDPR](https://choice.npr.org/index.html)
 * [www.nytimes.com](https://www.nytimes.com/interactive/2022/02/01/science/covid-deaths-united-states.html)
+* [seths.blog](https://seths.blog/2003/09/some_people_sti/?)
