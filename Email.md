@@ -6,6 +6,9 @@
 #### Tutorial
 * [explained from first principles](https://explained-from-first-principles.com/email/)
 
+### Providers
+* [12 Best Private and Secure Email Services for 2022](https://restoreprivacy.com/email/secure/)
+
 
 ### Your own Email server
 * [LukeSmithxyz/emailwiz](https://github.com/LukeSmithxyz/emailwiz)
