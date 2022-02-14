@@ -7,6 +7,7 @@
 * [explained from first principles](https://explained-from-first-principles.com/email/)
 
 ### Providers
+* [startmail](https://www.startmail.com/en/)
 * [12 Best Private and Secure Email Services for 2022](https://restoreprivacy.com/email/secure/)
 
 
