@@ -16,6 +16,7 @@
 ### Inredning
 * [kikut-alpin-lodge-st2-interior-1-p-1600](https://assets.website-files.com/5fb582ccfe2740082acdcc90/605b0ae35a68bb5ada45afe3_kikut-alpin-lodge-st2-interior-1-p-1600.jpeg)
 * [state-kopi](https://assets.website-files.com/5fb582ccfe2740d73fcdccaf/61b99fd34907337cf596b913_2304%20Hems%20KAL%203DEstate-kopi.jpg)
+* [badrum](https://assets.website-files.com/5fb582ccfe2740d73fcdccaf/602aed7ccb15dd78d830b5a7_kikut-alpin-lodge-bt1-interior-7.jpg)
 
 ### Fjällstuga
 * [Branäs](https://www.agenturfast.se/till-salu/beskrivning/CMFRITIDSHUS54ARK1H8AJHCEPV3)
