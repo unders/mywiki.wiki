@@ -50,4 +50,5 @@ Tänk på detta när du köper hus](http://www.aftonbladet.se/minekonomi/article
 ### Kaxås
 * [projektkaxas](https://projektkaxas.se/)
 * [kaxasbygden](http://www.kaxasbygden.se/)
+* [vill-du-flytta-till-kaxas](https://projektkaxas.se/vill-du-flytta-till-kaxas/)
 * [Kaxås intresseanmälan](https://docs.google.com/forms/d/e/1FAIpQLSd35-B5_-ffb_UNChPnauB7htp-ajG0CHo27kjyBr_hGUtgNQ/viewform)
