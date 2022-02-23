@@ -12,6 +12,7 @@
 ### Hus Willa Nordic
 * [hus/a3547](https://willanordic.se/hus/a3547/), [willaedge on instagram.com](https://www.instagram.com/willaedge/)
 * [hus/a3380/](https://willanordic.se/hus/a3380/)
+* [fiskarhedenvillan.se/ametisten](https://fiskarhedenvillan.se/valj-ditt-hus/husmodeller/ametisten/)
 
 ### Inredning
 * [kikut-alpin-lodge-st2-interior-1-p-1600](https://assets.website-files.com/5fb582ccfe2740082acdcc90/605b0ae35a68bb5ada45afe3_kikut-alpin-lodge-st2-interior-1-p-1600.jpeg)
