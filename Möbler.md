@@ -9,9 +9,11 @@ Att köpa
 * [lighting/pendants/projecteur-365-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/projecteur-365-pendant)
 * [floor_lamps/knit-wit-floor-lamp-medium-65-cm-black](https://www.artilleriet.se/sv/lighting/floor_lamps/knit-wit-floor-lamp-medium-65-cm-black#page=2)
 * [table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
+* [books/picture-book](https://www.artilleriet.se/sv/details/books/picture-book)
 
 ### Böcker
 * [Books](https://www.artilleriet.se/sv/details/books)
+* [books/living-in](https://www.artilleriet.se/sv/details/books/living-in)
 
 ### Blandat
 * [page-bookstand-oak](https://www.artilleriet.se/sv/details/decoration/page-bookstand-oak)
