@@ -14,7 +14,10 @@ Att köpa
 ### Tavlor
 * [details/art](https://www.artilleriet.se/sv/details/art)
 * [art/black-object-01-50x50-black-object-01-50-x-50](https://www.artilleriet.se/sv/details/art/black-object-01-50x50-black-object-01-50-x-50)
-* [art/the-art-of-fabric-print-4#page=2](https://www.artilleriet.se/sv/details/art/the-art-of-fabric-print-4#page=2)
+* [art/the-art-of-fabric-print-4](https://www.artilleriet.se/sv/details/art/the-art-of-fabric-print-4#page=2)
+* [print-no48-70x100cm-no-48-70-x-100](https://www.artilleriet.se/sv/details/art/print-no48-70x100cm-no-48-70-x-100#page=2)
+* [art/assemble-print-no74-50x70cm-assemble-no-74-50-x-70](https://www.artilleriet.se/sv/details/art/assemble-print-no74-50x70cm-assemble-no-74-50-x-70#page=2)
+* [art/paths-50x70-paths-50-x-70](https://www.artilleriet.se/sv/details/art/paths-50x70-paths-50-x-70#page=2)
 
 ### Böcker
 * [Books](https://www.artilleriet.se/sv/details/books)
