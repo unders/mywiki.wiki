@@ -13,6 +13,7 @@ Att köpa
 
 ### Tavlor
 * [details/art](https://www.artilleriet.se/sv/details/art)
+* [art/black-object-01-50x50-black-object-01-50-x-50](https://www.artilleriet.se/sv/details/art/black-object-01-50x50-black-object-01-50-x-50)
 
 ### Böcker
 * [Books](https://www.artilleriet.se/sv/details/books)
