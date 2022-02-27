@@ -11,6 +11,7 @@ Att köpa
 * [table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
 
 ### Blandat
+* [page-bookstand-oak](https://www.artilleriet.se/sv/details/decoration/page-bookstand-oak)
 * https://www.artilleriet.se/sv/furniture/storage/webbing-dressoir-black
 * https://www.artilleriet.se/sv/shop-all/furniture/sideboards/agnes-side-table-walnut
 * https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut
