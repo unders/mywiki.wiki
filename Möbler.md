@@ -37,3 +37,10 @@ Att köpa
 * https://www.artilleriet.se/sv/furniture/sofa_tables/n-st01-side-table-smoked-oakmarble
 * https://www.artilleriet.se/sv/furniture/armchairs/boomerang-hm2-lounge-chair-walnut-karakorum-003#page=2
 * https://www.artilleriet.se/sv/furniture/armchairs/n-lc01-armchair-n-lc01-armchair
+* https://www.artilleriet.se/sv/details/decoration/kiyo-wire-lace-paperholder#page=3
+* https://www.artilleriet.se/sv/details/decoration/offset-vase-big-dark-grey#page=2
+* https://www.artilleriet.se/sv/details/decoration/rabbit-snuffer#page=2
+* https://www.artilleriet.se/sv/details/decoration/monki-candle-holder-polished-brass#page=2
+* https://www.artilleriet.se/sv/details/decoration/wands-complot-candle-holder-ivory#page=2
+* https://www.artilleriet.se/sv/details/decoration/jazz-candleholder-black
+
