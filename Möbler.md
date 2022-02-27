@@ -5,6 +5,7 @@ Att köpa
 
 ### Lampor
 * [floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp)
+* [floor_lamps/projecteur-365-floor-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/projecteur-365-floor-lamp)
 
 ### Blandat
 * https://www.artilleriet.se/sv/furniture/storage/webbing-dressoir-black
