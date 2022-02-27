@@ -1,5 +1,6 @@
 Att köpa
 * [bokhylla: agnes-shelving-high-walnut](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
+* [sidbord: agnes-side-table-oak](https://www.artilleriet.se/sv/shop-all/furniture/sideboards/agnes-side-table-oak)
 
 ### Blandat
 * https://www.artilleriet.se/sv/furniture/storage/webbing-dressoir-black
