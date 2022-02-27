@@ -1,6 +1,7 @@
 Att köpa
 * [bokhylla:agnes-shelving-high-walnut](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
 * [sidbord: agnes-side-table-walnut](https://www.artilleriet.se/sv/shop-all/furniture/sideboards/agnes-side-table-walnut)
+* [Fotölj: boomerang-hm2-lounge-chair-walnut-duke-004](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-duke-004)
 
 ### Blandat
 * https://www.artilleriet.se/sv/furniture/storage/webbing-dressoir-black
