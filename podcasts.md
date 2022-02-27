@@ -1,3 +1,6 @@
+###Ipad Pro
+* [How to Make YouTube Videos on Your iPad ](https://youtu.be/gc92G0lMd2c)
+
 ## All In One
 * [iPad Pro — A new way to host your own podcast — Apple](https://www.youtube.com/watch?v=lStdWKDZuWI)
 * [Entire Youtube Studio Setup ON ONE DESK!](https://www.youtube.com/watch?v=WedG8LKO6ks)
