@@ -20,6 +20,7 @@ Att köpa
 * [art/assemble-print-no74-50x70cm-assemble-no-74-50-x-70](https://www.artilleriet.se/sv/details/art/assemble-print-no74-50x70cm-assemble-no-74-50-x-70#page=2)
 * [art/paths-50x70-paths-50-x-70](https://www.artilleriet.se/sv/details/art/paths-50x70-paths-50-x-70#page=2)
 * [art/rain-40-x-50-cm](https://www.artilleriet.se/sv/details/art/rain-40-x-50-cm#page=2)
+* [stationary/nouveau-pinboard-oyster-grey-large](https://www.artilleriet.se/sv/details/stationary/nouveau-pinboard-oyster-grey-large)
 
 ### Böcker
 * [Books](https://www.artilleriet.se/sv/details/books)
