@@ -8,6 +8,7 @@ Att köpa
 * [floor_lamps/projecteur-365-floor-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/projecteur-365-floor-lamp)
 * [lighting/pendants/projecteur-365-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/projecteur-365-pendant)
 * [floor_lamps/knit-wit-floor-lamp-medium-65-cm-black](https://www.artilleriet.se/sv/lighting/floor_lamps/knit-wit-floor-lamp-medium-65-cm-black#page=2)
+* [table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
 
 ### Blandat
 * https://www.artilleriet.se/sv/furniture/storage/webbing-dressoir-black
