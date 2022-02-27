@@ -11,6 +11,9 @@ Att köpa
 * [table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
 * [books/picture-book](https://www.artilleriet.se/sv/details/books/picture-book)
 
+### Tavlor
+* [details/art](https://www.artilleriet.se/sv/details/art)
+
 ### Böcker
 * [Books](https://www.artilleriet.se/sv/details/books)
 * [books/living-in](https://www.artilleriet.se/sv/details/books/living-in)
