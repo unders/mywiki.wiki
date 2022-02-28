@@ -7,6 +7,10 @@ Att köpa
 * [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/#content)
 * [byllan-laptopstoed-ebbarp-svart-vit](https://www.ikea.com/se/sv/p/byllan-laptopstoed-ebbarp-svart-vit-70403512/)
 
+
+### Kök
+* [coffee-cup-with-saucer-misty-greysmokey-blue](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
+
 ### Ytemöbler
 * [boenan-lounge-sofa-dark-grey-framelight](https://www.artilleriet.se/sv/shop-all/garden/outdoor_furniture/boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden-boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden_-_-boenan_-lounge_-sofa_-_-dark_-grey_-framelight_-grey_-sling)
 * [lounge-furniture/h55-lounge-chair](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
