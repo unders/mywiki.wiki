@@ -16,6 +16,9 @@ Att köpa
 ### Sovrum
 * [staende-kladhangare/](https://www.furniw.com/produkt/staende-kladhangare/)
 
+### Skohylla
+* [49663-kladhangare-med-skohylla-vintage-brun-svart](https://www.dealproffsen.se/klaedhaengare-klaedstaellningar/49663-kladhangare-med-skohylla-vintage-brun-svart.html)
+
 ### Lampor
 * [floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp)
 * [floor_lamps/projecteur-365-floor-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/projecteur-365-floor-lamp)
