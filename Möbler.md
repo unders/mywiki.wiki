@@ -19,6 +19,7 @@ Att köpa
 ### Skohylla
 * [49663-kladhangare-med-skohylla-vintage-brun-svart](https://www.dealproffsen.se/klaedhaengare-klaedstaellningar/49663-kladhangare-med-skohylla-vintage-brun-svart.html)
 * [nadja-skohylla-golv-oljad-ek-100cm](https://www.trosamobler.se/sv/artiklar/nadja-skohylla-golv-oljad-ek-100cm.html)
+* [49667-skohylla-med-sittbank-73x30x45-cm-vintage-brun-svart](https://www.dealproffsen.se/sittbaenkar/49667-skohylla-med-sittbank-73x30x45-cm-vintage-brun-svart.html)
 
 ### Lampor
 * [floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp)
