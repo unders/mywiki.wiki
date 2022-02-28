@@ -33,7 +33,9 @@ Att köpa
 * [floor_lamps/knit-wit-floor-lamp-medium-65-cm-black](https://www.artilleriet.se/sv/lighting/floor_lamps/knit-wit-floor-lamp-medium-65-cm-black#page=2)
 * [table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
 * [pendants/puritan-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
-* [books/picture-book](https://www.artilleriet.se/sv/details/books/picture-book)
+* [lighting/table_lamps/oyster-table-lamp](https://www.artilleriet.se/sv/shop-all/lighting/table_lamps/oyster-table-lamp)
+
+
 
 ### Tavlor
 * [details/art](https://www.artilleriet.se/sv/details/art)
@@ -48,6 +50,7 @@ Att köpa
 ### Böcker
 * [Books](https://www.artilleriet.se/sv/details/books)
 * [books/living-in](https://www.artilleriet.se/sv/details/books/living-in)
+* [books/picture-book](https://www.artilleriet.se/sv/details/books/picture-book)
 
 ### Blandat
 * [page-bookstand-oak](https://www.artilleriet.se/sv/details/decoration/page-bookstand-oak)
