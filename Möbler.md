@@ -13,6 +13,9 @@ Att köpa
 * [lounge-furniture/skanoer-lounge-table](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/skanoer-lounge-table)
 * [lounge-furniture/true-quilted-rolling-mat](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/true-quilted-rolling-mat)
 
+### Sovrum
+* [staende-kladhangare/](https://www.furniw.com/produkt/staende-kladhangare/)
+
 ### Lampor
 * [floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp)
 * [floor_lamps/projecteur-365-floor-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/projecteur-365-floor-lamp)
