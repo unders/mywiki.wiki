@@ -4,6 +4,7 @@ Att köpa
 * [Fotölj: boomerang-hm2-lounge-chair-walnut-duke-004](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-duke-004), [boomerang-hm2-lounge-chair-walnut-hallingdal-130](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-hallingdal-130)
 * [Tak: lighting/pendants/puritan-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
 * [Sidord: lighting/table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
+* [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/#content)
 
 ### Lampor
 * [floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp)
