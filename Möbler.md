@@ -8,6 +8,7 @@ Att köpa
 * [byllan-laptopstoed-ebbarp-svart-vit](https://www.ikea.com/se/sv/p/byllan-laptopstoed-ebbarp-svart-vit-70403512/)
 
 ### Ytemöbler
+* [boenan-lounge-sofa-dark-grey-framelight](https://www.artilleriet.se/sv/shop-all/garden/outdoor_furniture/boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden-boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden_-_-boenan_-lounge_-sofa_-_-dark_-grey_-framelight_-grey_-sling)
 
 ### Lampor
 * [floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp)
