@@ -7,6 +7,8 @@ Att köpa
 * [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/#content)
 * [byllan-laptopstoed-ebbarp-svart-vit](https://www.ikea.com/se/sv/p/byllan-laptopstoed-ebbarp-svart-vit-70403512/)
 
+### Ytemöbler
+
 ### Lampor
 * [floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp)
 * [floor_lamps/projecteur-365-floor-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/projecteur-365-floor-lamp)
