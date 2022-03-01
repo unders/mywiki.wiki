@@ -18,6 +18,7 @@ Att köpa
 * [lounge-furniture/true-quilted-rolling-mat](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/true-quilted-rolling-mat)
 * [utomhusforvaring/dynbox-yderup-b133xh64xd56-svart](https://jysk.se/utemobler/utomhusforvaring/dynbox-yderup-b133xh64xd56-svart)
 * [utomhusforvaring/combine-dynlada](https://www.nordiskagalleriet.se/cane-line/combine-dynlada)
+* [Blommor/ cane-line/combine-blomlada](https://www.nordiskagalleriet.se/cane-line/combine-blomlada)
 
 
 ### Sovrum
