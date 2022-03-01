@@ -1,3 +1,7 @@
+### Ultimate Webcam
+* [sony_ilme_fx3_fx3_cinema_camera](https://www.bhphotovideo.com/c/product/1624226-REG/sony_ilme_fx3_fx3_cinema_camera.html/DFF/d10-v21-t1-x1101432/SID/DFF)
+* [Canon vs. Sony Cameras - Why I Switched](https://www.youtube.com/watch?v=jK0yZWOGV1w)
+
 ### Ipad Pro
 * [How to Make YouTube Videos on Your iPad ](https://youtu.be/gc92G0lMd2c)
 
