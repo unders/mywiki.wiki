@@ -11,11 +11,14 @@ Att köpa
 ### Kök
 * [coffee-cup-with-saucer-misty-greysmokey-blue](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
 
-### Ytemöbler
+### Utemöbler
 * [boenan-lounge-sofa-dark-grey-framelight](https://www.artilleriet.se/sv/shop-all/garden/outdoor_furniture/boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden-boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden_-_-boenan_-lounge_-sofa_-_-dark_-grey_-framelight_-grey_-sling)
 * [lounge-furniture/h55-lounge-chair](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
 * [lounge-furniture/skanoer-lounge-table](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/skanoer-lounge-table)
 * [lounge-furniture/true-quilted-rolling-mat](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/true-quilted-rolling-mat)
+* [utomhusforvaring/dynbox-yderup-b133xh64xd56-svart](https://jysk.se/utemobler/utomhusforvaring/dynbox-yderup-b133xh64xd56-svart)
+* [utomhusforvaring/combine-dynlada](https://www.nordiskagalleriet.se/cane-line/combine-dynlada)
+
 
 ### Sovrum
 * [staende-kladhangare/](https://www.furniw.com/produkt/staende-kladhangare/)
