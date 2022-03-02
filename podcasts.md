@@ -16,6 +16,7 @@
 
 #### Sound
 * [wave-mic-arm](https://www.elgato.com/en/wave-mic-arm)
+* [Indoor Boom Microphones: Oktava MK-012, RODE NT5, Audio Technica AT4053b](https://youtu.be/iLOp-_oIzeg)
 * [The Best Shotgun Mic For YouTube & Streaming? Sennheiser MKH 50](https://youtu.be/Sn3xhTuLqmw)
 * [Mic - Sennheiser Pro Audio MKH416](https://www.amazon.com/gp/product/B00030679K)
 * [wave-xlr](https://www.elgato.com/en/wave-xlr)
