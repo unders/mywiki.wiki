@@ -15,6 +15,7 @@
 * [opalcamera](https://opalcamera.com)
 
 #### Sound
+* [microphones/lavalier-wearable/lavalier-ii](https://rode.com/microphones/lavalier-wearable/lavalier-ii)
 * [wave-mic-arm](https://www.elgato.com/en/wave-mic-arm)
 * [Indoor Boom Microphones: Oktava MK-012, RODE NT5, Audio Technica AT4053b](https://youtu.be/iLOp-_oIzeg)
 * [The Best Shotgun Mic For YouTube & Streaming? Sennheiser MKH 50](https://youtu.be/Sn3xhTuLqmw)
