@@ -8,7 +8,7 @@
 * [skoforvaring-organizer-vintage-brun-svart](https://www.dealproffsen.se/skofoervaring/50236-skoskap-3-fack-60-x-30-x-130-cm-skoforvaring-organizer-vintage-brun-svart.html)
 
 ### Sovrum
-* [staende-kladhangare](https://www.furniw.com/produkt/staende-kladhangare/)
+* [staende-kladhangare: 2099 kr](https://www.furniw.com/produkt/staende-kladhangare/)
 
 ### Kök
 * [coffee-cup-with-saucer-misty-greysmokey-blue](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
