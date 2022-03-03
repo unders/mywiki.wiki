@@ -7,7 +7,7 @@
 ## Hall
 
 ## Kök
-
+* [coffee-cup-with-saucer-misty-greysmokey-blue](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
 
 ## Vardagsrum
 * [bokhylla:agnes-shelving-high-walnut](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
@@ -27,7 +27,7 @@
 
 
 ### Kök
-* [coffee-cup-with-saucer-misty-greysmokey-blue](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
+
 
 ### Utemöbler
 * [boenan-lounge-sofa-dark-grey-framelight](https://www.artilleriet.se/sv/shop-all/garden/outdoor_furniture/boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden-boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden_-_-boenan_-lounge_-sofa_-_-dark_-grey_-framelight_-grey_-sling)
