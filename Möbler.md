@@ -6,6 +6,8 @@
 
 ## Hall
 
+## Kök
+
 
 ## Vardagsrum
 * [bokhylla:agnes-shelving-high-walnut](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
