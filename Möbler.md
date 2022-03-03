@@ -42,10 +42,7 @@
 ### Sovrum
 xxx
 
-### Skohylla
-* [49663-kladhangare-med-skohylla-vintage-brun-svart](https://www.dealproffsen.se/klaedhaengare-klaedstaellningar/49663-kladhangare-med-skohylla-vintage-brun-svart.html)
-* [49667-skohylla-med-sittbank-73x30x45-cm-vintage-brun-svart](https://www.dealproffsen.se/sittbaenkar/49667-skohylla-med-sittbank-73x30x45-cm-vintage-brun-svart.html)
-* [49668-skohylla-med-skinn-sittbank-skinn-dyna-industriellstil-80x48x30](https://www.dealproffsen.se/sittbaenkar/49668-skohylla-med-skinn-sittbank-skinn-dyna-industriellstil-80x48x30-cm.html)
+
 
 ### Lampor
 * [floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp](https://www.artilleriet.se/sv/lighting/floor_lamps/lantern-floor-lamp-lantern_-floor_-lamp)
@@ -91,3 +88,8 @@ xxx
 * https://www.artilleriet.se/sv/details/decoration/wands-complot-candle-holder-ivory#page=2
 * https://www.artilleriet.se/sv/details/decoration/jazz-candleholder-black
 
+
+### Skohylla
+* [49663-kladhangare-med-skohylla-vintage-brun-svart](https://www.dealproffsen.se/klaedhaengare-klaedstaellningar/49663-kladhangare-med-skohylla-vintage-brun-svart.html)
+* [49667-skohylla-med-sittbank-73x30x45-cm-vintage-brun-svart](https://www.dealproffsen.se/sittbaenkar/49667-skohylla-med-sittbank-73x30x45-cm-vintage-brun-svart.html)
+* [49668-skohylla-med-skinn-sittbank-skinn-dyna-industriellstil-80x48x30](https://www.dealproffsen.se/sittbaenkar/49668-skohylla-med-skinn-sittbank-skinn-dyna-industriellstil-80x48x30-cm.html)
