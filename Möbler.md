@@ -1,30 +1,33 @@
-## Balkong
+## Köpa
+### Balkong
 
-## Sovrum
+### Sovrum
 
-## Hall
+### Hall
 
-## Kök
+### Kök
 * [coffee-cup-with-saucer-misty-greysmokey-blue](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
 
-## Vardagsrum
+### Vardagsrum
 * [bokhylla:agnes-shelving-high-walnut](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
 * [sidbord: agnes-side-table-walnut](https://www.artilleriet.se/sv/shop-all/furniture/sideboards/agnes-side-table-walnut)
 * [boomerang-hm2-lounge-chair-walnut-hallingdal-130](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-hallingdal-130)
 * [Taklampa: lighting/pendants/puritan-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
 * [Sidordlampa: lighting/table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
 
-## Dator
+### Dator
 * [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/)
 * [byllan-laptopstoed-ebbarp-svart-vit](https://www.ikea.com/se/sv/p/byllan-laptopstoed-ebbarp-svart-vit-70403512/)
 
 
 
+***
 
 
 
 
-#### Intressant
+
+## Intressant
 
 
 ### Utemöbler
