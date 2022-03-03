@@ -1,6 +1,6 @@
 ### Balkong
-* [skanoer-side-table-skargaarden-skanoer-side-table](https://www.artilleriet.se/sv/skanoer-side-table-skargaarden-skanoer-side-table)
-* [lounge-furniture/h55-lounge-chair](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
+* [skargaarden-skanoer-side-table: 7 900 SEK](https://www.artilleriet.se/sv/skanoer-side-table-skargaarden-skanoer-side-table)
+* [lounge-chair](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
 
 ### Hall
 * [sittbank-med-skoforvaring-104-x-30-x-48-cm-brun](https://www.dealproffsen.se/sittbaenkar/49899-sittbank-med-skoforvaring-104-x-30-x-48-cm-brun.html)
