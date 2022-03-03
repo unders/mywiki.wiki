@@ -14,11 +14,11 @@
 * [coffee-cup-with-saucer-misty-greysmokey-blue: 330 SEK](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
 
 ### Vardagsrum
-* [bokhylla:agnes-shelving-high-walnut](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
-* [sidbord: agnes-side-table-walnut](https://www.artilleriet.se/sv/shop-all/furniture/sideboards/agnes-side-table-walnut)
-* [boomerang-hm2-lounge-chair-walnut-hallingdal-130](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-hallingdal-130)
-* [Taklampa: lighting/pendants/puritan-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
-* [Sidordlampa: lighting/table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
+* [bokhylla:agnes-shelving-high-walnut: 14 520 SEK](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
+* [sidbord: agnes-side-table-walnut:  4 760 SEK](https://www.artilleriet.se/sv/shop-all/furniture/sideboards/agnes-side-table-walnut)
+* [boomerang-hm2-lounge-chair-walnut-hallingdal-130: 33 090 SEK](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-hallingdal-130)
+* [Taklampa: puritan-pendant: 4 200 SEK](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
+* [Sidordlampa: puritan-table-lamp: 4 600 SEK](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
 
 ### Dator
 * [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/)
