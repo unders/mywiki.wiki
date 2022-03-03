@@ -5,6 +5,7 @@
 
 
 ### Sovrum
+* [staende-kladhangare](https://www.furniw.com/produkt/staende-kladhangare/)
 
 ### Hall
 
@@ -37,7 +38,7 @@
 
 
 ### Sovrum
-* [staende-kladhangare/](https://www.furniw.com/produkt/staende-kladhangare/)
+xxx
 
 ### Skohylla
 * [49663-kladhangare-med-skohylla-vintage-brun-svart](https://www.dealproffsen.se/klaedhaengare-klaedstaellningar/49663-kladhangare-med-skohylla-vintage-brun-svart.html)
