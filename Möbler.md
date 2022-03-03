@@ -7,7 +7,7 @@
 ## Hall
 * [bokhylla:agnes-shelving-high-walnut](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
 * [sidbord: agnes-side-table-walnut](https://www.artilleriet.se/sv/shop-all/furniture/sideboards/agnes-side-table-walnut)
-* [Fotölj: boomerang-hm2-lounge-chair-walnut-duke-004](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-duke-004), [boomerang-hm2-lounge-chair-walnut-hallingdal-130](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-hallingdal-130)
+* [boomerang-hm2-lounge-chair-walnut-hallingdal-130](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-hallingdal-130)
 
 ## Vardagsrum
 * [Taklampa: lighting/pendants/puritan-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
