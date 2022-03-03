@@ -8,6 +8,7 @@
 * [staende-kladhangare](https://www.furniw.com/produkt/staende-kladhangare/)
 
 ### Hall
+* [sittbank-med-skoforvaring-104-x-30-x-48-cm-brun](https://www.dealproffsen.se/sittbaenkar/49899-sittbank-med-skoforvaring-104-x-30-x-48-cm-brun.html)
 * [nadja-skohylla-golv-oljad-ek-100cm](https://www.trosamobler.se/sv/artiklar/nadja-skohylla-golv-oljad-ek-100cm.html)
 * [skoforvaring-organizer-vintage-brun-svart](https://www.dealproffsen.se/skofoervaring/50236-skoskap-3-fack-60-x-30-x-130-cm-skoforvaring-organizer-vintage-brun-svart.html)
 
