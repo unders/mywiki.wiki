@@ -1,5 +1,3 @@
-# Köpa
-
 ## Balkong
 
 ## Sovrum
@@ -26,7 +24,7 @@
 
 
 
-### Kök
+#### Intressant
 
 
 ### Utemöbler
