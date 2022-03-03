@@ -1,4 +1,6 @@
 ### Balkong
+* [lounge-furniture/skanoer-lounge-table](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/skanoer-lounge-table)
+* [lounge-furniture/h55-lounge-chair](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
 
 ### Sovrum
 
@@ -26,8 +28,8 @@
 
 ### Utemöbler
 * [boenan-lounge-sofa-dark-grey-framelight](https://www.artilleriet.se/sv/shop-all/garden/outdoor_furniture/boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden-boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden_-_-boenan_-lounge_-sofa_-_-dark_-grey_-framelight_-grey_-sling)
-* [lounge-furniture/h55-lounge-chair](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
-* [lounge-furniture/skanoer-lounge-table](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/skanoer-lounge-table)
+
+
 * [lounge-furniture/true-quilted-rolling-mat](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/true-quilted-rolling-mat)
 * [utomhusforvaring/dynbox-yderup-b133xh64xd56-svart](https://jysk.se/utemobler/utomhusforvaring/dynbox-yderup-b133xh64xd56-svart)
 * [utomhusforvaring/combine-dynlada](https://www.nordiskagalleriet.se/cane-line/combine-dynlada)
