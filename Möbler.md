@@ -9,6 +9,7 @@
 
 ### Sovrum
 * [staende-kladhangare: 2099 kr](https://www.furniw.com/produkt/staende-kladhangare/)
+* [bokhylla:agnes-shelving-high-walnut: 14 520 SEK](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
 
 ### Kök
 * [coffee-cup-with-saucer-misty-greysmokey-blue: 330 SEK](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
