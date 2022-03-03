@@ -1,6 +1,8 @@
 ### Balkong
-* [lounge-furniture/skanoer-lounge-table](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/skanoer-lounge-table)
+* [skanoer-side-table-skargaarden-skanoer-side-table](https://www.artilleriet.se/sv/skanoer-side-table-skargaarden-skanoer-side-table)
 * [lounge-furniture/h55-lounge-chair](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
+
+
 
 ### Sovrum
 
