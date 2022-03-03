@@ -1,4 +1,3 @@
-Köpa
 ### Balkong
 
 ### Sovrum
@@ -23,11 +22,6 @@ Köpa
 
 ***
 
-
-
-
-
-## Intressant
 
 
 ### Utemöbler
