@@ -3,9 +3,9 @@
 * [lounge-chair: 5 000 SEK](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
 
 ### Hall
-* [sittbank-med-skoforvaring-104-x-30-x-48-cm-brun](https://www.dealproffsen.se/sittbaenkar/49899-sittbank-med-skoforvaring-104-x-30-x-48-cm-brun.html)
-* [nadja-skohylla-golv-oljad-ek-100cm](https://www.trosamobler.se/sv/artiklar/nadja-skohylla-golv-oljad-ek-100cm.html)
-* [skoforvaring-organizer-vintage-brun-svart](https://www.dealproffsen.se/skofoervaring/50236-skoskap-3-fack-60-x-30-x-130-cm-skoforvaring-organizer-vintage-brun-svart.html)
+* [sittbank-med-skoforvaring-104-x-30-x-48-cm-brun: 1 099,00 kr](https://www.dealproffsen.se/sittbaenkar/49899-sittbank-med-skoforvaring-104-x-30-x-48-cm-brun.html)
+* [nadja-skohylla-golv-oljad-ek-100cm: 2860 kr](https://www.trosamobler.se/sv/artiklar/nadja-skohylla-golv-oljad-ek-100cm.html)
+* [skoforvaring-organizer-vintage-brun-svart: 1 549,00 kr](https://www.dealproffsen.se/skofoervaring/50236-skoskap-3-fack-60-x-30-x-130-cm-skoforvaring-organizer-vintage-brun-svart.html)
 
 ### Sovrum
 * [staende-kladhangare: 2099 kr](https://www.furniw.com/produkt/staende-kladhangare/)
