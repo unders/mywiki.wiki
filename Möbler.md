@@ -25,6 +25,10 @@
 * [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/)
 * [byllan-laptopstoed-ebbarp-svart-vit](https://www.ikea.com/se/sv/p/byllan-laptopstoed-ebbarp-svart-vit-70403512/)
 
+### Kontor
+* [skadis-pegboard-white](https://www.ikea.com/gb/en/p/skadis-pegboard-white-50320805/)
+* [langfjaell-office-chair-gunnared-dark-grey-black](https://www.ikea.com/gb/en/p/langfjaell-office-chair-gunnared-dark-grey-black-s99177641/)
+
 
 
 ***
