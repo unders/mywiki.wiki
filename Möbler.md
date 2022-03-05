@@ -15,7 +15,8 @@
 
 ### Kök
 * [coffee-cup-with-saucer-misty-greysmokey-blue: 330 SEK](https://www.artilleriet.se/sv/shop-all/the_kitchen/tableware/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
-* [the_kitchen/appliances/easy-scramble-palet: 100 SEK](https://www.artilleriet.se/sv/shop-all/the_kitchen/appliances/easy-scramble-palet)
+* [the_kitchen/easy-scramble-palet: 100 SEK](https://www.artilleriet.se/sv/shop-all/the_kitchen/appliances/easy-scramble-palet)
+* [the_kitchen/plisse-electric-kettle-grey: 1 100 SEK](https://www.artilleriet.se/sv/shop-all/the_kitchen/appliances/plisse-electric-kettle-grey)
 
 ### Vardagsrum
 * [bokhylla:agnes-shelving-high-walnut: 14 520 SEK](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
