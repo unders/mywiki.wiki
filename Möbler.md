@@ -1,6 +1,7 @@
 ### Balkong
 * [skargaarden-skanoer-side-table: 7 900 SEK](https://www.artilleriet.se/sv/skanoer-side-table-skargaarden-skanoer-side-table)
 * [lounge-chair: 5 000 SEK](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
+* [Balkongskydd-efter-dina-matt](https://www.hornbach.se/shop/Balkongskydd-efter-dina-matt/10394798/artikel-detaljer.html)
 
 ### Hall
 * [sittbank-med-skoforvaring-104-x-30-x-48-cm-brun: 1 099,00 kr](https://www.dealproffsen.se/sittbaenkar/49899-sittbank-med-skoforvaring-104-x-30-x-48-cm-brun.html)
