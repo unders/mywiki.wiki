@@ -1,3 +1,6 @@
+### In ear headphonse
+* [Amazon Basics 3.5mm Male to Female Stereo Audio Extension Adapter Cable - 6 Feet](https://www.amazon.com/AmazonBasics-3-5mm-Female-Stereo-Audio/dp/B01CNAUYBY/ref=as_li_ss_tl?crid=NH0WB0RPA7UG&cv_ct_cx=audio+extension+cable&dchild=1&keywords=audio+extension+cable&pd_rd_i=B01CNAV2YW&pd_rd_r=7936e59d-d403-474f-b718-c172641fdc37&pd_rd_w=WpY6k&pd_rd_wg=9s8Lo&pf_rd_p=c8578112-5367-4af9-b0d7-8ea3833d7167&pf_rd_r=BN6CBGBYRYTAB8WMFRTV&qid=1587821910&sprefix=audio+ex,aps,211&sr=1-1-f5ebfd8e-82c1-4b4e-97d5-2aa47aa18b69&th=1&linkCode=sl1&tag=livestreamingpros-20&linkId=f88e7baaa0c7f6ceed9d603459a8df1c&language=en_US) 
+
 ### Ultimate Webcam
 * [sony_ilme_fx3_fx3_cinema_camera](https://www.bhphotovideo.com/c/product/1624226-REG/sony_ilme_fx3_fx3_cinema_camera.html/DFF/d10-v21-t1-x1101432/SID/DFF)
 * [Canon vs. Sony Cameras - Why I Switched](https://www.youtube.com/watch?v=jK0yZWOGV1w)
