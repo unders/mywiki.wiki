@@ -1,4 +1,5 @@
 ### In ear headphonse
+* [MEE audio M6 Sweatproof Sports Wired In-Ear Headphones - Corded Earphones Earbuds with 3.5mm Plug and Memory Wire Earhooks (Clear)](https://www.amazon.com/gp/product/B0038W0K2U/ref=as_li_ss_tl?ie=UTF8&psc=1&linkCode=sl1&tag=livestreamingpros-20&linkId=6c4882fbf86094ebc5081341ba0d1986&language=en_US)
 * [Amazon Basics 3.5mm Male to Female Stereo Audio Extension Adapter Cable - 6 Feet](https://www.amazon.com/AmazonBasics-3-5mm-Female-Stereo-Audio/dp/B01CNAUYBY/ref=as_li_ss_tl?crid=NH0WB0RPA7UG&cv_ct_cx=audio+extension+cable&dchild=1&keywords=audio+extension+cable&pd_rd_i=B01CNAV2YW&pd_rd_r=7936e59d-d403-474f-b718-c172641fdc37&pd_rd_w=WpY6k&pd_rd_wg=9s8Lo&pf_rd_p=c8578112-5367-4af9-b0d7-8ea3833d7167&pf_rd_r=BN6CBGBYRYTAB8WMFRTV&qid=1587821910&sprefix=audio+ex,aps,211&sr=1-1-f5ebfd8e-82c1-4b4e-97d5-2aa47aa18b69&th=1&linkCode=sl1&tag=livestreamingpros-20&linkId=f88e7baaa0c7f6ceed9d603459a8df1c&language=en_US) 
 
 ### Ultimate Webcam
