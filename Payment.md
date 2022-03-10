@@ -1,6 +1,6 @@
 ### Financial Services
 * [Stripe Treasury](https://stripe.com/treasury)
-* [Stripe Issuing](https://stripe.com/en-gb-se/issuing)
+* [Stripe Issuing - Instantly create your own virtual and physical card](https://stripe.com/en-gb-se/issuing)
 * [Identity (Comming soon)](https://stripe.com/en-gb-se/identity)
 
 ### Other
