@@ -1,7 +1,7 @@
 ### Financial Services
 * [Stripe Treasury](https://stripe.com/treasury)
 * [Stripe Issuing](https://stripe.com/en-gb-se/issuing)
-* [Identity](https://stripe.com/en-gb-se/identity)
+* [Identity (Comming soon)](https://stripe.com/en-gb-se/identity)
 
 ### Other
 
