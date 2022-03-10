@@ -1,3 +1,10 @@
+### Financial Services
+* [Stripe Treasury](https://stripe.com/treasury)
+* [Stripe Issuing](https://stripe.com/en-gb-se/issuing)
+* [Identity](https://stripe.com/en-gb-se/identity)
+
+### Other
+
 * [Combine: get paid faster with Stripe + Heroku](http://www.maxmasnick.com/2012/08/10/combine/)
 * [braintree-payments-platform-launches-across-europe-and-canada](http://techcrunch.com/2012/08/29/braintree-payments-platform-launches-across-europe-and-canada/)
 * [payment-gateway-integration-options-startups-sweden](http://blog.chargebee.com/payment-gateway-integration-options-startups-sweden/)
