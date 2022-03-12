@@ -2,7 +2,7 @@
 - 1 [INGKA: Dynamic Web](https://uth.ingka.com/building/dynamic-web/)
 - 1.1 [Install Fastly CLI](https://developer.fastly.com/reference/cli/)
 - 1.2 Run command: `fastly configure`; updates file: `~/Library/Application\ Support/fastly/config.toml`
-- 1.3
+- 1.3 Install an new Node Version
 
 
 ### Edge
