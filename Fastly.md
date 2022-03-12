@@ -14,6 +14,7 @@
 * [manage services/all](https://manage.fastly.com/services/all)
 * [Github: dynamic-framework-js-examples](https://github.com/ingka-group-digital/dynamic-framework-js-examples)
 * [Fastly examples](https://developer.fastly.com/solutions/examples/)
+* [learning/integrations/orchestration/](https://developer.fastly.com/learning/integrations/orchestration/)
 
 ### JavaScript
 * [learning/compute/javascript](https://developer.fastly.com/learning/compute/javascript/)
