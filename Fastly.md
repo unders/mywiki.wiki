@@ -17,6 +17,8 @@
 
 ### JavaScript
 * [learning/compute/javascript](https://developer.fastly.com/learning/compute/javascript/)
+* [fastly/compute-starter-kit-javascript-default](https://github.com/fastly/compute-starter-kit-javascript-default)
+* [compute-starter-kit-javascript-empty](https://github.com/fastly/compute-starter-kit-javascript-empty)
 
 ### Sveltekit
 * [kit.svelte.dev/docs/introduction](https://kit.svelte.dev/docs/introduction)
