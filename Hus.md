@@ -1,3 +1,10 @@
+### Hus att köpa; planlösning
+* [arkitekthus.se/objekt/ah002/](https://www.arkitekthus.se/objekt/ah002/)
+* [hus/a3547](https://willanordic.se/hus/a3547/), [willaedge on instagram.com](https://www.instagram.com/willaedge/)
+* [hus/a3380/](https://willanordic.se/hus/a3380/)
+* [fiskarhedenvillan.se/ametisten](https://fiskarhedenvillan.se/valj-ditt-hus/husmodeller/ametisten/)
+
+
 ### Idre
 * [Northpark.se](https://northpark.se)
 * [northpark kampanj](https://kampanj.nyheter365.se/northpark/?p=416)
@@ -8,11 +15,6 @@
 * [honka.com - timmerhus/tuuma-40-1a-sv-se/](https://honka.com/se/sv/timmerhus/tuuma-40-1a-sv-se/)
 * [stilscandinavia](https://www.stilscandinavia.com/)
 * [dalatrahus](https://dalatrahus.se/projekt/villa-krabban-som-sutteranghus/)
-
-### Hus Willa Nordic
-* [hus/a3547](https://willanordic.se/hus/a3547/), [willaedge on instagram.com](https://www.instagram.com/willaedge/)
-* [hus/a3380/](https://willanordic.se/hus/a3380/)
-* [fiskarhedenvillan.se/ametisten](https://fiskarhedenvillan.se/valj-ditt-hus/husmodeller/ametisten/)
 
 ### Inredning
 * [kikut-alpin-lodge-st2-interior-1-p-1600](https://assets.website-files.com/5fb582ccfe2740082acdcc90/605b0ae35a68bb5ada45afe3_kikut-alpin-lodge-st2-interior-1-p-1600.jpeg)
