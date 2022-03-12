@@ -9,6 +9,7 @@
 * [skoforvaring-organizer-vintage-brun-svart: 1 549,00 kr](https://www.dealproffsen.se/skofoervaring/50236-skoskap-3-fack-60-x-30-x-130-cm-skoforvaring-organizer-vintage-brun-svart.html)
 
 ### Sovrum
+* [agnes-hall-stand-walnut-agnes-hall-stand-walnut: 20 200 SEK](https://www.artilleriet.se/sv/agnes-hall-stand-walnut-agnes-hall-stand-walnut)
 * [staende-kladhangare: 2099 kr](https://www.furniw.com/produkt/staende-kladhangare/)
 * [bokhylla:agnes-shelving-high-walnut: 14 520 SEK](https://www.artilleriet.se/sv/furniture/storage/agnes-shelving-high-walnut)
 * [lighting/rice-paper-shade-50-cm: 269 SEK](https://www.artilleriet.se/sv/shop-all/lighting/pendants/rice-paper-shade-50-cm)
@@ -67,6 +68,7 @@ xxx
 * [pendants/puritan-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
 * [lighting/table_lamps/oyster-table-lamp](https://www.artilleriet.se/sv/shop-all/lighting/table_lamps/oyster-table-lamp)
 * [floor_lamps/unbound-floor-lamp-120-skin](https://www.artilleriet.se/sv/shop-all/lighting/floor_lamps/unbound-floor-lamp-120-skin)
+* [floor_lamps/daphine-floor-lamp-black](https://www.artilleriet.se/sv/shop-all/lighting/floor_lamps/daphine-floor-lamp-black)
 
 
 
