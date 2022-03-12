@@ -1,5 +1,7 @@
 ### Edge
+* [INGKA: Dynamic Web](https://uth.ingka.com/building/dynamic-web/)
 * [manage services/all](https://manage.fastly.com/services/all)
+* [Github: dynamic-framework-js-examples](https://github.com/ingka-group-digital/dynamic-framework-js-examples)
 
 ### OLD
 * [Fastly overview](http://www.cdnplanet.com/cdns/fastly/)
