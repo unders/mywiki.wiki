@@ -3,6 +3,7 @@
 - 1.1 [Install Fastly CLI](https://developer.fastly.com/reference/cli/)
 - 1.2 Run command: `fastly configure`; updates file: `~/Library/Application\ Support/fastly/config.toml`
 - 1.3 Install an new Node Version
+- 1.4 [Create a code and push to Github](https://github.com/ingka-group-digital/fs-fastly-spike)
 
 
 ### Edge
