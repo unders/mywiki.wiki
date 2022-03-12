@@ -66,6 +66,7 @@ xxx
 * [table_lamps/puritan-table-lamp](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
 * [pendants/puritan-pendant](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
 * [lighting/table_lamps/oyster-table-lamp](https://www.artilleriet.se/sv/shop-all/lighting/table_lamps/oyster-table-lamp)
+* [floor_lamps/unbound-floor-lamp-120-skin](https://www.artilleriet.se/sv/shop-all/lighting/floor_lamps/unbound-floor-lamp-120-skin)
 
 
 
