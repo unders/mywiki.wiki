@@ -4,6 +4,7 @@
 ### Edge
 * [Fastly Compute@Edge references](https://developer.fastly.com/reference/compute/)
 * [Learn to build on the Fastly platform](https://developer.fastly.com/learning/)
+* [edge-cloud-network/serverless](https://www.fastly.com/edge-cloud-network/serverless)
 * [Dynamic+Live+Origins+2.0](https://confluence.build.ingka.ikea.com/pages/viewpage.action?spaceKey=CMPWEB&title=Dynamic+Live+Origins+2.0)
 * [INGKA: Dynamic Web](https://uth.ingka.com/building/dynamic-web/)
 * [manage services/all](https://manage.fastly.com/services/all)
