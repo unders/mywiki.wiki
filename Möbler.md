@@ -27,6 +27,7 @@
 * [Sidordlampa: puritan-table-lamp: 4 600 SEK](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
 * [old-cracked-stone-wall-tapet](https://www.photowall.se/old-cracked-stone-wall-tapet)
 * [n-ss01-shelf-smoked-oak-n-ss01-shelf-smoked-oak: 44 140 SEK](https://www.artilleriet.se/sv/n-ss01-shelf-smoked-oak-n-ss01-shelf-smoked-oak)
+* [sideboards/accent-table-green-marble-black-frame](https://www.artilleriet.se/sv/furniture/sideboards/accent-table-green-marble-black-frame)
 
 ### Dator
 * [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/)
