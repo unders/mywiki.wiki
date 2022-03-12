@@ -1,7 +1,8 @@
 ### Getting Started
 - 1 [INGKA: Dynamic Web](https://uth.ingka.com/building/dynamic-web/)
 - 1.1 [Install Fastly CLI](https://developer.fastly.com/reference/cli/)
-- 1.2 `fastly configure`; `~/Library/Application\ Support/fastly/config.toml`
+- 1.2 Run command: `fastly configure`; updates file: `~/Library/Application\ Support/fastly/config.toml`
+- 1.3
 
 
 ### Edge
@@ -12,6 +13,11 @@
 * [INGKA: Dynamic Web](https://uth.ingka.com/building/dynamic-web/)
 * [manage services/all](https://manage.fastly.com/services/all)
 * [Github: dynamic-framework-js-examples](https://github.com/ingka-group-digital/dynamic-framework-js-examples)
+* [Fastly examples](https://developer.fastly.com/solutions/examples/)
+
+### Sveltekit
+* [kit.svelte.dev/docs/introduction](https://kit.svelte.dev/docs/introduction)
+* [svelte-vite-starter](https://github.com/ingka-group-digital/dynamic-framework-js-examples/tree/main/svelte-vite-starter)
 
 ### OLD
 * [Fastly overview](http://www.cdnplanet.com/cdns/fastly/)
