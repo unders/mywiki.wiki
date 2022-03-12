@@ -1,5 +1,6 @@
 ### Getting Started
 * [1. INGKA: Dynamic Web](https://uth.ingka.com/building/dynamic-web/)
+* [1.2 Install Fastly CLI](https://developer.fastly.com/reference/cli/)
 
 
 ### Edge
