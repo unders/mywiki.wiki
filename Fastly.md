@@ -15,6 +15,9 @@
 * [Github: dynamic-framework-js-examples](https://github.com/ingka-group-digital/dynamic-framework-js-examples)
 * [Fastly examples](https://developer.fastly.com/solutions/examples/)
 
+### JavaScript
+* [learning/compute/javascript](https://developer.fastly.com/learning/compute/javascript/)
+
 ### Sveltekit
 * [kit.svelte.dev/docs/introduction](https://kit.svelte.dev/docs/introduction)
 * [svelte-vite-starter](https://github.com/ingka-group-digital/dynamic-framework-js-examples/tree/main/svelte-vite-starter)
