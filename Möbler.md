@@ -24,6 +24,7 @@
 * [boomerang-hm2-lounge-chair-walnut-hallingdal-130: 33 090 SEK](https://www.artilleriet.se/sv/boomerang-hm2-lounge-chair-walnut-hallingdal-130)
 * [Taklampa: puritan-pendant: 4 200 SEK](https://www.artilleriet.se/sv/shop-all/lighting/pendants/puritan-pendant)
 * [Sidordlampa: puritan-table-lamp: 4 600 SEK](https://www.artilleriet.se/sv/lighting/table_lamps/puritan-table-lamp)
+* [old-cracked-stone-wall-tapet](https://www.photowall.se/old-cracked-stone-wall-tapet)
 
 ### Dator
 * [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/)
