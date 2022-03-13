@@ -1,4 +1,5 @@
 ### Build my own
+* Web Service & Local storage
 * Sync?
 * CLI, Mobile, Desktop,
 * password: sign In (securing metatdata); lesspass masterpassword for creating a password
