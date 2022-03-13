@@ -9,6 +9,16 @@
 * Fetures: Passwords, Logins; Notes, Credit cards, Identities,  
 * [Alternatives to 1Password](https://news.ycombinator.com/item?id=30658936)
 
+```
+vault
+ lock_version.txt
+ passwords.enc
+ logins.enc
+ creditcards.enc
+ Idetities.enc
+ Notes.enc
+```
+
 ## 1Password
 * [command-line-getting-started](https://support.1password.com/command-line-getting-started/)
 * [integrate_ansible_vault_with_1password_commandline](https://beberlei.de/2019/01/05/integrate_ansible_vault_with_1password_commandline.html)
