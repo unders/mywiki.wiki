@@ -11,8 +11,8 @@
 
 Web:
 - Login with email link to get to your vault (a 30 day cookie)
-- Decrypt vault with a master password: file.enc is decrypted with a 18 hours cookie
-- 
+- Decrypt vault with a master password: file.enc is decrypted with an 18 hours cookie
+- lesspass password to decrypt `logins` and `passwords`  
 
 ```
 shared
