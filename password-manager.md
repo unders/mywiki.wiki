@@ -1,3 +1,7 @@
+### V1
+* Pure function: https://blog.lesspass.com/2016-10-19/how-does-it-work
+* Website + CLI;
+
 ### Build my own
 * Web Service & Local storage
 * 1 vault; but use tags for filtering; gmail #personal, #work, #client
