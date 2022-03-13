@@ -1,3 +1,11 @@
+### Build my own
+* Sync?
+* CLI, Mobile, Desktop,
+* password: sign In (securing metatdata); lesspass masterpassword for creating a password
+* Directory: Encrypted with a password
+* Password is generated with lesspass masterpassword
+* Fetures: Logins; Notes, Credit cards, Identities, Passwords, 
+
 ## 1Password
 * [command-line-getting-started](https://support.1password.com/command-line-getting-started/)
 * [integrate_ansible_vault_with_1password_commandline](https://beberlei.de/2019/01/05/integrate_ansible_vault_with_1password_commandline.html)
