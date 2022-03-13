@@ -4,6 +4,10 @@
 * [Stripe Issuing - Instantly create your own virtual and physical card](https://stripe.com/en-gb-se/issuing)
 * [Identity (Comming soon)](https://stripe.com/en-gb-se/identity)
 
+
+### Crypto
+* [BTCPay Server is a self-hosted, open-source cryptocurrency payment processor. It's secure, private, censorship-resistant and free.](https://btcpayserver.org)
+
 ### Other
 
 * [Combine: get paid faster with Stripe + Heroku](http://www.maxmasnick.com/2012/08/10/combine/)
