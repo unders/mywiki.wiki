@@ -1,7 +1,7 @@
 ### Build my own
 * Web Service & Local storage
 * 1 vault; but use tags for filtering; gmail #personal, #work, #client
-* Sync?
+* Sync via web or sync valut to machine...
 * CLI, Mobile, Desktop,
 * password: sign In (securing metatdata); lesspass masterpassword for creating a password
 * Directory: Encrypted with a password
@@ -9,15 +9,33 @@
 * Fetures: Passwords, Logins; Notes, Credit cards, Identities,  
 * [Alternatives to 1Password](https://news.ycombinator.com/item?id=30658936)
 
+Web:
+- Login with email link to get to your vault (a 30 day cookie)
+- Decrypt vault with a master password: file.enc is decrypted with a 18 hours cookie
+- 
+
 ```
-vault
- lock_version.txt
+shared
+    uuid-<vault-name>
+        vault_version.txt       
+        emailaccesslist.txt
+        <file-name>.enc
+    uuid-<vault-name>
+        vault_version.txt       
+        emailaccesslist.txt
+        <file-name>.enc
+
+private
+ vault_version.txt
  passwords.enc
  logins.enc
  creditcards.enc
- Idetities.enc
- Notes.enc
+ identities.enc
+ <file-name-1>.enc
+ <file-name-2>.enc
 ```
+Enc is unlocked with
+
 
 ## 1Password
 * [command-line-getting-started](https://support.1password.com/command-line-getting-started/)
