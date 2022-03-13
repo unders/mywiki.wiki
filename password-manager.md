@@ -5,7 +5,7 @@
 * password: sign In (securing metatdata); lesspass masterpassword for creating a password
 * Directory: Encrypted with a password
 * Password is generated with lesspass masterpassword
-* Fetures: Logins; Notes, Credit cards, Identities, Passwords, 
+* Fetures: Passwords, Logins; Notes, Credit cards, Identities,  
 * [Alternatives to 1Password](https://news.ycombinator.com/item?id=30658936)
 
 ## 1Password
