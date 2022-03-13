@@ -1,5 +1,6 @@
 ### Build my own
 * Web Service & Local storage
+* 1 vault; but use tags for filtering; gmail #personal, #work, #client
 * Sync?
 * CLI, Mobile, Desktop,
 * password: sign In (securing metatdata); lesspass masterpassword for creating a password
