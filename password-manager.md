@@ -37,6 +37,10 @@ private
 Enc is unlocked with
 
 
+Tools
+* https://webinstall.dev/serviceman/
+
+
 ## 1Password
 * [command-line-getting-started](https://support.1password.com/command-line-getting-started/)
 * [integrate_ansible_vault_with_1password_commandline](https://beberlei.de/2019/01/05/integrate_ansible_vault_with_1password_commandline.html)
