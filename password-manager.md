@@ -6,6 +6,7 @@
 * Directory: Encrypted with a password
 * Password is generated with lesspass masterpassword
 * Fetures: Logins; Notes, Credit cards, Identities, Passwords, 
+* [Alternatives to 1Password](https://news.ycombinator.com/item?id=30658936)
 
 ## 1Password
 * [command-line-getting-started](https://support.1password.com/command-line-getting-started/)
