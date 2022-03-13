@@ -43,6 +43,7 @@ Enc is unlocked with
 
 Tools
 * https://webinstall.dev/serviceman/
+* [xbarapp.com](https://xbarapp.com)
 
 
 ## 1Password
