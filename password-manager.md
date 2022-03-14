@@ -44,6 +44,8 @@ Enc is unlocked with
 Tools
 * https://webinstall.dev/serviceman/
 * [xbarapp.com](https://xbarapp.com)
+* [wails.io](https://wails.io)
+* [Price](https://tech.co/password-managers/1password-pricing-cost)
 
 
 ## 1Password
