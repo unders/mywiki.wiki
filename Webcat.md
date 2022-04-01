@@ -8,5 +8,5 @@
 
 ### Cloud
 * [pages.cloudflare](https://pages.cloudflare.com)
-* [pages/platform/functions/](https://developers.cloudflare.com/pages/platform/functions/)
+* [pages.functions](https://developers.cloudflare.com/pages/platform/functions/)
 * [workers.cloudflare](https://workers.cloudflare.com)
