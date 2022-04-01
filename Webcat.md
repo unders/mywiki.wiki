@@ -7,6 +7,7 @@
 * [cuetorials](https://cuetorials.com)
 
 ### Cloud
+* [sveltekit-github-pages-guide](https://sveltesaas.com/articles/sveltekit-github-pages-guide/)
 * [pages.cloudflare](https://pages.cloudflare.com)
 * [pages.functions](https://developers.cloudflare.com/pages/platform/functions/)
 * [workers.cloudflare](https://workers.cloudflare.com)
