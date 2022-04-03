@@ -5,6 +5,7 @@
 * [Identity (Comming soon)](https://stripe.com/en-gb-se/identity)
 
 ### Financial Services & Payment
+* [Mastercard Installments BNPL program](https://www.mastercard.com/news/press/2022/march/mastercard-drives-scale-of-buy-now-pay-later-with-raft-of-new-partners/)
 
 
 ### Crypto
