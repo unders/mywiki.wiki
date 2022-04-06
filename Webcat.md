@@ -11,3 +11,7 @@
 * [pages.cloudflare](https://pages.cloudflare.com)
 * [pages.functions](https://developers.cloudflare.com/pages/platform/functions/)
 * [workers.cloudflare](https://workers.cloudflare.com)
+
+### Static Sites
+* [Static website generator, create websites easily.](https://designmodo.com/slides/)
+* [sveltekit-github-pages-guide](https://sveltesaas.com/articles/sveltekit-github-pages-guide/)
