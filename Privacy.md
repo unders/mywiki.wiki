@@ -5,6 +5,7 @@
 * [Opt Out is a podcast where ](https://optoutpod.com)
 * [sethforprivacy.com](https://sethforprivacy.com)
 * [privacyguides](https://www.privacyguides.org)
+* [how-use-tor-macos](https://ssd.eff.org/en/module/how-use-tor-macos)
 
 ### Monero
 * [guides/mining-monero/](https://sethforprivacy.com/guides/mining-monero/)
