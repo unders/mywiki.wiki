@@ -1,0 +1,1 @@
+* [PayNym](https://samouraiwallet.com/paynym)
