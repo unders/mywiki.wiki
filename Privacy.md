@@ -4,3 +4,6 @@
 * [incognito](https://incognito.org)
 * [Opt Out is a podcast where ](https://optoutpod.com)
 * [sethforprivacy.com](https://sethforprivacy.com)
+
+### Monero
+* [guides/mining-monero/](https://sethforprivacy.com/guides/mining-monero/)
