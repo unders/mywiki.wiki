@@ -6,6 +6,7 @@
 * [sethforprivacy.com](https://sethforprivacy.com)
 * [privacyguides](https://www.privacyguides.org)
 * [how-use-tor-macos](https://ssd.eff.org/en/module/how-use-tor-macos)
+* [yet-another-firefox-hardening-guide/](https://chrisx.xyz/blog/yet-another-firefox-hardening-guide/)
 
 ### Monero
 * [guides/mining-monero/](https://sethforprivacy.com/guides/mining-monero/)
