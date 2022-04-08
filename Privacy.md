@@ -3,3 +3,4 @@
 * [foundationdevices.com](https://foundationdevices.com)
 * [incognito](https://incognito.org)
 * [Opt Out is a podcast where ](https://optoutpod.com)
+* [sethforprivacy.com](https://sethforprivacy.com)
