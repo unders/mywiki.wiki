@@ -11,3 +11,6 @@
 
 ### Monero
 * [guides/mining-monero/](https://sethforprivacy.com/guides/mining-monero/)
+
+### Bitcoin
+* [bitcoiner.guide/toolkit](https://bitcoiner.guide/toolkit/)
