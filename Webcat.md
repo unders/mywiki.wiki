@@ -49,6 +49,9 @@
 * [The Lorem Ipsum for photos.](https://picsum.photos)
 * [unsplash.com](https://unsplash.com)
 
+### Vite
+* [vitejs.dev](https://vitejs.dev)
+
 ### Svelte
 * [Urara: SvelteKit Blog Template.](https://github.com/importantimport/urara)
 * [sveltematerialui](https://sveltematerialui.com)
