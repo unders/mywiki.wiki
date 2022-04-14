@@ -13,6 +13,7 @@
 * [workers.cloudflare](https://workers.cloudflare.com)
 
 ### Static Sites (Only GitHub)
+* [Vite: static deploy to GitHub pages](https://vitejs.dev/guide/static-deploy.html#github-pages)
 * [vite + postcss](https://github.com/argyleink/gui-challenges/tree/main/dialog)
 * [Static website generator, create websites easily.](https://designmodo.com/slides/)
 * [sveltekit-github-pages-guide](https://sveltesaas.com/articles/sveltekit-github-pages-guide/)
