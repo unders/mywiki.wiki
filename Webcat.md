@@ -23,13 +23,16 @@
 ### CSS
 * [web.dev/learn/css/](https://web.dev/learn/css/)
 * [open-props.style](https://open-props.style)
+* [open-props codepen](https://codepen.io/argyleink/pen/KKvRORE)
 * [Github Primer CSS](https://primer.style)
 
 ### Color
+* [open-color](https://yeun.github.io/open-color/)
 
 ### Font
 
-###
+### Images
+* [The lorem ipsum of images](https://doodleipsum.com)
 
 ### Svelte
 * [Urara: SvelteKit Blog Template.](https://github.com/importantimport/urara)
