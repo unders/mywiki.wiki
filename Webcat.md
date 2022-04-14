@@ -21,20 +21,28 @@
 
 ### HTML
 * [htmlrecipes.dev](https://htmlrecipes.dev)
+* [html-tips](https://markodenic.com/html-tips/)
 
 ### CSS
 * [web.dev/learn/css/](https://web.dev/learn/css/)
 * [open-props.style](https://open-props.style)
 * [open-props codepen](https://codepen.io/argyleink/pen/KKvRORE)
-* [Github Primer CSS](https://primer.style)
+* [Github Primer CSS framework](https://primer.style)
+* [w3css framework](https://www.w3schools.com/w3css/default.asp)
+
+### JavaScript
+* [javascript.info](https://javascript.info)
 
 ### Color
 * [open-color](https://yeun.github.io/open-color/)
+* [htmlcsscolor](https://www.htmlcsscolor.com)
 
 ### Font
 
 ### Images
 * [The lorem ipsum of images](https://doodleipsum.com)
+* [The Lorem Ipsum for photos.](https://picsum.photos)
+* [unsplash.com](https://unsplash.com)
 
 ### Svelte
 * [Urara: SvelteKit Blog Template.](https://github.com/importantimport/urara)
@@ -42,3 +50,6 @@
 ### post.mp
 * [www.callin.com](https://www.callin.com/episode/18-this-man-cannot-remain-in-power-WimdGulYSQ)
 * [www.nytimes.com](https://www.nytimes.com/live/2022/04/03/world/ukraine-russia-war#scenes-of-desperation-and-death-as-the-russians-retreat-from-suburbs-outside-kyiv)
+
+### functionbox.io
+* [deFilm](https://labs.jensimmons.com/2017/02-004.html)
