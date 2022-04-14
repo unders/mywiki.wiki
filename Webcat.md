@@ -40,6 +40,7 @@
 ### Color
 * [open-color](https://yeun.github.io/open-color/)
 * [htmlcsscolor](https://www.htmlcsscolor.com)
+* [happyhues](https://www.happyhues.co)
 
 ### Font
 
