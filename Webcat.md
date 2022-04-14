@@ -22,6 +22,7 @@
 ### HTML
 * [htmlrecipes.dev](https://htmlrecipes.dev)
 * [html-tips](https://markodenic.com/html-tips/)
+* [introducing-the-dialog-element](https://webkit.org/blog/12209/introducing-the-dialog-element/)
 
 ### CSS
 * [web.dev/learn/css/](https://web.dev/learn/css/)
