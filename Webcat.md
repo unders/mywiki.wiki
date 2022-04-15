@@ -38,6 +38,9 @@
 ### JavaScript
 * [javascript.info](https://javascript.info)
 
+### Favicon
+* [building-an-adaptive-favicon](https://web.dev/building-an-adaptive-favicon/)
+
 ### Color
 * [open-color](https://yeun.github.io/open-color/)
 * [htmlcsscolor](https://www.htmlcsscolor.com)
