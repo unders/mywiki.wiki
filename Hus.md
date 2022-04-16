@@ -5,6 +5,7 @@
 * [hus/a3380/](https://willanordic.se/hus/a3380/)
 * [bosumhus.se/varahus/](https://www.bosumhus.se/varahus/)
 * [fiskarhedenvillan.se/ametisten](https://fiskarhedenvillan.se/valj-ditt-hus/husmodeller/ametisten/)
+* [vargardahus.se/hus/villa-vino](https://www.vargardahus.se/hus/villa-vino)
 
 
 ### Idre
