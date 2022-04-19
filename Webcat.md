@@ -18,6 +18,9 @@
 * [Static website generator, create websites easily.](https://designmodo.com/slides/)
 * [sveltekit-github-pages-guide](https://sveltesaas.com/articles/sveltekit-github-pages-guide/)
 
+### Deno
+* [pluvial-svelte-adapter-deno](https://www.denojs.org/projects/pluvial-svelte-adapter-deno)
+
 
 
 ### HTML
