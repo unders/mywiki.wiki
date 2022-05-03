@@ -1,3 +1,6 @@
+### Hovås
+* [Hovås Tak](https://www.nordr.com/se/bostadsportal/hitta-din-bostad/hovas-tak/kommande)
+
 ### Hus att köpa; planlösning
 * [willanordic.se/visionshuset](https://willanordic.se/visionshuset/#start)
 * [arkitekthus.se/objekt/ah002/](https://www.arkitekthus.se/objekt/ah002/), [AH002_Foto.pdf](https://www.arkitekthus.se/wp-content/uploads/2012/03/AH002_Foto.pdf)
