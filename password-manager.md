@@ -1,3 +1,6 @@
+### Webauth
+* [FIDO authentication with passkeys](https://developers.google.com/identity/fido/)
+
 ### V1
 * Pure function: https://blog.lesspass.com/2016-10-19/how-does-it-work
 * Website + CLI;
