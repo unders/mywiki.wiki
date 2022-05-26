@@ -3,6 +3,7 @@
 
 
 ## Golang
+* [go-and-sqlite](https://crawshaw.io/blog/go-and-sqlite)
 * [Go SQLite3 driver](https://github.com/crawshaw/sqlite)
 * [golang-database-step-by-step-guide-on.html](http://golang-basic.blogspot.se/2014/06/golang-database-step-by-step-guide-on.html)
 * [sqlitebrowser](http://sqlitebrowser.org/)
