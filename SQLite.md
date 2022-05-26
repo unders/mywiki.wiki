@@ -12,6 +12,7 @@
 
 ### SQLite
 * [one-process-programming-notes](https://crawshaw.io/blog/one-process-programming-notes)
+* [sqlitetutorial](https://www.sqlitetutorial.net)
 
 ### Litestream
 * [How Litestream Eliminated My Database Server for $0.03/month](https://mtlynch.io/litestream/)
