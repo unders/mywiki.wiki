@@ -18,3 +18,6 @@
 
 ### Docker
 * [logpaste/Dockerfile](https://github.com/mtlynch/logpaste/blob/master/Dockerfile)
+
+### Servers
+* [logpaste/deployment](https://github.com/mtlynch/logpaste/tree/master/docs/deployment)
