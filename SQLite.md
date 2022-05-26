@@ -15,3 +15,6 @@
 
 ### Litestream
 * [How Litestream Eliminated My Database Server for $0.03/month](https://mtlynch.io/litestream/)
+
+### Docker
+* [logpaste/Dockerfile](https://github.com/mtlynch/logpaste/blob/master/Dockerfile)
