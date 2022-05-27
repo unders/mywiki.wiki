@@ -1,3 +1,6 @@
+###
+* [strip/doc/payment_links](https://stripe.com/docs/api/payment_links/payment_links)
+
 ### Build Extensions
 * [docs/building-extensions](https://stripe.com/docs/building-extensions)
 * [apps-and-extensions](https://stripe.com/partners/apps-and-extensions)
