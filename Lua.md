@@ -8,3 +8,10 @@
 * [About](https://www.lua.org/about.html)
 * [Lua on cell phones](http://lua-users.org/lists/lua-l/2007-11/msg00248.html)
 * [Where Lua Is Used](https://sites.google.com/site/marbux/home/where-lua-is-used)
+
+### Lua modules
+* [LuaRocks is the package manager for Lua modules.](https://luarocks.org)
+* [LuaSQLite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki)
+
+### LUA software
+* [Fossile SCM](https://fossil-scm.org/home/doc/trunk/www/index.wiki)
