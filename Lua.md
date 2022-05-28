@@ -18,3 +18,7 @@
 
 ### LUA software
 * [Fossile SCM](https://fossil-scm.org/home/doc/trunk/www/index.wiki)
+
+
+### Examples
+* [lua-get-command-line-input-from-user](https://stackoverflow.com/questions/1815163/lua-get-command-line-input-from-user)
