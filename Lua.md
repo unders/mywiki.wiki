@@ -25,3 +25,4 @@
 
 #### IO
 * [21.1 – The Simple I/O Model](https://www.lua.org/pil/21.1.html)
+* [21.2 – The Complete I/O Model](https://www.lua.org/pil/21.2.html)
