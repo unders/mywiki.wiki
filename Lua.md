@@ -1,3 +1,6 @@
+### Tutorial
+* [Lua](https://learnxinyminutes.com/docs/lua/)
+
 ### Reference
 * [programming-in-lua-fourth-edition-ebook](https://store.feistyduck.com/products/programming-in-lua-fourth-edition-ebook)
 * [Lua 5.3 Reference Manual](https://www.lua.org/manual/5.3/)
