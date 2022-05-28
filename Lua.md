@@ -1,5 +1,5 @@
 ### Tutorial
-* [Learn Lua in 30 minutes](https://learnxinyminutes.com/)](https://learnxinyminutes.com/docs/lua/)
+* [Learn Lua in 30 minutes](https://learnxinyminutes.com/docs/lua/)
 
 ### Reference
 * [programming-in-lua-fourth-edition-ebook](https://store.feistyduck.com/products/programming-in-lua-fourth-edition-ebook)
