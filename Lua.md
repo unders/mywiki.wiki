@@ -22,3 +22,6 @@
 
 ### Examples
 * [lua-get-command-line-input-from-user](https://stackoverflow.com/questions/1815163/lua-get-command-line-input-from-user)
+
+#### IO
+* [21.1 – The Simple I/O Model](https://www.lua.org/pil/21.1.html)
