@@ -16,6 +16,7 @@
 * [LuaRocks is the package manager for Lua modules.](https://luarocks.org)
 * [LuaSQLite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki)
 * [Argparse](https://argparse.readthedocs.io/en/stable/); [argparse](https://github.com/mpeterv/argparse)
+* [luacheck](https://github.com/mpeterv/luacheck)
 
 ### LUA software
 * [Fossile SCM](https://fossil-scm.org/home/doc/trunk/www/index.wiki)
