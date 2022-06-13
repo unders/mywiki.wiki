@@ -1,3 +1,7 @@
+### Microphone
+* [Sennheiser MKE 600 Shotgun Microphone](https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html/DFF/d10-v21-t1-x384972/SID/GLDL)
+* [Sennheiser MKE 600 Shotgun Microphone Review](https://youtu.be/EXs-1R8LCg0)
+
 ### Over ear headphone
 * [headphones/over-ear/nth-100](https://rode.com/en/headphones/over-ear/nth-100)
 
