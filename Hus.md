@@ -2,6 +2,7 @@
 * [Hovås Tak](https://www.nordr.com/se/bostadsportal/hitta-din-bostad/hovas-tak/kommande)
 
 ### Hus att köpa; planlösning
+* [Dast: Hus 100 - Stenhus](https://www.dast.se/hus/100)
 * [myresjohus.se/vara-hus/glimma-x-kust](https://www.myresjohus.se/vara-hus/glimma-x-kust/)
 * [willanordic.se/visionshuset](https://willanordic.se/visionshuset/#start)
 * [arkitekthus.se/objekt/ah002/](https://www.arkitekthus.se/objekt/ah002/), [AH002_Foto.pdf](https://www.arkitekthus.se/wp-content/uploads/2012/03/AH002_Foto.pdf)
