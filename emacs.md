@@ -1,3 +1,10 @@
+# Lisp
+* [emacs-from-scratch: Emacs-Lisp-01](https://github.com/daviwil/emacs-from-scratch/blob/master/show-notes/Emacs-Lisp-01.org)
+* [Introduction to Emacs Lisp - #1](https://youtu.be/RQK_DaaX34Q)
+
+***
+
+
 ### Documentation
 * [An Introduction to Programming in Emacs Lisp](http://www.gnu.org/software/emacs/manual/eintr.html)
 * [emacs/manual](http://www.gnu.org/software/emacs/manual/)
