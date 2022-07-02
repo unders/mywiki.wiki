@@ -6,8 +6,9 @@
 * Cloudflare Worker
 
 # Backend
-* GCP compute (VM)
+* Google Compute (VM)
 * Sqlite3
+* Google Cloud Run (https://stripe.com/en-gb-se, https://sendgrid.com)
 
 
 ### Go packages
