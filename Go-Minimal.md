@@ -17,6 +17,7 @@
 
 ### GitHub Actions
 * [actions/setup-go](https://github.com/actions/setup-go)
+* [actions/run-golangci-lint](https://github.com/marketplace/actions/run-golangci-lint)
 
 
 # Services
