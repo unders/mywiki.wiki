@@ -12,6 +12,7 @@
 
 
 ### Go packages
+* [Connect (gRPC)](https://connect.build)
 
 
 # Services
