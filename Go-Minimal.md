@@ -13,6 +13,7 @@
 
 ### Go packages
 * [Connect (gRPC)](https://connect.build)
+* [Wire: Compile-time Dependency Injection](https://github.com/google/wire)
 
 
 # Services
