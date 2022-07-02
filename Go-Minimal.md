@@ -8,7 +8,7 @@
 # Backend
 * Google Compute (VM)
 * Sqlite3
-* Google Cloud Run (https://stripe.com/en-gb-se, https://sendgrid.com)
+* Google Cloud Run; [Stripe](https://stripe.com/en-gb-se), [SendGrid](https://sendgrid.com)
 
 
 ### Go packages
