@@ -2,6 +2,7 @@
 * [Hovås Tak](https://www.nordr.com/se/bostadsportal/hitta-din-bostad/hovas-tak/kommande)
 
 ### Hus att köpa; planlösning
+* [Dast: Hus 106 - Stenhus](https://www.dast.se/hus/106)
 * [Dast: Hus 102 - Stenhus](https://www.dast.se/hus/102)
 * [Dast: Hus 100 - Stenhus](https://www.dast.se/hus/100)
 * [myresjohus.se/vara-hus/glimma-x-kust](https://www.myresjohus.se/vara-hus/glimma-x-kust/)
