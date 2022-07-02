@@ -15,6 +15,9 @@
 * [Connect (gRPC)](https://connect.build)
 * [Wire: Compile-time Dependency Injection](https://github.com/google/wire)
 
+### GitHub Actions
+* [actions/setup-go](https://github.com/actions/setup-go)
+
 
 # Services
 * Logging with Splunk
