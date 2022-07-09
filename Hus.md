@@ -1,3 +1,6 @@
+### Bostadsrätt
+* [Kungsviken 788 - lgh 1106](https://www.fastighetsbyran.com/sv/sverige/objekt/?objektid=2611652)
+
 ### Hovås
 * [Hovås Tak](https://www.nordr.com/se/bostadsportal/hitta-din-bostad/hovas-tak/kommande)
 
