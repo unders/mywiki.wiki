@@ -1,5 +1,9 @@
+### 1) Omelett
+* 3 ägg
+* https://youtu.be/6vST9jh7vUM
 
-### 1) kött- och äggrecept:
+
+### 2) kött- och äggrecept:
 * 450 g köttfärs
 * smör
 * 1 Schalottenlök
@@ -12,7 +16,7 @@
 * Överför formen till ugnen och grädda i 20 minuter vid 175°C
 * https://youtu.be/kfuRxCHfMoM
 
-### 2) Äg goch rödlök
+### 3) Äg goch rödlök
 * 1 msk olivolja
 * 1 medelstor rödlök
 * Krydda med salt och svartpeppar
