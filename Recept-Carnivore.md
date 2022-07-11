@@ -1,5 +1,5 @@
 
-### 1 kött- och äggrecept:
+### 1) kött- och äggrecept:
 * 450 g köttfärs
 * smör
 * 1 Schalottenlök
