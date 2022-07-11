@@ -12,6 +12,18 @@
 * Överför formen till ugnen och grädda i 20 minuter vid 175°C
 * https://youtu.be/kfuRxCHfMoM
 
+### 2) Äg goch rödlök
+* 1 msk olivolja
+* 1 medelstor rödlök
+* Krydda med salt och svartpeppar
+* 7 ägg
+* Handfull färsk persilja
+* 100 g (3,5 oz.) mozzarella
+* 1 msk parmesan
+* 1/2 tsk paprika
+* https://youtu.be/IIzQEAr3UGE
+
+
 
 ### HAmburgare
 * [saftiga-burgare](https://www.dietdoctor.com/se/lchf/recept/saftiga-burgare)
