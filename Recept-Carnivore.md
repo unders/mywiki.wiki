@@ -1,3 +1,17 @@
+
+### 1 kött- och äggrecept:
+* 450 g köttfärs
+* smör
+* 1 Schalottenlök
+* 8 ägg
+* 60 ml (1/4 kopp) tjock grädde
+* 1/2 tsk vitlökspulver
+* Salt och svartpeppar
+* 170 g (6 oz) cheddarost
+* Persilja (valfritt)
+* Överför formen till ugnen och grädda i 20 minuter vid 175°C
+
+
 ### HAmburgare
 * [saftiga-burgare](https://www.dietdoctor.com/se/lchf/recept/saftiga-burgare)
 
