@@ -1,3 +1,12 @@
+### Inköpslista 1
+* [plisse-electric-kettle-grey: 1100 SEK](https://artilleriet.se/brands/alessi/plisse-electric-kettle-grey)
+* [coffee-cup-with-saucer-misty-greysmokey-blue: 330 SEK * 4](https://artilleriet.se/en/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
+* [yana-brewing-pot: 890 SEK](https://artilleriet.se/en/yana-brewing-pot)
+
+### Inköpslista 2
+
+### Inköpslista 3
+
 ### Balkong
 * [skargaarden-skanoer-side-table: 7 900 SEK](https://www.artilleriet.se/sv/skanoer-side-table-skargaarden-skanoer-side-table)
 * [lounge-chair: 5 000 SEK](https://www.artilleriet.se/sv/outdoor_furniture/lounge-furniture/h55-lounge-chair)
