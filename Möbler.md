@@ -3,7 +3,7 @@
 * [plisse-electric-kettle-black: 1100 SEK](https://artilleriet.se/en/plisse-electric-kettle-black)
 * [coffee-cup-with-saucer-misty-greysmokey-blue: 330 SEK * 4](https://artilleriet.se/en/coffee-cup-with-saucer-misty-greysmokey-blue-b5117302a_-b5117305a)
 * [yana-brewing-pot: 890 SEK](https://artilleriet.se/en/yana-brewing-pot)
-* [nelson-ball-small: 5 949 SEK - Sovrumslampa](https://artilleriet.se/en/nelson-ball-small)
+* [nelson-ball-small - Sovrumslampa: 5 949 SEK ](https://artilleriet.se/en/nelson-ball-small)
 
 ### Inköpslista 2
 
