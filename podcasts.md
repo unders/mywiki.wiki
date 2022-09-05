@@ -1,5 +1,6 @@
 ### Microphone
 * [Are Expensive Boom Mics Worth The Price? Sennheiser MKH416 vs. MKH50](https://youtu.be/8vebYbOdksQ)
+* [The Best Shotgun Mic For YouTube & Streaming? Sennheiser MKH 50](https://www.youtube.com/watch?v=Sn3xhTuLqmw)
 * [earthworks_icon_studio](https://www.bhphotovideo.com/c/product/1605029-REG/earthworks_icon_studio_quality_usb_streaming.html)
 * [Sennheiser MKE 600 Shotgun Microphone](https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html/DFF/d10-v21-t1-x384972/SID/GLDL)
 * [Sennheiser MKE 600 Shotgun Microphone Review](https://youtu.be/EXs-1R8LCg0)
