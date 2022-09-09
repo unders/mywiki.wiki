@@ -6,6 +6,7 @@
 
 ### Hus att köpa; planlösning
 * [Honka timmerhus lux-145-1a](https://honka.com/se/sv/timmerhus/lux-145-1a-se/)
+* [husmodell/mirja](https://www.byggruppen.net/husmodell/mirja/)
 * [Dast: Hus 106 - Stenhus](https://www.dast.se/hus/106)
 * [*** Dast: Hus 102 - Stenhus ***](https://www.dast.se/hus/102)
 * [Dast: Hus 100 - Stenhus](https://www.dast.se/hus/100)
