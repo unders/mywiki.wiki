@@ -5,6 +5,7 @@
 * [Hovås Tak](https://www.nordr.com/se/bostadsportal/hitta-din-bostad/hovas-tak/kommande)
 
 ### Hus att köpa; planlösning
+* [willanordic.se/hus/a3553/ ***](https://willanordic.se/hus/a3553/)
 * [Honka timmerhus lux-145-1a](https://honka.com/se/sv/timmerhus/lux-145-1a-se/)
 * [husmodell/mirja](https://www.byggruppen.net/husmodell/mirja/)
 * [Dast: Hus 106 - Stenhus](https://www.dast.se/hus/106)
