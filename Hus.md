@@ -4,6 +4,9 @@
 ### Hovås
 * [Hovås Tak](https://www.nordr.com/se/bostadsportal/hitta-din-bostad/hovas-tak/kommande)
 
+### Karlstad
+* [ZAKRISDALSUDDEN, KARLSTAD Sandövägen 3](https://www.fastighetsbyran.com/sv/sverige/objekt/?objektID=2666135)
+
 ### Hus att köpa; planlösning
 * [*** willanordic hus a3553 ***](https://willanordic.se/hus/a3553/)
 * [*** Dast: Hus 102 - Stenhus ***](https://www.dast.se/hus/102)
