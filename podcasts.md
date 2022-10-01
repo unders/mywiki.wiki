@@ -1,3 +1,6 @@
+### Light
+[gvm-sd600d-bi-color-led-spotlight-with-softbox-kit](https://gvmled.com/gvm-sd600d-bi-color-led-spotlight-with-softbox-kit/)
+
 ### Microphone
 * [Are Expensive Boom Mics Worth The Price? Sennheiser MKH416 vs. MKH50](https://youtu.be/8vebYbOdksQ)
 * [The Best Shotgun Mic For YouTube & Streaming? Sennheiser MKH 50](https://www.youtube.com/watch?v=Sn3xhTuLqmw)
