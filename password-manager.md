@@ -1,5 +1,6 @@
 ### Passkey
 * [passkey-form-autofill](https://web.dev/passkey-form-autofill/)
+* [web.dev/identity/](https://web.dev/identity/)
 
 ### Webauth
 * [FIDO authentication with passkeys](https://developers.google.com/identity/fido/)
