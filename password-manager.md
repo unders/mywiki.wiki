@@ -3,6 +3,7 @@
 * [web.dev/identity/](https://web.dev/identity/)
 
 ### Webauth
+* [white-paper-multi-device-fido-credentials/](https://fidoalliance.org/white-paper-multi-device-fido-credentials/)
 * [FIDO authentication with passkeys](https://developers.google.com/identity/fido/)
 * [w3 webauthn 2](https://www.w3.org/TR/webauthn-2/)
 
