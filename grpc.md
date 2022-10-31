@@ -1,6 +1,6 @@
 
 ### Buf
-* [connect Web](https://connect.build/docs/web/getting-started/)
+* [connect.build/docs/introduction](https://connect.build/docs/introduction)
 
 ### Web
 * [jbrandhorst.com - state-of-grpcweb](https://jbrandhorst.com/post/state-of-grpcweb/)
