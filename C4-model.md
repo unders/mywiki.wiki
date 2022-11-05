@@ -1,4 +1,4 @@
-### C4
+
 The [C4 model](c4model.com) for visualising software architecture
 
 
