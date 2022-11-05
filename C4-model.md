@@ -6,13 +6,11 @@ The [C4 model](c4model.com) for visualising software architecture.
 
 **1. System Context**  - _The system plus users and system dependecies._
 
-** 2. Containers** - _The overall shape of the architecture and technology choices._
+**2. Containers** - _The overall shape of the architecture and technology choices._
 
-###### 3. Components
-Logigal components and their interactions within a container.
+**3. Components** - _Logigal components and their interactions within a container._
 
-###### 4. Code
-Component implementation details.
+**4. Code** - _Component implementation details._
 
 
 #### References
