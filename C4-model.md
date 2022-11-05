@@ -1,5 +1,5 @@
 
-The [C4 model](c4model.com) for visualising software architecture
+The [C4 model](c4model.com) for visualising software architecture.
 
 
 #### Zoom Levels
@@ -15,3 +15,8 @@ Logigal components and their interactions within a container.
 
 ###### 4. Code
 Component implementation details.
+
+
+#### References
+* [C4 model](c4model.com)
+* [visualising software architecture with the c4 model](https://static.architectis.je/visualising-software-architecture-with-the-c4-model.pdf)
