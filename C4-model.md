@@ -15,8 +15,9 @@ The [C4 model](c4model.com) for visualising software architecture.
 
 #### References
 * [C4 model](c4model.com)
-* [C4 app.diagrams.net](https://app.diagrams.net)
-* [Guide to C4 app.diagrams.net](https://tobiashochguertel.github.io/c4-draw.io/)
+* [C4 app.diagrams.net](https://app.diagrams.net/?libs=c4)
 * [www.diagrams.net/blog/c4-modelling](https://www.diagrams.net/blog/c4-modelling)
+* [Guide to C4 app.diagrams.net](https://tobiashochguertel.github.io/c4-draw.io/)
+* [www.diagrams.net/integrations](https://www.diagrams.net/integrations)
 * [structurizr.com/help](https://structurizr.com/help)
 * [visualising software architecture with the c4 model](https://static.architectis.je/visualising-software-architecture-with-the-c4-model.pdf)
