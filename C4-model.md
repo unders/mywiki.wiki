@@ -8,7 +8,7 @@ The [C4 model](c4model.com) for visualising software architecture.
 
 2) **Containers** - _The overall shape of the architecture and technology choices._
 
-3) **Components** - _Logigal components and their interactions within a container._
+3) **Components** - _Logical components and their interactions within a container._
 
 4) **Code** - _Component implementation details._
 
