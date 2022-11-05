@@ -1,7 +1,7 @@
 ### C4
 * [C4 model ](c4model.com)
 
-#### Overview (Zoom levels)
+#### Zoom Levels
 
 1. System Context
 The system plus users and system dependecies.
