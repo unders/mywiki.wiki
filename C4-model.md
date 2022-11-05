@@ -5,9 +5,7 @@ The [C4 model](c4model.com) for visualising software architecture.
 #### Zoom Levels
 
 **1. System Context**  - _The system plus users and system dependecies._
-
-###### 2. Containers
-The overall shape of the architecture and technology choices.
+** 2. Containers** - _The overall shape of the architecture and technology choices._
 
 ###### 3. Components
 Logigal components and their interactions within a container.
