@@ -1,5 +1,6 @@
 ### C4
-* [C4 model ](c4model.com)
+The [C4 model](c4model.com) for visualising software architecture
+
 
 #### Zoom Levels
 
