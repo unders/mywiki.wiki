@@ -1,5 +1,5 @@
 
-The [C4 model](c4model.com) for visualising software architecture.
+The [C4 model](https://c4model.com) for visualising software architecture.
 
 
 #### Zoom Levels
@@ -14,7 +14,7 @@ The [C4 model](c4model.com) for visualising software architecture.
 
 
 #### References
-* [C4 model](c4model.com)
+* [C4 model](https://c4model.com)
 * [C4 presentation](https://youtu.be/uO1_Qh5cwFI?t=1006)
 * [C4 app.diagrams.net](https://app.diagrams.net/?libs=c4)
 * [C4 app.diagrams.net example](https://app.diagrams.net/?lightbox=0&highlight=0000ff&edit=_blank&layers=1&nav=1&title=#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fjgraph%2Fdrawio-diagrams%2Fmaster%2Fblog%2FC4.drawio)
