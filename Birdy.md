@@ -68,6 +68,7 @@
 * [Go and SQLite in the Cloud](https://www.golang.dk/articles/go-and-sqlite-in-the-cloud)
 * [Distributed SQLite with LiteFS](https://www.golang.dk/articles/distributed-sqlite-with-litefs)
 * [go os.exec patterns](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
+* [SSH port forwarding with Go](https://eli.thegreenplace.net/2022/ssh-port-forwarding-with-go/)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
