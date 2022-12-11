@@ -18,6 +18,16 @@
 ```
 
 
+***
+
+### Use Case Model
+
+***
+
+### User Interface Prototype
+
+***
+
 ### CRC Card
 CRC stands for Class, Responsibilities, and Collaborators
 ```
