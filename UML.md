@@ -44,3 +44,7 @@ CRC stands for Class, Responsibilities, and Collaborators
 * [CRC Modeling](http://www.uml.org.cn/UMLApplication/pdf/crcModeling.pdf)
 
 ***
+
+### Glossary of Terms
+* **CRC model** – A collection of CRC cards which represent whole or part of an application.
+
