@@ -16,6 +16,7 @@
 * [Chroma — A general purpose syntax highlighter in pure Go](https://github.com/alecthomas/chroma/)
 * [Notify - send notifications to various messaging services.](https://github.com/nikoksr/notify)
 * [slog - Structured Logging](https://pkg.go.dev/golang.org/x/exp/slog)
+* [Connect - A library for building browser and gRPC-compatible HTTP APIs.](https://github.com/bufbuild/connect-go)
 
 
 ### Go Links
