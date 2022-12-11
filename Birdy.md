@@ -9,6 +9,9 @@
 
 ***
 
+### Deno / JavaScript
+* [Playwright enables reliable end-to-end testing for modern web apps.](https://playwright.dev)
+
 ### Go Packages
 * [Chroma — A general purpose syntax highlighter in pure Go](https://github.com/alecthomas/chroma/)
 * [Notify - send notifications to various messaging services.](https://github.com/nikoksr/notify)
