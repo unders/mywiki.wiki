@@ -1,4 +1,5 @@
 * [Start](https://github.com/unders/mywiki/wiki/Start#start)
+* [Birdy](https://github.com/unders/mywiki/wiki/birdy)
 * [Webcat](https://github.com/unders/mywiki/wiki/Webcat)
 * [Take Over The World](https://github.com/unders/mywiki/wiki/Take-Over-The-World#take-over-the-world)
 * [Macbook M1 Install](https://github.com/unders/mywiki/wiki/Macbook-M1-Install)
