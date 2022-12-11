@@ -11,6 +11,7 @@
 
 ### CI
 * [Dagger example](https://github.com/nicholasjackson/dagger-example)
+* [Dev Container Build and Run GitHub Action](https://github.com/devcontainers/ci/blob/main/docs/github-action.md)
 
 ### Deno / JavaScript
 * [Playwright enables reliable end-to-end testing for modern web apps.](https://playwright.dev)
