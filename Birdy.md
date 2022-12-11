@@ -76,3 +76,6 @@
 * [SQL Tutorial](https://www.sqltutorial.org)
 * [SQL for Devs - Database Tips](https://sqlfordevs.com/tips)
 * [SQL Teaching](https://www.sqlteaching.com)
+
+### Shell
+* [tea](https://linktr.ee/teaxyz)
