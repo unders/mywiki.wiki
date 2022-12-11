@@ -13,6 +13,7 @@
 * [Dagger example](https://github.com/nicholasjackson/dagger-example)
 * [Dev Container Build and Run GitHub Action](https://github.com/devcontainers/ci/blob/main/docs/github-action.md)
 * [Docker configure CI/CD](https://docs.docker.com/language/golang/configure-ci-cd/)
+* [Custom GitHub Action with Go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### DevContainer
 * [Development Containers Images](https://github.com/devcontainers/images)
