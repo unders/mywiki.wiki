@@ -43,9 +43,11 @@
 * [Functional options for friendly APIs](https://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis)
 * [A brief history of the UUID](https://segment.com/blog/a-brief-history-of-the-uuid/)
 * [Date and time format in Go cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
+* [Taming SQL and ORMs with sqlc](https://encore.dev/blog/go-get-it-001-sqlc)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
 * [sqlc SQLite code example](https://github.com/kyleconroy/sqlc/tree/main/examples/booktest/sqlite)
 * [Goose is a database migration tool. Manage your database schema by creating incremental SQL changes or Go functions.](https://github.com/pressly/goose)
 * [Universal command-line interface for SQL databases](https://github.com/xo/usql)
+* [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
