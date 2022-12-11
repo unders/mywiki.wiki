@@ -71,11 +71,14 @@
 * [sqlc SQLite code example](https://github.com/kyleconroy/sqlc/tree/main/examples/booktest/sqlite)
 * [Goose is a database migration tool. Manage your database schema by creating incremental SQL changes or Go functions.](https://github.com/pressly/goose)
 * [Universal command-line interface for SQL databases](https://github.com/xo/usql)
-* [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
 * [SQL Sample Database](https://www.sqltutorial.org/sql-sample-database/)
 * [SQL Tutorial](https://www.sqltutorial.org)
 * [SQL for Devs - Database Tips](https://sqlfordevs.com/tips)
 * [SQL Teaching](https://www.sqlteaching.com)
+
+### PostgreSQL
+* [PostgreSQL Command Line Cheat Sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
+* [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
 
 ### Shell
 * [tea](https://linktr.ee/teaxyz)
