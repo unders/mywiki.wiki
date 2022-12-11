@@ -1,4 +1,4 @@
-Cloud: Fly.io
+* **Cloud provider:** Fly.io
 * **Frontend:** Deno, SvelteKit, stacks
 * **Backend:** Go, SQLite
 * **Service:** [connect-go](https://github.com/bufbuild/connect-go)
