@@ -33,6 +33,8 @@
 * [dstp - Run common networking tests against any site.](https://github.com/ycd/dstp)
 * [Postlite - a network proxy to allow access to remote SQLite databases over the Postgres wire protocol](https://github.com/benbjohnson/postlite)
 
+### Go Code
+* [sqlite-app](https://github.com/maragudk/sqlite-app)
 
 ### Go Links
 * [Custom GitHub Action with Go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
