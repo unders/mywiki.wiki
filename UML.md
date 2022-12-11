@@ -53,3 +53,8 @@ CRC stands for Class, Responsibilities, and Collaborators
 * **CRC model** – A collection of CRC cards which represent whole or part of an application.
 * **Responsibility** – Anything that a class knows or does, or in other words its attributes and its behaviors.
 
+***
+
+### References
+![use_case_story_map](https://www.ivarjacobson.com/files/iji_pages/use_case_story_map.png)
+
