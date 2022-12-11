@@ -21,7 +21,7 @@ The techniques shown in are completely interconnected, in general the definition
 
 ***
 
-### Use Case Model
+### Use Case Modeling
 
 ***
 
@@ -29,7 +29,7 @@ The techniques shown in are completely interconnected, in general the definition
 
 ***
 
-### CRC Card
+### CRC Modeling
 CRC stands for Class, Responsibilities, and Collaborators
 ```
 ------------------------------------
