@@ -46,5 +46,6 @@ CRC stands for Class, Responsibilities, and Collaborators
 ***
 
 ### Glossary of Terms
+* **CRC card** – A standard index card representing one of the classes that make up an application. CRC cards are divided into three sections: The name of the class, the responsibilities of the class, and the collaborators (if any) of the class.
 * **CRC model** – A collection of CRC cards which represent whole or part of an application.
 
