@@ -20,6 +20,7 @@
 * [Notify - send notifications to various messaging services.](https://github.com/nikoksr/notify)
 * [slog - Structured Logging](https://pkg.go.dev/golang.org/x/exp/slog)
 * [Connect - A library for building browser and gRPC-compatible HTTP APIs.](https://github.com/bufbuild/connect-go)
+* [errgroup - Package errgroup provides synchronization, error propagation, and Context cancelation for groups of goroutines working on subtasks of a common task.](https://pkg.go.dev/golang.org/x/sync/errgroup)
 
 
 ### Go Links
