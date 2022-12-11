@@ -21,6 +21,7 @@
 * [slog - Structured Logging](https://pkg.go.dev/golang.org/x/exp/slog)
 * [Connect - A library for building browser and gRPC-compatible HTTP APIs.](https://github.com/bufbuild/connect-go)
 * [errgroup - Package errgroup provides synchronization, error propagation, and Context cancelation for groups of goroutines working on subtasks of a common task.](https://pkg.go.dev/golang.org/x/sync/errgroup)
+* [KSUID is for K-Sortable Unique IDentifier.](https://github.com/segmentio/ksuid)
 
 
 ### Go Links
@@ -29,6 +30,8 @@
 * [Payload validation in Go with Validator](https://thedevelopercafe.com/articles/payload-validation-in-go-with-validator-626594a58cf6)
 * [Proposal: Structured Logging](https://go.googlesource.com/proposal/+/master/design/56345-structured-logging.md)
 * [Embed a commit hash in Go programs by using runtime/debug package](https://developers.redhat.com/articles/2022/11/14/3-ways-embed-commit-hash-go-programs#1__using__ldflags)
+* [Functional options for friendly APIs](https://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis)
+* [A brief history of the UUID](https://segment.com/blog/a-brief-history-of-the-uuid/)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
