@@ -93,4 +93,5 @@
 
 ### Modeling
 * [Drawing UML with PlantUML](https://plantuml.com/guide)
+* [PlantUMLHitchhikersGuide](https://crashedmind.github.io/PlantUMLHitchhikersGuide/)
 * [Balsamiq Wireframes - ](https://balsamiq.com/wireframes/)
