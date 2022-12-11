@@ -51,3 +51,4 @@
 * [Goose is a database migration tool. Manage your database schema by creating incremental SQL changes or Go functions.](https://github.com/pressly/goose)
 * [Universal command-line interface for SQL databases](https://github.com/xo/usql)
 * [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
+* [SQL Sample Database](https://www.sqltutorial.org/sql-sample-database/)
