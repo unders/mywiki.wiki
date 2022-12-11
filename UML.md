@@ -46,6 +46,9 @@ CRC stands for Class, Responsibilities, and Collaborators
 ***
 
 ### Glossary of Terms
+* **Class** – A class represents a collection of similar objects. An object is a person, place, thing, event, or concept that is relevant to the system at hand.
+* **Collaborator** – A class will often have a responsibility to fulfill, but will not have enough information to do it. Therefore it needs to work with, collaborate with, other classes that do have the information that it needs. Collaboration will take on one of two forms: A request for information or a request to do something.
 * **CRC card** – A standard index card representing one of the classes that make up an application. CRC cards are divided into three sections: The name of the class, the responsibilities of the class, and the collaborators (if any) of the class.
 * **CRC model** – A collection of CRC cards which represent whole or part of an application.
+* **Responsibility** – Anything that a class knows or does, or in other words its attributes and its behaviors.
 
