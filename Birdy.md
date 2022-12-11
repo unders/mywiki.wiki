@@ -21,7 +21,7 @@
 * [Stacks](https://stackoverflow.design)
 * [Stacks Editor](https://editor.stackoverflow.design)
 
-### Deno / JavaScript
+### Test
 * [Playwright enables reliable end-to-end testing for modern web apps.](https://playwright.dev)
 
 ### Go Packages
