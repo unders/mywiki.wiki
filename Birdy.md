@@ -46,6 +46,7 @@
 * [A brief history of the UUID](https://segment.com/blog/a-brief-history-of-the-uuid/)
 * [Date and time format in Go cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
 * [Taming SQL and ORMs with sqlc](https://encore.dev/blog/go-get-it-001-sqlc)
+* [Go and SQLite in the Cloud](https://www.golang.dk/articles/go-and-sqlite-in-the-cloud)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
