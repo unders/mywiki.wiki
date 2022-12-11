@@ -1,3 +1,23 @@
+### Intro
+
+```
+------------------
+|                |   
+| Use Case       |
+| Model          |----------------
+|                |               |
+------------------          -------------
+                            |           |
+                            | CRC Model | ----->
+------------------          |           |
+|                |          -------------
+| User Interface |               |
+| Prototype      |----------------
+|                |
+------------------
+```
+
+
 ### CRC Card
 CRC stands for Class, Responsibilities, and Collaborators
 ```
