@@ -9,7 +9,7 @@
 
 ***
 
-### Links
+### Go Links
 * [Custom GitHub Action with Go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 * [Build your Golang package docs locally](https://mdaverde.com/posts/golang-local-docs/)
 * [Payload validation in Go with Validator](https://thedevelopercafe.com/articles/payload-validation-in-go-with-validator-626594a58cf6)
