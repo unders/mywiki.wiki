@@ -9,6 +9,9 @@
 
 ***
 
+### CI
+* [Dagger example](https://github.com/nicholasjackson/dagger-example)
+
 ### Deno / JavaScript
 * [Playwright enables reliable end-to-end testing for modern web apps.](https://playwright.dev)
 
