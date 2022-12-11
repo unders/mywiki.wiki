@@ -88,6 +88,7 @@
 * [postgres-queue](https://ente.io/blog/tech/postgres-queue/)
 * [Postgres for Pub/Sub](https://webapp.io/blog/postgres-is-the-answer/)
 * [postgres-query-speedups](https://webapp.io/blog/postgres-query-speedups/)
+* [listen-notify-automatic-client-notification-in-postgresql](https://www.cybertec-postgresql.com/en/listen-notify-automatic-client-notification-in-postgresql/)
 
 ### Shell
 * [tea](https://linktr.ee/teaxyz)
