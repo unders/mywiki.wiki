@@ -6,3 +6,7 @@
 * **Tools:** Docker, docker compose, Sops, Age
 * **Uploads:** firebase?
 * **CLI:** `yaegi || sh/bin || mage and magefiles` 
+
+***
+
+### Links
