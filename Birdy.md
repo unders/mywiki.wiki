@@ -20,6 +20,7 @@
 
 ### Container
 * [Chainguard Images - Chainguard Images is a collection of container images designed for minimalism and security.](https://github.com/chainguard-images)
+* [Container image for building Go applications.](https://github.com/chainguard-images/images/tree/main/images/go)
 
 ### Docker
 * [Docker Go](https://docs.docker.com/language/golang/)
