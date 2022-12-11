@@ -86,6 +86,7 @@
 * [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
 * [postgres-queue](https://ente.io/blog/tech/postgres-queue/)
 * [Postgres for Pub/Sub](https://webapp.io/blog/postgres-is-the-answer/)
+* [postgres-query-speedups](https://webapp.io/blog/postgres-query-speedups/)
 
 ### Shell
 * [tea](https://linktr.ee/teaxyz)
