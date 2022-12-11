@@ -17,4 +17,5 @@
 ### SQL Links
 * [sqlc](https://sqlc.dev)
 * [sqlc SQLite code example](https://github.com/kyleconroy/sqlc/tree/main/examples/booktest/sqlite)
+* [Goose is a database migration tool. Manage your database schema by creating incremental SQL changes or Go functions.](https://github.com/pressly/goose)
 * [Universal command-line interface for SQL databases](https://github.com/xo/usql)
