@@ -95,4 +95,5 @@
 * [Drawing UML with PlantUML](https://plantuml.com/guide)
 * [PlantUMLHitchhikersGuide](https://crashedmind.github.io/PlantUMLHitchhikersGuide/)
 * [Real World PlantUML](https://real-world-plantuml.com)
+* [PlantUML and GitLab](https://gitlab.com/gitlab-org/gitlab-foss/-/blob/master/doc/administration/integration/plantuml.md)
 * [Balsamiq Wireframes - ](https://balsamiq.com/wireframes/)
