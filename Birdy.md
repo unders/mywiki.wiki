@@ -62,6 +62,7 @@
 * [Date and time format in Go cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
 * [Taming SQL and ORMs with sqlc](https://encore.dev/blog/go-get-it-001-sqlc)
 * [Go and SQLite in the Cloud](https://www.golang.dk/articles/go-and-sqlite-in-the-cloud)
+* [Distributed SQLite with LiteFS](https://www.golang.dk/articles/distributed-sqlite-with-litefs)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
