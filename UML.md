@@ -23,6 +23,8 @@ The techniques shown in are completely interconnected, in general the definition
 
 ### Use Case Modeling
 
+* [UML Use Case Diagram](https://www.smartdraw.com/uml-diagram/examples/uml-use-case-diagram/)
+
 ***
 
 ### User Interface Prototype
