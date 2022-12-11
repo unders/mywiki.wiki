@@ -40,6 +40,7 @@
 * [Embed a commit hash in Go programs by using runtime/debug package](https://developers.redhat.com/articles/2022/11/14/3-ways-embed-commit-hash-go-programs#1__using__ldflags)
 * [Functional options for friendly APIs](https://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis)
 * [A brief history of the UUID](https://segment.com/blog/a-brief-history-of-the-uuid/)
+* [Date and time format in Go cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
