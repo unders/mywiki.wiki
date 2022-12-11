@@ -1,12 +1,12 @@
 ### CRC Card
 CRC stands for Class, Responsibilities, and Collaborators
 ```
-----------------------------------
-Class Name                       |
-----------------------------------
-                 |               |
-Responsibilities | Collaborators |
-                 |               |
-----------------------------------
+------------------------------------
+| Class Name                       |
+------------------------------------
+|                  |               |
+| Responsibilities | Collaborators |
+|                  |               |
+------------------------------------
 ```
 * [Introduction to CRC Cards](http://www.openloop.com/education/classes/umn_98/umn_cpp/crc.htm)
