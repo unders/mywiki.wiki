@@ -84,6 +84,7 @@
 ### PostgreSQL
 * [PostgreSQL Command Line Cheat Sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
 * [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
+* [postgres-queue](https://ente.io/blog/tech/postgres-queue/)
 
 ### Shell
 * [tea](https://linktr.ee/teaxyz)
