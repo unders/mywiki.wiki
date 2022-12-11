@@ -11,6 +11,7 @@
 
 ### Go Packages
 * [Chroma — A general purpose syntax highlighter in pure Go](https://github.com/alecthomas/chroma/)
+* [Notify - send notifications to various messaging services.](https://github.com/nikoksr/notify)
 
 ### Go Links
 * [Custom GitHub Action with Go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
