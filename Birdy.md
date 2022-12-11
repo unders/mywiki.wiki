@@ -19,6 +19,7 @@
 
 ### Frontend
 * [Stacks](https://stackoverflow.design)
+* [Stack Icons](https://stackoverflow.design/product/resources/icons/)
 * [Stacks Editor](https://editor.stackoverflow.design)
 
 ### Test
