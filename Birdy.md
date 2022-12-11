@@ -12,11 +12,13 @@
 ### Go Packages
 * [Chroma — A general purpose syntax highlighter in pure Go](https://github.com/alecthomas/chroma/)
 * [Notify - send notifications to various messaging services.](https://github.com/nikoksr/notify)
+* [slog - Structured Logging](https://pkg.go.dev/golang.org/x/exp/slog)
 
 ### Go Links
 * [Custom GitHub Action with Go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 * [Build your Golang package docs locally](https://mdaverde.com/posts/golang-local-docs/)
 * [Payload validation in Go with Validator](https://thedevelopercafe.com/articles/payload-validation-in-go-with-validator-626594a58cf6)
+* [Proposal: Structured Logging](https://go.googlesource.com/proposal/+/master/design/56345-structured-logging.md)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
