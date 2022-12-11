@@ -9,6 +9,9 @@
 
 ***
 
+### Go Packages
+* [Chroma — A general purpose syntax highlighter in pure Go](https://github.com/alecthomas/chroma/)
+
 ### Go Links
 * [Custom GitHub Action with Go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 * [Build your Golang package docs locally](https://mdaverde.com/posts/golang-local-docs/)
