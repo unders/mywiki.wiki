@@ -18,8 +18,7 @@
 * [Go - Development Containers Image](https://github.com/devcontainers/images/tree/main/src/go)
 
 ### Container
-* [Chainguard](https://www.chainguard.dev)
-* [Chainguard Images](https://github.com/chainguard-images/images)
+* [Chainguard Images - Chainguard Images is a collection of container images designed for minimalism and security.](https://github.com/chainguard-images)
 
 
 ### Frontend
