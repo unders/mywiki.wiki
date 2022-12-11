@@ -16,4 +16,5 @@
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
+* [sqlc SQLite code example](https://github.com/kyleconroy/sqlc/tree/main/examples/booktest/sqlite)
 * [Universal command-line interface for SQL databases](https://github.com/xo/usql)
