@@ -32,6 +32,7 @@
 * [Stacks](https://stackoverflow.design)
 * [Stack Icons](https://stackoverflow.design/product/resources/icons/)
 * [Stacks Editor](https://editor.stackoverflow.design)
+* [Hugo Terminal Theme](https://github.com/panr/hugo-theme-terminal)
 
 ### Test
 * [Playwright enables reliable end-to-end testing for modern web apps.](https://playwright.dev)
