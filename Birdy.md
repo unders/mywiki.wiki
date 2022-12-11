@@ -54,6 +54,7 @@
 
 ### Go Code
 * [sqlite-app](https://github.com/maragudk/sqlite-app)
+* [Postgres listen for event](https://github.com/CrunchyData/pg_eventserv/blob/main/main.go#L310)
 
 ### Go Links
 * [Custom GitHub Action with Go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
