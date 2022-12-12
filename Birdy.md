@@ -98,6 +98,7 @@
 *** 
 
 ### Modeling
+* `docker run ghcr.io/plantuml/plantuml`
 * [Planuml Sitemap](https://plantuml.com/sitemap)
 * [Drawing UML with PlantUML](https://plantuml.com/guide)
 * [PlantUMLHitchhikersGuide](https://crashedmind.github.io/PlantUMLHitchhikersGuide/)
