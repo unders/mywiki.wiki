@@ -46,6 +46,7 @@
 * [KSUID is for K-Sortable Unique IDentifier.](https://github.com/segmentio/ksuid)
 * [chromedp - Chrome DevTools Protocol clients and tools for Go](https://github.com/chromedp)
 * [websocket](https://pkg.go.dev/golang.org/x/net/websocket)
+* [Golang client for ethereum json rpc api](https://github.com/onrik/ethrpc)
 
 ### Go Tools
 * [dstp - Run common networking tests against any site.](https://github.com/ycd/dstp)
