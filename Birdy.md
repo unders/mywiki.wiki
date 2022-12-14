@@ -51,6 +51,7 @@
 * [dstp - Run common networking tests against any site.](https://github.com/ycd/dstp)
 * [Postlite - a network proxy to allow access to remote SQLite databases over the Postgres wire protocol](https://github.com/benbjohnson/postlite)
 * [D2 - a diagram scripting language that turns text to diagrams.](https://d2lang.com/tour/intro/)
+* [GoTestTools/gotestfmt](https://github.com/GoTestTools/gotestfmt)
 
 ### Go Code
 * [sqlite-app](https://github.com/maragudk/sqlite-app)
