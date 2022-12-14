@@ -47,6 +47,7 @@
 * [chromedp - Chrome DevTools Protocol clients and tools for Go](https://github.com/chromedp)
 * [websocket](https://pkg.go.dev/golang.org/x/net/websocket)
 * [Golang client for ethereum json rpc api](https://github.com/onrik/ethrpc)
+* [awesome-go](https://awesome-go.com)
 
 ### Go Tools
 * [dstp - Run common networking tests against any site.](https://github.com/ycd/dstp)
