@@ -32,6 +32,7 @@
 * [Stacks](https://stackoverflow.design)
 * [Stack Icons](https://stackoverflow.design/product/resources/icons/)
 * [Stacks Editor](https://editor.stackoverflow.design)
+* [Primer CSS](https://primer.style/css)
 * [Hugo Terminal Theme](https://github.com/panr/hugo-theme-terminal)
 
 ### Test
