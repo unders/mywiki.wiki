@@ -80,6 +80,9 @@
 
 ## Go JWT
 * [RFC7519 - JSON Web Token (JWT) ](https://datatracker.ietf.org/doc/html/rfc7519)
+* [critical-vulnerabilities-in-json-web-token-libraries/](https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/)
+* [jwt.io/introduction](https://jwt.io/introduction)
+* [Doc: golang-jwt/jwt/v4](https://pkg.go.dev/github.com/golang-jwt/jwt/v4)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
