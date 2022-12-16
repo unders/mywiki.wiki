@@ -49,6 +49,7 @@
 * [chromedp - Chrome DevTools Protocol clients and tools for Go](https://github.com/chromedp)
 * [websocket](https://pkg.go.dev/golang.org/x/net/websocket)
 * [Golang client for ethereum json rpc api](https://github.com/onrik/ethrpc)
+* [golang-jwt/jwt](https://github.com/golang-jwt/jwt)
 * [awesome-go](https://awesome-go.com)
 
 ### Go Tools
@@ -76,6 +77,9 @@
 * [go os.exec patterns](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
 * [SSH port forwarding with Go](https://eli.thegreenplace.net/2022/ssh-port-forwarding-with-go/)
 * [SSE data streaming](https://shopify.engineering/server-sent-events-data-streaming)
+
+## Go JWT
+* 
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
