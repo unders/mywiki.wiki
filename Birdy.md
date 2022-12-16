@@ -79,7 +79,7 @@
 * [SSE data streaming](https://shopify.engineering/server-sent-events-data-streaming)
 
 ## Go JWT
-* 
+* [RFC7519 - JSON Web Token (JWT) ](https://datatracker.ietf.org/doc/html/rfc7519)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
