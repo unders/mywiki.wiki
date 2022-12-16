@@ -34,6 +34,7 @@
 * [Stacks Editor](https://editor.stackoverflow.design)
 * [Primer CSS](https://primer.style/css)
 * [Hugo Terminal Theme](https://github.com/panr/hugo-theme-terminal)
+* [Mozilla - docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 ### Test
 * [Playwright enables reliable end-to-end testing for modern web apps.](https://playwright.dev)
