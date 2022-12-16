@@ -83,6 +83,8 @@
 * [critical-vulnerabilities-in-json-web-token-libraries/](https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/)
 * [jwt.io/introduction](https://jwt.io/introduction)
 * [Doc: golang-jwt/jwt/v4](https://pkg.go.dev/github.com/golang-jwt/jwt/v4)
+* [jwt-authentication-go](https://blog.logrocket.com/jwt-authentication-go/)
+* [golang-jwt](https://www.golinuxcloud.com/golang-jwt/)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
