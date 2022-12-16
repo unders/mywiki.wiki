@@ -85,6 +85,7 @@
 * [Doc: golang-jwt/jwt/v4](https://pkg.go.dev/github.com/golang-jwt/jwt/v4)
 * [jwt-authentication-go](https://blog.logrocket.com/jwt-authentication-go/)
 * [golang-jwt](https://www.golinuxcloud.com/golang-jwt/)
+* [Generating JWT Tokens with random secret key in golang](https://gist.github.com/kvedala/ff4d9dfd8e9bc24c7644a64fd6ea3030)
 
 ### SQL Links
 * [sqlc](https://sqlc.dev)
