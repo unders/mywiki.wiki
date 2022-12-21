@@ -105,6 +105,8 @@
 * [postgres-query-speedups](https://webapp.io/blog/postgres-query-speedups/)
 * [listen-notify-automatic-client-notification-in-postgresql](https://www.cybertec-postgresql.com/en/listen-notify-automatic-client-notification-in-postgresql/)
 * [The native Mac app for PostgreSQL](https://eggerapps.at/postico2/)
+* [Postgres.app is a full-featured PostgreSQL installation packaged as a standard Mac app](https://postgresapp.com)
+* [Postico 2 - The native Mac app for PostgreSQL](https://eggerapps.at/postico2/)
 
 ### Shell
 * [tea](https://linktr.ee/teaxyz)
