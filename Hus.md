@@ -24,6 +24,9 @@
 * [fiskarhedenvillan.se/ametisten](https://fiskarhedenvillan.se/valj-ditt-hus/husmodeller/ametisten/)
 * [vargardahus.se/hus/villa-vino](https://www.vargardahus.se/hus/villa-vino)
 
+### ONV
+* [onv-bolig](https://willanordic.se/serie/onv-bolig/)
+
 ### Arkitetk inspirtion
 * [villa-panorama](https://archline.se/portfolio/villa-panorama/)
 
