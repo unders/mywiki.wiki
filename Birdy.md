@@ -107,6 +107,7 @@
 * [The native Mac app for PostgreSQL](https://eggerapps.at/postico2/)
 * [Postgres.app is a full-featured PostgreSQL installation packaged as a standard Mac app](https://postgresapp.com)
 * [Postico 2 - The native Mac app for PostgreSQL](https://eggerapps.at/postico2/)
+* [Awesome Postgres](https://dhamaniasad.github.io/awesome-postgres/)
 
 ### Shell
 * [tea](https://linktr.ee/teaxyz)
