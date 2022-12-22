@@ -38,6 +38,7 @@
 
 ### Cloudflare
 * [R2 - an S3-compatible object storage](https://www.cloudflare.com/en-gb/products/r2/)
+* [r2/examples/aws-sdk-go/](https://developers.cloudflare.com/r2/examples/aws-sdk-go/)
 
 ### Test
 * [Playwright enables reliable end-to-end testing for modern web apps.](https://playwright.dev)
