@@ -36,6 +36,9 @@
 * [Hugo Terminal Theme](https://github.com/panr/hugo-theme-terminal)
 * [Mozilla - docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
+### Cloudflare
+* [R2 - an S3-compatible object storage](https://www.cloudflare.com/en-gb/products/r2/)
+
 ### Test
 * [Playwright enables reliable end-to-end testing for modern web apps.](https://playwright.dev)
 
