@@ -65,6 +65,7 @@
 ### Go Code
 * [sqlite-app](https://github.com/maragudk/sqlite-app)
 * [Postgres listen for event](https://github.com/CrunchyData/pg_eventserv/blob/main/main.go#L310)
+* [Encrypt - encrypts data using 256-bit AES-GCM.](https://github.com/gtank/cryptopasta/blob/master/encrypt.go)
 
 ### Go Links
 * [Custom GitHub Action with Go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
