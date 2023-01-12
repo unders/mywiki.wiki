@@ -1,6 +1,6 @@
 ### Light
 * [nanliteus.com/blog/](https://nanliteus.com/blog/)
-*[gvm-sd600d-bi-color-led-spotlight-with-softbox-kit](https://gvmled.com/gvm-sd600d-bi-color-led-spotlight-with-softbox-kit/)
+* [gvm-sd600d-bi-color-led-spotlight-with-softbox-kit](https://gvmled.com/gvm-sd600d-bi-color-led-spotlight-with-softbox-kit/)
 
 ### Microphone
 * [Are Expensive Boom Mics Worth The Price? Sennheiser MKH416 vs. MKH50](https://youtu.be/8vebYbOdksQ)
