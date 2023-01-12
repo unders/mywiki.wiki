@@ -54,6 +54,7 @@
 * [websocket](https://pkg.go.dev/golang.org/x/net/websocket)
 * [Golang client for ethereum json rpc api](https://github.com/onrik/ethrpc)
 * [golang-jwt/jwt](https://github.com/golang-jwt/jwt)
+* [conc: better structured concurrency for go](https://github.com/sourcegraph/conc)
 * [awesome-go](https://awesome-go.com)
 
 ### Go Tools
