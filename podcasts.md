@@ -1,5 +1,6 @@
 ### Light
 * [nanliteus.com/blog/](https://nanliteus.com/blog/)
+* [Color Temperature Made Easy - Video Lighting Explained](https://youtu.be/gRj10L_anUc)
 * [gvm-sd600d-bi-color-led-spotlight-with-softbox-kit](https://gvmled.com/gvm-sd600d-bi-color-led-spotlight-with-softbox-kit/)
 
 ### Microphone
