@@ -115,6 +115,7 @@
 * [Postgres.app is a full-featured PostgreSQL installation packaged as a standard Mac app](https://postgresapp.com)
 * [Postico 2 - The native Mac app for PostgreSQL](https://eggerapps.at/postico2/)
 * [Awesome Postgres](https://dhamaniasad.github.io/awesome-postgres/)
+* [postgresql-command-line-cheat-sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
 
 ### Shell
 * [tea](https://linktr.ee/teaxyz)
