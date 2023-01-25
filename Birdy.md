@@ -85,6 +85,7 @@
 * [SSH port forwarding with Go](https://eli.thegreenplace.net/2022/ssh-port-forwarding-with-go/)
 * [SSE data streaming](https://shopify.engineering/server-sent-events-data-streaming)
 * [crypto-for-go-developers](https://speakerdeck.com/gtank/crypto-for-go-developers)
+* [announcing-ngrok-go](https://blog.ngrok.com/posts/announcing-ngrok-go)
 
 ## Go JWT
 * [RFC7519 - JSON Web Token (JWT) ](https://datatracker.ietf.org/doc/html/rfc7519)
