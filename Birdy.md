@@ -105,6 +105,9 @@
 * [SQL for Devs - Database Tips](https://sqlfordevs.com/tips)
 * [SQL Teaching](https://www.sqlteaching.com)
 
+### SQLite
+* [sqlite-based-databases-on-the-postgres-protocol-yes-we-can](https://blog.chiselstrike.com/sqlite-based-databases-on-the-postgres-protocol-yes-we-can-358e61171d65)
+
 ### PostgreSQL
 * [PostgreSQL Command Line Cheat Sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
 * [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
