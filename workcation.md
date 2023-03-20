@@ -1,0 +1,1 @@
+* [take-a-workation-in-more-og-romsdal](https://www.fjordnorway.com/en/inspiration/take-a-workation-in-more-og-romsdal)
