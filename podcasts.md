@@ -1,3 +1,6 @@
+### sennheiser
+* https://en-us.sennheiser.com/avx
+
 ### Light
 * [nanliteus.com/blog/](https://nanliteus.com/blog/)
 * [Color Temperature Made Easy - Video Lighting Explained](https://youtu.be/gRj10L_anUc)
