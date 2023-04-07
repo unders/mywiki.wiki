@@ -4,7 +4,7 @@
 * [All You Need to Know About EIP-1559](https://legacy.ethgasstation.info/blog/eip-1559/)
 
 ### TypedData
-[go-ethereum/.../math](https://github.com/ethereum/go-ethereum/tree/master/common/math)
+* [go-ethereum/.../math](https://github.com/ethereum/go-ethereum/tree/master/common/math)
 
 ### Links
 * [Top 10 Ethereum Transaction Errors and How to Prevent Them](https://www.blocknative.com/blog/ethereum-transaction-errors)
