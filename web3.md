@@ -1,3 +1,7 @@
+
+### Gas
+* [All You Need to Know About EIP-1559](https://legacy.ethgasstation.info/blog/eip-1559/)
+
 ### Links
 * [Top 10 Ethereum Transaction Errors and How to Prevent Them](https://www.blocknative.com/blog/ethereum-transaction-errors)
 * [What is gas in Ethereum and how does it affect the network?](https://gwei.at/)
