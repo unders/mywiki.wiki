@@ -1,6 +1,6 @@
 
 ### Gas
-* [Gist: [EIP-1559(DynamicFeeTx ](https://gist.github.com/unders/d69f65b81fb1b4676cfe5c8cd2c82d06#file-eip-1559-dynamicfeetx-md)] 
+* [Gist: EIP-1559(DynamicFeeTx](https://gist.github.com/unders/d69f65b81fb1b4676cfe5c8cd2c82d06#file-eip-1559-dynamicfeetx-md)] 
 * [All You Need to Know About EIP-1559](https://legacy.ethgasstation.info/blog/eip-1559/)
 
 ### Links
