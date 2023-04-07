@@ -6,6 +6,9 @@
 ### TypedData
 * [go-ethereum/.../math](https://github.com/ethereum/go-ethereum/tree/master/common/math)
 
+### Marshaling
+* [transaction_marshalling](https://github.com/ethereum/go-ethereum/blob/master/core/types/transaction_marshalling.go)
+
 ### Links
 * [Top 10 Ethereum Transaction Errors and How to Prevent Them](https://www.blocknative.com/blog/ethereum-transaction-errors)
 * [What is gas in Ethereum and how does it affect the network?](https://gwei.at/)
