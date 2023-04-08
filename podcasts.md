@@ -1,3 +1,6 @@
+### neumann
+* [audiointerfaces/mt-48](https://www.neumann.com/en-en/products/audiointerfaces/mt-48)
+
 ### sennheiser
 * https://en-us.sennheiser.com/avx
 
