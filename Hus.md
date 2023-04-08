@@ -5,6 +5,7 @@ Då material och utrustning är noggrannt genomtänkta finns endast tre möjliga
 - Dusch från Orbital systems som kan spara upp till 80% energi och 90% vatten
 * [kivikhusen](https://nyproduktion.bjurfors.se/kivikhusen/bostad/cmvilla58e451k6jgvmmlph/)
 * [b3ba2638-kivikhusen-katalog.pdf](https://cdnnyproduktion.bjurfors.se/CMNYPROD50VJIQOHIJSTM01D/2023/03/b3ba2638-kivikhusen-katalog.pdf)
+* [e48acf98-kivikhusen-nordea](https://cdnnyproduktion.bjurfors.se/CMNYPROD50VJIQOHIJSTM01D/2023/04/e48acf98-kivikhusen-nordea.pdf)
 * [www.simrishamn.se](https://www.simrishamn.se)
 
 ### Sommarnöjen
