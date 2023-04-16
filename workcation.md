@@ -1,7 +1,7 @@
 * [sun-and-co - Spain](https://sun-and-co.com)
 * [sun-desk-about - Marocko](https://www.sun-desk.com/sun-desk-about/)
 * [Madeira - Machico](https://madeiraeastcoasters.com)
-* [tim-bor-arbetar-fran-digital-nomad-village-madeira](https://svenskanomader.se/digital-nomad/tim-bor-arbetar-fran-digital-nomad-village-madeira/)
+* [tim-bor-arbetar-fran-digital-nomad-village-madeira - Funchal](https://svenskanomader.se/digital-nomad/tim-bor-arbetar-fran-digital-nomad-village-madeira/)
 * [digitalnomads.startupmadeira.eu](https://digitalnomads.startupmadeira.eu)
 * [remote9](https://www.remote9.com/iceland-may-2023)
 * [svenskanomader.se/workation/](https://svenskanomader.se/workation/)
