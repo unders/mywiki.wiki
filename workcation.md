@@ -1,6 +1,7 @@
 * [sun-and-co - Spain](https://sun-and-co.com)
 * [sun-desk-about - Marocko](https://www.sun-desk.com/sun-desk-about/)
 * [Madeira - Machico](https://madeiraeastcoasters.com)
+* [digitalnomads.startupmadeira.eu](https://digitalnomads.startupmadeira.eu)
 * [remote9](https://www.remote9.com/iceland-may-2023)
 * [svenskanomader.se/workation/](https://svenskanomader.se/workation/)
 * [lista-7-nomadhubbar-i-europa](https://svenskanomader.se/digital-nomad/lista-7-nomadhubbar-i-europa/)
