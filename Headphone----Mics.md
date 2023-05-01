@@ -1,3 +1,6 @@
+### Rode
+* [lavalier-wearable/hs2 -  bra ljud](https://rode.com/en/microphones/lavalier-wearable/hs2)
+
 ### Sony
 * [Sony WH-1000X M3](https://www.amazon.com/dp/B07G4MNFS1)
 
