@@ -42,6 +42,7 @@
 * [n-ss01-shelf-smoked-oak-n-ss01-shelf-smoked-oak: 44 140 SEK](https://www.artilleriet.se/sv/n-ss01-shelf-smoked-oak-n-ss01-shelf-smoked-oak)
 * [sideboards/accent-table-green-marble-black-frame](https://www.artilleriet.se/sv/furniture/sideboards/accent-table-green-marble-black-frame)
 * [sideboards/oblique-bench-black-stained-ash](https://www.artilleriet.se/sv/furniture/sideboards/oblique-bench-black-stained-ash)
+* [baddsofflagret - diablo-divan](https://baddsofflagret.com/produkt/diablo-divan/)
 
 ### Dator
 * [bjoerkasen-laptopstaell-antracit](https://www.ikea.com/se/sv/p/bjoerkasen-laptopstaell-antracit-20476474/)
