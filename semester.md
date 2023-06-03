@@ -4,6 +4,7 @@
 * [Nomad working Funchal](https://digitalnomads.startupmadeira.eu/funchal-2/)
 * [Madiera Nomad info](https://digitalnomads.world/city-guide/madeira/)
 * [Madeira Nomad info](https://nomadlist.com/madeira)
+* [The Ultimate Digital Nomad Guide To Living in Madeira, Portugal](https://freakingnomads.com/digital-nomad-guide-to-madeira/)
 
 
 ## Säröhus
