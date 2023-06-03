@@ -2,6 +2,7 @@
 * [Bo 4 veckor - The Cliff Bay - Funchal](https://www.ving.se/portugal/madeira/funchal/the-cliff-bay)
 * [Experiencing the city of Funchal](https://visitmadeira.com/en/what-to-do/experiencing-the-city-of-funchal/)
 * [Nomad working Funchal](https://digitalnomads.startupmadeira.eu/funchal-2/)
+* [Madiera Nomad info](https://digitalnomads.world/city-guide/madeira/)
 * [Madeira Nomad info](https://nomadlist.com/madeira)
 
 
