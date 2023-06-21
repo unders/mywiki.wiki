@@ -1,5 +1,6 @@
 ### Packages
 * [serviceweaver](https://serviceweaver.dev)
+* [wire](https://github.com/google/wire)
 * [bunrouter](https://bunrouter.uptrace.dev)
 * [connect.build](https://connect.build/docs/go/getting-started)
 * [Dagger](https://dagger.io)
