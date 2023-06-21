@@ -11,3 +11,8 @@
 
 #### Dagger
 * [Cookbook](https://docs.dagger.io/7442989/cookbook/)
+
+***
+
+#### Articles
+* [Gobs of data](https://go.dev/blog/gob)
