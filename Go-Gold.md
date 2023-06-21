@@ -13,6 +13,9 @@
 #### Dagger
 * [Cookbook](https://docs.dagger.io/7442989/cookbook/)
 
+#### Wire
+* [Mock examples](https://github.com/google/wire/tree/main/internal/wire/testdata/ExampleWithMocks)
+
 ***
 
 #### Articles
