@@ -1,5 +1,5 @@
 ### Packages
-* [serviceweaver](https://serviceweaver.dev)
+* [Service Weaver](https://serviceweaver.dev)
 * [wire](https://github.com/google/wire)
 * [The Go Cloud Development Kit](https://gocloud.dev)
 * [bunrouter](https://bunrouter.uptrace.dev)
