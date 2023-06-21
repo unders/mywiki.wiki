@@ -28,5 +28,5 @@
 
 ***
 
-### Architecture
+#### Architecture
 * [Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html)
