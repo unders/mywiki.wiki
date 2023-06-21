@@ -24,3 +24,9 @@
 
 #### Articles
 * [Gobs of data](https://go.dev/blog/gob)
+
+
+***
+
+### Architecture
+* [Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html)
