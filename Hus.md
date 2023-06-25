@@ -1,5 +1,6 @@
 ### Bygga
 * [willa_nordic_hus_hem_6_23](https://issuu.com/copyvision/docs/willa_nordic_hus_hem_6_23/12)
+* [willanordic.se/hus/a3380/](https://willanordic.se/hus/a3380/)
 * [timmerhus/lux-145-1a-se/](https://honka.com/se/sv/timmerhus/lux-145-1a-se/)
 
 ### Portugal
