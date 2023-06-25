@@ -1,5 +1,6 @@
 ### Bygga
 * [willa_nordic_hus_hem_6_23](https://issuu.com/copyvision/docs/willa_nordic_hus_hem_6_23/12)
+* [timmerhus/lux-145-1a-se/](https://honka.com/se/sv/timmerhus/lux-145-1a-se/)
 
 ### Portugal
 * [portugal/kopa-bostad](https://www.fastighetsbyran.com/sv/portugal/kopa-bostad/)
