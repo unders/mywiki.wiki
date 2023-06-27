@@ -20,7 +20,8 @@
 #### Code
 * [Retry](https://github.com/ServiceWeaver/weaver/blob/main/runtime/retry/retry.go)
 * [Command - *flag.FlagSet](https://github.com/ServiceWeaver/weaver/blob/main/runtime/tool/command.go)
-* [single deploy Command](https://github.com/ServiceWeaver/weaver/blob/main/internal/tool/single/deploy.go)
+* [weaver main Comamnd](https://github.com/ServiceWeaver/weaver/blob/main/cmd/weaver/main.go)
+* [weaver single deploy sub Command](https://github.com/ServiceWeaver/weaver/blob/main/internal/tool/single/deploy.go)
 * [Queue](https://github.com/ServiceWeaver/weaver/blob/main/internal/queue/queue.go)
 
 ***
