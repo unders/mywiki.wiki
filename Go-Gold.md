@@ -18,7 +18,7 @@
 ***
 
 #### Code
-* [ServiceWeaver/retry](https://github.com/ServiceWeaver/weaver/blob/main/runtime/retry/retry.go)
+* [retry](https://github.com/ServiceWeaver/weaver/blob/main/runtime/retry/retry.go)
 
 ***
 
