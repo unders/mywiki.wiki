@@ -1,3 +1,6 @@
+### Nyproduktion
+* [Åkerberga](https://obos.se/hitta-bostad/sok-bostad/stockholm/osteraker/brf-blabarsbacken/)
+
 ### Bygga
 * [willa_nordic_hus_hem_6_23](https://issuu.com/copyvision/docs/willa_nordic_hus_hem_6_23/12)
 * [willanordic.se/hus/a3380/](https://willanordic.se/hus/a3380/)
