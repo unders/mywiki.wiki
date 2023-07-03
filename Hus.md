@@ -31,6 +31,7 @@ Då material och utrustning är noggrannt genomtänkta finns endast tre möjliga
 * [Hovås Tak](https://www.nordr.com/se/bostadsportal/hitta-din-bostad/hovas-tak/kommande)
 
 ### Karlstad
+* [Leopold Nygrens Promenad](https://www.fastighetsbyran.com/sv/sweden/objekt?objektid=2701473)
 * [Leopold Nygrens Promenad](https://www.fastighetsbyran.com/sv/sverige/objekt/?objektID=2701388)
 * [ZAKRISDALSUDDEN, KARLSTAD Sandövägen 3](https://www.fastighetsbyran.com/sv/sverige/objekt/?objektID=2666135)
 
