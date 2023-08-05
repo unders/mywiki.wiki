@@ -33,6 +33,7 @@
 
 #### Articles
 * [Gobs of data](https://go.dev/blog/gob)
+* [Understanding the Options Pattern in Go](https://dev.to/kittipat1413/understanding-the-options-pattern-in-go-390c)
 
 
 ***
