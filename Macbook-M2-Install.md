@@ -3,6 +3,13 @@
 xcode-select --install
 ```
 
+### Nix
+* [zero-to-nix](https://zero-to-nix.com)
+
+```
+xx
+```
+
 ### Git Config
 * [Customizing-Git-Git-Configuration](http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
 
