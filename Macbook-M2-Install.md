@@ -1,11 +1,12 @@
-### 1. Apple Command Line Tools
+### Apple Command Line Tools
 ```
 xcode-select --install
 ```
 
-### 3. Git Config
+### Git Config
 
 http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+
 ```
 git config --list
 git config --global core.editor vim
@@ -15,12 +16,10 @@ git config --list
 ```
 
 
+### Programs
+* [Github Destop](https://desktop.github.com)
+* [1Password](https://1password.com/downloads/mac/)
 
-### 4 Github Destop
-* https://desktop.github.com
-
-### 5. Install 1password
-* [Download ](https://1password.com/downloads/mac/)
 
 
 ### Links
