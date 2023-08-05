@@ -18,8 +18,8 @@ git config --list
 ### Programs
 * [Github Destop](https://desktop.github.com)
 * [1Password](https://1password.com/downloads/mac/)
-* [toolbox-app](https://www.jetbrains.com/toolbox-app/)
-* [Install Docker Desktop on Mac](https://docs.docker.com/docker-for-mac/apple-m1/)
+* [Jetbrains Toolbox](https://www.jetbrains.com/toolbox-app/)
+* [Docker Desktop on Mac](https://docs.docker.com/docker-for-mac/apple-m1/)
 
 
 ### SSH & GitHub 
