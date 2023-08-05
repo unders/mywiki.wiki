@@ -4,6 +4,7 @@
 * [Webcat](https://github.com/unders/mywiki/wiki/Webcat)
 * [Take Over The World](https://github.com/unders/mywiki/wiki/Take-Over-The-World#take-over-the-world)
 * [Macbook M1 Install](https://github.com/unders/mywiki/wiki/Macbook-M1-Install)
+* [Macbook M2 Install](https://github.com/unders/mywiki/wiki/Macbook-M2-Install)
 * [Design-Sites-2.0](https://github.com/unders/mywiki/wiki/Design-Sites-2.0)
 * [j9 dev service](https://github.com/unders/mywiki/wiki/j9-dev-service)
 * [Privacy](https://github.com/unders/mywiki/wiki/Privacy)
