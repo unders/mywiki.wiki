@@ -21,6 +21,17 @@ git config --list
 * [1Password](https://1password.com/downloads/mac/)
 
 
+### SSH  & GitHub 
+* [generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys/)
+* https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+* https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account
+
+````
+ls -al ~/.ssh
+mkdir ~/.ssh
+ssh-keygen -t ed25519 -C "anders.tornqvist@gmail.com"
+pbcopy < ~/.ssh/id_ed25519.pub
+````
 
 ### Links
 https://github.com/unders/mywiki/wiki/Macbook-M1-Install
