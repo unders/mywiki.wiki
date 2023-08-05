@@ -33,4 +33,4 @@ pbcopy < ~/.ssh/id_ed25519.pub
 ````
 
 ### Links
-https://github.com/unders/mywiki/wiki/Macbook-M1-Install
+* [Macbook-M1-Install](https://github.com/unders/mywiki/wiki/Macbook-M1-Install)
