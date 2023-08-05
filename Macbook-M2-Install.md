@@ -4,8 +4,7 @@ xcode-select --install
 ```
 
 ### Git Config
-
-http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+* [Customizing-Git-Git-Configuration](http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
 
 ```
 git config --list
@@ -21,7 +20,7 @@ git config --list
 * [1Password](https://1password.com/downloads/mac/)
 
 
-### SSH  & GitHub 
+### SSH & GitHub 
 * [generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys/)
 * [generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 * [adding-a-new-ssh-key-to-your-github-account](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account)
