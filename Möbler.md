@@ -1,3 +1,6 @@
+### Artilleriet
+[edre sofa classic-linen-dark-stained](https://www.artilleriet.se/sv/new-arrivals/edre-sofa-classic-linen-dark-stained) 
+
 ### Inköpslista 1
 * [plisse-electric-kettle-grey: 1100 SEK](https://artilleriet.se/brands/alessi/plisse-electric-kettle-grey)
 * [plisse-electric-kettle-black: 1100 SEK](https://artilleriet.se/en/plisse-electric-kettle-black)
