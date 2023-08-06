@@ -1,6 +1,7 @@
 ### Nyproduktion
 * [Åkerberga](https://obos.se/hitta-bostad/sok-bostad/stockholm/osteraker/brf-blabarsbacken/)
 * [Fantastiskt vacker nyproducerad villa med båtplats i Dalslandskanal](https://www.svenskfast.se/hus/varmland/arjang/arjang/holmedal/han-udden-11/375594)
+* [nybyggnadsprojektet Runnabäcken 2 - Kungsör](https://bostad.skandiamaklarna.se/till-salu/CMNyprod/MDMwM3wwMDAwMDM2NDI1MXw1OA../objekt)
 
 ### Bygga
 * [willa_nordic_hus_hem_6_23](https://issuu.com/copyvision/docs/willa_nordic_hus_hem_6_23/12)
