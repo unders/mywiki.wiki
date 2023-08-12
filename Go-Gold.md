@@ -33,6 +33,7 @@
 * [weaver single deploy sub Command](https://github.com/ServiceWeaver/weaver/blob/main/internal/tool/single/deploy.go)
 * [Queue](https://github.com/ServiceWeaver/weaver/blob/main/internal/queue/queue.go)
 * [gonew - ServiceWeaver/template](https://github.com/ServiceWeaver/template)
+* [Send Email](https://github.com/harranali/mailing)
 
 ***
 
