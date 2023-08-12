@@ -35,6 +35,7 @@
 * [Queue](https://github.com/ServiceWeaver/weaver/blob/main/internal/queue/queue.go)
 * [gonew - ServiceWeaver/template](https://github.com/ServiceWeaver/template)
 * [Send Email](https://github.com/harranali/mailing)
+* [thechangelog / magefiles](https://github.com/thechangelog/changelog.com/tree/master/magefiles)
 
 ***
 
