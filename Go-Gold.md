@@ -12,6 +12,7 @@
 
 ### Tools
 * [Task](https://taskfile.dev)
+* [Devbox](https://www.jetpack.io/devbox/docs/)
 * [Dagger](https://dagger.io)
 * [Pulumi](https://www.pulumi.com/docs/get-started/b/)
 
