@@ -1,4 +1,4 @@
-[See Gist](https://gist.github.com/unders/c326f46eb1e6d6e47af23803f47df7ed)
+[Gist](https://gist.github.com/unders/c326f46eb1e6d6e47af23803f47df7ed)
 
 ### Packages
 * [Service Weaver](https://serviceweaver.dev)
