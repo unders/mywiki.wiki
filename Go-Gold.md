@@ -16,7 +16,7 @@
 * [Dagger](https://dagger.io)
 * [Pulumi](https://www.pulumi.com/docs/get-started/b/)
 * [Chainguard](https://edu.chainguard.dev/chainguard/chainguard-images/overview/)
-* [cloud.google.com/sdk/docs/install-sdk](https://cloud.google.com/sdk/docs/install-sdk)
+* [gcp/install-sdk](https://cloud.google.com/sdk/docs/install-sdk)
 
 ***
 
