@@ -20,6 +20,11 @@
 
 ***
 
+### Programs
+* [webinstall - Install cross-platform tools, from official builds](https://webinstall.dev)
+
+***
+
 ### Web
 * [stackoverflow.design](https://stackoverflow.design)
 * [stackoverflow.design/javascript](https://stackoverflow.design/product/guidelines/javascript/)
