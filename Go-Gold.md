@@ -25,6 +25,7 @@
 * [Javascrip -> Stimulus](https://stimulus.hotwired.dev)
 * [StackExchange/Stacks](https://github.com/StackExchange/Stacks)
 * [StackExchange/Stacks-Icons](https://github.com/StackExchange/Stacks-Icons)
+* [icons.stackoverflow.design](https://icons.stackoverflow.design)
 * [StackExchange/Stacks-Editor](https://github.com/StackExchange/Stacks-Editor)
 * [htmx](https://htmx.org)
 
