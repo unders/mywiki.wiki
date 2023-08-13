@@ -70,5 +70,10 @@
 
 ***
 
+#### Go
+* [Google Go styleguide](https://github.com/google/styleguide/blob/gh-pages/go/best-practices.md)
+
+***
+
 #### Architecture
 * [Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html)
