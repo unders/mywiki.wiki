@@ -71,7 +71,7 @@
 ***
 
 #### Go
-* [Google Go styleguide](https://github.com/google/styleguide/blob/gh-pages/go/best-practices.md)
+* [Google styleguide Go](https://google.github.io/styleguide/go/)
 
 ***
 
