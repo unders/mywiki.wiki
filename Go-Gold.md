@@ -19,6 +19,17 @@
 
 ***
 
+### Web
+* [stackoverflow.design](https://stackoverflow.design)
+* [stackoverflow.design/javascript](https://stackoverflow.design/product/guidelines/javascript/)
+* [Javascrip -> Stimulus](https://stimulus.hotwired.dev)
+* [StackExchange/Stacks](https://github.com/StackExchange/Stacks)
+* [StackExchange/Stacks-Icons](https://github.com/StackExchange/Stacks-Icons)
+* [StackExchange/Stacks-Editor](https://github.com/StackExchange/Stacks-Editor)
+* [htmx](https://htmx.org)
+
+***
+
 #### Dagger
 * [Cookbook](https://docs.dagger.io/7442989/cookbook/)
 
