@@ -37,6 +37,11 @@
 
 ***
 
+### Deno
+* [Astral is a high-level puppeteer/playwright-like library](https://github.com/lino-levan/astral)
+
+***
+
 #### Dagger
 * [Cookbook](https://docs.dagger.io/7442989/cookbook/)
 
