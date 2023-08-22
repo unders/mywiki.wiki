@@ -51,6 +51,7 @@
 ***
 
 #### Code
+* [Upspin](https://github.com/upspin/upspin)
 * [Retry](https://github.com/ServiceWeaver/weaver/blob/main/runtime/retry/retry.go)
 * [Command - *flag.FlagSet](https://github.com/ServiceWeaver/weaver/blob/main/runtime/tool/command.go)
 * [weaver main Comamnd](https://github.com/ServiceWeaver/weaver/blob/main/cmd/weaver/main.go)
