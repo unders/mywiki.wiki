@@ -1,3 +1,7 @@
+### Karlstad
+* [Go-developer to R&D in Karlstad - varnish-software](https://varnish-software.teamtailor.com/jobs/3095033-go-developer-to-r-d-in-karlstad)
+* [CDN - varnish-software Kartlstad](https://www.varnish-software.com/about-us/beer-brewing/)
+
 ### Gothenburg
 * [go-backend-full-stack-engineer-sweden](https://careers.sendify.se/jobs/175879-go-backend-full-stack-engineer-sweden)
 
