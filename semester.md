@@ -7,6 +7,9 @@
 * [The Ultimate Digital Nomad Guide To Living in Madeira, Portugal](https://freakingnomads.com/digital-nomad-guide-to-madeira/)
 
 
+## Norge
+* [Havila Kystruten](https://www.havilavoyages.com/sv/erbjudanden/obc)
+
 ## Säröhus
 * [sarohus](https://sarohus.se)
 * [vandringspaket](https://sarohus.se/vandringspaket/)
