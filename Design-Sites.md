@@ -5,6 +5,7 @@
 * [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com)
 * [One pager](https://html5up.net/highlights)
 * [microsoft.com satya-nadella](https://news.microsoft.com/exec/satya-nadella/)
+* [www.nytimes.com Filter](https://www.nytimes.com/search?dropmab=false&endDate=20230818&query=ukraine&sort=newest&startDate=20230818)
 * [Apple newsroom - List Filter](https://www.apple.com/se/newsroom/archive/)
 * [Apple newsroom - blog page](https://www.apple.com/se/newsroom/2023/09/watchos-10-is-available-today/)
 * [minimal blog site](https://mideastshuffle.com)
