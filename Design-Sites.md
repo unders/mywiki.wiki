@@ -3,6 +3,7 @@
 * [microsoft.com satya-nadella](https://news.microsoft.com/exec/satya-nadella/)
 * [Apple newsroom - List Filter](https://www.apple.com/se/newsroom/archive/)
 * [Apple newsroom - blog page](https://www.apple.com/se/newsroom/2023/09/watchos-10-is-available-today/)
+* [minimal blog site](https://mideastshuffle.com)
 
 ## Templates
 * [html5up](https://html5up.net)
