@@ -16,6 +16,7 @@
 * [Mininal company page](https://quigley.com)
 
 ## Templates
+* [color-scheme-demo](https://color-scheme-demo.glitch.me)
 * [html5up](https://html5up.net)
 * [borderleft.com/work/](https://borderleft.com/work/)
 * [colors - thenewdefaults](http://dudleystorey.github.io/thenewdefaults/)
