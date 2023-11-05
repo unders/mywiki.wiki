@@ -13,6 +13,7 @@
 * [minimal blog site](https://mideastshuffle.com)
 * [soundcloud copyright](https://soundcloud.com/pages/copyright)
 * [Lyn Alden](https://www.lynalden.com/about-lyn-alden/)
+* [Mininal company page](https://quigley.com)
 
 ## Templates
 * [html5up](https://html5up.net)
