@@ -8,6 +8,7 @@
 * [Apple newsroom - List Filter](https://www.apple.com/se/newsroom/archive/)
 * [Apple newsroom - blog page](https://www.apple.com/se/newsroom/2023/09/watchos-10-is-available-today/)
 * [minimal blog site](https://mideastshuffle.com)
+* [soundcloud copyright](https://soundcloud.com/pages/copyright)
 
 ## Templates
 * [html5up](https://html5up.net)
