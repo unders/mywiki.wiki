@@ -1,5 +1,6 @@
 ## Top
 * [One pager](https://html5up.net/highlights)
+* [microsoft.com satya-nadella](https://news.microsoft.com/exec/satya-nadella/)
 
 ## Templates
 * [html5up](https://html5up.net)
