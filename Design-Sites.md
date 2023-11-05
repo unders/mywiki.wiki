@@ -3,7 +3,8 @@
 ## Top
 * [classless.de](http://classless.de/)
 * [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com)
-* [Simple blog](https://rednafi.com)
+* [Simple blog index](https://rednafi.com)
+* [Simple blog page](https://rednafi.com/about/)
 * [One pager](https://html5up.net/highlights)
 * [microsoft.com satya-nadella](https://news.microsoft.com/exec/satya-nadella/)
 * [www.nytimes.com Filter](https://www.nytimes.com/search?dropmab=false&endDate=20230818&query=ukraine&sort=newest&startDate=20230818)
