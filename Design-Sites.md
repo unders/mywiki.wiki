@@ -11,6 +11,7 @@
 ## Templates
 * [html5up](https://html5up.net)
 * [borderleft.com/work/](https://borderleft.com/work/)
+* [colors - thenewdefaults](http://dudleystorey.github.io/thenewdefaults/)
 
 ## Extra
 * [Animation](https://animista.net/play/basic)
