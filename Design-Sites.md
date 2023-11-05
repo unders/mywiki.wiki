@@ -12,6 +12,9 @@
 * [html5up](https://html5up.net)
 * [borderleft.com/work/](https://borderleft.com/work/)
 
+## Extra
+* [Animation](https://animista.net/play/basic)
+
 # Browse
 * [Designspiration](https://www.designspiration.net/)
 
