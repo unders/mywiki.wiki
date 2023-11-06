@@ -1,3 +1,6 @@
+### House Layout
+* [house plan](https://www.facebook.com/photo/?fbid=711043941059479&set=a.441674277996448)
+
 ### Nyproduktion
 * [Åkerberga](https://obos.se/hitta-bostad/sok-bostad/stockholm/osteraker/brf-blabarsbacken/)
 * [Fantastiskt vacker nyproducerad villa med båtplats i Dalslandskanal](https://www.svenskfast.se/hus/varmland/arjang/arjang/holmedal/han-udden-11/375594)
