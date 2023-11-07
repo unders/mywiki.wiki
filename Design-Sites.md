@@ -14,6 +14,7 @@
 * [soundcloud copyright](https://soundcloud.com/pages/copyright)
 * [Lyn Alden](https://www.lynalden.com/about-lyn-alden/)
 * [Mininal company page](https://quigley.com)
+* [Intel - menu navigation](https://www.intel.com/content/www/us/en/homepage.html)
 
 ## Templates
 * [color-scheme-demo](https://color-scheme-demo.glitch.me)
