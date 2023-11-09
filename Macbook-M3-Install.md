@@ -4,6 +4,12 @@ xcode-select --install
 ```
 
 #### Terminal
+```
+$HOME=User/art
+GOPATH=/Users/art/go
+$WS=/User/art/ws
+```
+
 * [iTerm2](https://iterm2.com)
 * [ohmyz](https://ohmyz.sh)
 
