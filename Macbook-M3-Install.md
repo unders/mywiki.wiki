@@ -6,10 +6,14 @@ xcode-select --install
 #### Terminal
 ```
 $HOME=User/art
-GOPATH=/Users/art/go
-$WS=/User/art/ws
+mkdir $HOME/go
+mkdir $HOME/go/bin
+mkdir $HOME/ws
+mkdir $HOME/ws/bin
+cd $HOME/Workspace
+git clone https://github.com/funcbox/dotfiles.git
 ```
-
+* [funcbox/dotfiles](https://github.com/funcbox/dotfiles)
 * [iTerm2](https://iterm2.com)
 * [ohmyz](https://ohmyz.sh)
 
