@@ -1,9 +1,12 @@
-### Apple Command Line Tools
+#### Apple Command Line Tools
 ```
 xcode-select --install
 ```
 
-### Git Config
+#### Terminal
+* [iterm2](https://iterm2.com)
+
+#### Git Config
 * [Customizing-Git-Git-Configuration](http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
 
 ```
@@ -16,5 +19,5 @@ git config --list
 
 
 #### Nvim
-* [Nvim]
+* [Installing-Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim)
 * [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim)
