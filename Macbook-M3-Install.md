@@ -3,6 +3,9 @@
 xcode-select --install
 ```
 
+#### Nix
+* [install-nix](https://nix.dev/install-nix)
+
 #### Terminal
 ```
 $HOME=User/art
