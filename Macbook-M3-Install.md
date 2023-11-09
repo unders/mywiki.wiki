@@ -5,6 +5,7 @@ xcode-select --install
 
 #### Nix
 * [install-nix](https://nix.dev/install-nix)
+* [installing-docker](https://nixos.org/manual/nix/stable/installation/installing-docker)
 
 #### Terminal
 ```
