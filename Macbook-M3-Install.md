@@ -13,7 +13,7 @@ mkdir $HOME/ws/bin
 cd $HOME/Workspace
 git clone https://github.com/funcbox/dotfiles.git
 ```
-* [funcbox/dotfiles](https://github.com/funcbox/dotfiles)
+* [funcbox/dotfiles](https://github.com/funcbox/dotfiles#readme)
 * [iTerm2](https://iterm2.com)
 * [ohmyz](https://ohmyz.sh)
 
