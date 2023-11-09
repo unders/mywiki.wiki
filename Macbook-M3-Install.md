@@ -10,7 +10,7 @@ mkdir $HOME/go
 mkdir $HOME/go/bin
 mkdir $HOME/ws
 mkdir $HOME/ws/bin
-cd $HOME/Workspace
+cd $HOME/ws
 git clone https://github.com/funcbox/dotfiles.git
 ```
 * [funcbox/dotfiles](https://github.com/funcbox/dotfiles#readme)
