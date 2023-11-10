@@ -1,4 +1,7 @@
-## Hardware Wallet
+### Hardware wallet
+* [wizardsardine/liana](https://github.com/wizardsardine/liana)
+
+## Hardware Wallet old
 * [trezor](https://bitcoin.org/sv/wallets/hardware/trezor/)
 
 ## Offline wallet
