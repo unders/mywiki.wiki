@@ -5,6 +5,7 @@
 ## Backend
 
 ### Go Packages
+* [smartcrop - finds good image crops for arbitrary image sizes](https://github.com/muesli/smartcrop)
 
 
 ## Frontend
