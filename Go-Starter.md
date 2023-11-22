@@ -37,3 +37,5 @@
 * [Kagi blog - Bear](https://blog.kagi.com/blog?q=orion)
 * [Kagi Landing page](https://kagi.com)
 * [viktorstanchev blog - template PaperMod](https://viktorstanchev.com)
+* [windowseat](https://windowseat.studio)
+* [a-savage](https://a-savage.com)
