@@ -13,6 +13,7 @@
 
 ### HTML
 * [htmx](https://htmx.org)
+* [A Blog post with every html element](https://www.patrickweaver.net/blog/a-blog-post-with-every-html-element/)
 
 ### Markdown
 * [commonmark](https://commonmark.org)
