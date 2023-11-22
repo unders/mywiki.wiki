@@ -1,5 +1,6 @@
 
 ## GCP
+* [large-data-sharing-go](https://cloud.google.com/architecture/application-development/large-data-sharing-go)
 * [GCP Solutions -  large Go data sharing web app](https://console.cloud.google.com/products/solutions/details/large-data-sharing-golang-web-app)
 
 ## Backend
