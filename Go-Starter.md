@@ -52,5 +52,6 @@
 * [events.provisoevent](https://events.provisoevent.no/holbergprisen-universitetetibergen/events/the2023holbergdebate/register)
 * [tails](https://tails.net/index.en.html)
 * [V8.dev](https://v8.dev)
-
 * [minimal.gallery](https://minimal.gallery)
+* [thosenerdygirls](https://thosenerdygirls.org/posts/)
+* [redmonk](https://redmonk.com)
