@@ -55,3 +55,5 @@
 * [minimal.gallery](https://minimal.gallery)
 * [thosenerdygirls](https://thosenerdygirls.org/posts/)
 * [redmonk](https://redmonk.com)
+* [wazero](https://wazero.io/)
+* [voidstar](https://voidstar.tech/sqlite_insert_speed/#col_count)
