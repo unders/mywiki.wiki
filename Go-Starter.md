@@ -33,3 +33,5 @@
 * [Sign in mastodon](https://mastodon.social/auth/sign_in)
 * [Mastodon](https://fosstodon.org/about)
 * [Kagi blog - Bear](https://blog.kagi.com/blog?q=orion)
+* [Kagi Landing page](https://kagi.com)
+* [viktorstanchev blog - template Papermod](https://viktorstanchev.com)
