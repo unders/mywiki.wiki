@@ -30,6 +30,7 @@
 * [berkeleygraphics](https://berkeleygraphics.com)
 * [nytimes - 1a](https://www.nytimes.com/2023/11/17/technology/mira-murati-openai.html)
 * [nytimes - 1b](https://www.nytimes.com/2023/11/09/realestate/most-expensive-zip-codes.html)
+* [nytimes - filter search](https://www.nytimes.com/search?dropmab=false&endDate=20230818&query=ukraine&sort=newest&startDate=20230818)
 * [daringfireball](https://daringfireball.net/linked/2023/11/17/apple-ibm-twitter)
 * [w3techs](https://w3techs.com/technologies/overview/css_framework)
 * [Hacker News Search](https://hn.algolia.com)
