@@ -33,7 +33,8 @@
 * [javascript.info](https://javascript.info)
 
 
-
+### Image Design
+* [Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
 
 
 ### Site Designs
@@ -79,3 +80,4 @@
 * [WebsiteShortDesignLifetime](https://utcc.utoronto.ca/~cks/space/blog/web/WebsiteShortDesignLifetime?showcomments)
 * [NPR - donate](https://www.npr.org/donations/support?t=1644689731534)
 * [pxlnv.com](https://pxlnv.com/blog/interpreting-yaccarino/)
+* [lintaro.de](https://www.lintaro.de)
