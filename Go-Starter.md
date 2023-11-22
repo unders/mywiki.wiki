@@ -90,6 +90,7 @@
 * [lintaro.de](https://www.lintaro.de)
 * [birkajazz.se](https://birkajazz.se/archive/prestige.htm)
 * [rfc/rfc7515.html](https://www.rfc-editor.org/rfc/rfc7515.html)
+* [npr.org/search](https://www.npr.org/search?query=cool&page=1)
 
 ### Images
 ![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
