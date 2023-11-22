@@ -16,6 +16,10 @@
 * [A Blog post with every html element](https://www.patrickweaver.net/blog/a-blog-post-with-every-html-element/)
 * [html-tips](https://markodenic.com/html-tips/)
 * [htmlrecipes](https://htmlrecipes.dev/)
+* [patterns/layout](https://web.dev/patterns/layout/holy-grail?hl=en)
+
+### Themeing
+* [learn/design/theming](https://web.dev/learn/design/theming/#provide-a-dark-mode)
 
 ### Markdown
 * [commonmark](https://commonmark.org)
