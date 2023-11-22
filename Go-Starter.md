@@ -40,6 +40,7 @@
 * [htmlcsscolor](https://www.htmlcsscolor.com/web-safe-colors)
 * [open-color](https://yeun.github.io/open-color/)
 * [Curated colors in context.](https://www.happyhues.co)
+* [color theme system](https://components.ai/theme/system)
 
 ### Image
 * [picsum.photos](https://picsum.photos)
