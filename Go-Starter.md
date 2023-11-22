@@ -15,12 +15,14 @@
 * [htmx](https://htmx.org)
 * [A Blog post with every html element](https://www.patrickweaver.net/blog/a-blog-post-with-every-html-element/)
 * [html-tips](https://markodenic.com/html-tips/)
+* [htmlrecipes](https://htmlrecipes.dev/)
 
 ### Markdown
 * [commonmark](https://commonmark.org)
 
 ### CSS
 * [cssanimotion](https://cssanimotion.pages.dev)
+* [transparenttextures](https://www.transparenttextures.com)
 
 ### Colors
 * [htmlcsscolor](https://www.htmlcsscolor.com/web-safe-colors)
