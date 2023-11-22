@@ -2,7 +2,8 @@
 ## GCP
 * [Large Data Sharing Golang Web App - DOC](https://cloud.google.com/architecture/application-development/large-data-sharing-go)
 * [Large Data Sharing Golang Web App - CODE](https://github.com/GoogleCloudPlatform/terraform-large-data-sharing-golang-webapp/tree/main/infra)
-* [GCP Solutions -  large Go data sharing web app](https://console.cloud.google.com/products/solutions/details/large-data-sharing-golang-web-app)
+* [Large Data Sharing Go Web App - GCP Console](https://console.cloud.google.com/products/solutions/details/large-data-sharing-golang-web-app)
+
 
 ## Backend
 
