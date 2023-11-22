@@ -29,3 +29,4 @@
 * [nytimes](https://www.nytimes.com/2023/11/17/technology/mira-murati-openai.html)
 * [daringfireball](https://daringfireball.net/linked/2023/11/17/apple-ibm-twitter)
 * [w3techs](https://w3techs.com/technologies/overview/css_framework)
+* [Hacker News Search](https://hn.algolia.com)
