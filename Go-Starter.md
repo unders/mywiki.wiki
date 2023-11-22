@@ -2,7 +2,7 @@
 * [Large Data Sharing Go Web App - DOC](https://cloud.google.com/architecture/application-development/large-data-sharing-go)
 * [Large Data Sharing Go Web App - CODE](https://github.com/GoogleCloudPlatform/terraform-large-data-sharing-golang-webapp/tree/main/infra)
 * [Large Data Sharing Go Web App - GCP Console](https://console.cloud.google.com/products/solutions/details/large-data-sharing-golang-web-app)
-[Large Data Sharing Go Web App - Video](https://youtu.be/lHq86qjkX0c?si=x-WcUR-jNeQvITt8)
+* [Large Data Sharing Go Web App - Video](https://youtu.be/lHq86qjkX0c?si=x-WcUR-jNeQvITt8)
 
 
 
