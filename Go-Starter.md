@@ -27,12 +27,15 @@
 ### CSS
 * [cssanimotion](https://cssanimotion.pages.dev)
 * [transparenttextures](https://www.transparenttextures.com)
+* [shadow-palette](https://www.joshwcomeau.com/shadow-palette/)
 
 ### Colors
 * [htmlcsscolor](https://www.htmlcsscolor.com/web-safe-colors)
+* [open-color](https://yeun.github.io/open-color/)
 
 ### Image
 * [picsum.photos](https://picsum.photos)
+* [doodleipsum](https://doodleipsum.com)
 * [unsplash](https://unsplash.com)
 
 ### Js
