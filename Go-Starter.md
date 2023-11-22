@@ -78,3 +78,4 @@
 * [google.com/finance](https://www.google.com/finance/markets/indexes)
 * [WebsiteShortDesignLifetime](https://utcc.utoronto.ca/~cks/space/blog/web/WebsiteShortDesignLifetime?showcomments)
 * [NPR - donate](https://www.npr.org/donations/support?t=1644689731534)
+* [pxlnv.com](https://pxlnv.com/blog/interpreting-yaccarino/)
