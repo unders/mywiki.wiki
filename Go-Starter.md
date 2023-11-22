@@ -22,6 +22,7 @@
 * [cssanimotion](https://cssanimotion.pages.dev)
 
 ### Js
+* [javascript.info](https://javascript.info)
 
 ### Site Designs
 * [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com)
