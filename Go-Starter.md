@@ -43,4 +43,8 @@
 * [duties.xyz](https://www.duties.xyz/)
 * [adamridgeway](https://www.adamridgeway.com)
 * [salt-press](https://salt-press.com/)
+* [translate.google](https://translate.google.com/?sl=en&tl=sv&op=translate)
+* [lynalden](https://www.lynalden.com/resources/)
+* [zknill.io](https://zknill.io/posts/)
+
 * [minimal.gallery](https://minimal.gallery)
