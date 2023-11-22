@@ -14,6 +14,7 @@
 ### HTML
 * [htmx](https://htmx.org)
 * [A Blog post with every html element](https://www.patrickweaver.net/blog/a-blog-post-with-every-html-element/)
+* [html-tips](https://markodenic.com/html-tips/)
 
 ### Markdown
 * [commonmark](https://commonmark.org)
@@ -23,6 +24,9 @@
 
 ### Colors
 * [htmlcsscolor](https://www.htmlcsscolor.com/web-safe-colors)
+
+### Image
+* [picsum.photos](https://picsum.photos)
 
 ### Js
 * [javascript.info](https://javascript.info)
