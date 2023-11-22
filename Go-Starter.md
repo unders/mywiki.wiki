@@ -48,5 +48,7 @@
 * [translate.google](https://translate.google.com/?sl=en&tl=sv&op=translate)
 * [lynalden](https://www.lynalden.com/resources/)
 * [zknill.io](https://zknill.io/posts/)
+* [rednafi](https://rednafi.com)
+* [events.provisoevent](https://events.provisoevent.no/holbergprisen-universitetetibergen/events/the2023holbergdebate/register)
 
 * [minimal.gallery](https://minimal.gallery)
