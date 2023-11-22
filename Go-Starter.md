@@ -50,5 +50,7 @@
 * [zknill.io](https://zknill.io/posts/)
 * [rednafi](https://rednafi.com)
 * [events.provisoevent](https://events.provisoevent.no/holbergprisen-universitetetibergen/events/the2023holbergdebate/register)
+* [tails](https://tails.net/index.en.html)
+* [V8.dev](https://v8.dev)
 
 * [minimal.gallery](https://minimal.gallery)
