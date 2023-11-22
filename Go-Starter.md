@@ -40,3 +40,4 @@
 * [windowseat](https://windowseat.studio)
 * [a-savage](https://a-savage.com)
 * [ryanstephen](https://www.ryanstephen.co/)
+* [duties.xyz](https://www.duties.xyz/)
