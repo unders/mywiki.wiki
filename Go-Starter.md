@@ -42,3 +42,4 @@
 * [ryanstephen](https://www.ryanstephen.co/)
 * [duties.xyz](https://www.duties.xyz/)
 * [adamridgeway](https://www.adamridgeway.com)
+* [salt-press](https://salt-press.com/)
