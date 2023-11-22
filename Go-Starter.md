@@ -48,6 +48,7 @@
 
 ### Js
 * [javascript.info](https://javascript.info)
+* [html-web-components-an-example](https://blog.jim-nielsen.com/2023/html-web-components-an-example/)
 
 
 
