@@ -23,6 +23,7 @@
 ### Js
 
 ### Site Designs
+* [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com)
 * [teacher template kwd](https://sites.google.com/view/teacher-template-kwd)
 * [professional cv kwd](https://sites.google.com/view/professional-cv-kwd)
 * [berkeleygraphics](https://berkeleygraphics.com)
@@ -34,4 +35,4 @@
 * [Mastodon](https://fosstodon.org/about)
 * [Kagi blog - Bear](https://blog.kagi.com/blog?q=orion)
 * [Kagi Landing page](https://kagi.com)
-* [viktorstanchev blog - template Papermod](https://viktorstanchev.com)
+* [viktorstanchev blog - template PaperMod](https://viktorstanchev.com)
