@@ -92,6 +92,7 @@
 * [rfc/rfc7515.html](https://www.rfc-editor.org/rfc/rfc7515.html)
 * [npr.org/search](https://www.npr.org/search?query=cool&page=1)
 * [templates_restaurant_modal](https://www.w3schools.com/w3css/tryw3css_templates_restaurant_modal.htm)
+* [tryw3css_templates_cafe](https://www.w3schools.com/w3css/tryw3css_templates_cafe.htm#where)
 
 ### Images
 ![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
