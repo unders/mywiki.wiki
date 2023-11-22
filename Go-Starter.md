@@ -41,3 +41,4 @@
 * [a-savage](https://a-savage.com)
 * [ryanstephen](https://www.ryanstephen.co/)
 * [duties.xyz](https://www.duties.xyz/)
+* [adamridgeway](https://www.adamridgeway.com)
