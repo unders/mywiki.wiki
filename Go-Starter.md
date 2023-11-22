@@ -88,6 +88,9 @@
 ![](https://www.theartsdesk.com/sites/default/files/images/stories/NEW_MUSIC/Kieron_Tyler/Miles%20cover.jpg)
 ![](https://www.metaljazz.com/miltrane.jpg)
 ![](https://imagescdn.juno.co.uk/full/CS528262-01A-BIG.jpg)
+![](https://birkajazz.se/graphics2/reddPrestige197.jpg)
+
+
 
 
 
