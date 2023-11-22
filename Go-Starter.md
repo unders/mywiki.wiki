@@ -109,6 +109,7 @@
 * [templates_restaurant_modal](https://www.w3schools.com/w3css/tryw3css_templates_restaurant_modal.htm)
 * [tryw3css_templates_cafe](https://www.w3schools.com/w3css/tryw3css_templates_cafe.htm#where)
 * [binario](https://binario.netlify.app)
+* [risotto](https://risotto.joeroe.io/about/)
 
 ### Images
 ![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
