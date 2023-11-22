@@ -32,3 +32,4 @@
 * [Hacker News Search](https://hn.algolia.com)
 * [Sign in mastodon](https://mastodon.social/auth/sign_in)
 * [Mastodon](https://fosstodon.org/about)
+* [Kagi blog - Bear](https://blog.kagi.com/blog?q=orion)
