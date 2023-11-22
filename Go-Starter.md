@@ -78,7 +78,7 @@
 * [NPR - donate](https://www.npr.org/donations/support?t=1644689731534)
 * [pxlnv.com](https://pxlnv.com/blog/interpreting-yaccarino/)
 * [lintaro.de](https://www.lintaro.de)
-
+* [birkajazz.se](https://birkajazz.se/archive/prestige.htm)
 
 ### Images
 ![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
