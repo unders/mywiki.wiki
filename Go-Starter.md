@@ -80,6 +80,14 @@
 * [lintaro.de](https://www.lintaro.de)
 
 
-### Image Design
-* ![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
+### Images
+![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
+![](https://jazzcollector.com/blog/wp-content/uploads/2009/06/dsc01719.jpg)
+![](https://kottke.org/plus/misc/images/miles-blue-note-03.jpg)
+![](https://img.hmv.co.jp/image/jacket/400/0000126/8/8/747.jpg)
+![](https://www.theartsdesk.com/sites/default/files/images/stories/NEW_MUSIC/Kieron_Tyler/Miles%20cover.jpg)
+![](https://www.metaljazz.com/miltrane.jpg)
+![](https://imagescdn.juno.co.uk/full/CS528262-01A-BIG.jpg)
+
+
 
