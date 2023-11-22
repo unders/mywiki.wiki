@@ -72,4 +72,5 @@
 * [voidstar](https://voidstar.tech/sqlite_insert_speed/#col_count)
 * [quigley](https://quigley.com)
 * [w3.org ARIA](https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/form.html)
-* [mailchi.mp](https://mailchi.mp/61086fabec9c/dagger-product-update-15924104?e=22d8798453)
+* [mailchi.mp - page](https://mailchi.mp/61086fabec9c/dagger-product-update-15924104?e=22d8798453)
+* [mailchi.mp - list](https://us20.campaign-archive.com/home/?u=78ddebf129e125c5037fd6f4d&id=05e3a05bcc)
