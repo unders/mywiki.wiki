@@ -76,3 +76,5 @@
 * [mailchi.mp - list](https://us20.campaign-archive.com/home/?u=78ddebf129e125c5037fd6f4d&id=05e3a05bcc)
 * [git-scm](https://git-scm.com/docs/gitattributes)
 * [google.com/finance](https://www.google.com/finance/markets/indexes)
+* [WebsiteShortDesignLifetime](https://utcc.utoronto.ca/~cks/space/blog/web/WebsiteShortDesignLifetime?showcomments)
+* [NPR - donate](https://www.npr.org/donations/support?t=1644689731534)
