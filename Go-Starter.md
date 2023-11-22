@@ -7,6 +7,7 @@
 ### Go Packages
 * [smartcrop - finds good image crops for arbitrary image sizes](https://github.com/muesli/smartcrop)
 * [goldmark - compliant with CommonMark 0.30.](https://github.com/yuin/goldmark)
+* [riverqueue - Fast and reliable background jobs in Go.](https://riverqueue.com)
 
 
 ## Frontend
