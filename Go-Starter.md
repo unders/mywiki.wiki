@@ -21,8 +21,15 @@
 ### CSS
 * [cssanimotion](https://cssanimotion.pages.dev)
 
+### Colors
+* [htmlcsscolor](https://www.htmlcsscolor.com/web-safe-colors)
+
 ### Js
 * [javascript.info](https://javascript.info)
+
+
+
+
 
 ### Site Designs
 * [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com)
