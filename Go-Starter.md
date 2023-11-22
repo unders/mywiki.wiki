@@ -26,3 +26,4 @@
 * [teacher template kwd](https://sites.google.com/view/teacher-template-kwd)
 * [professional cv kwd](https://sites.google.com/view/professional-cv-kwd)
 * [berkeleygraphics](https://berkeleygraphics.com)
+* [nytimes](https://www.nytimes.com/2023/11/17/technology/mira-murati-openai.html)
