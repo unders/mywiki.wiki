@@ -1,3 +1,21 @@
+### Shopping Bag - 310 000 
+* https://artilleriet.se/checkout
+* https://artilleriet.se/agnes-hall-stand-walnut-agnes-hall-stand-walnut
+* https://artilleriet.se/brands/scp/agnes-shelving-high-walnut
+* https://artilleriet.se/brands/hay/nelson-ball-small
+* https://artilleriet.se/brands/alessi/water-kettle-steel
+* https://artilleriet.se/brands/ferm_living/edre-sofa-classic-linen-dark-stained
+* https://artilleriet.se/h55-lounge-chair-teakdark-grey-skargaarden-h55-lounge-chair-teakdark-grey
+* https://artilleriet.se/n-ss01-shelf-smoked-oak-n-ss01-shelf-smoked-oak
+* https://artilleriet.se/brands/scp/agnes-side-table-walnut
+* https://artilleriet.se/boomerang-hm2-lounge-chair-walnut-hallingdal-130
+* https://artilleriet.se/brands/sekt/puritan-pendant
+* https://artilleriet.se/brands/sekt/puritan-table-lamp
+* https://artilleriet.se/boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden-boenan-lounge-sofa-dark-grey-framelight-grey-sling
+* https://artilleriet.se/objects/art-books/books/coffee-table-books/picture-book
+* https://artilleriet.se/brands/hk-living/webbing-dressoir-black
+
+
 ### Artilleriet
 [edre sofa classic-linen-dark-stained](https://www.artilleriet.se/sv/new-arrivals/edre-sofa-classic-linen-dark-stained) 
 
