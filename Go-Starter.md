@@ -10,6 +10,7 @@
 ## Backend
 
 ### Go Packages
+* [serviceweaver](https://serviceweaver.dev)
 * [smartcrop - finds good image crops for arbitrary image sizes](https://github.com/muesli/smartcrop)
 * [goldmark - compliant with CommonMark 0.30.](https://github.com/yuin/goldmark)
 * [riverqueue - Fast and reliable background jobs in Go.](https://riverqueue.com)
@@ -17,7 +18,8 @@
 * [bunrouter](https://bunrouter.uptrace.dev)
 * [CORS](https://github.com/rs/cors)
 * [golang.org/x/sync](https://pkg.go.dev/golang.org/x/sync)
-* [connect RPC](https://connectrpc.com/docs/go/deployment/)
+* [connect RPC - server](https://connectrpc.com/docs/go/deployment/)
+* [connect RPC - getting started](https://connectrpc.com/docs/go/getting-started/)
 * [pterm](https://docs.pterm.sh)
 * [go-slog/awesome-slog](https://github.com/go-slog/awesome-slog)
 * [jinzhu/now](https://github.com/jinzhu/now)
