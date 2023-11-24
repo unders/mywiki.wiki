@@ -58,6 +58,7 @@
 * [open-color](https://yeun.github.io/open-color/)
 * [Curated colors in context.](https://www.happyhues.co)
 * [color theme system](https://components.ai/theme/system)
+* [colors/colors_crayola](https://www.w3schools.com/colors/colors_crayola.asp)
 
 ### Image
 * [picsum.photos](https://picsum.photos)
