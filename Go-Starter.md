@@ -40,6 +40,7 @@
 * [d2lang](https://d2lang.com)
 
 ### Go Articles
+* [google.github.io/styleguide/go](https://google.github.io/styleguide/go/index)
 * [golang-how-to-err](https://ainsley.dev/insights/golang-how-to-err/)
 
 ### Container
