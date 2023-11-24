@@ -111,6 +111,7 @@
 * [binario](https://binario.netlify.app)
 * [risotto](https://risotto.joeroe.io/about/)
 * [squarespace.com/templates/utica-fluid-demo](https://www.squarespace.com/templates/utica-fluid-demo)
+* [squarespace.com/templates/bailard-fluid-demo](https://www.squarespace.com/templates/bailard-fluid-demo)
 
 ### Images
 ![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
