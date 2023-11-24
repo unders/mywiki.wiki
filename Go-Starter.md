@@ -33,7 +33,7 @@
 * [wazero.io](https://wazero.io)
 
 ### Container
-* [chainguard-images](https://edu.chainguard.dev/chainguard/chainguard-images/reference/go/)
+* [chainguard-images](https://www.chainguard.dev/chainguard-images)
 
 
 ## Frontend
