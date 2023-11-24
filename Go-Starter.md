@@ -21,6 +21,7 @@
 * [pterm](https://docs.pterm.sh)
 * [go-slog/awesome-slog](https://github.com/go-slog/awesome-slog)
 * [jinzhu/now](https://github.com/jinzhu/now)
+* [Expr is a Go-centric expression language](https://expr.medv.io)
 
 ## Frontend
 
