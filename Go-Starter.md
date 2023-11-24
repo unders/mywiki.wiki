@@ -20,6 +20,7 @@
 * [connect RPC](https://connectrpc.com/docs/go/deployment/)
 * [pterm](https://docs.pterm.sh)
 * [go-slog/awesome-slog](https://github.com/go-slog/awesome-slog)
+* [jinzhu/now](https://github.com/jinzhu/now)
 
 ## Frontend
 
