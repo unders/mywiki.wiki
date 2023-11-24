@@ -25,6 +25,7 @@
 * [connect RPC - getting started](https://connectrpc.com/docs/go/getting-started/)
 * [pterm](https://docs.pterm.sh)
 * [go-slog/awesome-slog](https://github.com/go-slog/awesome-slog)
+* [Logging in Go with Slog: The Ultimate Guide](https://betterstack.com/community/guides/logging/logging-in-go/)
 * [jinzhu/now](https://github.com/jinzhu/now)
 * [Expr is a Go-centric expression language](https://expr.medv.io)
 * [Valdo - Valgo is a type-safe, expressive, and extensible validator library for Golang. ](https://github.com/cohesivestack/valgo)
