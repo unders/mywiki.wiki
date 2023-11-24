@@ -112,6 +112,7 @@
 * [risotto](https://risotto.joeroe.io/about/)
 * [squarespace.com/templates/utica-fluid-demo](https://www.squarespace.com/templates/utica-fluid-demo)
 * [squarespace.com/templates/bailard-fluid-demo](https://www.squarespace.com/templates/bailard-fluid-demo)
+* [squarespace.com/templates/barbosa-fluid-demo](https://www.squarespace.com/templates/barbosa-fluid-demo)
 
 ### Images
 ![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
@@ -123,7 +124,6 @@
 ![](https://imagescdn.juno.co.uk/full/CS528262-01A-BIG.jpg)
 ![](https://birkajazz.se/graphics2/reddPrestige197.jpg)
 ![](https://yt3.ggpht.com/-3TixeRmFa7I/AAAAAAAAAAI/AAAAAAAAAAA/dL7ePgTFvmU/s900-c-k-no/photo.jpg)
-
 ![](https://kottke.org/plus/misc/images/miles-blue-note-03.jpg)
 
 
