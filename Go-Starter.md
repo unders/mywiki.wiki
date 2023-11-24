@@ -15,6 +15,7 @@
 * [pgx - PostgreSQL Driver and Toolkit](https://github.com/jackc/pgx)
 * [bunrouter](https://bunrouter.uptrace.dev)
 * [CORS](https://github.com/rs/cors)
+* [golang.org/x/sync](https://pkg.go.dev/golang.org/x/sync)
 
 
 ## Frontend
