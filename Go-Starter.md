@@ -16,6 +16,7 @@
 * [bunrouter](https://bunrouter.uptrace.dev)
 * [CORS](https://github.com/rs/cors)
 * [golang.org/x/sync](https://pkg.go.dev/golang.org/x/sync)
+* [connect RPC](https://connectrpc.com/docs/go/deployment/)
 
 
 ## Frontend
