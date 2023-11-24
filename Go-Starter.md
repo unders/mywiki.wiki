@@ -12,6 +12,7 @@
 ### Go Packages
 * [serviceweaver](https://serviceweaver.dev)
 * [gocloud.dev](https://gocloud.dev)
+* [wire](https://github.com/google/wire/blob/main/README.md)
 * [cloudevents/sdk-go](https://github.com/cloudevents/sdk-go)
 * [googleapis/google-cloudevents](https://github.com/googleapis/google-cloudevents)
 * [smartcrop - finds good image crops for arbitrary image sizes](https://github.com/muesli/smartcrop)
