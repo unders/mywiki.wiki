@@ -35,6 +35,7 @@
 * [encoding/gob](https://pkg.go.dev/encoding/gob)
 * [jackc/pgerrcode](https://github.com/jackc/pgerrcode)
 * [bech32](https://github.com/decred/dcrd/tree/master/bech32)
+* [ainsleyclark/errors](https://github.com/ainsleyclark/errors)
 
 ### Go Articles
 * [golang-how-to-err](https://ainsley.dev/insights/golang-how-to-err/)
