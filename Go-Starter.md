@@ -116,6 +116,7 @@
 * [manual-demo.squarespace](https://manual-demo.squarespace.com)
 * [mason-fluid-demo](https://mason-fluid-demo.squarespace.com)
 * [squarespace.com/templates/sellwood-fluid-demo](https://www.squarespace.com/templates/sellwood-fluid-demo)
+* [tt.omni.se/minister-avstangd-efter-uttalande-om-atombomb](https://tt.omni.se/minister-avstangd-efter-uttalande-om-atombomb/a/y6BmKA)
 
 ### Images
 ![Blue Note](https://i.pinimg.com/564x/5f/9a/5b/5f9a5b5d417d7e05dcf320eec6018d24.jpg)
