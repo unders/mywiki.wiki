@@ -11,6 +11,7 @@
 
 ### Go Packages
 * [serviceweaver](https://serviceweaver.dev)
+* [cloudevents/sdk-go](https://github.com/cloudevents/sdk-go)
 * [smartcrop - finds good image crops for arbitrary image sizes](https://github.com/muesli/smartcrop)
 * [goldmark - compliant with CommonMark 0.30.](https://github.com/yuin/goldmark)
 * [riverqueue - Fast and reliable background jobs in Go.](https://riverqueue.com)
