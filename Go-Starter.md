@@ -4,6 +4,7 @@
 * [Large Data Sharing Go Web App - GCP Console](https://console.cloud.google.com/products/solutions/details/large-data-sharing-golang-web-app)
 * [Large Data Sharing Go Web App - Video](https://youtu.be/lHq86qjkX0c?si=x-WcUR-jNeQvITt8)
 * [Deploy, secure, and monitor streaming service with Media CDN](https://cloud.google.com/blog/products/networking/deploy-streaming-service-with-media-cdn/)
+* [google-github-actions/create-cloud-deploy-release](https://github.com/google-github-actions/create-cloud-deploy-release)
 
 
 
