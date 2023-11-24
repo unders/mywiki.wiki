@@ -34,6 +34,7 @@
 * [wazero.io](https://wazero.io)
 * [encoding/gob](https://pkg.go.dev/encoding/gob)
 * [jackc/pgerrcode](https://github.com/jackc/pgerrcode)
+* [bech32](https://github.com/decred/dcrd/tree/master/bech32)
 
 ### Container
 * [chainguard-images](https://www.chainguard.dev/chainguard-images)
