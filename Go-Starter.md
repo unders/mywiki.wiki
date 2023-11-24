@@ -38,7 +38,9 @@
 ### Container
 * [chainguard-images](https://www.chainguard.dev/chainguard-images)
 * [Dagger](https://dagger.io)
-
+* [minikube](https://minikube.sigs.k8s.io/docs/start/)
+* [skaffold.dev](https://skaffold.dev)
+* [k3s.io](https://k3s.io)
 
 ## Frontend
 
