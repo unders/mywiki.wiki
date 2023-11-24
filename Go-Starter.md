@@ -53,6 +53,9 @@
 ### Font
 * [systemfontstack](https://systemfontstack.com)
 
+### Symbols
+* [charsets/ref_utf_symbols.asp](https://www.w3schools.com/charsets/ref_utf_symbols.asp)
+
 ### Colors
 * [htmlcsscolor](https://www.htmlcsscolor.com/web-safe-colors)
 * [open-color](https://yeun.github.io/open-color/)
