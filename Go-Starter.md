@@ -30,6 +30,7 @@
 * [Expr is a Go-centric expression language](https://expr.medv.io)
 * [Valdo - Valgo is a type-safe, expressive, and extensible validator library for Golang. ](https://github.com/cohesivestack/valgo)
 * [A Golang package for sending emails using SMTP, SparkPost, SendGrid and MailGun](https://github.com/harranali/mailing)
+* [wazero.io](https://wazero.io)
 
 
 ## Frontend
