@@ -13,6 +13,8 @@
 * [goldmark - compliant with CommonMark 0.30.](https://github.com/yuin/goldmark)
 * [riverqueue - Fast and reliable background jobs in Go.](https://riverqueue.com)
 * [pgx - PostgreSQL Driver and Toolkit](https://github.com/jackc/pgx)
+* [bunrouter](https://bunrouter.uptrace.dev)
+* [CORS](https://github.com/rs/cors)
 
 
 ## Frontend
