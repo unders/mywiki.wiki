@@ -59,6 +59,7 @@
 * [Hermes - Golang package that generates clean, responsive HTML e-mails for sending transactional mail](https://github.com/matcornic/hermes)
 * [postmark-templates](https://github.com/ActiveCampaign/postmark-templates)
 * [transactional-email-templates](https://postmarkapp.com/transactional-email-templates)
+* [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
 * [google.github.io/styleguide/go](https://google.github.io/styleguide/go/index)
