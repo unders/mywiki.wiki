@@ -46,6 +46,13 @@
 * [d2lang](https://d2lang.com)
 * [minify](https://github.com/tdewolff/minify)
 * [go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
+* [cryptopasta/blob/master/encrypt.go](https://github.com/gtank/cryptopasta/blob/master/encrypt.go)
+* [sourcegraph/conc](https://github.com/sourcegraph/conc)
+* [golang-jwt/jwt](https://github.com/golang-jwt/jwt)
+* [chromedp](https://github.com/chromedp)
+* [segmentio/ksuid](https://github.com/segmentio/ksuid)
+* [nikoksr/notify](https://github.com/nikoksr/notify)
+* [alecthomas/chroma/](https://github.com/alecthomas/chroma/)
 
 ### Mail
 * [Hermes - Golang package that generates clean, responsive HTML e-mails for sending transactional mail](https://github.com/matcornic/hermes)
