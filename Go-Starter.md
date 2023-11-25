@@ -56,6 +56,7 @@
 * [cosmtrek/air](https://github.com/cosmtrek/air)
 
 ### Mail
+* [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
 * [Hermes - Golang package that generates clean, responsive HTML e-mails for sending transactional mail](https://github.com/matcornic/hermes)
 * [postmark-templates](https://github.com/ActiveCampaign/postmark-templates)
 * [transactional-email-templates](https://postmarkapp.com/transactional-email-templates)
