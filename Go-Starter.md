@@ -66,6 +66,7 @@
 * [2022-11-28-go-os-exec-patterns](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
 * [date-time-format-cheatsheet/](https://gosamples.dev/date-time-format-cheatsheet/)
 * [golang-local-docs](https://mdaverde.com/posts/golang-local-docs/)
+* [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Postgres
 * [postgresql-command-line-cheat-sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
