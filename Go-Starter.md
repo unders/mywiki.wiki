@@ -123,6 +123,8 @@
 * [html-web-components-an-example](https://blog.jim-nielsen.com/2023/html-web-components-an-example/)
 
 
+### Design articles
+* [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
 * [seths.blog/about/](https://seths.blog/about/)
