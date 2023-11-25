@@ -53,6 +53,7 @@
 * [segmentio/ksuid](https://github.com/segmentio/ksuid)
 * [nikoksr/notify](https://github.com/nikoksr/notify)
 * [alecthomas/chroma/](https://github.com/alecthomas/chroma/)
+* [cosmtrek/air](https://github.com/cosmtrek/air)
 
 ### Mail
 * [Hermes - Golang package that generates clean, responsive HTML e-mails for sending transactional mail](https://github.com/matcornic/hermes)
