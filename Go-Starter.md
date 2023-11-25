@@ -107,6 +107,7 @@
 
 
 ### Site Designs
+* [seths.blog/about/](https://seths.blog/about/)
 * [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com)
 * [teacher template kwd](https://sites.google.com/view/teacher-template-kwd)
 * [professional cv kwd](https://sites.google.com/view/professional-cv-kwd)
