@@ -14,6 +14,9 @@
 * [k3s.io](https://k3s.io)
 * [GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)
 
+### GitHub Actions
+* [golang-static-analysis-checker](https://github.com/marketplace/actions/golang-static-analysis-checker)
+
 ## Backend
 
 ### Go Packages
