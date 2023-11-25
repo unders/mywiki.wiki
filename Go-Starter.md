@@ -96,6 +96,7 @@
 * [shadow-palette](https://www.joshwcomeau.com/shadow-palette/)
 * [learn Grid](https://web.dev/learn/css/grid/)
 * [web.dev/one-line-layouts](https://web.dev/articles/one-line-layouts)
+* [1linelayouts.glitch.me](https://1linelayouts.glitch.me)
 
 ### CSS Framework
 * [w3css](https://www.w3schools.com/w3css/default.asp)
