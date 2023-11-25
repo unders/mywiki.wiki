@@ -16,6 +16,7 @@
 
 ### GitHub Actions
 * [golang-static-analysis-checker](https://github.com/marketplace/actions/golang-static-analysis-checker)
+* [run-golangci-lint](https://github.com/marketplace/actions/run-golangci-lint)
 
 ## Backend
 
