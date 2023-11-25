@@ -39,6 +39,7 @@
 * [ainsleyclark/errors](https://github.com/ainsleyclark/errors)
 * [d2lang](https://d2lang.com)
 * [minify](https://github.com/tdewolff/minify)
+* [go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
 
 ### Go Articles
 * [google.github.io/styleguide/go](https://google.github.io/styleguide/go/index)
