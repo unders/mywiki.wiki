@@ -40,6 +40,7 @@
 * [d2lang](https://d2lang.com)
 * [minify](https://github.com/tdewolff/minify)
 * [go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
+* [postmark-templates](https://github.com/ActiveCampaign/postmark-templates)
 
 ### Go Articles
 * [google.github.io/styleguide/go](https://google.github.io/styleguide/go/index)
