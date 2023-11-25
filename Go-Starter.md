@@ -95,6 +95,7 @@
 * [transparenttextures](https://www.transparenttextures.com)
 * [shadow-palette](https://www.joshwcomeau.com/shadow-palette/)
 * [learn Grid](https://web.dev/learn/css/grid/)
+* [web.dev/one-line-layouts](https://web.dev/articles/one-line-layouts)
 
 ### CSS Framework
 * [w3css](https://www.w3schools.com/w3css/default.asp)
