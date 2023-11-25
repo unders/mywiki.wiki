@@ -38,6 +38,7 @@
 * [bech32](https://github.com/decred/dcrd/tree/master/bech32)
 * [ainsleyclark/errors](https://github.com/ainsleyclark/errors)
 * [d2lang](https://d2lang.com)
+* [minify](https://github.com/tdewolff/minify)
 
 ### Go Articles
 * [google.github.io/styleguide/go](https://google.github.io/styleguide/go/index)
