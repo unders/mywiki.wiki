@@ -75,6 +75,7 @@
 * [generating-secure-random-numbers-crypto-rand](https://blog.questionable.services/article/generating-secure-random-numbers-crypto-rand/)
 * [preventing-csrf-attacks-in-go](https://blog.questionable.services/article/preventing-csrf-attacks-in-go/)
 * [approximating-html-template-inheritance](https://blog.questionable.services/article/approximating-html-template-inheritance/)
+* [awesome-golang-security](https://github.com/guardrailsio/awesome-golang-security)
 
 ### Postgres
 * [postgresql-command-line-cheat-sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
