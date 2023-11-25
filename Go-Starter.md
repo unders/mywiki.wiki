@@ -54,6 +54,8 @@
 * [nikoksr/notify](https://github.com/nikoksr/notify)
 * [alecthomas/chroma/](https://github.com/alecthomas/chroma/)
 * [cosmtrek/air](https://github.com/cosmtrek/air)
+* [securego/gosec](https://github.com/securego/gosec)
+* [HTTP middleware for Go that facilitates some quick security wins.](https://github.com/unrolled/secure)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
