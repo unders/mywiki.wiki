@@ -116,6 +116,7 @@
 * [color theme system](https://components.ai/theme/system)
 * [colors/colors_crayola](https://www.w3schools.com/colors/colors_crayola.asp)
 * [building-your-color-palette](https://www.refactoringui.com/previews/building-your-color-palette)
+* [thenewdefaults](http://dudleystorey.github.io/thenewdefaults/)
 
 ### Image
 * [picsum.photos](https://picsum.photos)
