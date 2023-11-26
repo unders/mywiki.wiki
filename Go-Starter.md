@@ -152,7 +152,7 @@
 * [seths.blog/about/](https://seths.blog/about/)
 * [www.sethgodin.com](https://www.sethgodin.com)
 * [Seth Godin - akimbo.link](https://www.akimbo.link)
-
+* [~cks/space/blog/unix/ShellsAndCurrentDirectory](https://utcc.utoronto.ca/~cks/space/blog/unix/ShellsAndCurrentDirectory)
 * [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com)
 * [teacher template kwd](https://sites.google.com/view/teacher-template-kwd)
 * [professional cv kwd](https://sites.google.com/view/professional-cv-kwd)
