@@ -66,6 +66,7 @@
 * [gorilla.github.io](https://gorilla.github.io)
 * [sqids.org/go](https://sqids.org/go)
 * [bitfield/script](https://github.com/bitfield/script)
+* [bitfield/gotestdox](https://github.com/bitfield/gotestdox)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
