@@ -69,6 +69,7 @@
 * [bitfield/script](https://github.com/bitfield/script)
 * [bitfield/gotestdox](https://github.com/bitfield/gotestdox)
 * [gtank/cryptopasta](https://github.com/gtank/cryptopasta)
+* [chromedp/chromedp](https://github.com/chromedp/chromedp)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
