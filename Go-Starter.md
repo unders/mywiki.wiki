@@ -86,6 +86,7 @@
 * [go.dev/doc/](https://go.dev/doc/)
 * [gobyexample](https://gobyexample.com/)
 * [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
+* [an-incomplete-list-of-go-tools](https://honnef.co/articles/an-incomplete-list-of-go-tools/)
 * [google.github.io/styleguide/go](https://google.github.io/styleguide/go/index)
 * [golang-how-to-err](https://ainsley.dev/insights/golang-how-to-err/)
 * [2022-11-28-go-os-exec-patterns](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
