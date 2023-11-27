@@ -72,6 +72,7 @@
 * [gtank/cryptopasta](https://github.com/gtank/cryptopasta)
 * [chromedp/chromedp](https://github.com/chromedp/chromedp)
 * [ulid/spec](https://github.com/ulid/spec)
+* [guptarohit/asciigraph](https://github.com/guptarohit/asciigraph)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
