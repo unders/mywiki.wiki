@@ -103,6 +103,7 @@
 * [go.dev/src/sort/sort.go](https://go.dev/src/sort/sort.go?s=5371:5390#L223)
 * [failure-is-your-domain/](https://middlemost.com/failure-is-your-domain/)
 * [internationalization-i18n-go](https://phrase.com/blog/posts/internationalization-i18n-go/)
+* [goroutines.com/shell](http://goroutines.com/shell)
 
 
 ### Postgres
