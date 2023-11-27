@@ -74,6 +74,7 @@
 * [ulid/spec](https://github.com/ulid/spec)
 * [guptarohit/asciigraph](https://github.com/guptarohit/asciigraph)
 * [rs/xid](https://github.com/rs/xid)
+* [prosemirror-go](https://github.com/cozy/prosemirror-go)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
