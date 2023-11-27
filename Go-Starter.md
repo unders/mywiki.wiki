@@ -88,6 +88,8 @@
 * [awesome-golang-security](https://github.com/guardrailsio/awesome-golang-security)
 * [mywiki/wiki/Go-learn](https://github.com/unders/mywiki/wiki/Go-learn)
 * [Go project setup](https://gist.github.com/unders/c326f46eb1e6d6e47af23803f47df7ed)
+* [bufferpool/bufpool.go](https://github.com/gohugoio/hugo/blob/master/bufferpool/bufpool.go)
+
 
 ### Postgres
 * [postgresql-command-line-cheat-sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
