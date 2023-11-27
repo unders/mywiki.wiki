@@ -82,6 +82,8 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [go.dev/doc/](https://go.dev/doc/)
+* [gobyexample](https://gobyexample.com/)
 * [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
 * [google.github.io/styleguide/go](https://google.github.io/styleguide/go/index)
 * [golang-how-to-err](https://ainsley.dev/insights/golang-how-to-err/)
