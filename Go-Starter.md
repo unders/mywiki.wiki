@@ -170,6 +170,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [jakelazaroff.com](https://jakelazaroff.com/words/web-components-eliminate-javascript-framework-lock-in/)
 * [bugzilla.mozilla.org/show_bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1688774)
 * [seths.blog/about/](https://seths.blog/about/)
 * [www.sethgodin.com](https://www.sethgodin.com)
