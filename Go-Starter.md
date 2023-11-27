@@ -61,6 +61,7 @@
 * [segmentio/ksuid](https://github.com/segmentio/ksuid)
 * [nikoksr/notify](https://github.com/nikoksr/notify)
 * [alecthomas/chroma/](https://github.com/alecthomas/chroma/)
+* [xyproto/splash](https://github.com/xyproto/splash)
 * [cosmtrek/air](https://github.com/cosmtrek/air)
 * [securego/gosec](https://github.com/securego/gosec)
 * [HTTP middleware for Go that facilitates some quick security wins.](https://github.com/unrolled/secure)
