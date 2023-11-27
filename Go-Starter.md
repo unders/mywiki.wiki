@@ -13,6 +13,7 @@
 * [skaffold.dev](https://skaffold.dev)
 * [k3s.io](https://k3s.io)
 * [GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)
+* [chromedp/headless-shell/](https://hub.docker.com/r/chromedp/headless-shell/)
 
 
 ### GitHub Actions
