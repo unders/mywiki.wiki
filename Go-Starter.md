@@ -71,6 +71,7 @@
 * [bitfield/gotestdox](https://github.com/bitfield/gotestdox)
 * [gtank/cryptopasta](https://github.com/gtank/cryptopasta)
 * [chromedp/chromedp](https://github.com/chromedp/chromedp)
+* [ulid/spec](https://github.com/ulid/spec)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
