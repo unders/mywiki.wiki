@@ -76,6 +76,7 @@
 * [rs/xid](https://github.com/rs/xid)
 * [prosemirror-go](https://github.com/cozy/prosemirror-go)
 * [neurocult/agency](https://github.com/neurocult/agency)
+* [oapi-codegen](https://github.com/deepmap/oapi-codegen)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
