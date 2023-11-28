@@ -75,6 +75,7 @@
 * [guptarohit/asciigraph](https://github.com/guptarohit/asciigraph)
 * [rs/xid](https://github.com/rs/xid)
 * [prosemirror-go](https://github.com/cozy/prosemirror-go)
+* [neurocult/agency](https://github.com/neurocult/agency)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
