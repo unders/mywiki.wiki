@@ -174,6 +174,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [lists.freebsd.org](https://lists.freebsd.org/archives/freebsd-announce/2023-November/000102.html#footer)
 * [jakelazaroff.com](https://jakelazaroff.com/words/web-components-eliminate-javascript-framework-lock-in/)
 * [bugzilla.mozilla.org/show_bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1688774)
 * [seths.blog/about/](https://seths.blog/about/)
