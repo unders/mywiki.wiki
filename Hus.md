@@ -16,6 +16,7 @@
 * [koncepthus/onv-bolig-a4l/](https://willanordic.se/koncepthus/onv-bolig-a4l/)
 * [timmerhus/lux-145-1a-se/](https://honka.com/se/sv/timmerhus/lux-145-1a-se/)
 * [villa-glanta/](https://hjaltevadshus.se/hus/villa-glanta/)
+* [fjallstugor/fjallstuga-storfjallet/](https://www.skidstahus.se/fjallstugor/fjallstuga-storfjallet/)
 
 ### Portugal
 * [portugal/kopa-bostad](https://www.fastighetsbyran.com/sv/portugal/kopa-bostad/)
