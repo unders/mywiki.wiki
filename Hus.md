@@ -15,6 +15,7 @@
 * [willanordic.se/hus/a3380/](https://willanordic.se/hus/a3380/)
 * [koncepthus/onv-bolig-a4l/](https://willanordic.se/koncepthus/onv-bolig-a4l/)
 * [timmerhus/lux-145-1a-se/](https://honka.com/se/sv/timmerhus/lux-145-1a-se/)
+* [villa-glanta/](https://hjaltevadshus.se/hus/villa-glanta/)
 
 ### Portugal
 * [portugal/kopa-bostad](https://www.fastighetsbyran.com/sv/portugal/kopa-bostad/)
