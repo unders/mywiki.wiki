@@ -2,9 +2,10 @@
 * **Sovrum**
 * 24 300 SEK - https://artilleriet.se/agnes-hall-stand-walnut-agnes-hall-stand-walnut
 * 23 100 SEK - https://artilleriet.se/brands/scp/agnes-shelving-high-walnut
+* 6 590 SEK - https://artilleriet.se/brands/hay/nelson-ball-small
 * **next**
 * https://artilleriet.se/checkout
-* https://artilleriet.se/brands/hay/nelson-ball-small
+
 * https://artilleriet.se/brands/alessi/water-kettle-steel
 * https://artilleriet.se/brands/ferm_living/edre-sofa-classic-linen-dark-stained
 * https://artilleriet.se/h55-lounge-chair-teakdark-grey-skargaarden-h55-lounge-chair-teakdark-grey
