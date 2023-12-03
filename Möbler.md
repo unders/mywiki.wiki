@@ -6,6 +6,7 @@
 * **Kitchen**
 * 2 990 SEK - [water-kettle-steel](https://artilleriet.se/brands/alessi/water-kettle-steel)
 * From 28 800 SEK - [cylinder-downlight-extended-apparatus](https://artilleriet.se/brands/apparatus/cylinder-downlight-extended-apparatus_-_-cylinder_-downlight_-extended_-_-custom_-made)
+* 290 SEK - [bon-appetit-dish-towel-red](https://artilleriet.se/the_kitchen/bon-appetit-dish-towel-red)
 * **next**
 * https://artilleriet.se/checkout
 * https://artilleriet.se/brands/ferm_living/edre-sofa-classic-linen-dark-stained
