@@ -4,7 +4,8 @@
 * 23 100 SEK - https://artilleriet.se/brands/scp/agnes-shelving-high-walnut
 * 6 590 SEK - https://artilleriet.se/brands/hay/nelson-ball-small
 * **Kitchen**
-* https://artilleriet.se/brands/alessi/water-kettle-steel
+* 2 990 SEK - https://artilleriet.se/brands/alessi/water-kettle-steel
+* From 28 800 SEK - https://artilleriet.se/brands/apparatus/cylinder-downlight-extended-apparatus_-_-cylinder_-downlight_-extended_-_-custom_-made
 * **next**
 * https://artilleriet.se/checkout
 * https://artilleriet.se/brands/ferm_living/edre-sofa-classic-linen-dark-stained
