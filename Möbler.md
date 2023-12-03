@@ -1,11 +1,11 @@
 ## Shopping Bag - 310 000 
 * **Sovrum**
-* 24 300 SEK - https://artilleriet.se/agnes-hall-stand-walnut-agnes-hall-stand-walnut
-* 23 100 SEK - https://artilleriet.se/brands/scp/agnes-shelving-high-walnut
-* 6 590 SEK - https://artilleriet.se/brands/hay/nelson-ball-small
+* 24 300 SEK - [agnes-hall-stand-walnut-agnes-hall-stand-walnut](https://artilleriet.se/agnes-hall-stand-walnut-agnes-hall-stand-walnut)
+* 23 100 SEK - [agnes-shelving-high-walnut](https://artilleriet.se/brands/scp/agnes-shelving-high-walnut)
+* 6 590 SEK - [nelson-ball-small](https://artilleriet.se/brands/hay/nelson-ball-small)
 * **Kitchen**
-* 2 990 SEK - https://artilleriet.se/brands/alessi/water-kettle-steel
-* From 28 800 SEK - https://artilleriet.se/brands/apparatus/cylinder-downlight-extended-apparatus_-_-cylinder_-downlight_-extended_-_-custom_-made
+* 2 990 SEK - [water-kettle-steel](https://artilleriet.se/brands/alessi/water-kettle-steel)
+* From 28 800 SEK - [cylinder-downlight-extended-apparatus](https://artilleriet.se/brands/apparatus/cylinder-downlight-extended-apparatus_-_-cylinder_-downlight_-extended_-_-custom_-made)
 * **next**
 * https://artilleriet.se/checkout
 * https://artilleriet.se/brands/ferm_living/edre-sofa-classic-linen-dark-stained
