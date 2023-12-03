@@ -5,7 +5,6 @@
 * 6 590 SEK - https://artilleriet.se/brands/hay/nelson-ball-small
 * **next**
 * https://artilleriet.se/checkout
-
 * https://artilleriet.se/brands/alessi/water-kettle-steel
 * https://artilleriet.se/brands/ferm_living/edre-sofa-classic-linen-dark-stained
 * https://artilleriet.se/h55-lounge-chair-teakdark-grey-skargaarden-h55-lounge-chair-teakdark-grey
