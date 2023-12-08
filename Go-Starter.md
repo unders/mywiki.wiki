@@ -176,6 +176,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [quora.com](https://www.quora.com/How-do-Bitcoin-nodes-validate-transactions-in-blockchain)
 * [research.swtch.com/acmscored](https://research.swtch.com/acmscored)
 * [lists.freebsd.org](https://lists.freebsd.org/archives/freebsd-announce/2023-November/000102.html#footer)
 * [jakelazaroff.com](https://jakelazaroff.com/words/web-components-eliminate-javascript-framework-lock-in/)
