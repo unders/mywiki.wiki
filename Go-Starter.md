@@ -78,6 +78,8 @@
 * [neurocult/agency](https://github.com/neurocult/agency)
 * [oapi-codegen](https://github.com/deepmap/oapi-codegen)
 * [alexedwards/scs](https://github.com/alexedwards/scs)
+* [x/tools/txtar](https://pkg.go.dev/golang.org/x/tools/txtar)
+* [rsc.io/script](https://pkg.go.dev/rsc.io/script)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
