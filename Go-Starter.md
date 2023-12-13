@@ -7,6 +7,7 @@
 * [google-github-actions/create-cloud-deploy-release](https://github.com/google-github-actions/create-cloud-deploy-release)
 
 ### Container
+* [images.chainguard.dev](https://images.chainguard.dev)
 * [chainguard-images](https://www.chainguard.dev/chainguard-images)
 * [Dagger](https://dagger.io)
 * [minikube](https://minikube.sigs.k8s.io/docs/start/)
