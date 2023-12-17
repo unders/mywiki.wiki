@@ -178,6 +178,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [nsaunders.dev/about](https://nsaunders.dev/about)
 * [webchat.oftc.net](https://webchat.oftc.net/?channels=#chimera-linux)
 * [suckless.org](https://suckless.org)
 * [arclanguage.org/forum](http://arclanguage.org/forum)
