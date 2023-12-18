@@ -11,6 +11,7 @@
 * **next**
 * https://artilleriet.se/checkout
 * 63 900 SEK - [A-DT03 Round Dining Table - Pure Oak - 150 cm](https://artilleriet.se/furniture/tables/dining-tables/a-dt03-round-dining-table-pure-oak-150-cm-karimoku-case-study-a-dt03-round-dining-table-pure-oak-150-cm)
+* 64 720 SEK  - [The Vodder Chaise - Dark Brown](https://artilleriet.se/brands/fredericia/the-vodder-chaise-dark-brown)
 * https://artilleriet.se/brands/ferm_living/edre-sofa-classic-linen-dark-stained
 * https://artilleriet.se/h55-lounge-chair-teakdark-grey-skargaarden-h55-lounge-chair-teakdark-grey
 * https://artilleriet.se/n-ss01-shelf-smoked-oak-n-ss01-shelf-smoked-oak
