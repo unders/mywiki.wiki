@@ -81,6 +81,7 @@
 * [alexedwards/scs](https://github.com/alexedwards/scs)
 * [x/tools/txtar](https://pkg.go.dev/golang.org/x/tools/txtar)
 * [rsc.io/script](https://pkg.go.dev/rsc.io/script)
+* [angelofallars/htmx-go](https://github.com/angelofallars/htmx-go)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
