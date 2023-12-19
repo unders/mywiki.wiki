@@ -16,6 +16,7 @@
 * [GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)
 * [chromedp/headless-shell/](https://hub.docker.com/r/chromedp/headless-shell/)
 * [getting-started-with-testcontainers-for-go](https://testcontainers.com/guides/getting-started-with-testcontainers-for-go/)
+* [golang.testcontainers.org](https://golang.testcontainers.org/modules/gcloud/)
 
 
 ### GitHub Actions
