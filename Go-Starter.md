@@ -15,6 +15,7 @@
 * [k3s.io](https://k3s.io)
 * [GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)
 * [chromedp/headless-shell/](https://hub.docker.com/r/chromedp/headless-shell/)
+* [getting-started-with-testcontainers-for-go](https://testcontainers.com/guides/getting-started-with-testcontainers-for-go/)
 
 
 ### GitHub Actions
