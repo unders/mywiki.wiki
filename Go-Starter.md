@@ -25,6 +25,9 @@
 * [actions/setup-go](https://github.com/actions/setup-go)
 * [configuring-openid-connect-in-google-cloud-platform](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-google-cloud-platform)
 
+### AI
+* [google/generative-ai-go](https://github.com/google/generative-ai-go)
+
 ## Backend
 
 ### Go Packages
