@@ -270,6 +270,7 @@
 ![](https://birkajazz.se/graphics2/reddPrestige197.jpg)
 ![](https://yt3.ggpht.com/-3TixeRmFa7I/AAAAAAAAAAI/AAAAAAAAAAA/dL7ePgTFvmU/s900-c-k-no/photo.jpg)
 ![](https://kottke.org/plus/misc/images/miles-blue-note-03.jpg)
+![](https://yt3.ggpht.com/fNcLtoo_nF4uuCKsE0U5CU9xeFIwCxyJBDVBOp2_Fd1AmNutoymoivz7f0LfGZTVqtA4SMJee1eixug=s1500-nd-v1)
 
 
 
