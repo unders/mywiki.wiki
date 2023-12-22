@@ -185,6 +185,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [press.un.org](https://press.un.org/en/2023/ga12575.doc.htm)
 * [lwn.net/Articles/953144/](https://lwn.net/Articles/953144/)
 * [nsaunders.dev/about](https://nsaunders.dev/about)
 * [webchat.oftc.net](https://webchat.oftc.net/?channels=#chimera-linux)
