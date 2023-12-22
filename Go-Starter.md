@@ -97,6 +97,7 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [doc/modules/layout](https://go.dev/doc/modules/layout)
 * [go.dev/doc/](https://go.dev/doc/)
 * [gobyexample](https://gobyexample.com/)
 * [gopher-reading-list](https://github.com/enocom/gopher-reading-list)
