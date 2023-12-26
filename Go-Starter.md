@@ -186,6 +186,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [journal.stuffwithstuff.com](https://journal.stuffwithstuff.com/2023/08/04/representing-heterogeneous-data/)
 * [press.un.org](https://press.un.org/en/2023/ga12575.doc.htm)
 * [lwn.net/Articles/953144/](https://lwn.net/Articles/953144/)
 * [nsaunders.dev/about](https://nsaunders.dev/about)
