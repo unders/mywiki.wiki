@@ -32,6 +32,7 @@
 * [symmetry-chair](https://artilleriet.se/symmetry-chair)
 * [nf-dt01-dining-table-pure-oak-200-cm](https://artilleriet.se/furniture/nf-dt01-dining-table-pure-oak-200-cm)
 * [nf-dc01-dining-chair-pure-oak-maple-102](https://artilleriet.se/furniture/nf-dc01-dining-chair-pure-oak-maple-102)
+* [sion-bedside-table](https://artilleriet.se/furniture/sion-bedside-table)
 
 ### Sovrum
 
