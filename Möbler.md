@@ -25,6 +25,7 @@
 * https://artilleriet.se/boenan-lounge-sofa-dark-grey-framelight-grey-sling-skargaarden-boenan-lounge-sofa-dark-grey-framelight-grey-sling
 * https://artilleriet.se/objects/art-books/books/coffee-table-books/picture-book
 * https://artilleriet.se/brands/hk-living/webbing-dressoir-black
+* [tripode-g5-floor-lamp-diplomatica-stripe](https://artilleriet.se/new-arrivals/tripode-g5-floor-lamp-diplomatica-stripe)
 
 ### Sovrum
 
