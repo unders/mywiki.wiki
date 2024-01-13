@@ -27,6 +27,7 @@
 * https://artilleriet.se/brands/hk-living/webbing-dressoir-black
 * [tripode-g5-floor-lamp-diplomatica-stripe](https://artilleriet.se/new-arrivals/tripode-g5-floor-lamp-diplomatica-stripe)
 * [twenty-five-desk-with-drawer-black-oiled-oak](https://artilleriet.se/brands/de-la-espada/twenty-five-desk-with-drawer-black-oiled-oak)
+* [edre-desk](https://artilleriet.se/furniture/edre-desk)
 * [bench-01-dark-wood](https://artilleriet.se/furniture/bench-01-dark-wood)
 * [symmetry-couch](https://artilleriet.se/furniture/symmetry-couch)
 * [symmetry-chair](https://artilleriet.se/symmetry-chair)
