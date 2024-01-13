@@ -30,6 +30,7 @@
 * [bench-01-dark-wood](https://artilleriet.se/furniture/bench-01-dark-wood)
 * [symmetry-couch](https://artilleriet.se/furniture/symmetry-couch)
 * [symmetry-chair](https://artilleriet.se/symmetry-chair)
+* [nf-dt01-dining-table-pure-oak-200-cm](https://artilleriet.se/furniture/nf-dt01-dining-table-pure-oak-200-cm)
 
 ### Sovrum
 
