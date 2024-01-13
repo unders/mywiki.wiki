@@ -29,6 +29,7 @@
 * [twenty-five-desk-with-drawer-black-oiled-oak](https://artilleriet.se/brands/de-la-espada/twenty-five-desk-with-drawer-black-oiled-oak)
 * [bench-01-dark-wood](https://artilleriet.se/furniture/bench-01-dark-wood)
 * [symmetry-couch](https://artilleriet.se/furniture/symmetry-couch)
+* [symmetry-chair](https://artilleriet.se/symmetry-chair)
 
 ### Sovrum
 
