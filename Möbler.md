@@ -5,6 +5,7 @@
 * [hoj-och-sankbart-skrivbord/series-p](https://www.kinnarps.se/produkter/bord/hoj-och-sankbart-skrivbord/series-p/)
 * [tillbehor/pop - skrap](https://www.kinnarps.se/produkter/tillbehor/pop/)
 * [tillbehor/hedge/ - blommor](https://www.kinnarps.se/produkter/tillbehor/hedge/)
+* [skarmar/golvskarm/vibe-partition-screens](https://www.kinnarps.se/produkter/skarmar/golvskarm/vibe-partition-screens/)
 
 ## Shopping Bag - 310 000 
 * **Sovrum**
