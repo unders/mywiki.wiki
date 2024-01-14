@@ -3,6 +3,7 @@
 
 ## Kinnarps
 * [hoj-och-sankbart-skrivbord/series-p](https://www.kinnarps.se/produkter/bord/hoj-och-sankbart-skrivbord/series-p/)
+* [tillbehor/pop - skrap](https://www.kinnarps.se/produkter/tillbehor/pop/)
 
 ## Shopping Bag - 310 000 
 * **Sovrum**
