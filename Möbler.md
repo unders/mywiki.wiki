@@ -1,6 +1,9 @@
 ### Kitchen
 * [se.alessi](https://se.alessi.com/collections/table)
 
+## Kinnarps
+* [hoj-och-sankbart-skrivbord/series-p](https://www.kinnarps.se/produkter/bord/hoj-och-sankbart-skrivbord/series-p/)
+
 ## Shopping Bag - 310 000 
 * **Sovrum**
 * 24 300 SEK - [agnes-hall-stand-walnut-agnes-hall-stand-walnut](https://artilleriet.se/agnes-hall-stand-walnut-agnes-hall-stand-walnut)
