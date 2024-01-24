@@ -90,6 +90,7 @@
 * [angelofallars/htmx-go](https://github.com/angelofallars/htmx-go)
 * [go-recipes](https://github.com/nikolaydubina/go-recipes)
 * [gotraceui.dev](https://gotraceui.dev)
+* [x/tools@v0.17.0/cmd/deadcode](https://pkg.go.dev/golang.org/x/tools@v0.17.0/cmd/deadcode)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
@@ -99,6 +100,7 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [go.dev/blog/deadcode](https://go.dev/blog/deadcode)
 * [doc/modules/layout](https://go.dev/doc/modules/layout)
 * [go.dev/doc/](https://go.dev/doc/)
 * [gobyexample](https://gobyexample.com/)
