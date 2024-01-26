@@ -19,6 +19,7 @@
 * [eth-converter](https://eth-converter.com)
 * [Gwei Calculator and Wei Converter](https://www.alchemy.com/gwei-calculator)
 * [erc20-solidity](https://www.alchemy.com/overviews/erc20-solidity)
+* [standards/tokens/erc-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20)
 * [Testnet Faucets](https://www.alchemy.com/faucets)
 * [sepoliafaucet](https://sepoliafaucet.com)
 
