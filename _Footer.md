@@ -1,5 +1,6 @@
 * [Start](https://github.com/unders/mywiki/wiki/Start#start)
 * [Go Starter](https://github.com/unders/mywiki/wiki/Go-Starter)
+* [Go Crypto](https://github.com/unders/mywiki/wiki/Go-Crypto)
 * [Birdy](https://github.com/unders/mywiki/wiki/birdy)
 * [Money](https://github.com/unders/mywiki/wiki/money)
 * [Webcat](https://github.com/unders/mywiki/wiki/Webcat)
