@@ -7,7 +7,7 @@
 * [advanced-masterclass-to-cosmos-blockchains/](https://www.udemy.com/course/advanced-masterclass-to-cosmos-blockchains/)
 
 
-##### Quick Start
+###### Cosmos Quick Start
 1) [High level intro](https://docs.cosmos.network/main/learn/intro/overview)
 2) dd
 
