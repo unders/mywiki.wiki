@@ -26,5 +26,8 @@
 ##### Solidity
 * [web3-solidity-bootcamp-ethereum-blockchain](https://metana.io/web3-solidity-bootcamp-ethereum-blockchain)
 
+##### Go
+* [umbracle/ethgo](https://github.com/umbracle/ethgo)
+
 ### Links
 * [beginners-guide-to-web3](https://www.useweb3.xyz/guides/beginners-guide-to-web3)
