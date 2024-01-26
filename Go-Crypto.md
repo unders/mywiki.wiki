@@ -1,6 +1,7 @@
 ### Cosmos
 * [cosmos-crypto-guide](https://beincrypto.com/learn/cosmos-crypto-guide/)
 * [cosmos.network](https://cosmos.network)
+* [academy/1-what-is-cosmos/](https://tutorials.cosmos.network/academy/1-what-is-cosmos/)
 
 ### Links
 * [beginners-guide-to-web3](https://www.useweb3.xyz/guides/beginners-guide-to-web3)
