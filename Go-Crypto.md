@@ -17,6 +17,7 @@
 * [course/build-ethereum-from-scratch](https://www.udemy.com/course/build-ethereum-from-scratch/)
 * [eth-converter](https://eth-converter.com)
 * [Gwei Calculator and Wei Converter](https://www.alchemy.com/gwei-calculator)
+* [Testnet Faucets](https://www.alchemy.com/faucets)
 * [sepoliafaucet](https://sepoliafaucet.com)
 
 ##### Solidity
