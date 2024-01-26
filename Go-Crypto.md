@@ -13,6 +13,7 @@
 3) [Cosmos SDK Documentation](https://docs.cosmos.network/)
 
 ### Ethereum
+* [goethereumbook](https://goethereumbook.org/en/)
 * [course/build-ethereum-from-scratch](https://www.udemy.com/course/build-ethereum-from-scratch/)
 
 ##### Solidity
