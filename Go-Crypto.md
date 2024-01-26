@@ -15,5 +15,8 @@
 ### Ethereum
 * [course/build-ethereum-from-scratch](https://www.udemy.com/course/build-ethereum-from-scratch/)
 
+##### Solidity
+* [web3-solidity-bootcamp-ethereum-blockchain](https://metana.io/web3-solidity-bootcamp-ethereum-blockchain)
+
 ### Links
 * [beginners-guide-to-web3](https://www.useweb3.xyz/guides/beginners-guide-to-web3)
