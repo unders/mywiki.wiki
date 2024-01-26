@@ -3,6 +3,7 @@
 * [cosmos.network](https://cosmos.network)
 * [academy/1-what-is-cosmos/](https://tutorials.cosmos.network/academy/1-what-is-cosmos/)
 * [beginners-masterclass-to-cosmos-blockchains](https://www.udemy.com/course/beginners-masterclass-to-cosmos-blockchains/)
+* [advanced-masterclass-to-cosmos-blockchains/](https://www.udemy.com/course/advanced-masterclass-to-cosmos-blockchains/)
 
 
 ### Ethereum
