@@ -16,6 +16,7 @@
 * [goethereumbook](https://goethereumbook.org/en/)
 * [course/build-ethereum-from-scratch](https://www.udemy.com/course/build-ethereum-from-scratch/)
 * [eth-converter](https://eth-converter.com)
+* [Gwei Calculator and Wei Converter](https://www.alchemy.com/gwei-calculator)
 * [sepoliafaucet](https://sepoliafaucet.com)
 
 ##### Solidity
