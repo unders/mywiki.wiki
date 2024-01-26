@@ -4,5 +4,9 @@
 * [academy/1-what-is-cosmos/](https://tutorials.cosmos.network/academy/1-what-is-cosmos/)
 * [beginners-masterclass-to-cosmos-blockchains](https://www.udemy.com/course/beginners-masterclass-to-cosmos-blockchains/)
 
+
+### Ethereum
+* [course/build-ethereum-from-scratch](https://www.udemy.com/course/build-ethereum-from-scratch/)
+
 ### Links
 * [beginners-guide-to-web3](https://www.useweb3.xyz/guides/beginners-guide-to-web3)
