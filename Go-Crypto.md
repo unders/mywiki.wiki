@@ -9,7 +9,8 @@
 
 ###### Cosmos Quick Start
 1) [High level intro](https://docs.cosmos.network/main/learn/intro/overview)
-2) dd
+2) [Cosmos SDK Tutorials](https://tutorials.cosmos.network/)
+3) [Cosmos SDK Documentation](https://docs.cosmos.network/)
 
 ### Ethereum
 * [course/build-ethereum-from-scratch](https://www.udemy.com/course/build-ethereum-from-scratch/)
