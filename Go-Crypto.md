@@ -7,6 +7,10 @@
 * [advanced-masterclass-to-cosmos-blockchains/](https://www.udemy.com/course/advanced-masterclass-to-cosmos-blockchains/)
 
 
+##### Quick Start
+1) [High level intro](https://docs.cosmos.network/main/learn/intro/overview)
+2) dd
+
 ### Ethereum
 * [course/build-ethereum-from-scratch](https://www.udemy.com/course/build-ethereum-from-scratch/)
 
