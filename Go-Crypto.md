@@ -16,6 +16,7 @@
 * [goethereumbook](https://goethereumbook.org/en/)
 * [course/build-ethereum-from-scratch](https://www.udemy.com/course/build-ethereum-from-scratch/)
 * [eth-converter](https://eth-converter.com)
+* [sepoliafaucet](https://sepoliafaucet.com)
 
 ##### Solidity
 * [web3-solidity-bootcamp-ethereum-blockchain](https://metana.io/web3-solidity-bootcamp-ethereum-blockchain)
