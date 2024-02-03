@@ -32,6 +32,7 @@
 ## Backend
 
 ### Go Packages
+* [apple/pkl-go-examples](https://github.com/apple/pkl-go-examples)
 * [serviceweaver](https://serviceweaver.dev)
 * [gocloud.dev](https://gocloud.dev)
 * [wire](https://github.com/google/wire/blob/main/README.md)
