@@ -92,6 +92,7 @@
 * [go-recipes](https://github.com/nikolaydubina/go-recipes)
 * [gotraceui.dev](https://gotraceui.dev)
 * [x/tools@v0.17.0/cmd/deadcode](https://pkg.go.dev/golang.org/x/tools@v0.17.0/cmd/deadcode)
+* [docs.sqlc.dev](https://docs.sqlc.dev/en/latest/overview/install.html)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
@@ -101,6 +102,7 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [play.sqlc.dev](https://play.sqlc.dev)
 * [pkl-lang.org](https://pkl-lang.org/index.html)
 * [blog/static-link-go](https://mt165.co.uk/blog/static-link-go/)
 * [go.dev/blog/deadcode](https://go.dev/blog/deadcode)
