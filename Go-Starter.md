@@ -101,6 +101,7 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [pkl-lang.org](https://pkl-lang.org/index.html)
 * [blog/static-link-go](https://mt165.co.uk/blog/static-link-go/)
 * [go.dev/blog/deadcode](https://go.dev/blog/deadcode)
 * [doc/modules/layout](https://go.dev/doc/modules/layout)
