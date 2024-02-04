@@ -141,6 +141,12 @@
 * [postgresql-command-line-cheat-sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
 
 
+### SQLite
+* [sqlitetutorial](https://www.sqlitetutorial.net)
+* [SQLC - Getting Atarted SQLite](https://docs.sqlc.dev/en/v1.22.0/tutorials/getting-started-sqlite.html)
+
+
+
 
 ## Frontend
 
