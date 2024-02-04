@@ -31,6 +31,10 @@
 
 ## Backend
 
+### Go Books
+* [Know Go: Generics](https://github.com/bitfield/kg-generics)
+* [The Power of Go: Tests ](https://bitfieldconsulting.com/books/tests)
+
 ### Go Packages
 * [apple/pkl-go-examples](https://github.com/apple/pkl-go-examples)
 * [serviceweaver](https://serviceweaver.dev)
