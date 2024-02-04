@@ -35,6 +35,7 @@
 * [Explore Go: Cryptography](https://bitfieldconsulting.com/books/crypto)
 * [Know Go: Generics](https://github.com/bitfield/kg-generics)
 * [The Power of Go: Tests ](https://bitfieldconsulting.com/books/tests)
+* [The Power of Go: Tools ](https://bitfieldconsulting.com/books/tools)
 
 ### Go Packages
 * [apple/pkl-go-examples](https://github.com/apple/pkl-go-examples)
