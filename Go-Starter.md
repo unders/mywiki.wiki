@@ -143,7 +143,7 @@
 
 ### SQLite
 * [sqlitetutorial](https://www.sqlitetutorial.net)
-* [SQLC - Getting Atarted SQLite](https://docs.sqlc.dev/en/v1.22.0/tutorials/getting-started-sqlite.html)
+* [SQLC - Getting Started SQLite](https://docs.sqlc.dev/en/v1.25.0/tutorials/getting-started-sqlite.html)
 
 
 
