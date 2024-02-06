@@ -33,6 +33,7 @@
 
 ### Config
 * [Pkl language](https://pkl-lang.org/main/current/index.html)
+* [Introducing Pkl, a programming language for configuration](https://pkl-lang.org/blog/introducing-pkl.html)
 
 ### Go Books
 * [Explore Go: Cryptography](https://bitfieldconsulting.com/books/crypto)
