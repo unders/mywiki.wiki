@@ -31,6 +31,9 @@
 
 ## Backend
 
+### Config
+* [Pkl language](https://pkl-lang.org/main/current/index.html)
+
 ### Go Books
 * [Explore Go: Cryptography](https://bitfieldconsulting.com/books/crypto)
 * [Know Go: Generics](https://github.com/bitfield/kg-generics)
