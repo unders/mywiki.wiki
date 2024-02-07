@@ -1,3 +1,6 @@
+### osterlen
+* [vandra.se::osterlenleden/ystad-kivik-5-natter](https://vandra.se/vandringsresor/sverige/osterlenleden/ystad-kivik-5-natter/)
+
 ## Madeira
 * [Bo 4 veckor - The Cliff Bay - Funchal](https://www.ving.se/portugal/madeira/funchal/the-cliff-bay)
 * [Experiencing the city of Funchal](https://visitmadeira.com/en/what-to-do/experiencing-the-city-of-funchal/)
