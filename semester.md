@@ -1,6 +1,7 @@
 ### osterlen
 * [6 KIVIK - VANTALÄNGAN](https://www.skaneleden.se/etapp/6-kivik-vantalangan)
 * [vandra.se::osterlenleden/ystad-kivik-5-natter](https://vandra.se/vandringsresor/sverige/osterlenleden/ystad-kivik-5-natter/)
+* [Signaturled Österlen](https://www.svenskaturistforeningen.se/guider-tips/leder/osterlenleden/)
 
 ## Madeira
 * [Bo 4 veckor - The Cliff Bay - Funchal](https://www.ving.se/portugal/madeira/funchal/the-cliff-bay)
