@@ -1,4 +1,5 @@
 ### osterlen
+* [6 KIVIK - VANTALÄNGAN](https://www.skaneleden.se/etapp/6-kivik-vantalangan)
 * [vandra.se::osterlenleden/ystad-kivik-5-natter](https://vandra.se/vandringsresor/sverige/osterlenleden/ystad-kivik-5-natter/)
 
 ## Madeira
