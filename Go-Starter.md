@@ -148,6 +148,7 @@
 ### SQLite
 * [sqlitetutorial](https://www.sqlitetutorial.net)
 * [SQLC - Getting Started SQLite](https://docs.sqlc.dev/en/v1.25.0/tutorials/getting-started-sqlite.html)
+* [learn/sqlite-statistics](https://www.mycelial.com/learn/sqlite-statistics)
 
 
 
