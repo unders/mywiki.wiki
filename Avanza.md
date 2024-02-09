@@ -1,5 +1,8 @@
 * [aktiekunskap](http://aktiekunskap.nu/ps-tal/)
 
+## Avanza
+* [sa-gor-du-for-att-leva-pa-aktieutdelningar](https://blogg.avanza.se/sa-gor-du-for-att-leva-pa-aktieutdelningar/)
+
 ### USA
 * [vara-kunders-popularaste-usa-aktier](http://blogg.avanza.se/avanza/vara-kunders-popularaste-usa-aktier/)
 * [handla-aktier-usa](https://www.avanza.se/utbud/handla-aktier-usa)
