@@ -1,3 +1,6 @@
+## Firebase
+* [Google Cloud & Firebase: CDN, Satis File hosting, Cloud Run, Authentication](https://youtu.be/q1mo5EMqRGw) 
+
 ## GCP
 * [Large Data Sharing Go Web App - DOC](https://cloud.google.com/architecture/application-development/large-data-sharing-go)
 * [Large Data Sharing Go Web App - CODE](https://github.com/GoogleCloudPlatform/terraform-large-data-sharing-golang-webapp/tree/main/infra)
