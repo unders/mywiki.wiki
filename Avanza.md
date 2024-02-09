@@ -2,6 +2,7 @@
 
 ## Avanza
 * [sa-gor-du-for-att-leva-pa-aktieutdelningar](https://blogg.avanza.se/sa-gor-du-for-att-leva-pa-aktieutdelningar/)
+* [Högst direktavkastning i Sverige](https://www.avanza.se/aktier/topplistor.html/PRrDuDZT)
 
 ### USA
 * [vara-kunders-popularaste-usa-aktier](http://blogg.avanza.se/avanza/vara-kunders-popularaste-usa-aktier/)
