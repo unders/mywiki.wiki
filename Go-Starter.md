@@ -213,6 +213,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [ctan.org/pkg/coffeestains](https://ctan.org/pkg/coffeestains)
 * [mercedes-benz/e-class](https://www.caranddriver.com/mercedes-benz/e-class)
 * [saab.com/markets/uae](https://www.saab.com/markets/uae)
 * [estradajke.github.io](https://estradajke.github.io/k9-simples/k9/)
