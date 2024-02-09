@@ -3,6 +3,7 @@
 * [Firebase Authentication](https://firebase.google.com/docs/auth?utm=sve051)
 * [Pair Cloud Run with Firebase Hosting to generate and serve your dynamic content or build REST APIs as microservices.](https://firebase.google.com/docs/hosting/cloud-run?utm=sve051)
 * [Firebase Hosting](https://firebase.google.com/docs/hosting?utm=sve051)
+* [Deploy to live & preview channels via GitHub pull requests](https://firebase.google.com/docs/hosting/github-integration)
 
 ## GCP
 * [Large Data Sharing Go Web App - DOC](https://cloud.google.com/architecture/application-development/large-data-sharing-go)
