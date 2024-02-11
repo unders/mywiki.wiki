@@ -1,3 +1,6 @@
+### Safety 
+* [esafe.se](https://esafe.se/)
+
 #### Skrivbord
 * [alive-sit-stand-desk](https://ergonofis.com/products/alive-sit-stand-desk)
 
