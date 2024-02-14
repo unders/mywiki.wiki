@@ -5,6 +5,9 @@
 * [Firebase Hosting](https://firebase.google.com/docs/hosting?utm=sve051)
 * [Deploy to live & preview channels via GitHub pull requests](https://firebase.google.com/docs/hosting/github-integration)
 
+## Cloud Run
+* [Service Weaver on Cloud Run](https://github.com/mwhittaker/cloudrun)
+
 ## GCP
 * [Large Data Sharing Go Web App - DOC](https://cloud.google.com/architecture/application-development/large-data-sharing-go)
 * [Large Data Sharing Go Web App - CODE](https://github.com/GoogleCloudPlatform/terraform-large-data-sharing-golang-webapp/tree/main/infra)
@@ -12,6 +15,8 @@
 * [Large Data Sharing Go Web App - Video](https://youtu.be/lHq86qjkX0c?si=x-WcUR-jNeQvITt8)
 * [Deploy, secure, and monitor streaming service with Media CDN](https://cloud.google.com/blog/products/networking/deploy-streaming-service-with-media-cdn/)
 * [google-github-actions/create-cloud-deploy-release](https://github.com/google-github-actions/create-cloud-deploy-release)
+
+
 
 ### Container
 * [images.chainguard.dev](https://images.chainguard.dev)
