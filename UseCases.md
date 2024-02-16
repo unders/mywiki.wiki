@@ -1,3 +1,9 @@
+### Ivar Jacobsen
+* [Agile UseCases](https://github.com/unders/mywiki/wiki/Agile-UseCases)
+* [Friends of Use Cases](https://www.linkedin.com/pulse/friends-use-cases-ivar-jacobson-jwvoe/)
+* [Use Cases are Essential](https://queue.acm.org/detail.cfm?id=3631182)
+* [Use-Case Foundation](https://ss-usa.s3.amazonaws.com/c/308454236/media/245965ce1f5b9890898305669066035/Use%20Case%20Foundation.pdf)
+
 ## Links
 * [2019/02/engineering-guide-to-user-stories](https://sobolevn.me/2019/02/engineering-guide-to-user-stories)
 
