@@ -1,5 +1,6 @@
 ### Kitchen
 * [se.alessi](https://se.alessi.com/collections/table)
+* [vatten kokare - vatten filter](https://se.aarke.com/collections/electric-kettle)
 
 ## Kinnarps
 * [hoj-och-sankbart-skrivbord/series-p](https://www.kinnarps.se/produkter/bord/hoj-och-sankbart-skrivbord/series-p/)
