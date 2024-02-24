@@ -2,5 +2,12 @@
 * [Cosmos SDK Tutorials](https://tutorials.cosmos.network/)
 
 
+## Wallets
+* [wallet.keplr.app](https://wallet.keplr.app)
+
+
+## Links
+* [cosmos.network](https://cosmos.network)
+
 ## Video
 * [From Beginner to Building Your Own Blockchain](https://www.youtube.com/watch?v=jXo5VWlvP84)
