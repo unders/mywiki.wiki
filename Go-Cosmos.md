@@ -1,4 +1,4 @@
-## For beginners
+## Learning For beginners
 * [Cosmos SDK Tutorials](https://tutorials.cosmos.network/)
 
 
