@@ -1,5 +1,6 @@
 ## Learning For beginners
 * [Cosmos SDK Tutorials](https://tutorials.cosmos.network/)
+* [Docs Cosmos main learn](https://docs.cosmos.network/main/learn)
 
 ## Code
 * [cosmos-sdk](https://github.com/cosmos/cosmos-sdk)
