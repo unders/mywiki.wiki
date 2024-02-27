@@ -1,3 +1,6 @@
 ### Toyota Land Cruiser 2024
 * https://www.toyota.com/landcruiser/2024/features/
 * [varldspremiar-for-nya-toyota-land-cruiser](https://sverige.toyota/nyheter/pressreleaser/varldspremiar-for-nya-toyota-land-cruiser)
+
+### Toyota Land Cruiser 70 - 2024
+* [toyota-land-cruiser-70](https://www.mestmotor.se/automotorsport/artiklar/nyheter/20231214/toyota-land-cruiser-70-gor-comeback/)
