@@ -225,6 +225,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [cssday.nl](https://cssday.nl/2024)
 * [freenginx --<<<use this design>>>---](http://freenginx.org)
 * [ctan.org/pkg/coffeestains](https://ctan.org/pkg/coffeestains)
 * [mercedes-benz/e-class](https://www.caranddriver.com/mercedes-benz/e-class)
