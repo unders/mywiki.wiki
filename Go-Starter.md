@@ -225,6 +225,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [www.indeed.com](https://www.indeed.com/career-advice/finding-a-job/cto-vs-vp-of-engineering)
 * [webconferences.nl](https://webconferences.nl)
 * [cssday.nl](https://cssday.nl/2024)
 * [freenginx --<<<use this design>>>---](http://freenginx.org)
