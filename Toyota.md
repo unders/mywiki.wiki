@@ -2,6 +2,9 @@
 * https://www.toyota.com/landcruiser/2024/features/
 * [varldspremiar-for-nya-toyota-land-cruiser](https://sverige.toyota/nyheter/pressreleaser/varldspremiar-for-nya-toyota-land-cruiser)
 
+### Toyota Prius Prime - 2023
+* [priusprime/2023/](https://www.toyota.com/priusprime/2023/)
+
 ### Toyota Crown Signia - 2025
 * [crown-signia](https://www.caranddriver.com/toyota/crown-signia)
 
