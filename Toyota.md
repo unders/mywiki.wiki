@@ -2,6 +2,9 @@
 * https://www.toyota.com/landcruiser/2024/features/
 * [varldspremiar-for-nya-toyota-land-cruiser](https://sverige.toyota/nyheter/pressreleaser/varldspremiar-for-nya-toyota-land-cruiser)
 
+### Toyota Yaris Cross - 2024
+* [nya-yaris-cross-vassad-med-ytterligare-kraft-och-ny-teknik](https://sverige.toyota/nyheter/pressreleaser/nya-yaris-cross-vassad-med-ytterligare-kraft-och-ny-teknik)
+
 ### Toyota Prius Prime - 2023
 * [priusprime/2023/](https://www.toyota.com/priusprime/2023/)
 
