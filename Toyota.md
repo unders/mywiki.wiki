@@ -2,6 +2,10 @@
 * https://www.toyota.com/landcruiser/2024/features/
 * [varldspremiar-for-nya-toyota-land-cruiser](https://sverige.toyota/nyheter/pressreleaser/varldspremiar-for-nya-toyota-land-cruiser)
 
+
+### Toyota 
+* [Toyota  Corolla Cross](https://www.toyota.se/bilar/corolla-cross/build.CX.1h5.124054b0-27b6-403e-9b4d-8ec2cf5a36c1?path=customize/aed6cffc-96a7-4068-806e-be22ce401878/124054b0-27b6-403e-9b4d-8ec2cf5a36c1&c=1bfd8a05-c2bc-4ba9-852a-dd9e677726ab&u=9afe17cc-71df-4df5-b452-534d02224bf5&financeOption=monthly&p[0]=17421)
+
 ### Toyota Yaris Cross - 2024
 * [nya-yaris-cross-vassad-med-ytterligare-kraft-och-ny-teknik](https://sverige.toyota/nyheter/pressreleaser/nya-yaris-cross-vassad-med-ytterligare-kraft-och-ny-teknik)
 
