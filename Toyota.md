@@ -1,6 +1,7 @@
 ### Toyota Yaris Cross - 2024
 * [kommer-snart/yaris-cross](https://www.toyota.se/bilar/kommer-snart/yaris-cross)
 * [new-yaris-cross/](https://newsroom.toyota.eu/new-yaris-cross/)
+* [yaris-cross-2024-111386852/specs](https://www.car.info/sv-se/toyota/yaris-cross/yaris-cross-2024-111386852/specs)
 * [nya-yaris-cross-vassad-med-ytterligare-kraft-och-ny-teknik](https://sverige.toyota/nyheter/pressreleaser/nya-yaris-cross-vassad-med-ytterligare-kraft-och-ny-teknik)
 * [reserve/mc-yaris-cross](https://www.toyota.se/customer/reserve/mc-yaris-cross)
 
