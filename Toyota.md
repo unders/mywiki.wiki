@@ -4,6 +4,7 @@
 * [yaris-cross-2024-111386852/specs](https://www.car.info/sv-se/toyota/yaris-cross/yaris-cross-2024-111386852/specs)
 * [nya-yaris-cross-vassad-med-ytterligare-kraft-och-ny-teknik](https://sverige.toyota/nyheter/pressreleaser/nya-yaris-cross-vassad-med-ytterligare-kraft-och-ny-teknik)
 * [reserve/mc-yaris-cross](https://www.toyota.se/customer/reserve/mc-yaris-cross)
+* [OLD - tillbehor/yac_tbh_web.pdf](http://tims.elanders.com/webbroschyr/tillbehor/yac_tbh_web.pdf)
 
 ### Toyota Land Cruiser 250 - 2024
 * https://www.toyota.com/landcruiser/2024/features/
