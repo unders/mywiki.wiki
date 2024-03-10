@@ -4,5 +4,7 @@
 * [Puglia Parasol - Sand - 9990 SEK](https://artilleriet.se/brands/musch/puglia-parasol-sand)
 * [H55 Lounge Chair - Teak - Beige - 6 000 SEK](https://artilleriet.se/brands/skargaarden/h55-lounge-chair-teakbeige-skargaarden-h55-lounge-chair-teakbeige)
 * [Kryss Dining Chair - Teak - Beige - 6 * 4 900 SEK = 29400 SEK](https://artilleriet.se/brands/skargaarden/kryss-dining-chair-teakbeige-skargaarden-kryss-dining-chair-teakbeige)
+* [tio-cafe-table  - 6750 SEK](https://massproductions.se/product/tio-cafe-table/)
+* [KOSTER LOUNGE TABLE LARGE - 6 500 SEK](https://www.skargaarden.com/product/koster-lounge-table-large/)
 
 ### All
