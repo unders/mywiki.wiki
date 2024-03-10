@@ -9,6 +9,7 @@
 
 * --- SOVRUM:  SEK ---
 * [Agnes Hall Stand - Oak - 19 650 SEK](https://artilleriet.se/brands/scp/agnes-hall-stand-oak-agnes-hall-stand-oak)
+* [Akari Light Sculpture – 75A - 13 150 SEK](https://artilleriet.se/sv/akari-light-sculpture-75a)
 
 * --- KONTOR:  SEK ---
 * [Agnes Hall Stand - Oak - 19 650 SEK](https://artilleriet.se/brands/scp/agnes-hall-stand-oak-agnes-hall-stand-oak)
