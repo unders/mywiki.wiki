@@ -7,6 +7,12 @@
 * [tio-cafe-table  - 6750 SEK](https://massproductions.se/product/tio-cafe-table/)
 * [KOSTER LOUNGE TABLE LARGE - 6 500 SEK](https://www.skargaarden.com/product/koster-lounge-table-large/)
 
+* --- SOVRUM:  SEK ---
+[Agnes Hall Stand - Oak - 19 650 SEK](https://artilleriet.se/brands/scp/agnes-hall-stand-oak-agnes-hall-stand-oak)
+
+* --- KONTOR:  SEK ---
+[Agnes Hall Stand - Oak - 19 650 SEK](https://artilleriet.se/brands/scp/agnes-hall-stand-oak-agnes-hall-stand-oak)
+
 ### Avbetalning
 Delbetalning: ca 150 000 SEK och då är det minst 10% ränta avbetalning 48 mån.
 200 000 SEK
