@@ -7,7 +7,7 @@
 * [tio-cafe-table  - 6750 SEK](https://massproductions.se/product/tio-cafe-table/)
 * [KOSTER LOUNGE TABLE LARGE - 6 500 SEK](https://www.skargaarden.com/product/koster-lounge-table-large/)
 
-## Avbetalning
+### Avbetalning
 Delbetalning: ca 150 000 SEK och då är det minst 10% ränta avbetalning 48 mån.
 200 000 SEK
 
