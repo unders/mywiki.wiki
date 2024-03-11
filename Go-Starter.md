@@ -225,6 +225,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [google.com/finance](https://www.google.com/finance/quote/BTC-usd)
 * [www.fau.eu/2024](https://www.fau.eu/2024/03/05/news/research/researchers-investigate-immune-response-of-a-man-who-received-217-covid-vaccinations)
 * [21-security-tips](http://8271513.hs-sites.com/21-security-tips)
 * [www.indeed.com](https://www.indeed.com/career-advice/finding-a-job/cto-vs-vp-of-engineering)
