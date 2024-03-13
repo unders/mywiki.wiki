@@ -54,6 +54,7 @@
 * [The Power of Go: Tools ](https://bitfieldconsulting.com/books/tools)
 
 ### Go Packages
+* [Yaegi is Another Elegant Go Interpreter](https://github.com/traefik/yaegi)
 * [apple/pkl-go-examples](https://github.com/apple/pkl-go-examples)
 * [serviceweaver](https://serviceweaver.dev)
 * [gocloud.dev](https://gocloud.dev)
