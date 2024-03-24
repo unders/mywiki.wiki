@@ -1,3 +1,6 @@
+### Mått
+* [storleksguide-matbord](https://www.vikenshantverkeri.se/information/storleksguide-matbord)
+
 ### Köp 1: 
 * --- HALL: SEK ---
 * [Stool 60 - Birch Green: 1 * 3020 SEK](https://artilleriet.se/brands/artek/stool-60-birch-green)
