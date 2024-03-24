@@ -1,5 +1,6 @@
 ### Mått
 * [storleksguide-matbord](https://www.vikenshantverkeri.se/information/storleksguide-matbord)
+* [hur-vaeljer-jag-raett-storlek-pa-mattan](https://www.ikea.com/se/sv/product-guides/hur-vaeljer-jag-raett-storlek-pa-mattan-pub2e7f9fb0)
 
 ### Köp 1: 
 * --- HALL: SEK ---
