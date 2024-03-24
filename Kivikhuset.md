@@ -1,3 +1,9 @@
+### Köp 1: 
+* --- HALL: SEK ---
+* [Stool 60 - Birch Green: 1 * 3020 SEK](https://artilleriet.se/brands/artek/stool-60-birch-green)
+* [Agnes Mirror Small - Walnut: 1 * 6 670 SEK](https://artilleriet.se/furniture/mirrors/agnes-mirror-small-european-walnut-natural-oil-finish-agnes-mirror-small-walnut)
+
+
 ### Inredning 1
 * --- UTE: 82 640 SEK ---
 * [Korsö Dining Table - 200 cm - 24000 SEK](https://artilleriet.se/brands/skargaarden/korsoe-dining-table-200-cm-skargaarden-korsoe-dining-table-200-cm)
