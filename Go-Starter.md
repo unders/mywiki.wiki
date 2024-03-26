@@ -227,6 +227,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [Lecture Notes for Cryptographic Computing](https://users-cs.au.dk/orlandi/crycom/)
 * [failsafe-go.dev](https://failsafe-go.dev/http/)
 * [google.com/finance](https://www.google.com/finance/quote/BTC-usd)
 * [www.fau.eu/2024](https://www.fau.eu/2024/03/05/news/research/researchers-investigate-immune-response-of-a-man-who-received-217-covid-vaccinations)
