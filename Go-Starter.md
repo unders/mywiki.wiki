@@ -227,6 +227,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [www.svt.se/nyheter](https://www.svt.se/nyheter/inrikes/greta-thunberg-fragas-ut-i-kvallens-aktuellt)
 * [Lecture Notes for Cryptographic Computing](https://users-cs.au.dk/orlandi/crycom/)
 * [failsafe-go.dev](https://failsafe-go.dev/http/)
 * [google.com/finance](https://www.google.com/finance/quote/BTC-usd)
