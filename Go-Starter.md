@@ -117,6 +117,7 @@
 * [gotraceui.dev](https://gotraceui.dev)
 * [x/tools@v0.17.0/cmd/deadcode](https://pkg.go.dev/golang.org/x/tools@v0.17.0/cmd/deadcode)
 * [docs.sqlc.dev](https://docs.sqlc.dev/en/latest/overview/install.html)
+* [You WILL glamourize your CLI](https://youtu.be/IMd05f0Msyg?si=WLyEAWvO74oBLju-)
 
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
