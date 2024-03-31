@@ -9,6 +9,7 @@
 
 ### Lexus LBX
 * [Lexus LBX](https://www.lexus.se/new-cars/lbx)
+* [Pris och utrustningslista](https://www.lexus.se/content/dam/lexus/nmsc/sweden/documents/pris-och-utrustningslista/LSW_Pricelist-Broschyr_LBX.pdf)
 
 ### Toyota GR Yaris - 2024
 * [NYA TOYOTA GR YARIS](https://view.crm.toyota.se/?qs=6e656ae4a87af8de6d2d928c057d6ee9eb95043c1873107f1fec7fc82f5c169e977c1678677eaabeadf026ab6da57254c3403f2b44fa92aa03e13ac1d8fdbb35eb224d007c9f33663fdfc9a228f42242)
