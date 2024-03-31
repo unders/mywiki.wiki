@@ -7,7 +7,7 @@
 * [reserve/mc-yaris-cross](https://www.toyota.se/customer/reserve/mc-yaris-cross)
 * [OLD - tillbehor/yac_tbh_web.pdf](http://tims.elanders.com/webbroschyr/tillbehor/yac_tbh_web.pdf)
 
-### Lexus LBX
+### Lexus LBX - 2024
 * [Lexus LBX](https://www.lexus.se/new-cars/lbx)
 * [LBX Build Cool](https://www.lexus.se/new-cars/lbx/build?path=summary/380ca8ce-45ad-40ba-b3a6-6f6389a12c14/1591cf69-7ddb-492e-99c5-3c7f766486e5&c=484a9544-0d75-4ec2-a7cc-f4a2f35bc599&u=7507c4b9-2c41-49ca-b14e-e02ca5130115&financeOption=monthly&p[0]=4358)
 * [Pris och utrustningslista](https://www.lexus.se/content/dam/lexus/nmsc/sweden/documents/pris-och-utrustningslista/LSW_Pricelist-Broschyr_LBX.pdf)
