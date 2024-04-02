@@ -41,6 +41,9 @@
 ### AI
 * [google/generative-ai-go](https://github.com/google/generative-ai-go)
 
+### Services
+* [Resend - Email for Developers](https://resend.com/home)
+
 ## Backend
 
 ### Config
@@ -54,6 +57,7 @@
 * [The Power of Go: Tools ](https://bitfieldconsulting.com/books/tools)
 
 ### Go Packages
+* [charmbracelet/pop - Send emails from your terminal](https://github.com/charmbracelet/pop)
 * [failsafe-go](https://github.com/failsafe-go/failsafe-go)
 * [Yaegi is Another Elegant Go Interpreter](https://github.com/traefik/yaegi)
 * [apple/pkl-go-examples](https://github.com/apple/pkl-go-examples)
