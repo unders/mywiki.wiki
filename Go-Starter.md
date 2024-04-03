@@ -7,6 +7,7 @@
 
 ## Cloud Run
 * [Service Weaver on Cloud Run](https://github.com/mwhittaker/cloudrun)
+* [Cloud Run Multi Region](https://docs.google.com/document/d/18D6lRSeETzPWZKrJCHxZ2wMYTJAEs0gF4Axafc1gSmI)
 
 ## GCP
 * [Large Data Sharing Go Web App - DOC](https://cloud.google.com/architecture/application-development/large-data-sharing-go)
