@@ -7,7 +7,8 @@
 
 ## Cloud Run
 * [Service Weaver on Cloud Run](https://github.com/mwhittaker/cloudrun)
-* [Cloud Run Multi Region](https://docs.google.com/document/d/18D6lRSeETzPWZKrJCHxZ2wMYTJAEs0gF4Axafc1gSmI)
+* [Cloud Run Multi Region - CLI](https://docs.google.com/document/d/18D6lRSeETzPWZKrJCHxZ2wMYTJAEs0gF4Axafc1gSmI)
+* [Cloud Run Multi Region - Terraform](https://cloud.google.com/run/docs/multiple-regions#terraform)
 
 ## GCP
 * [Large Data Sharing Go Web App - DOC](https://cloud.google.com/architecture/application-development/large-data-sharing-go)
