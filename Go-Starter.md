@@ -240,6 +240,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs
+* [bitcoinwiki.org](https://bitcoinwiki.org)
 * [hashcash.org](http://www.hashcash.org)
 * [cypherspace.org/adam/](http://cypherspace.org/adam/)
 * [toyota-crown-sport-reveal-details](https://www.autoweek.com/news/a45485979/toyota-crown-sport-reveal-details/)
