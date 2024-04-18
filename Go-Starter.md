@@ -239,7 +239,13 @@
 ### Design articles
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
-### Site Designs
+### Site Designs 1
+* [www.cacert.org](http://www.cacert.org/)
+* [Join CAcert](https://www.cacert.org/index.php?id=1)
+* [Login](https://www.cacert.org/index.php?id=4)
+* [RUSSIAN DOLLS - A DESIGN PATTERN FOR END TO END SECURE TRANSACTIONS](http://financialcryptography.com/mt/archives/001657.html)
+
+### Site Designs 2
 * [bitcoinwiki.org](https://bitcoinwiki.org)
 * [hashcash.org](http://www.hashcash.org)
 * [cypherspace.org/adam/](http://cypherspace.org/adam/)
