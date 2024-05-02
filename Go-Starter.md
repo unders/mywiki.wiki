@@ -1,5 +1,6 @@
 ## API
-* [API Improvement Proposals](https://google.aip.dev)
+* [Google API Improvement Proposals](https://google.aip.dev)
+* [Google API design guide](https://cloud.google.com/apis/design/)
 
 ## Firebase
 * [Google Cloud & Firebase: CDN, Satis File hosting, Cloud Run, Authentication](https://youtu.be/q1mo5EMqRGw) 
