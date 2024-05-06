@@ -244,6 +244,7 @@
 * [7-practical-tips-for-cheating-at-desig](https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886)
 
 ### Site Designs 1
+* [mitti.se](https://www.mitti.se/nyheter/lagenhet-pa-300-kvm-med-eget-torn-till-salu-6.3.219468.64a91d8af6)
 * [www.cacert.org](http://www.cacert.org/)
 * [Join CAcert](https://www.cacert.org/index.php?id=1)
 * [Login](https://www.cacert.org/index.php?id=4)
