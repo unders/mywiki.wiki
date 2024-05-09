@@ -252,6 +252,7 @@
 * [RUSSIAN DOLLS - A DESIGN PATTERN FOR END TO END SECURE TRANSACTIONS](http://financialcryptography.com/mt/archives/001657.html)
 
 ### Site Designs 2
+* [markgurman.com](https://markgurman.com)
 * [bitcoinwiki.org](https://bitcoinwiki.org)
 * [hashcash.org](http://www.hashcash.org)
 * [cypherspace.org/adam/](http://cypherspace.org/adam/)
