@@ -1,3 +1,6 @@
+### Bed sofa
+* [hemnes-daybed-with-3-drawers-2-mattresses-white-asvang-medium-firm](https://www.ikea.com/us/en/p/hemnes-daybed-with-3-drawers-2-mattresses-white-asvang-medium-firm-s49428109/)
+
 ### Mått
 * [storleksguide-matbord](https://www.vikenshantverkeri.se/information/storleksguide-matbord)
 * [hur-vaeljer-jag-raett-storlek-pa-mattan](https://www.ikea.com/se/sv/product-guides/hur-vaeljer-jag-raett-storlek-pa-mattan-pub2e7f9fb0)
