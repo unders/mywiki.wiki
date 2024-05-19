@@ -144,6 +144,7 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [go.dev/wiki/LearnErrorHandling](https://go.dev/wiki/LearnErrorHandling)
 * [akavel.com/go-errors](https://akavel.com/go-errors)
 * [play.sqlc.dev](https://play.sqlc.dev)
 * [pkl-lang.org](https://pkl-lang.org/index.html)
