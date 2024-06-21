@@ -32,6 +32,7 @@
 * [minikube](https://minikube.sigs.k8s.io/docs/start/)
 * [skaffold.dev](https://skaffold.dev)
 * [k3s.io](https://k3s.io)
+* [courses/k3s-basics](https://www.rancher.academy/courses/k3s-basics)
 * [GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)
 * [chromedp/headless-shell/](https://hub.docker.com/r/chromedp/headless-shell/)
 * [getting-started-with-testcontainers-for-go](https://testcontainers.com/guides/getting-started-with-testcontainers-for-go/)
