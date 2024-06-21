@@ -24,6 +24,9 @@
 * [google-github-actions/create-cloud-deploy-release](https://github.com/google-github-actions/create-cloud-deploy-release)
 
 
+### Kubernetes
+* [courses/kubernetes-basics](https://www.rancher.academy/courses/kubernetes-basics)
+
 
 ### Container
 * [images.chainguard.dev](https://images.chainguard.dev)
