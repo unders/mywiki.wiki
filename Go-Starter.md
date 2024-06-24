@@ -65,6 +65,9 @@
 ## Go 
 * [Go Playground - interview questions](https://go.dev/play/p/CV_MpbWRJXX)
 
+### Template
+* [GoogleCloudPlatform/go-templates/.../microservice](https://github.com/GoogleCloudPlatform/go-templates/tree/main/run/microservice)
+
 ### Config
 * [Pkl language](https://pkl-lang.org/main/current/index.html)
 * [Introducing Pkl, a programming language for configuration](https://pkl-lang.org/blog/introducing-pkl.html)
