@@ -188,6 +188,7 @@
 * [goose: examples/go-migrations](https://github.com/pressly/goose/tree/master/examples/go-migrations)
 
 ### Postgres
+* [goose and sqlc](http://pressly.github.io/goose/blog/2024/goose-sqlc/)
 * [dockertest postgres](https://github.com/ory/dockertest/blob/v3/examples/PostgreSQL.md)
 * [postgresql-command-line-cheat-sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
 
