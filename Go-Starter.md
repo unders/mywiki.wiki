@@ -183,6 +183,8 @@
 * [goroutines.com/shell](http://goroutines.com/shell)
 * [go/totp_client](https://rednafi.com/go/totp_client/)
 
+### DB migrations
+* [goose: examples/go-migrations](https://github.com/pressly/goose/tree/master/examples/go-migrations)
 
 ### Postgres
 * [postgresql-command-line-cheat-sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
