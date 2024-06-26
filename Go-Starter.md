@@ -183,6 +183,10 @@
 * [goroutines.com/shell](http://goroutines.com/shell)
 * [go/totp_client](https://rednafi.com/go/totp_client/)
 
+### gRPC
+* [bufbuild](https://github.com/bufbuild)
+* [connectrpc](https://github.com/connectrpc)
+
 ### DB migrations
 * [goose](http://pressly.github.io/goose/)
 * [goose: examples/go-migrations](https://github.com/pressly/goose/tree/master/examples/go-migrations)
