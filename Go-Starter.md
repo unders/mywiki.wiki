@@ -45,6 +45,7 @@
 ### Test Container
 * [getting-started-with-testcontainers-for-go](https://testcontainers.com/guides/getting-started-with-testcontainers-for-go/)
 * [golang.testcontainers.org](https://golang.testcontainers.org/modules/gcloud/)
+* [testcontainers gitlab](https://golang.testcontainers.org/system_requirements/ci/gitlab_ci/)
 * [testcontainers docker compose](https://golang.testcontainers.org/features/docker_compose/)
 * [testcontainers k3s](https://golang.testcontainers.org/modules/k3s/)
 * [testcontainers nats](https://golang.testcontainers.org/modules/nats/)
