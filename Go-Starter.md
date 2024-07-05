@@ -162,6 +162,7 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [bitfieldconsulting.com/posts/test-scripts](https://bitfieldconsulting.com/posts/test-scripts)
 * [go.dev/wiki/LearnErrorHandling](https://go.dev/wiki/LearnErrorHandling)
 * [akavel.com/go-errors](https://akavel.com/go-errors)
 * [play.sqlc.dev](https://play.sqlc.dev)
