@@ -1,4 +1,4 @@
-* (awesome-postgres)[https://github.com/dhamaniasad/awesome-postgres]
+* [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres)
 
 ### Articles
 * [postgresql-magic](http://goto.project-a.com/postgresql-magic/)
