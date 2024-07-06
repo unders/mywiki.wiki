@@ -1,5 +1,12 @@
 * [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres)
 
+### New
+
+
+
+***
+
+
 ### Articles
 * [postgresql-magic](http://goto.project-a.com/postgresql-magic/)
 * [in-postgresql-as-in-life-dont-wait-too-long-to-commit](http://blog.lerner.co.il/in-postgresql-as-in-life-dont-wait-too-long-to-commit)
