@@ -1,3 +1,6 @@
+### 1 Bedroom
+* [bang-olufsen speakers Beosound A5](https://www.bang-olufsen.com/en/ae/speakers/beosound-a5?variant=beosound-a5-dark-oak)
+
 ### Studio
 * https://www.clei.it/en
 * https://ozzio.com/en/
