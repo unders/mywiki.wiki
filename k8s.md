@@ -1,3 +1,8 @@
+### siderolabs
+* [www.siderolabs.com](https://www.siderolabs.com)
+* [siderolabs.com -  talos.dev](https://www.talos.dev)
+* [siderolabs.com/platform/saas-for-kubernetes](https://www.siderolabs.com/platform/saas-for-kubernetes)
+
 ### Go
 * [Build and deploy Go applications on Kubernetes](https://github.com/google/ko)
 
