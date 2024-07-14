@@ -1,5 +1,6 @@
 ### 1 Bedroom
 * [bang-olufsen speakers Beosound A5](https://www.bang-olufsen.com/en/ae/speakers/beosound-a5?variant=beosound-a5-dark-oak)
+* [IKEA Öjulf laptop support](https://www.ikea.com/ae/en/p/oejulf-laptop-support-dark-grey-60556322/)
 
 ### Studio
 * https://www.clei.it/en
