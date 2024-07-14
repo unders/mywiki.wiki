@@ -2,7 +2,7 @@
 * [bang-olufsen speakers Beosound A5](https://www.bang-olufsen.com/en/ae/speakers/beosound-a5?variant=beosound-a5-dark-oak)
 * [IKEA Öjulf laptop support](https://www.ikea.com/ae/en/p/oejulf-laptop-support-dark-grey-60556322/)
 * [IKEA Koppla 6-way socket with switch white](https://www.ikea.com/ae/en/p/koppla-6-way-socket-with-switch-white-60441454/)
-* [IKEA Mittzon desk](https://www.ikea.com/ae/en/p/mittzon-desk-walnut-veneer-black-s89528055)
+* [IKEA Mittzon desk](https://www.ikea.com/ae/en/p/mittzon-desk-walnut-veneer-black-s89526099)
 
 ### Studio
 * https://www.clei.it/en
