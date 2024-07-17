@@ -1,6 +1,3 @@
-# Scaffold
-
-
 #### Helm
 * https://github.com/jkroepke/helm-secrets
 
