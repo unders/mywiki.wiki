@@ -1,6 +1,7 @@
 ### gRPC
 * [grpc-go - examples/features](https://github.com/grpc/grpc-go/tree/master/examples/features)
 * [grpc-go - Documentation](https://github.com/grpc/grpc-go/tree/master/Documentation)
+* [grpc.io - guides](https://grpc.io/docs/guides/)
 
 ### Buf
 * [connect.build/docs/introduction](https://connect.build/docs/introduction)
