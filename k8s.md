@@ -6,6 +6,7 @@
 * [opentelemetry-operator](https://operatorhub.io/operator/opentelemetry-operator)
 * [postgresql](https://operatorhub.io/operator/postgresql)
 * [edp-keycloak-operator](https://operatorhub.io/operator/edp-keycloak-operator)
+* [grafana-operator](https://operatorhub.io/operator/grafana-operator)
 
 ### Secrets
 * [external-secrets.io](https://external-secrets.io/latest/)
