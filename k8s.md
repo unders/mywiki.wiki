@@ -1,8 +1,8 @@
 ### Operators 
 * [operatorhub.io](https://operatorhub.io)
 * [ceph-s3-operator](https://operatorhub.io/operator/ceph-s3-operator)
-* [jaeger](https://operatorhub.io/operator/jaeger)
-* [www.jaegertracing.io](https://www.jaegertracing.io/docs/1.59/operator/)
+* [jaeger](https://operatorhub.io/operator/jaeger), [www.jaegertracing.io](https://www.jaegertracing.io/docs/1.59/operator/)
+* [opentelemetry-operator](https://operatorhub.io/operator/opentelemetry-operator)
 
 ### Secrets
 * [external-secrets.io](https://external-secrets.io/latest/)
