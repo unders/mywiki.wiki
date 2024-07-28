@@ -1,3 +1,6 @@
+### Croosplane
+* [crossplane.io](https://www.crossplane.io)
+
 ### Operators 
 * [operatorhub.io](https://operatorhub.io)
 * [external-secrets-operator](https://operatorhub.io/operator/external-secrets-operator)
