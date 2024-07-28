@@ -8,6 +8,8 @@
 * [edp-keycloak-operator](https://operatorhub.io/operator/edp-keycloak-operator)
 * [grafana-operator](https://operatorhub.io/operator/grafana-operator)
 * [kepler-operator](https://operatorhub.io/operator/kepler-operator)
+* [prometheus-exporter-operator](https://operatorhub.io/operator/prometheus-exporter-operator)
+* [operator/prometheus](https://operatorhub.io/operator/prometheus)
 
 
 ### Secrets
