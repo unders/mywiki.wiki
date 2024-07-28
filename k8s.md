@@ -1,5 +1,6 @@
 ### Croosplane
 * [crossplane.io](https://www.crossplane.io)
+* [docs.crossplane.io/install](https://docs.crossplane.io/latest/software/install/)
 
 ### Operators 
 * [operatorhub.io](https://operatorhub.io)
