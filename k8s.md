@@ -1,3 +1,6 @@
+### Operators 
+* [operatorhub.io](https://operatorhub.io)
+
 ### Secrets
 * [external-secrets.io](https://external-secrets.io/latest/)
 * [kubernetes.io/.../secret](https://kubernetes.io/docs/concepts/configuration/secret/)
