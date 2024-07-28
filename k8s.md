@@ -1,3 +1,7 @@
+### Secrets
+* [external-secrets.io](https://external-secrets.io/latest/)
+* [kubernetes.io/.../secret](https://kubernetes.io/docs/concepts/configuration/secret/)
+
 ### siderolabs
 * [www.siderolabs.com](https://www.siderolabs.com)
 * [siderolabs.com -  talos.dev](https://www.talos.dev)
