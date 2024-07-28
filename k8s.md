@@ -4,6 +4,7 @@
 * [jaeger](https://operatorhub.io/operator/jaeger), [www.jaegertracing.io](https://www.jaegertracing.io/docs/1.59/operator/)
 * [opentelemetry-operator](https://operatorhub.io/operator/opentelemetry-operator)
 * [postgresql](https://operatorhub.io/operator/postgresql)
+* [edp-keycloak-operator](https://operatorhub.io/operator/edp-keycloak-operator)
 
 ### Secrets
 * [external-secrets.io](https://external-secrets.io/latest/)
