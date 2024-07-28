@@ -7,7 +7,7 @@
 * [postgresql](https://operatorhub.io/operator/postgresql)
 * [edp-keycloak-operator](https://operatorhub.io/operator/edp-keycloak-operator)
 * [grafana-operator](https://operatorhub.io/operator/grafana-operator)
-* [istio](https://operatorhub.io/operator/istio)
+* [istio](https://operatorhub.io/operator/istio), [istio-operator README.md](https://github.com/banzaicloud/istio-operator/blob/release-1.1/README.md)
 
 ### Secrets
 * [external-secrets.io](https://external-secrets.io/latest/)
