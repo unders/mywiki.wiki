@@ -8,7 +8,7 @@ xcode-select --install
 * https://zero-to-nix.com/start/install
 * https://github.com/DeterminateSystems/nix-installer
 
-#### Nix (old)
+###### Nix (old)
 * [install-nix](https://nix.dev/install-nix)
 * [Using Nix within Docker](https://nixos.org/manual/nix/stable/installation/installing-docker#using-nix-within-docker)
 
