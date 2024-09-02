@@ -43,4 +43,5 @@ git config --list
 * [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim)
 
 #### Mac install
-* https://github.com/unders/mywiki/wiki/Macbook-M2-Install
+* [Macbook M1 Install](https://github.com/unders/mywiki/wiki/Macbook-M1-Install)
+* [Macbook M2 Install](https://github.com/unders/mywiki/wiki/Macbook-M2-Install)
