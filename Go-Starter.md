@@ -88,6 +88,7 @@
 * [The Power of Go: Tools ](https://bitfieldconsulting.com/books/tools)
 
 ### Go Packages
+* [google/go-cmp/cmp](https://pkg.go.dev/github.com/google/go-cmp/cmp)
 * [charmbracelet/pop - Send emails from your terminal](https://github.com/charmbracelet/pop)
 * [failsafe-go](https://github.com/failsafe-go/failsafe-go)
 * [Yaegi is Another Elegant Go Interpreter](https://github.com/traefik/yaegi)
