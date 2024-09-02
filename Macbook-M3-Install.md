@@ -41,3 +41,6 @@ git config --list
 #### Nvim
 * [Installing-Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim)
 * [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim)
+
+#### Mac install
+* https://github.com/unders/mywiki/wiki/Macbook-M2-Install
