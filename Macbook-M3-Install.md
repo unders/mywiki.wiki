@@ -12,6 +12,9 @@ xcode-select --install
 * [install-nix](https://nix.dev/install-nix)
 * [Using Nix within Docker](https://nixos.org/manual/nix/stable/installation/installing-docker#using-nix-within-docker)
 
+####  Webinstall
+* https://webinstall.dev
+
 #### Terminal
 ```
 $HOME=User/art
