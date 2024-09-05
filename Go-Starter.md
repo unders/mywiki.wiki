@@ -1,5 +1,6 @@
 ## API
 * [aip Linter](https://linter.aip.dev/)
+* [google.aip.dev/general](https://google.aip.dev/general)
 * [Google API Improvement Proposals](https://google.aip.dev)
 * [Google API design guide](https://cloud.google.com/apis/design/)
 
