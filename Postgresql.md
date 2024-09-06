@@ -2,6 +2,8 @@
 * [Apache AGE™ Graph Database for PostgreSQL](https://age.apache.org)
 * [github.com/apache/age](https://github.com/apache/age)
 * [2024-05-01-what-is-a-graph-database](https://age.apache.org/blog/2024-05-01-what-is-a-graph-database/)
+* [the-role-of-graph-modeling-in-fraud-detection-systems](https://agedb.io/the-role-of-graph-modeling-in-fraud-detection-systems.jsp)
+* [principle-of-a-recommendation-system-using-raph-database](https://agedb.io/principle-of-a-recommendation-system-using-raph-database.jsp)
 
 ### Awesome
 * [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres)
