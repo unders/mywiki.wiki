@@ -1,6 +1,6 @@
-### Graph Extension
+### Graph DB
 * [Apache AGE™ Graph Database for PostgreSQL](https://age.apache.org)
-* [](https://github.com/apache/age)
+* [github.com/apache/age](https://github.com/apache/age)
 
 ### Awesome
 * [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres)
