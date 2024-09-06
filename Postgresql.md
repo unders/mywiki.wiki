@@ -1,6 +1,7 @@
 ### Graph DB
 * [Apache AGE™ Graph Database for PostgreSQL](https://age.apache.org)
 * [github.com/apache/age](https://github.com/apache/age)
+* [2024-05-01-what-is-a-graph-database](https://age.apache.org/blog/2024-05-01-what-is-a-graph-database/)
 
 ### Awesome
 * [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres)
