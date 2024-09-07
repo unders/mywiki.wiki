@@ -13,6 +13,7 @@ xcode-select --install
 Kickstart
 * https://youtu.be/m8C0Cq9Uv9o?si=l_E9zqE9HzC3CLgI
 * https://youtu.be/stqUbv-5u2s?si=PnrqpFPK8DE0m_of
+* https://github.com/ThePrimeagen/init.lua
 
 #### Nix
 * https://zero-to-nix.com
