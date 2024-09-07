@@ -9,6 +9,9 @@ xcode-select --install
 * https://multipass.run
 * [microk8s.io](https://microk8s.io/)
 
+### Nvim
+* https://youtu.be/stqUbv-5u2s?si=PnrqpFPK8DE0m_of
+
 #### Nix
 * https://zero-to-nix.com
 * https://zero-to-nix.com/start/install
