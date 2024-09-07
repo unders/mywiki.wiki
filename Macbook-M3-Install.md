@@ -6,7 +6,6 @@ xcode-select --install
 #### Ubuntu Multipass
 * https://ubuntu.com/blog/docker-on-mac-and-windows-multipass
 * https://letsdebug.it/post/21-ubuntu-multipass/
-* [replacing-docker-desktop-on-windows-and-mac-with-multipass](https://ubuntu.com/blog/replacing-docker-desktop-on-windows-and-mac-with-multipass)
 * https://multipass.run
 * [microk8s.io](https://microk8s.io/)
 
