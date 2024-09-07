@@ -1,3 +1,6 @@
+#### Batch Insert
+* [working-with-postgresql-in-go-using-pgx](https://donchev.is/post/working-with-postgresql-in-go-using-pgx/)
+
 ### Graph DB
 * [Apache AGE™ Graph Database for PostgreSQL](https://age.apache.org)
 * [github.com/apache/age](https://github.com/apache/age)
