@@ -10,6 +10,9 @@ xcode-select --install
 * [microk8s.io](https://microk8s.io/)
 * [basic-kubernetes-install-with-microk8s](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s)
 
+#### microk8s
+* https://microk8s.io/docs/addon-metallb
+
 ### Nvim
 Kickstart
 * https://youtu.be/m8C0Cq9Uv9o?si=l_E9zqE9HzC3CLgI
