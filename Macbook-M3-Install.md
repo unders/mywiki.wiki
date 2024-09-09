@@ -8,6 +8,7 @@ xcode-select --install
 * https://letsdebug.it/post/21-ubuntu-multipass/
 * https://multipass.run
 * [microk8s.io](https://microk8s.io/)
+* [basic-kubernetes-install-with-microk8s](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s)
 
 ### Nvim
 Kickstart
