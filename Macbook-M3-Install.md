@@ -16,6 +16,9 @@ xcode-select --install
 * [registry-built-in](https://microk8s.io/docs/registry-built-in)
 * [microk8s-128-microceph-on-microk8spdf](https://www.slideshare.net/slideshow/microk8s-128-microceph-on-microk8spdf/261341720)
 
+#### Ceph
+* [snapcraft.io/microceph](https://snapcraft.io/microceph)
+
 ### Nvim
 Kickstart
 * https://youtu.be/m8C0Cq9Uv9o?si=l_E9zqE9HzC3CLgI
