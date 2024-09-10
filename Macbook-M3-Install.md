@@ -14,6 +14,7 @@ xcode-select --install
 #### microk8s
 * https://microk8s.io/docs/addon-metallb
 * [registry-built-in](https://microk8s.io/docs/registry-built-in)
+* [microk8s-128-microceph-on-microk8spdf](https://www.slideshare.net/slideshow/microk8s-128-microceph-on-microk8spdf/261341720)
 
 ### Nvim
 Kickstart
