@@ -9,6 +9,7 @@ xcode-select --install
 * https://multipass.run
 * [microk8s.io](https://microk8s.io/)
 * [basic-kubernetes-install-with-microk8s](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s)
+* [a-comprehensive-guide-to-multipass-simplifying-virtual-machine-management-b0c](https://dev.to/adityapratapbh1/a-comprehensive-guide-to-multipass-simplifying-virtual-machine-management-b0c)
 
 #### microk8s
 * https://microk8s.io/docs/addon-metallb
