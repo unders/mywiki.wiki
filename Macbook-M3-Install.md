@@ -15,6 +15,7 @@ xcode-select --install
 * https://microk8s.io/docs/addon-metallb
 * [registry-built-in](https://microk8s.io/docs/registry-built-in)
 * [microk8s-128-microceph-on-microk8spdf](https://www.slideshare.net/slideshow/microk8s-128-microceph-on-microk8spdf/261341720)
+* https://microk8s.io/docs/addon-cloudnative-pg
 
 #### Ceph
 * [snapcraft.io/microceph](https://snapcraft.io/microceph)
