@@ -10,6 +10,7 @@ $HOME/.config/exdfp
     system
        multipass.toml
        microk8s.toml
+    state.gob
 
 # git repo
 exdfp
