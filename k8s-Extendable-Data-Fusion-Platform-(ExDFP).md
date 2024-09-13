@@ -22,6 +22,7 @@ main.go
 * [A Comprehensive Guide to Multipass: Simplifying Virtual Machine Management](https://dev.to/adityapratapbh1/a-comprehensive-guide-to-multipass-simplifying-virtual-machine-management-b0c)
 
 ### Microk8s
+* [Basic Kubernetes install with microk8s](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s)
 
 #### Postgres
 * [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)
