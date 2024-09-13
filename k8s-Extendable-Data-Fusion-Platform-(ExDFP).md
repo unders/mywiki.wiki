@@ -23,6 +23,7 @@ main.go
 
 ### Microk8s
 * [Basic Kubernetes install with microk8s](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s)
+* [Basic Kubernetes install with microk8s and NFS storage](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s-and-nfs-storage)
 
 #### Postgres
 * [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)
