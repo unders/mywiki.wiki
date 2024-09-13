@@ -1,5 +1,5 @@
 ## exdfp
-Extendable Data Fusion Platform
+**Ex**tendable **D**ata **F**usion **P**latform
 
 ### Code
 ```
