@@ -29,6 +29,7 @@ main.go
 * [addon-metallb](https://microk8s.io/docs/addon-metallb)
 * [addon-nfs](https://microk8s.io/docs/addon-nfs)
 * [addon-gpu](https://microk8s.io/docs/addon-gpu)
+* [addon-dashboard](https://microk8s.io/docs/addon-dashboard)
 
 #### Postgres
 * [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)
