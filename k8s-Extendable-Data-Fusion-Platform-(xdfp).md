@@ -21,6 +21,7 @@ xdfp
     service
     platform
         sh
+           age.sh
            lib.sh
         Taskfile.yaml 
         ubuntu
