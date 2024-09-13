@@ -14,6 +14,7 @@ exdfp
     cmd
     service
     platform
+        Taskfile.yaml system:info, ubuntu:info, macos:info, microk8s:info
         ubuntu
            setup.sh
         macos
