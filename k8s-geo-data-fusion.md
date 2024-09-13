@@ -14,6 +14,8 @@
 <dt>Data Fusion</dt>
 <dd>
 Data fusion is the joint use of data from multiple sources with the aim of improving the decision-making process. It involves the integration of multiple data sources to generate data that is more informative and synthetic than the original inputs. Data fusion can be used to improve the quality and quantity of data, thereby enhancing the performance of data analysis and interpretation.
+
+For example, in sensor networks, data fusion can be used to combine data from multiple sensors to improve the accuracy of the data. Similarly, in geospatial applications, data fusion techniques can be used to combine data from different sources, such as satellite imagery and ground-based surveys, to create a more comprehensive and accurate map
 </dd>
 <dt>next</dt>
 <dd>next
