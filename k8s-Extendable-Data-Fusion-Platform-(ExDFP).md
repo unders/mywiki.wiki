@@ -39,7 +39,9 @@ main.go
 
 ## Platform
 
-### Computer
+### Ubuntu
+
+### macos
 
 
 ### Multipass
