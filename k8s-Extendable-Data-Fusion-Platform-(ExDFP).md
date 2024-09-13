@@ -6,7 +6,7 @@
 # configuration files
 $HOME/.config/exdfp
     age
-       key.txt
+       adminkey.txt
     system
        multipass.toml
        microk8s.toml
