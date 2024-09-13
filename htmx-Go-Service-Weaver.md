@@ -1,5 +1,5 @@
 # htmxgosw
-`</>` htmx Go Service Weaver
+`</>` **htmx Go Service Weaver**
 
 
 ## Web
