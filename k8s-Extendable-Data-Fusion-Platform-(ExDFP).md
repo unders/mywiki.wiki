@@ -17,6 +17,8 @@ exdfp
     cmd
     service
     platform
+        sh
+           lib.sh
         Taskfile.yaml 
         ubuntu
            setup.sh
