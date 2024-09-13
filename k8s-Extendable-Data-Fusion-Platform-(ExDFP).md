@@ -4,7 +4,12 @@
 ### Code
 ```
 # configuration files
-$HOME/.config/exdfp/{system.toml, multipass.toml, microk8s.toml}
+$HOME/.config/exdfp
+    age
+       key.txt
+    system
+       multipass.toml
+       microk8s.toml
 
 # git repo
 exdfp
