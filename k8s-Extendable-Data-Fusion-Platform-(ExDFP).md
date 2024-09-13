@@ -5,6 +5,7 @@
 ```
 exdfp
     cmd
+    service
     platform
         ubuntu
            setup.sh
