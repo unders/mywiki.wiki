@@ -1,10 +1,10 @@
 ## exdfp
-**Ex**tendable **D**ata **F**usion **P**latform
+E**x**tendable **D**ata **F**usion **P**latform
 
 ### Code
 ```
 # config
-$HOME/.config/exdfp
+$HOME/.config/xdfp
     age
        key.txt
     system
@@ -13,7 +13,7 @@ $HOME/.config/exdfp
     state.gob
 
 # git repo
-exdfp
+xdfp
     cmd
     service
     platform
