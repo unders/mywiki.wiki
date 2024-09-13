@@ -3,7 +3,7 @@
 
 ### Code
 ```
-# configuration files
+# config
 $HOME/.config/exdfp
     age
        key.txt
