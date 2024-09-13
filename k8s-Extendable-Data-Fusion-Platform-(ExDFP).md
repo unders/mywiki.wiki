@@ -1,4 +1,17 @@
 
+## Code
+```
+exdfp
+    cmd
+    platform
+        computer
+        multipass
+        microk8s
+Taskfile.yaml
+main.go
+      
+```
+
 ## Platform
 
 ### VM
