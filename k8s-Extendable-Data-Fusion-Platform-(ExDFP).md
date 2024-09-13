@@ -1,5 +1,7 @@
+## exdfp
+Extendable Data Fusion Platform
 
-## Code
+### Code
 ```
 exdfp
     cmd
@@ -16,6 +18,7 @@ Taskfile.yaml
 main.go
       
 ```
+
 
 ## Platform
 
@@ -42,7 +45,6 @@ main.go
 * [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)
 * [Mastering Postgres Database Vertical Scalability with Kubernetes Storage Magic](https://static.sched.com/hosted_files/kccnceu2024/6f/KubeConEU24%20-%20Scaling%20Heights_%20Mastering%20Postgres%20Database%20Vertical%20Scalability%20with%20Kubernetes%20Storage%20Magic.pdf)
 
-### microservice
 
 ## Glossary
 <dl>
