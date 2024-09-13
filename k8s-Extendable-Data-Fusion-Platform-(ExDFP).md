@@ -3,6 +3,10 @@
 
 ### Code
 ```
+# configuration files
+$HOME/.config/exdfp/
+
+# git repo
 exdfp
     cmd
     service
