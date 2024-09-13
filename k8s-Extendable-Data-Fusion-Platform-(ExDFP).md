@@ -26,6 +26,7 @@ main.go
 * [Basic Kubernetes install with microk8s and NFS storage](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s-and-nfs-storage)
 
 ### Microk8s addons
+* [addon-dns](https://microk8s.io/docs/addon-dns)
 * [addon-metallb](https://microk8s.io/docs/addon-metallb)
 * [addon-nfs](https://microk8s.io/docs/addon-nfs)
 * [addon-gpu](https://microk8s.io/docs/addon-gpu)
