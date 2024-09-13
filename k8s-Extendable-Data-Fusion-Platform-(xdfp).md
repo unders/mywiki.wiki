@@ -1,6 +1,9 @@
 ## xdfp
 E**x**tendable **D**ata **F**usion **P**latform
 
+### Prerequisite 
+* [Go](https://go.dev/doc/install)
+
 ### Code
 ```
 # config
