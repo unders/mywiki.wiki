@@ -36,6 +36,9 @@ main.go
       
 ```
 
+### postgres
+* [postgres Batch Insert](https://seankhliao.com/blog/12023-12-30-postgres-batch-insert/)
+
 ### Tools
 * [age A simple, modern and secure encryption tool](https://github.com/FiloSottile/age)
 
