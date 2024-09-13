@@ -13,4 +13,4 @@
 ## Server
 
 ### Service Weaver
-* [Service Weaver is a programming framework for writing and deploying cloud applications.](https://serviceweaver.dev)
+* [Service Weaver](https://serviceweaver.dev)
