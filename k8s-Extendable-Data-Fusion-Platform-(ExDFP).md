@@ -14,7 +14,7 @@ main.go
 
 ## Platform
 
-### VM
+### Computer
 
 
 ### Multipass
