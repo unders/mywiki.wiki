@@ -19,6 +19,6 @@ Data fusion is the joint use of data from multiple sources with the aim of impro
 </dl>
 
 
-## Reading
+## Read
 * [Data fusion](https://en.wikipedia.org/wiki/Data_fusion) is the process of integrating multiple data sources to produce more consistent, accurate, and useful information than that provided by any individual data source.
 * [Sensor fusion](https://en.wikipedia.org/wiki/Sensor_fusion) is the process of combining [sensor](https://en.wikipedia.org/wiki/Sensor) data or data derived from disparate sources so that the resulting [information](https://en.wikipedia.org/wiki/Information) has less uncertainty than would be possible if these sources were used individually.
