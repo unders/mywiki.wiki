@@ -6,6 +6,7 @@
 * [Money](https://github.com/unders/mywiki/wiki/money)
 * [Webcat](https://github.com/unders/mywiki/wiki/Webcat)
 * [Take Over The World](https://github.com/unders/mywiki/wiki/Take-Over-The-World#take-over-the-world)
+* [xdfp](https://github.com/unders/mywiki/wiki/k8s-Extendable-Data-Fusion-Platform-(xdfp))
 * [Macbook M3 Install](https://github.com/unders/mywiki/wiki/Macbook-M3-Install)
 * [Macbook M1 Install](https://github.com/unders/mywiki/wiki/Macbook-M1-Install)
 * [Macbook M2 Install](https://github.com/unders/mywiki/wiki/Macbook-M2-Install)
