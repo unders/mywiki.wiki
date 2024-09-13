@@ -5,9 +5,13 @@ exdfp
     cmd
     platform
         ubuntu
+           setup.sh
         macos
+           setup.sh
         multipass
+           setup.sh
         microk8s
+           setup.sh
 Taskfile.yaml
 main.go
       
