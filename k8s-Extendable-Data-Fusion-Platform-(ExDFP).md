@@ -4,10 +4,7 @@
 ### Code
 ```
 # configuration files
-$HOME/.config/exdfp/
-    system.toml
-    multipass.toml
-    microk8s.toml
+$HOME/.config/exdfp/{system.toml, multipass.toml, microk8s.toml}
 
 # git repo
 exdfp
@@ -15,11 +12,6 @@ exdfp
     service
     platform
         Taskfile.yaml 
-            task commands:
-                system:info, 
-                ubuntu:info, 
-                macos:info, 
-                microk8s:info
         ubuntu
            setup.sh
         macos
