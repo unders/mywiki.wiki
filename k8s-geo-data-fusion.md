@@ -1,11 +1,13 @@
 
-## platform
+## Platform
 
 ### VM
 
-### multipass
+### Multipass
 
-### microk8s
+### Microk8s
+
+### microservice
 
 ## Glossary
 <dl>
