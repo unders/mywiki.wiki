@@ -26,3 +26,4 @@ For example, in sensor networks, data fusion can be used to combine data from mu
 ## Read
 * [Data fusion](https://en.wikipedia.org/wiki/Data_fusion) is the process of integrating multiple data sources to produce more consistent, accurate, and useful information than that provided by any individual data source.
 * [Sensor fusion](https://en.wikipedia.org/wiki/Sensor_fusion) is the process of combining [sensor](https://en.wikipedia.org/wiki/Sensor) data or data derived from disparate sources so that the resulting [information](https://en.wikipedia.org/wiki/Information) has less uncertainty than would be possible if these sources were used individually.
+* [Everything You Need to Know About Data Fusion](https://ecoagi.ai/topics/Data-Science/data-fusion)
