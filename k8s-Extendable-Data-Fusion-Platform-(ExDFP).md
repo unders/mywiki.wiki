@@ -4,7 +4,8 @@
 exdfp
     cmd
     platform
-        computer
+        ubuntu
+        macos
         multipass
         microk8s
 Taskfile.yaml
