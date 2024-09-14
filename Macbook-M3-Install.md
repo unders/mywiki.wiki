@@ -5,6 +5,13 @@ xcode-select --install
 
 ### Terminal
 * https://iterm2colorschemes.com
+* https://sw.kovidgoyal.net/kitty/overview/
+* https://sw.kovidgoyal.net/kitty/integrations/
+* http://www.gnuplot.info
+* https://gnuplot.sourceforge.net/demo/
+
+### Editor
+* https://github.com/mawww/kakoune
 
 #### Ubuntu Multipass
 * https://ubuntu.com/blog/docker-on-mac-and-windows-multipass
