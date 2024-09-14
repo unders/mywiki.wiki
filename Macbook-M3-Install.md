@@ -9,6 +9,7 @@ xcode-select --install
 * https://sw.kovidgoyal.net/kitty/integrations/
 * http://www.gnuplot.info
 * https://gnuplot.sourceforge.net/demo/
+* https://www.cyberciti.biz/faq/change-default-shell-to-bash-on-macos-catalina/
 
 ### Editor
 * https://github.com/mawww/kakoune
