@@ -11,9 +11,11 @@ $HOME/.config/xdfp
     age
        key.txt
     system
+       ubuntu.toml
+       macos.toml
+       microcloud.toml
        multipass.toml
        microk8s.toml
-    state.gob
 
 # git repo
 xdfp
