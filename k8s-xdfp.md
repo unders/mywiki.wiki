@@ -47,6 +47,7 @@ main.go
 * [best way to read a config file in bash](https://askubuntu.com/questions/743493/best-way-to-read-a-config-file-in-bash)
 * [ServiceWeaver/.../dev/build_and_test](https://github.com/ServiceWeaver/weaver/blob/main/dev/build_and_test)
 * [bash-associative-array](https://phoenixnap.com/kb/bash-associative-array)
+* [bash manual](https://www.gnu.org/software/bash/manual/html_node/index.html)
 
 ### postgres
 * [postgres Batch Insert](https://seankhliao.com/blog/12023-12-30-postgres-batch-insert/)
