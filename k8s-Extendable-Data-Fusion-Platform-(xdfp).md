@@ -22,7 +22,7 @@ xdfp
         sh
            age.sh
            lib.sh
-        Taskfile.yaml 
+           main.sh 
         ubuntu
            setup.sh
         macos
