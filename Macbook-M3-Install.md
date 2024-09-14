@@ -3,6 +3,9 @@
 xcode-select --install
 ```
 
+### Terminal
+* https://iterm2colorschemes.com
+
 #### Ubuntu Multipass
 * https://ubuntu.com/blog/docker-on-mac-and-windows-multipass
 * https://letsdebug.it/post/21-ubuntu-multipass/
