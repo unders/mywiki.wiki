@@ -45,6 +45,7 @@ main.go
 
 ### Shell
 * [best way to read a config file in bash](https://askubuntu.com/questions/743493/best-way-to-read-a-config-file-in-bash)
+* [](https://github.com/ServiceWeaver/weaver/tree/main/dev)
 
 ### postgres
 * [postgres Batch Insert](https://seankhliao.com/blog/12023-12-30-postgres-batch-insert/)
