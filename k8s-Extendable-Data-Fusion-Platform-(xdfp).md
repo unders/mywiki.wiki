@@ -17,8 +17,7 @@ $HOME/.config/xdfp
 
 # git repo
 xdfp
-    cmd
-    service
+    deploy
     platform
         sh
            age.sh
@@ -28,10 +27,15 @@ xdfp
            setup.sh
         macos
            setup.sh
+        microcloud
+           setup.sh
         multipass
            setup.sh
         microk8s
            setup.sh
+    cmd
+    internal
+    service
 Taskfile.yaml
 main.go
       
