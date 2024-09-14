@@ -82,6 +82,7 @@ main.go
 * [Mastering Postgres Database Vertical Scalability with Kubernetes Storage Magic](https://static.sched.com/hosted_files/kccnceu2024/6f/KubeConEU24%20-%20Scaling%20Heights_%20Mastering%20Postgres%20Database%20Vertical%20Scalability%20with%20Kubernetes%20Storage%20Magic.pdf)
 * https://cloudnative-pg.io/documentation/1.19/faq/
 * [cloudnative-pg.io/documentation/1.19/postgis](https://cloudnative-pg.io/documentation/1.19/postgis/)
+* [atalsgo - manage your database schema as code](https://atlasgo.io)
 
 
 ## Glossary
