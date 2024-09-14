@@ -21,7 +21,7 @@ xdfp
     platform
         sh
            age.sh
-           lib.sh
+           functions.sh
            main.sh 
         ubuntu
            setup.sh
