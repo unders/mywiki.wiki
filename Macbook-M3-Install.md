@@ -12,8 +12,7 @@ xcode-select --install
 * https://www.cyberciti.biz/faq/change-default-shell-to-bash-on-macos-catalina/
 * https://starship.rs
 
-### nVim
-* [](https://github.com/omerxx/dotfiles/tree/master/nvim)
+
 
 #### Ubuntu Multipass
 * https://ubuntu.com/blog/docker-on-mac-and-windows-multipass
@@ -79,6 +78,8 @@ git config --list
 #### Nvim
 * [Installing-Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim)
 * [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim)
+* [NeogitOrg/neogit](https://github.com/NeogitOrg/neogit)
+* [omerxx/dotfiles/nvim](https://github.com/omerxx/dotfiles/tree/master/nvim)
 
 #### Mac install
 * [Macbook M1 Install](https://github.com/unders/mywiki/wiki/Macbook-M1-Install)
