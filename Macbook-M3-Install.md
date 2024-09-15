@@ -12,8 +12,8 @@ xcode-select --install
 * https://www.cyberciti.biz/faq/change-default-shell-to-bash-on-macos-catalina/
 * https://starship.rs
 
-### Editor
-* https://github.com/mawww/kakoune
+### nVim
+* [](https://github.com/omerxx/dotfiles/tree/master/nvim)
 
 #### Ubuntu Multipass
 * https://ubuntu.com/blog/docker-on-mac-and-windows-multipass
