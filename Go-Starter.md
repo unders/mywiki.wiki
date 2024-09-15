@@ -90,6 +90,9 @@
 * [The Power of Go: Tools ](https://bitfieldconsulting.com/books/tools)
 
 ### Go Packages
+* [rsc.io/script](https://pkg.go.dev/rsc.io/script)
+* [rogpeppe/go-internal](https://github.com/rogpeppe/go-internal)
+* [sprig - Useful template functions for Go templates.](https://github.com/Masterminds/sprig)
 * [google/go-cmp/cmp](https://pkg.go.dev/github.com/google/go-cmp/cmp)
 * [charmbracelet/pop - Send emails from your terminal](https://github.com/charmbracelet/pop)
 * [failsafe-go](https://github.com/failsafe-go/failsafe-go)
