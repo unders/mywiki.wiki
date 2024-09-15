@@ -1,4 +1,5 @@
 
 ### Articles
 * [How to install Weaviate](https://weaviate.io/developers/weaviate/installation)
+* [why-is-vector-search-so-fast](https://weaviate.io/blog/why-is-vector-search-so-fast)
 * [how-to-build-an-image-search-application-with-weaviate](https://weaviate.io/blog/how-to-build-an-image-search-application-with-weaviate)
