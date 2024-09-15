@@ -168,6 +168,7 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [blog/2024/09/09/how-go-tests-go-test](https://atlasgo.io/blog/2024/09/09/how-go-tests-go-test)
 * [bitfieldconsulting.com/posts/test-scripts](https://bitfieldconsulting.com/posts/test-scripts)
 * [go.dev/wiki/LearnErrorHandling](https://go.dev/wiki/LearnErrorHandling)
 * [akavel.com/go-errors](https://akavel.com/go-errors)
