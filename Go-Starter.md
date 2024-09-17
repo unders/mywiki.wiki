@@ -90,6 +90,7 @@
 * [The Power of Go: Tools ](https://bitfieldconsulting.com/books/tools)
 
 ### Go Packages
+* [bitfield/script](https://github.com/bitfield/script)
 * [rsc.io/script](https://pkg.go.dev/rsc.io/script)
 * [rogpeppe/go-internal](https://github.com/rogpeppe/go-internal)
 * [sprig - Useful template functions for Go templates.](https://github.com/Masterminds/sprig)
