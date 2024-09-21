@@ -78,7 +78,9 @@ git config --list
 
 #### Helix
 * [helix-editor/helix/wiki/Themes](https://github.com/helix-editor/helix/wiki/Themes)
-
+* [themes/meliora.toml](https://github.com/helix-editor/helix/blob/master/runtime/themes/meliora.toml)
+* [themes/acme.toml](https://github.com/helix-editor/helix/blob/master/runtime/themes/acme.toml)
+* [themes/cyan_light.toml](https://github.com/helix-editor/helix/blob/master/runtime/themes/cyan_light.toml)
 
 #### Nvim
 * [Installing-Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim)
