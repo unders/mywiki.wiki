@@ -37,6 +37,7 @@ Kickstart
 * https://youtu.be/stqUbv-5u2s?si=PnrqpFPK8DE0m_of
 * https://github.com/ThePrimeagen/init.lua
 * https://github.com/exosyphon/nvim
+* [nikolovlazar/dotfiles](https://github.com/nikolovlazar/dotfiles?tab=readme-ov-file)
 
 #### Nix
 * https://zero-to-nix.com
