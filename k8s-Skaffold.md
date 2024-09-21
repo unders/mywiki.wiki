@@ -3,6 +3,7 @@
 * [cloud.google.com/deploy/getting-started-skaffold](https://cloud.google.com/deploy/docs/using-skaffold/getting-started-skaffold)
 * [cloud.google.com/deploy/select-skaffold](https://cloud.google.com/deploy/docs/using-skaffold/select-skaffold)
 * [cloud.google.com/deploy/managing-manifests](https://cloud.google.com/deploy/docs/using-skaffold/managing-manifests)
+* [skaffold.dev/docs/deployers/](https://skaffold.dev/docs/deployers/)
 
 #### Helm
 * https://github.com/jkroepke/helm-secrets
