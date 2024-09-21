@@ -76,6 +76,9 @@ git config --global user.email anders.tornqvist@gmail.com
 git config --list
 ```
 
+#### Helix
+* [helix-editor/helix/wiki/Themes](https://github.com/helix-editor/helix/wiki/Themes)
+
 
 #### Nvim
 * [Installing-Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim)
