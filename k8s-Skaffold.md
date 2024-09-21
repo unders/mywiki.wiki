@@ -1,3 +1,6 @@
+### Skaffold
+* [skaffold-a-new-way-for-deploying-applications-to-k8s-clusters](https://medium.com/@michamarszaek/skaffold-a-new-way-for-deploying-applications-to-k8s-clusters-f8ed4f2539a9)
+
 #### Helm
 * https://github.com/jkroepke/helm-secrets
 
