@@ -71,6 +71,7 @@ main.go
 * [microk8s.io](https://microk8s.io)
 * [Basic Kubernetes install with microk8s](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s)
 * [Basic Kubernetes install with microk8s and NFS storage](https://university.utopiasync.com/integration-hub/installation-guide/cluster-craft/basic-kubernetes-install-with-microk8s-and-nfs-storage)
+* [cluster-api-bootstrap-provider-microk8s](https://github.com/canonical/cluster-api-bootstrap-provider-microk8s?tab=readme-ov-file)
 
 ### Microk8s addons
 * [addon-dns](https://microk8s.io/docs/addon-dns)
