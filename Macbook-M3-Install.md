@@ -43,9 +43,12 @@ Kickstart
 * https://zero-to-nix.com
 * https://zero-to-nix.com/start/install
 * https://github.com/DeterminateSystems/nix-installer
+* [determinate-nix-installer](https://determinate.systems/posts/determinate-nix-installer/)
 
 #### Devbox
 * [devbox](https://www.jetify.com/devbox/docs/devbox_examples/languages/go/)
+* [automated-dev-envs-with-devbox-and-direnv](https://www.jetify.com/blog/automated-dev-envs-with-devbox-and-direnv/)
+
 
 ###### Nix (old)
 * [install-nix](https://nix.dev/install-nix)
