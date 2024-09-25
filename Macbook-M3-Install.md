@@ -44,6 +44,9 @@ Kickstart
 * https://zero-to-nix.com/start/install
 * https://github.com/DeterminateSystems/nix-installer
 
+#### Devbox
+* [devbox](https://www.jetify.com/devbox/docs/devbox_examples/languages/go/)
+
 ###### Nix (old)
 * [install-nix](https://nix.dev/install-nix)
 * [Using Nix within Docker](https://nixos.org/manual/nix/stable/installation/installing-docker#using-nix-within-docker)
