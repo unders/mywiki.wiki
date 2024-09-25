@@ -48,6 +48,7 @@ Kickstart
 #### Devbox
 * [devbox](https://www.jetify.com/devbox/docs/devbox_examples/languages/go/)
 * [automated-dev-envs-with-devbox-and-direnv](https://www.jetify.com/blog/automated-dev-envs-with-devbox-and-direnv/)
+* [direnv](https://direnv.net/docs/installation.html)
 
 
 ###### Nix (old)
