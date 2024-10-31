@@ -164,6 +164,9 @@
 ### Go tools
 * [Malta](https://malta.pilcrowonpaper.com/guides/github-actions)
 
+### JWT
+* [lestrrat-go/jwx/](https://github.com/lestrrat-go/jwx/blob/develop/v2/docs/01-jwt.md)
+
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
 * [Hermes - Golang package that generates clean, responsive HTML e-mails for sending transactional mail](https://github.com/matcornic/hermes)
