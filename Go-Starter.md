@@ -161,6 +161,9 @@
 * [docs.sqlc.dev](https://docs.sqlc.dev/en/latest/overview/install.html)
 * [You WILL glamourize your CLI](https://youtu.be/IMd05f0Msyg?si=WLyEAWvO74oBLju-)
 
+### Go tools
+* [Malta](https://malta.pilcrowonpaper.com/guides/github-actions)
+
 ### Mail
 * [explained-from-first-principles.com/email/](https://explained-from-first-principles.com/email/)
 * [Hermes - Golang package that generates clean, responsive HTML e-mails for sending transactional mail](https://github.com/matcornic/hermes)
