@@ -220,6 +220,7 @@
 * [goose and sqlc](http://pressly.github.io/goose/blog/2024/goose-sqlc/)
 * [dockertest postgres](https://github.com/ory/dockertest/blob/v3/examples/PostgreSQL.md)
 * [postgresql-command-line-cheat-sheet](https://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/)
+* [postgrs code password reset](https://github.com/jackc/tpr/blob/master/backend/data/password_reset.go)
 
 
 ### SQLite
