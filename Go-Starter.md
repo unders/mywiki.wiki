@@ -235,6 +235,7 @@
 ## Frontend
 
 ### HTML
+* [smolweb.org/guidelines.html](https://smolweb.org/guidelines.html)
 * [htmx](https://htmx.org)
 * [A Blog post with every html element](https://www.patrickweaver.net/blog/a-blog-post-with-every-html-element/)
 * [html-tips](https://markodenic.com/html-tips/)
