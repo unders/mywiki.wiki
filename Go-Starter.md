@@ -249,6 +249,7 @@
 * [commonmark](https://commonmark.org)
 
 ### CSS
+
 * [cssanimotion](https://cssanimotion.pages.dev)
 * [transparenttextures](https://www.transparenttextures.com)
 * [shadow-palette](https://www.joshwcomeau.com/shadow-palette/)
@@ -258,6 +259,7 @@
 
 ### CSS Framework
 * [w3css](https://www.w3schools.com/w3css/default.asp)
+* [simplecss.org/](https://simplecss.org/)
 
 ### Font
 * [modernfontstacks.com](https://modernfontstacks.com)
