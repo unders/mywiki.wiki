@@ -5,6 +5,11 @@
 * https://www.thenile.dev/blog/pgvector-080
 * https://www.timescale.com/blog/vector-databases-are-the-wrong-abstraction/
 
+### Vector
+* https://github.com/timescale/pgvectorscale/
+* https://github.com/pgvector/pgvector/blob/master/README.md
+* https://github.com/timescale/pgai
+
 ### Graph DB
 * [Apache AGE™ Graph Database for PostgreSQL](https://age.apache.org)
 * [github.com/apache/age](https://github.com/apache/age)
