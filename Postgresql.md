@@ -2,7 +2,8 @@
 * [working-with-postgresql-in-go-using-pgx](https://donchev.is/post/working-with-postgresql-in-go-using-pgx/)
 
 ### Articles
-https://www.thenile.dev/blog/pgvector-080
+* https://www.thenile.dev/blog/pgvector-080
+* https://www.timescale.com/blog/vector-databases-are-the-wrong-abstraction/
 
 ### Graph DB
 * [Apache AGE™ Graph Database for PostgreSQL](https://age.apache.org)
