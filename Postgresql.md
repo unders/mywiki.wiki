@@ -4,6 +4,7 @@
 ### Articles
 * https://www.thenile.dev/blog/pgvector-080
 * https://www.timescale.com/blog/vector-databases-are-the-wrong-abstraction/
+* https://www.timescale.com/blog/pgai-giving-postgresql-developers-ai-engineering-superpowers/
 
 ### Vector
 * https://github.com/timescale/pgvectorscale/
