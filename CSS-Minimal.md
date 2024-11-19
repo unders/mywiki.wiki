@@ -3,6 +3,7 @@
 
 ### Framework
 * https://projects.dutchcelt.com/system.css/example.html
+* https://picocss.com/
 
 ### Articles
 * https://css-tricks.com/almanac/properties/c/color-scheme/
