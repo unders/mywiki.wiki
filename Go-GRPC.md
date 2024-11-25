@@ -1,1 +1,10 @@
+* [guides/health-checking](https://grpc.io/docs/guides/health-checking/)
 * [practical-guide-to-securing-grpc-connections-with-go-and-tls-part-1](https://itnext.io/practical-guide-to-securing-grpc-connections-with-go-and-tls-part-1-f63058e9d6d1)
+
+### Tools
+* [grpcdebug](https://github.com/grpc-ecosystem/grpcdebug)
+* [go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware)
+
+#### Go Code Examples
+* [grpc_authz_server_interceptors.go](https://github.com/grpc/grpc-go/blob/master/authz/grpc_authz_server_interceptors.go)
+* [auth/auth.go](https://github.com/grpc-ecosystem/go-grpc-middleware/blob/main/interceptors/auth/auth.go)
