@@ -4,6 +4,7 @@
 
 #### Tools
 * [kuberesolver -  client load balancer](https://github.com/sercand/kuberesolver?tab=readme-ov-file)
+* [grpc/grpc-web](https://github.com/grpc/grpc-web)
 * [grpcdebug](https://github.com/grpc-ecosystem/grpcdebug)
 * [go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware)
 * [oklog/run](https://github.com/oklog/run?tab=readme-ov-file)
