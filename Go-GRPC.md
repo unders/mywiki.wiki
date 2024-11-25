@@ -10,3 +10,4 @@
 * [grpc_authz_server_interceptors.go](https://github.com/grpc/grpc-go/blob/master/authz/grpc_authz_server_interceptors.go)
 * [auth/auth.go](https://github.com/grpc-ecosystem/go-grpc-middleware/blob/main/interceptors/auth/auth.go)
 * [go-grpc-middleware/blob/main/examples/client/main.go](https://github.com/grpc-ecosystem/go-grpc-middleware/blob/main/examples/client/main.go)
+* [go-grpc-middleware/blob/main/examples/server/main.go](https://github.com/grpc-ecosystem/go-grpc-middleware/blob/main/examples/server/main.go)
