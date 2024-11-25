@@ -9,8 +9,15 @@
 * [go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware)
 * [oklog/run](https://github.com/oklog/run?tab=readme-ov-file)
 
+### k8s
+* [grpc-go/tree/master/examples/route_guide](https://github.com/grpc/grpc-go/tree/master/examples/route_guide)
+
 #### Go Code Examples
 * [grpc_authz_server_interceptors.go](https://github.com/grpc/grpc-go/blob/master/authz/grpc_authz_server_interceptors.go)
 * [auth/auth.go](https://github.com/grpc-ecosystem/go-grpc-middleware/blob/main/interceptors/auth/auth.go)
 * [go-grpc-middleware/blob/main/examples/client/main.go](https://github.com/grpc-ecosystem/go-grpc-middleware/blob/main/examples/client/main.go)
 * [go-grpc-middleware/blob/main/examples/server/main.go](https://github.com/grpc-ecosystem/go-grpc-middleware/blob/main/examples/server/main.go)
+
+
+#### API
+* [cloud.google.com/apis/design/](https://cloud.google.com/apis/design/)
