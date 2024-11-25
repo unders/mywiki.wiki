@@ -1,5 +1,6 @@
 * [guides/health-checking](https://grpc.io/docs/guides/health-checking/)
 * [practical-guide-to-securing-grpc-connections-with-go-and-tls-part-1](https://itnext.io/practical-guide-to-securing-grpc-connections-with-go-and-tls-part-1-f63058e9d6d1)
+* [grpc-ecosystem/awesome-grpc](https://github.com/grpc-ecosystem/awesome-grpc?tab=readme-ov-file#lang-go)
 
 #### Tools
 * [grpcdebug](https://github.com/grpc-ecosystem/grpcdebug)
