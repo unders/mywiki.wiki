@@ -3,6 +3,7 @@
 * [grpc-ecosystem/awesome-grpc](https://github.com/grpc-ecosystem/awesome-grpc?tab=readme-ov-file#lang-go)
 
 #### Tools
+* [kuberesolver -  client load balancer](https://github.com/sercand/kuberesolver?tab=readme-ov-file)
 * [grpcdebug](https://github.com/grpc-ecosystem/grpcdebug)
 * [go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware)
 * [oklog/run](https://github.com/oklog/run?tab=readme-ov-file)
