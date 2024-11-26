@@ -1,6 +1,7 @@
 * [Start](https://github.com/unders/mywiki/wiki/Start#start)
 * [htmx](https://github.com/unders/mywiki/wiki/htmx)
 * [Go Starter](https://github.com/unders/mywiki/wiki/Go-Starter)
+* [Go GRPC](https://github.com/unders/mywiki/wiki/Go-GRPC)
 * [htmx Go Service Weaver](https://github.com/unders/mywiki/wiki/htmx-Go-Service-Weaver)
 * [Ubuntu Microcloud](https://github.com/unders/mywiki/wiki/Ubuntu-Microcloud)
 * [Postgres](https://github.com/unders/mywiki/wiki/Postgresql)
