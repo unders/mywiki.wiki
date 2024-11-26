@@ -4,6 +4,7 @@
 
 #### protos
 * [google/protobuf/timestamp.html](https://dnephin.github.io/containerd/google/protobuf/timestamp.html)
+* [googleapis/type/interval.proto](https://buf.build/googleapis/googleapis/file/main:google/a)
 
 #### Tools
 * [kuberesolver -  client load balancer](https://github.com/sercand/kuberesolver?tab=readme-ov-file)
