@@ -8,6 +8,9 @@
 * [googleapis/bytestream.proto](https://buf.build/googleapis/googleapis/file/main:google/bytestream/bytestream.proto)
 * [googleapis/viewport.proto](https://buf.build/googleapis/googleapis/file/main:google/geo/type/viewport.proto)
 
+#### health
+* [grpc-go/blob/master/examples/features/health](https://github.com/grpc/grpc-go/blob/master/examples/features/health/README.md)
+
 #### Tools
 * [kuberesolver -  client load balancer](https://github.com/sercand/kuberesolver?tab=readme-ov-file)
 * [grpc/grpc-web](https://github.com/grpc/grpc-web)
