@@ -8,4 +8,5 @@
 * [Book: Memory-Analytics-Apache-Arrow-hierarchical](https://www.amazon.com/Memory-Analytics-Apache-Arrow-hierarchical/dp/1801071039)
 
 ### Parquet
+* [go-apache-arrow-parquet](https://www.sobyte.net/post/2023-08/go-apache-arrow-parquet/)
 * [https://duckdb.org/docs/data/parquet/overview](https://duckdb.org/docs/data/parquet/overview)
