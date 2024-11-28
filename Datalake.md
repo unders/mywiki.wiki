@@ -3,6 +3,7 @@
 * [DuckDB](https://duckdb.org)
 
 ### Arrow
+* [01_Topol_Arrow_and_Go.pdf](https://www.apachecon.com/acna2022/slides/01_Topol_Arrow_and_Go.pdf)
 * [https://github.com/apache/arrow-go](https://github.com/apache/arrow-go)
 * [pkg.go.dev/.../apache/arrow-go/v18](https://pkg.go.dev/github.com/apache/arrow-go/v18#section-readme0)
 * [use-apache-arrow-and-go-for-your-data-workflows](https://voltrondata.com/blog/use-apache-arrow-and-go-for-your-data-workflows)
