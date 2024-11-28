@@ -4,6 +4,7 @@
 
 ### Arrow
 * [make-data-files-easier-to-work-with-golang-arrow](https://voltrondata.com/blog/make-data-files-easier-to-work-with-golang-arrow)
+* [Book: Memory-Analytics-Apache-Arrow-hierarchical](https://www.amazon.com/Memory-Analytics-Apache-Arrow-hierarchical/dp/1801071039)
 
 ### Parquet
 * [https://duckdb.org/docs/data/parquet/overview](https://duckdb.org/docs/data/parquet/overview)
