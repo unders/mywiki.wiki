@@ -14,8 +14,9 @@ News Letter
 * Donate
 * Browse Issue Archive
 * Read issue
-* Create,Read,Update,Publish,Unpublish Issue
-
+* Manage Issue
+* Browse Issue List
+* Browse Subscriber List
 ### Page Titles
 Welcome to the Go Newsletter<br>
 Issue Archive<br>
