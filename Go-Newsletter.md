@@ -24,4 +24,13 @@ GET  "/subscription;welcome"
 GET  "/donation;new"
 POST "/donation"                                      # REDIRECT_TO  =>  GET "/donation;thank-you"
 GET  "/donation;thank-you"
+
+GET "/editor/issue;list?status=draft&limit=20"
+GET "/editor/issue;new"
+GET "/editor/issue;create"
+GET "/editor/issue/{id}"
+GET "/editor/issue;edit/{id}"
+GET "/editor/issue;update/{id}"
+GET "/editor/issue;publish/{id}"
+GET "/editor/issue;unpublish/{id}"
 ```
