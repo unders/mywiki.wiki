@@ -12,7 +12,7 @@ Issue 2024.1: The Go Wizard<br>
 GET  "/"
 GET  "/issue;archive?limit=3"
 GET  "/issue;archive?year=2024&limit=30&next_page_token=ff8f8f8f8ff8eee1134"
-GET  "/issue;archive?limit=3&next_page_token=ff8f8f8f8ff8eee1134"
+GET  "/issue;archive?limit=3&next=ff8f8f8f8ff8eee1134"
 GET  "/issue;latest"                                               #  REDIRECTS TO => GET "/issue/2024.1"
 GET  "/issue/{id}"                                                 # "/issue/2024.1"
 
