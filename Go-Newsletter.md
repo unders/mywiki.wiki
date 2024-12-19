@@ -1,5 +1,10 @@
 # Go Newsletter
 
+# Personas
+* Subscriber
+* Reader
+* Author 
+
 ### Page Titles
 Welcome to the Go Newsletter<br>
 Issue Archive<br>
