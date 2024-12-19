@@ -1,6 +1,8 @@
 # Go Newsletter
 
-## Personas
+### Personas
+https://www.smartdraw.com/use-case-diagram/
+
 * Subscriber
 * Reader
 * Author 
