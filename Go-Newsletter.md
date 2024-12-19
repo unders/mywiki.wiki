@@ -18,7 +18,7 @@ GET  "/issue/{id}"                                    # "/issue/2024.1"
 GET  "/subscription;new"
 POST "/subscription;create"                           # REDIRECT_TO  =>  GET "/subscription;waiting-for-email-confirmation"
 GET  "/subscription;waiting-for-email-confirmation"
-POST "/subscription;confirm/{id}"                     # REDIRECT_TO  =>  GET "/subscription;welcome"
+POST "/subscription;subscribe/{id}"                   # REDIRECT_TO  =>  GET "/subscription;welcome"
 GET  "/subscription;welcome"
 
 GET  "/donation;new"
