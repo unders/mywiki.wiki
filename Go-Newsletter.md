@@ -50,4 +50,7 @@ GET  "/editor/issue;edit/{id}"
 POST "/editor/issue;update/{id}"                      # REDIRECT_TO  =>  GET  "/editor/issue/{id}"  
 POST "/editor/issue;publish/{id}"                     # REDIRECT_TO  =>  GET  "/editor/issue/{id}" 
 POST "/editor/issue;unpublish/{id}"                   # REDIRECT_TO  =>  GET  "/editor/issue/{id}"
+
+GET  "/editor/subscriber;list?status=subscriber"
+GET  "/editor/subscriber;list?status=unsubscribed"
 ```
