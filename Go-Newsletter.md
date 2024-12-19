@@ -5,7 +5,16 @@ https://www.smartdraw.com/use-case-diagram/
 
 * Subscriber
 * Reader
-* Author 
+* Author
+
+### Use Cases Diagram
+News Letter
+* Subscribe
+* Unsubscribe
+* Donate
+* Browse Issue Archive
+* Read issue
+* Create,Read,Update,Publish,Unpublish Issue
 
 ### Page Titles
 Welcome to the Go Newsletter<br>
