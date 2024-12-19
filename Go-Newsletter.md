@@ -1,11 +1,11 @@
 # Go Newsletter
 
 
-### Reader Persona
-h1: The Go Newsletter
-h1: Issue Archive
-h1:Issue Archive 2024
-h1:Issue 2024.1: The wizard
+### Reader Pages
+* The Go Newsletter
+* Issue Archive
+* Issue Archive 2024
+* Issue 2024.1: The wizard
 
 Routes
 ```
