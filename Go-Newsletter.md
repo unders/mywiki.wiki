@@ -5,7 +5,7 @@
 Welcome to the Go Newsletter<br>
 Issue Archive<br>
 Issue Archive 2024<br>
-Issue 2024.1: The wizard<br>
+Issue 2024.1: The Go Wizard<br>
 
 ### Routes
 ```
