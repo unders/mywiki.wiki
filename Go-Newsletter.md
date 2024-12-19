@@ -2,21 +2,22 @@
 
 
 ### Page Titles
-The Go Newsletter<br>
+Welcome to the Go Newsletter<br>
 Issue Archive<br>
 Issue Archive 2024<br>
 Issue 2024.1: The wizard<br>
 
 ### Routes
 ```
-GET "/"
-GET "/issue;latest" => GET "/issue/2024.1"
-GET "/issue/2024.1"
-GET "/issue;archive?year=2024"
-GET "/issue;archive"
+GET  "/"
+GET  "/issue;archive?limit=3"
+GET  "/issue;archive?year=2024&limit=30&next_page_token=ff8f8f8f8ff8eee1134"
+GET  "/issue;archive?limit=3&next_page_token=ff8f8f8f8ff8eee1134"
+GET  "/issue;latest"            =>  REDIRECT  =>            GET "/issue/2024.1"
+GET  "/issue/2024.1"
 
-GET "/subscription;new"
+GET  "/subscription;new"
 POST "/subscription;create"
-GET "/subscription;confirm/:id"
+GET  "/subscription;confirm/{subscription_id}"
 ```
 
