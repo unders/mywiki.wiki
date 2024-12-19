@@ -1,6 +1,6 @@
 # Go Newsletter
 
-# Personas
+## Personas
 * Subscriber
 * Reader
 * Author 
