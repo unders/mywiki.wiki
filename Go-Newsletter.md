@@ -17,6 +17,8 @@ News Letter
 * Manage Issue
 * Browse Issue List
 * Browse Subscriber List
+* Set subscriber as unsubscribed
+
 ### Page Titles
 Welcome to the Go Newsletter<br>
 Issue Archive<br>
@@ -37,6 +39,8 @@ POST "/subscription;subscribe"                        # REDIRECT_TO  =>  GET "/s
 GET  "/subscription;waiting-for-email-confirmation"
 POST "/subscription;confirm/{id}"                     # REDIRECT_TO  =>  GET "/subscription;welcome"
 GET  "/subscription;welcome"
+POST "/subscription;unsubscribe/{id}"                 # REDIRECT_TO  =>  GET "/subscription;welcome-back"
+GET  "/subscription;welcome-back"
 
 GET  "/donation;new"
 POST "/donation"                                      # REDIRECT_TO  =>  GET "/donation;thank-you"
@@ -51,6 +55,7 @@ POST "/editor/issue;update/{id}"                      # REDIRECT_TO  =>  GET  "/
 POST "/editor/issue;publish/{id}"                     # REDIRECT_TO  =>  GET  "/editor/issue/{id}" 
 POST "/editor/issue;unpublish/{id}"                   # REDIRECT_TO  =>  GET  "/editor/issue/{id}"
 
-GET  "/editor/subscriber;list?status=subscriber"
-GET  "/editor/subscriber;list?status=unsubscribed"
+GET   "/editor/subscriber;list?status=subscriber"
+GET   "/editor/subscriber;list?status=unsubscribed"
+POST  "/editor/subscriber;unsubscribe/{email}"        # REDIRECTO_TO  =>    "/editor/subscriber;list?status=unsubscribed&order_by=ASC"
 ```
