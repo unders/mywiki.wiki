@@ -2,10 +2,10 @@
 
 
 ### Reader Pages
-* The Go Newsletter
-* Issue Archive
-* Issue Archive 2024
-* Issue 2024.1: The wizard
+The Go Newsletter<br\>
+Issue Archive<br\>
+Issue Archive 2024<br\>
+Issue 2024.1: The wizard<br\>
 
 Routes
 ```
