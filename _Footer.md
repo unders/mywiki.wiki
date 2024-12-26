@@ -2,6 +2,7 @@
 * [htmx](https://github.com/unders/mywiki/wiki/htmx)
 * [Go-Newsletter](https://github.com/unders/mywiki/wiki/Go-Newsletter)
 * [ACL](https://github.com/unders/mywiki/wiki/ACL)
+* [Uploader](https://github.com/unders/mywiki/wiki/Uploader)
 * [Go Starter](https://github.com/unders/mywiki/wiki/Go-Starter)
 * [Go GRPC](https://github.com/unders/mywiki/wiki/Go-GRPC)
 * [htmx Go Service Weaver](https://github.com/unders/mywiki/wiki/htmx-Go-Service-Weaver)
