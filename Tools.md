@@ -3,6 +3,7 @@
 * [javascript.info](https://javascript.info/)
 
 ### HTML
+* [html-tips](https://markodenic.com/html-tips/)
 
 ### CSS
 * [w3css](https://www.w3schools.com/w3css/default.asp)
