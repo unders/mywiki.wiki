@@ -1,6 +1,9 @@
 
 ### HTML
 
+### Font
+* [modernfontstacks](https://modernfontstacks.com/)
+
 ### Favicon
 * [an-adaptive-favicon](https://web.dev/articles/building/an-adaptive-favicon)
 
