@@ -46,4 +46,20 @@ users
 - id
 - email
 - password
+
+User
+  has_many: access_groups
+
+Datalake
+  has_many: read_access_groups
+  has_many: write_access_groups
+
+u, err := jwt.Authenticate(req)
+
+err := acl.Datalake(req.Datalake).WriteAccess(u.ID)
+err := acl.Datalake(req.Datalake).ReadAccess(u.ID)
+
+err := acl.Endpoint("/admin/acl").WriteAccess(u.ID)
+err := acl.Endpoint("/admin/acl").ReadAccess(u.ID)
+err := acl.Datalake("/account").ReadAccess(u.ID)
 ```
