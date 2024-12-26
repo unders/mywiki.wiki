@@ -64,3 +64,4 @@ POST  "/editor/subscriber;unsubscribe/{email}"        # REDIRECTO_TO  =>    "/ed
 * https://fly.io/
 * https://docs.turso.tech/cloud-providers#fly
 * https://docs.turso.tech/features/embedded-replicas/with-fly
+* https://resend.com/docs/dashboard/webhooks/introduction
