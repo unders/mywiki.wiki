@@ -56,6 +56,7 @@ Datalake
 
 user, err := jwt.Authenticate(req)
 
+err := acl.Datalake(req.Datalake).WritePermission(user)
 err := acl.Datalake(req.Datalake).WriteAccess(user)
 err := acl.Datalake(req.Datalake).ReadAccess(user)
 
