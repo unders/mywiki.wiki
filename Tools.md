@@ -4,6 +4,7 @@
 
 ### HTML
 * [html-tips](https://markodenic.com/html-tips/)
+* [htmlrecipes](https://htmlrecipes.dev/)
 
 ### CSS
 * [w3css](https://www.w3schools.com/w3css/default.asp)
