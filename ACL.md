@@ -54,12 +54,12 @@ Datalake
   has_many: read_access_groups
   has_many: write_access_groups
 
-u, err := jwt.Authenticate(req)
+user, err := jwt.Authenticate(req)
 
-err := acl.Datalake(req.Datalake).WriteAccess(u.AccessGroups)
-err := acl.Datalake(req.Datalake).ReadAccess(u.AccessGroups)
+err := acl.Datalake(req.Datalake).WriteAccess(user)
+err := acl.Datalake(req.Datalake).ReadAccess(user)
 
-err := acl.Endpoint("/admin/acl").WriteAccess(u.AccessGroups)
-err := acl.Endpoint("/admin/acl").ReadAccess(u.AccessGroups)
-err := acl.Datalake("/account").ReadAccess(u.AccessGroups)
+err := acl.Endpoint("/admin/acl").WriteAccess(user)
+err := acl.Endpoint("/admin/acl").ReadAccess(user)
+err := acl.Datalake("/account").ReadAccess(user)
 ```
