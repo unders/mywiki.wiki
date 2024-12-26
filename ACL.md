@@ -56,10 +56,10 @@ Datalake
 
 u, err := jwt.Authenticate(req)
 
-err := acl.Datalake(req.Datalake).WriteAccess(u.ID)
-err := acl.Datalake(req.Datalake).ReadAccess(u.ID)
+err := acl.Datalake(req.Datalake).WriteAccess(u.AccessGroups)
+err := acl.Datalake(req.Datalake).ReadAccess(u.AccessGroups)
 
-err := acl.Endpoint("/admin/acl").WriteAccess(u.ID)
-err := acl.Endpoint("/admin/acl").ReadAccess(u.ID)
-err := acl.Datalake("/account").ReadAccess(u.ID)
+err := acl.Endpoint("/admin/acl").WriteAccess(u.AccessGroups)
+err := acl.Endpoint("/admin/acl").ReadAccess(u.AccessGroups)
+err := acl.Datalake("/account").ReadAccess(u.AccessGroups)
 ```
