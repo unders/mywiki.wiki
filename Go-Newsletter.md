@@ -59,3 +59,7 @@ GET   "/editor/subscriber;list?status=subscriber&limit=3&next=ff8f8f8f8ff8eee113
 GET   "/editor/subscriber;list?status=unsubscribed&limit=3&next=ff8f8f8f8ff8eee1134&prev=ff8f8f8f8ff8eee1134"
 POST  "/editor/subscriber;unsubscribe/{email}"        # REDIRECTO_TO  =>    "/editor/subscriber;list?status=unsubscribed&order_by=ASC"
 ```
+
+### Tools
+* https://fly.io/
+* https://docs.turso.tech/cloud-providers#fly
