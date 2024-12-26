@@ -1,5 +1,6 @@
 * [Start](https://github.com/unders/mywiki/wiki/Start#start)
 * [htmx](https://github.com/unders/mywiki/wiki/htmx)
+* [Tools](https://github.com/unders/mywiki/wiki/Tools)
 * [Go-Newsletter](https://github.com/unders/mywiki/wiki/Go-Newsletter)
 * [ACL](https://github.com/unders/mywiki/wiki/ACL)
 * [Uploader](https://github.com/unders/mywiki/wiki/Uploader)
