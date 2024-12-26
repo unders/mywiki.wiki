@@ -61,5 +61,5 @@ err := acl.Datalake(req.Datalake).ReadAccess(user)
 
 err := acl.Endpoint("/admin/acl").WriteAccess(user)
 err := acl.Endpoint("/admin/acl").ReadAccess(user)
-err := acl.Datalake("/account").ReadAccess(user)
+err := acl.Endpoint("/account").ReadAccess(user)
 ```
