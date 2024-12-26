@@ -8,7 +8,7 @@ https://www.smartdraw.com/use-case-diagram/
 * Author
 
 ### Use Cases Diagram
-News Letter
+Newsletter
 * Subscribe
 * Unsubscribe
 * Donate
