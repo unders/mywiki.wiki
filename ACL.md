@@ -17,3 +17,33 @@ type CreateUploaderRequest {
     Source string
 }
 ```
+
+### Database
+```
+datalakes
+- id
+- name
+- description
+
+datalakes_write_access_groups
+- datalake_id
+- access_group_id
+
+datalakes_read_access_groups
+- datalake_id
+- access_group_id
+
+access_groups
+- id
+- name
+- description
+
+user_access_groups
+- user_id  
+- access_group_id
+
+users
+- id
+- email
+- password
+```
