@@ -63,3 +63,4 @@ POST  "/editor/subscriber;unsubscribe/{email}"        # REDIRECTO_TO  =>    "/ed
 ### Tools
 * https://fly.io/
 * https://docs.turso.tech/cloud-providers#fly
+* https://docs.turso.tech/features/embedded-replicas/with-fly
