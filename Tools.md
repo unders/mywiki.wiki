@@ -47,6 +47,7 @@
 
 ### Go Articles
 * [go-os-exec-patterns/](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
+* [date-time-format-cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
 
 ### Go Packages
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
