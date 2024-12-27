@@ -38,5 +38,6 @@
 
 ### SQL
 * [sqlteaching](https://www.sqlteaching.com/)
+* [sqltutorial](https://www.sqltutorial.org/)
 * [sqlfordevs](https://sqlfordevs.com/)
 * [sqlfordevs.com/ebooks/indexing](https://sqlfordevs.com/ebooks/indexing)
