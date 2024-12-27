@@ -68,3 +68,4 @@
 * [go-playground/form](https://github.com/go-playground/form)
 * [google/uuid](https://github.com/google/uuid)
 * [ycd/dstp](https://github.com/ycd/dstp)
+* [awesome-go](https://awesome-go.com/)
