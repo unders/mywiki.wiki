@@ -51,6 +51,9 @@
 * [sqlfordevs](https://sqlfordevs.com/)
 * [sqlfordevs.com/ebooks/indexing](https://sqlfordevs.com/ebooks/indexing)
 
+### Go Code
+* [Companion app to "Distributed SQLite with LiteFS". ](https://github.com/maragudk/litefs-app)
+
 ### Go Articles
 * [go-os-exec-patterns/](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
 * [date-time-format-cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
