@@ -40,6 +40,7 @@
 * [sqlite-based-databases-on-the-postgres-protocol-yes-we-can](https://turso.tech/blog/sqlite-based-databases-on-the-postgres-protocol-yes-we-can-358e61171d65)
 
 ### SQL
+* [Go database/sql tutorial](http://go-database-sql.org/)
 * [sqlteaching](https://www.sqlteaching.com/)
 * [sqltutorial.org/sql-cheat-sheet/](https://www.sqltutorial.org/sql-cheat-sheet/)
 * [sqltutorial.org/sql-sample-database/](https://www.sqltutorial.org/sql-sample-database/)
@@ -53,6 +54,7 @@
 * [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Go Packages
+* [sqlx](http://jmoiron.github.io/sqlx/)
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
 * [go-playground/validator](https://github.com/go-playground/validator/)
 * [go-playground/form](https://github.com/go-playground/form)
