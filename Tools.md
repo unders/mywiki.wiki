@@ -45,5 +45,8 @@
 * [sqlfordevs](https://sqlfordevs.com/)
 * [sqlfordevs.com/ebooks/indexing](https://sqlfordevs.com/ebooks/indexing)
 
+### Go Articles
+* [go-os-exec-patterns/](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
+
 ### Go Packages
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
