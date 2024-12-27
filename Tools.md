@@ -82,3 +82,5 @@
 * [segmentio/ksuid](https://github.com/segmentio/ksuid)
 * [golang.org/x/sync/errgroup](https://pkg.go.dev/golang.org/x/sync/errgroup)
 * [chroma/](https://github.com/alecthomas/chroma/)
+* [go.dev/blog/gob](https://go.dev/blog/gob)
+* [pkg.go.dev/net/rpc](https://pkg.go.dev/net/rpc)
