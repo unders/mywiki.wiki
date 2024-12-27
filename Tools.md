@@ -48,6 +48,7 @@
 ### Go Articles
 * [go-os-exec-patterns/](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
 * [date-time-format-cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
+* [payload-validation-in-go-with-validator](https://thedevelopercafe.com/articles/payload-validation-in-go-with-validator-626594a58cf6)
 
 ### Go Packages
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
