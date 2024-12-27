@@ -28,6 +28,7 @@
 
 ## CICD
 * [dagger.io/](https://dagger.io/)
+* [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Security
 * [FiloSottile/age](https://github.com/FiloSottile/age)
@@ -49,6 +50,7 @@
 * [go-os-exec-patterns/](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
 * [date-time-format-cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
 * [payload-validation-in-go-with-validator](https://thedevelopercafe.com/articles/payload-validation-in-go-with-validator-626594a58cf6)
+* [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Go Packages
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
