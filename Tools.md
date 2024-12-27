@@ -13,6 +13,10 @@
 ### Font
 * [modernfontstacks](https://modernfontstacks.com/)
 
+### Images
+* [Lorem Picsum](https://picsum.photos/)
+* [Doodle Ipsum](https://doodleipsum.com/)
+
 ### Favicon
 * [an-adaptive-favicon](https://web.dev/articles/building/an-adaptive-favicon)
 
