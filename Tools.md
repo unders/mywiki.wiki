@@ -3,13 +3,19 @@
 * [javascript.info](https://javascript.info/)
 
 ### HTML
+* [stackoverflow.design/product/develop/using-stacks/](https://stackoverflow.design/product/develop/using-stacks/)
 * [html-tips](https://markodenic.com/html-tips/)
 * [htmlrecipes](https://htmlrecipes.dev/)
+* [editor.stackoverflow](https://editor.stackoverflow.design/)
 
 ### CSS
 * [learn/css/](https://web.dev/learn/css/)
 * [w3css](https://www.w3schools.com/w3css/default.asp)
 * [smolcss](https://smolcss.dev/)
+
+### ICONS
+* [icons.stackoverflow](https://icons.stackoverflow.design/)
+* [StackExchange/Stacks-Icons](https://github.com/StackExchange/Stacks-Icons)
 
 ### Font
 * [modernfontstacks](https://modernfontstacks.com/)
