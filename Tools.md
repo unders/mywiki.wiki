@@ -7,6 +7,7 @@
 * [htmlrecipes](https://htmlrecipes.dev/)
 
 ### CSS
+* [learn/css/](https://web.dev/learn/css/)
 * [w3css](https://www.w3schools.com/w3css/default.asp)
 * [smolcss](https://smolcss.dev/)
 
