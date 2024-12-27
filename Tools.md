@@ -23,6 +23,7 @@
 ### Color
 * [htmlcsscolor](https://www.htmlcsscolor.com/hex/3D85C6)
 * [open-color/](https://yeun.github.io/open-color/)
+* [Curated colors in context.](https://www.happyhues.co/)
 
 ## CICD
 * [dagger.io/](https://dagger.io/)
