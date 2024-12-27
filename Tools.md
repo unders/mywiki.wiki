@@ -32,3 +32,11 @@
 ### Security
 * [FiloSottile/age](https://github.com/FiloSottile/age)
 * [getsops/sops](https://github.com/getsops/sops)
+
+### SQLite
+* [sqlite-based-databases-on-the-postgres-protocol-yes-we-can](https://turso.tech/blog/sqlite-based-databases-on-the-postgres-protocol-yes-we-can-358e61171d65)
+
+### SQL
+* [sqlteaching](https://www.sqlteaching.com/)
+* [sqlfordevs](https://sqlfordevs.com/)
+* [sqlfordevs.com/ebooks/indexing](https://sqlfordevs.com/ebooks/indexing)
