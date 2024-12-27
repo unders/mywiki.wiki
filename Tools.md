@@ -1,3 +1,5 @@
+### Generic
+* [webinstall.dev](https://webinstall.dev)
 
 ### JavaScript
 * [javascript.info](https://javascript.info/)
