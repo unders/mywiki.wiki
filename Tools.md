@@ -59,3 +59,4 @@
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
 * [go-playground/validator](https://github.com/go-playground/validator/)
 * [go-playground/form](https://github.com/go-playground/form)
+* [google/uuid](https://github.com/google/uuid)
