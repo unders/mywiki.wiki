@@ -70,3 +70,5 @@
 * [ycd/dstp](https://github.com/ycd/dstp)
 * [awesome-go](https://awesome-go.com/)
 * [golang-jwt/jwt](https://github.com/golang-jwt/jwt)
+* [chromedp](https://github.com/chromedp)
+* [segmentio/ksuid](https://github.com/segmentio/ksuid)
