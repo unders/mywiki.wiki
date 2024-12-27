@@ -20,6 +20,9 @@
 * [htmlcsscolor](https://www.htmlcsscolor.com/hex/3D85C6)
 * [open-color/](https://yeun.github.io/open-color/)
 
+## CICD
+* [dagger.io/](https://dagger.io/)
+
 ### Security
 * [FiloSottile/age](https://github.com/FiloSottile/age)
 * [getsops/sops](https://github.com/getsops/sops)
