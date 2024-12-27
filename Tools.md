@@ -52,3 +52,5 @@
 
 ### Go Packages
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
+* [go-playground/validator](https://github.com/go-playground/validator/)
+* [go-playground/form](https://github.com/go-playground/form)
