@@ -42,3 +42,6 @@
 * [sqltutorial.org/sql-sample-database/](https://www.sqltutorial.org/sql-sample-database/)
 * [sqlfordevs](https://sqlfordevs.com/)
 * [sqlfordevs.com/ebooks/indexing](https://sqlfordevs.com/ebooks/indexing)
+
+### Go Packages
+* [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
