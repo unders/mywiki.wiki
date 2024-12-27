@@ -72,3 +72,5 @@
 * [golang-jwt/jwt](https://github.com/golang-jwt/jwt)
 * [chromedp](https://github.com/chromedp)
 * [segmentio/ksuid](https://github.com/segmentio/ksuid)
+* [golang.org/x/sync/errgroup](https://pkg.go.dev/golang.org/x/sync/errgroup)
+* [chroma/](https://github.com/alecthomas/chroma/)
