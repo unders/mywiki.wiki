@@ -51,6 +51,7 @@
 * [go-and-sqlite-in-the-cloud](https://www.golang.dk/articles/go-and-sqlite-in-the-cloud)
 * [distributed-sqlite-with-litefs](https://www.golang.dk/articles/distributed-sqlite-with-litefs)
 * [goqite/](https://maragudk.github.io/goqite/)
+* [docs.sqlitecloud.io/docs/sqlite](https://docs.sqlitecloud.io/docs/sqlite)
 
 ### SQL
 * [Go database/sql tutorial](http://go-database-sql.org/)
