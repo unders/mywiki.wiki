@@ -65,6 +65,7 @@
 * [Companion app to "Distributed SQLite with LiteFS". ](https://github.com/maragudk/litefs-app)
 
 ### Go Articles
+* [shopify.engineering/server-sent-events-data-streaming](https://shopify.engineering/server-sent-events-data-streaming)
 * [go-os-exec-patterns/](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
 * [date-time-format-cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
 * [payload-validation-in-go-with-validator](https://thedevelopercafe.com/articles/payload-validation-in-go-with-validator-626594a58cf6)
