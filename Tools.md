@@ -65,6 +65,7 @@
 * [Companion app to "Distributed SQLite with LiteFS". ](https://github.com/maragudk/litefs-app)
 
 ### Go Articles
+* [3-ways-embed-commit-hash-go-programs](https://developers.redhat.com/articles/2022/11/14/3-ways-embed-commit-hash-go-programs#3__using_runtime_debug_package)
 * [shopify.engineering/server-sent-events-data-streaming](https://shopify.engineering/server-sent-events-data-streaming)
 * [go-os-exec-patterns/](https://www.dolthub.com/blog/2022-11-28-go-os-exec-patterns/)
 * [date-time-format-cheatsheet](https://gosamples.dev/date-time-format-cheatsheet/)
