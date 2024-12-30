@@ -1,5 +1,6 @@
 ### API
 * [google.com/apis/design/naming_convention](https://cloud.google.com/apis/design/naming_convention)
+* [AIP-136 Custom methods](https://google.aip.dev/136)
 
 ### Generic
 * [webinstall.dev](https://webinstall.dev)
