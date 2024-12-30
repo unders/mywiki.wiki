@@ -1,3 +1,6 @@
+### API
+* [google.com/apis/design/naming_convention](https://cloud.google.com/apis/design/naming_convention)
+
 ### Generic
 * [webinstall.dev](https://webinstall.dev)
 
