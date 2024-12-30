@@ -3,6 +3,9 @@
 * [AIP-136 Custom methods](https://google.aip.dev/136)
 * [linter.aip.dev](https://linter.aip.dev/)
 
+### Services
+* [Resend is the email API for developers.](https://resend.com/home)
+
 ### Generic
 * [webinstall.dev](https://webinstall.dev)
 
