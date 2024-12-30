@@ -51,6 +51,7 @@
 * [chainguard-images/images/tree/main/images/go](https://github.com/chainguard-images/images/tree/main/images/go)
 * [chainguard-images](https://github.com/chainguard-images)
 * [devcontainers/ci/blob/main/docs/github-action.md](https://github.com/devcontainers/ci/blob/main/docs/github-action.md)
+* [actions/setup-go](https://github.com/actions/setup-go)
 
 ### Security
 * [FiloSottile/age](https://github.com/FiloSottile/age)
