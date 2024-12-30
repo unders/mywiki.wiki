@@ -88,6 +88,8 @@
 * [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Go Packages
+* [sprig Useful template functions for Go templates.](http://masterminds.github.io/sprig/)
+* [rs/cors](https://github.com/rs/cors)
 * [bech32](https://github.com/decred/dcrd/tree/master/bech32)
 * [go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
 * [gorilla.github.io/](https://gorilla.github.io/)
