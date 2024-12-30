@@ -40,6 +40,7 @@
 * [docs.docker.com/guides/golang/](https://docs.docker.com/guides/golang/)
 * [Introduction to GitHub Actions with Docker](https://docs.docker.com/guides/gha/)
 * [Docker Build GitHub Actions](https://docs.docker.com/build/ci/github-actions/)
+* [chainguard-images/images/tree/main/images/go](https://github.com/chainguard-images/images/tree/main/images/go)
 
 ### Security
 * [FiloSottile/age](https://github.com/FiloSottile/age)
