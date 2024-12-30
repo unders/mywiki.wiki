@@ -88,6 +88,7 @@
 * [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Go Packages
+* [Malta](https://malta.pilcrowonpaper.com/guides/github-actions)
 * [sqlx](http://jmoiron.github.io/sqlx/)
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
 * [go-playground/validator](https://github.com/go-playground/validator/)
