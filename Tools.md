@@ -88,6 +88,10 @@
 * [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Go Packages
+* [bech32](https://github.com/decred/dcrd/tree/master/bech32)
+* [go-mod-outdated](https://github.com/psampaz/go-mod-outdated)
+* [gorilla.github.io/](https://gorilla.github.io/)
+* [alexedwards/scs](https://github.com/alexedwards/scs)
 * [Malta](https://malta.pilcrowonpaper.com/guides/github-actions)
 * [sqlx](http://jmoiron.github.io/sqlx/)
 * [usql - universal command-line interface for SQL databases ](https://github.com/xo/usql)
