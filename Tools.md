@@ -89,6 +89,7 @@
 * [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Go Packages
+* [smartcrop](https://github.com/muesli/smartcrop)
 * [sprig Useful template functions for Go templates.](http://masterminds.github.io/sprig/)
 * [rs/cors](https://github.com/rs/cors)
 * [bech32](https://github.com/decred/dcrd/tree/master/bech32)
