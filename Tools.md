@@ -18,6 +18,7 @@
 * [htmlrecipes](https://htmlrecipes.dev/)
 * [editor.stackoverflow](https://editor.stackoverflow.design/)
 * [Hugo bear blog theme](https://janraasch.github.io/hugo-bearblog/)
+* [Hugo device theme](https://austingebauer.dev)
 
 ### CSS
 * [learn/css/](https://web.dev/learn/css/)
