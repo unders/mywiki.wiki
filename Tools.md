@@ -83,6 +83,7 @@
 * [sqlfordevs.com/ebooks/indexing](https://sqlfordevs.com/ebooks/indexing)
 
 ### Go Code
+* [gocdk-secrets/main_test.go - command tests](https://github.com/google/go-cloud/blob/master/samples/gocdk-secrets/main_test.go)
 * [gocdk-secrets - google/subcommands](https://github.com/google/go-cloud/blob/master/samples/gocdk-secrets/main.go)
 * [Companion app to "Distributed SQLite with LiteFS". ](https://github.com/maragudk/litefs-app)
 
@@ -96,6 +97,7 @@
 * [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Go Packages
+* [google/go-cmdtest](https://github.com/google/go-cmdtest)
 * [google/subcommands](https://github.com/google/subcommands)
 * [smartcrop](https://github.com/muesli/smartcrop)
 * [sprig Useful template functions for Go templates.](http://masterminds.github.io/sprig/)
