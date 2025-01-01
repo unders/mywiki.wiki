@@ -17,6 +17,7 @@
 * [html-tips](https://markodenic.com/html-tips/)
 * [htmlrecipes](https://htmlrecipes.dev/)
 * [editor.stackoverflow](https://editor.stackoverflow.design/)
+* [Hugo bear blog theme](https://janraasch.github.io/hugo-bearblog/)
 
 ### CSS
 * [learn/css/](https://web.dev/learn/css/)
