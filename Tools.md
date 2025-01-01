@@ -19,6 +19,7 @@
 * [editor.stackoverflow](https://editor.stackoverflow.design/)
 * [Hugo bear blog theme](https://janraasch.github.io/hugo-bearblog/)
 * [Hugo device theme](https://austingebauer.dev)
+* [Hugo Re Terminal theme](https://re-terminal.nebrowser.com/showcase)
 
 ### CSS
 * [learn/css/](https://web.dev/learn/css/)
