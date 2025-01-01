@@ -9,6 +9,9 @@
 ### Generic
 * [webinstall.dev](https://webinstall.dev)
 
+### Web Browser
+* [polypane.app/product-tour/](https://polypane.app/product-tour/)
+
 ### JavaScript
 * [javascript.info](https://javascript.info/)
 
