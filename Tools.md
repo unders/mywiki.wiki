@@ -97,6 +97,7 @@
 * [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
 ### Go Packages
+* [alexedwards/scs/sqlite3store](https://pkg.go.dev/github.com/alexedwards/scs/sqlite3store)
 * [google/go-cmdtest](https://github.com/google/go-cmdtest)
 * [google/subcommands](https://github.com/google/subcommands)
 * [smartcrop](https://github.com/muesli/smartcrop)
