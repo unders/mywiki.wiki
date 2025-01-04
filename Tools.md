@@ -67,6 +67,9 @@
 
 ### Fly.io
 
+### Turso
+* [something-you-probably-want-to-know-about-if-youre-using-sqlite-in-golang-72547ad625f1](https://turso.tech/blog/something-you-probably-want-to-know-about-if-youre-using-sqlite-in-golang-72547ad625f1)
+
 ### SQLite
 * [sqlite-based-databases-on-the-postgres-protocol-yes-we-can](https://turso.tech/blog/sqlite-based-databases-on-the-postgres-protocol-yes-we-can-358e61171d65)
 * [go-and-sqlite-in-the-cloud](https://www.golang.dk/articles/go-and-sqlite-in-the-cloud)
