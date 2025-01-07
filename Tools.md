@@ -68,6 +68,7 @@
 ### Fly.io
 * [tigrisdata.com/docs/quickstarts/go/](https://www.tigrisdata.com/docs/quickstarts/go/)
 * [tigrisdata-community/tigris-go-quickstart](https://github.com/tigrisdata-community/tigris-go-quickstart)
+* [tigrisdata.com/docs/sdks/s3/aws-go-sdk/](https://www.tigrisdata.com/docs/sdks/s3/aws-go-sdk/)
 
 ### Turso
 * [something-you-probably-want-to-know-about-if-youre-using-sqlite-in-golang-72547ad625f1](https://turso.tech/blog/something-you-probably-want-to-know-about-if-youre-using-sqlite-in-golang-72547ad625f1)
