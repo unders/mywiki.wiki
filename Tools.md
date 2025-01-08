@@ -66,6 +66,8 @@
 * [Generating JWT Tokens with random secret key in golang ](https://gist.github.com/kvedala/ff4d9dfd8e9bc24c7644a64fd6ea3030)
 
 ### Fly.io
+* [continuous-deployment-with-github-actions](https://fly.io/docs/launch/continuous-deployment-with-github-actions/)
+* [fly.io/docs/blueprints/review-apps-guide/](https://fly.io/docs/blueprints/review-apps-guide/)
 * [tigrisdata.com/docs/quickstarts/go/](https://www.tigrisdata.com/docs/quickstarts/go/)
 * [tigrisdata-community/tigris-go-quickstart](https://github.com/tigrisdata-community/tigris-go-quickstart)
 * [tigrisdata.com/docs/sdks/s3/aws-go-sdk/](https://www.tigrisdata.com/docs/sdks/s3/aws-go-sdk/)
