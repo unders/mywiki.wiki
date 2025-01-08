@@ -72,6 +72,7 @@
 * [tigrisdata.com/docs/apps/docker-registry/](https://www.tigrisdata.com/docs/apps/docker-registry/)
 * [fly.io/blog/tigris-public-beta/](https://fly.io/blog/tigris-public-beta/)
 * [fly.io/docs/apps/build-secrets/](https://fly.io/docs/apps/build-secrets/)
+* [docs.sentry.io/platforms/go/configuration/](https://docs.sentry.io/platforms/go/configuration/)
 
 ### Turso
 * [something-you-probably-want-to-know-about-if-youre-using-sqlite-in-golang-72547ad625f1](https://turso.tech/blog/something-you-probably-want-to-know-about-if-youre-using-sqlite-in-golang-72547ad625f1)
