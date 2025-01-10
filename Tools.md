@@ -115,7 +115,7 @@
 * [webinstall.dev/go-essentials/](https://webinstall.dev/go-essentials/)
 
 ### Go Packages
-
+* [ddollar/forego](https://github.com/ddollar/forego)
 * [alexedwards/scs/sqlite3store](https://pkg.go.dev/github.com/alexedwards/scs/sqlite3store)
 * [google/go-cmdtest](https://github.com/google/go-cmdtest)
 * [google/subcommands](https://github.com/google/subcommands)
