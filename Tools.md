@@ -101,6 +101,7 @@
 * [Companion app to "Distributed SQLite with LiteFS". ](https://github.com/maragudk/litefs-app)
 
 ### Go Articles
+* [golang-air](https://www.bytesizego.com/blog/golang-air)
 * [google/go-cmp/cmp](https://pkg.go.dev/github.com/google/go-cmp/cmp)
 * [3-ways-embed-commit-hash-go-programs](https://developers.redhat.com/articles/2022/11/14/3-ways-embed-commit-hash-go-programs#3__using_runtime_debug_package)
 * [shopify.engineering/server-sent-events-data-streaming](https://shopify.engineering/server-sent-events-data-streaming)
@@ -109,7 +110,12 @@
 * [payload-validation-in-go-with-validator](https://thedevelopercafe.com/articles/payload-validation-in-go-with-validator-626594a58cf6)
 * [custom-github-action-with-go](https://thedevelopercafe.com/articles/custom-github-action-with-go-29d9ce66e5a8)
 
+### Shell 
+* [webinstall.dev/watchexec/](https://webinstall.dev/watchexec/)
+* [webinstall.dev/go-essentials/](https://webinstall.dev/go-essentials/)
+
 ### Go Packages
+
 * [alexedwards/scs/sqlite3store](https://pkg.go.dev/github.com/alexedwards/scs/sqlite3store)
 * [google/go-cmdtest](https://github.com/google/go-cmdtest)
 * [google/subcommands](https://github.com/google/subcommands)
