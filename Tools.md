@@ -115,6 +115,7 @@
 * [webinstall.dev/go-essentials/](https://webinstall.dev/go-essentials/)
 
 ### Go Packages
+* [tink-crypto/tink-go](https://github.com/tink-crypto/tink-go)
 * [fsnotify/fsnotify](https://github.com/fsnotify/fsnotify)
 * [mattn/goreman](https://github.com/mattn/goreman)
 * [ddollar/forego](https://github.com/ddollar/forego)
