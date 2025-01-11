@@ -61,6 +61,7 @@
 
 ### K8s
 * [2023/10/25/self-signed-locally-trusted-certificates-with-cert-manager](https://skarlso.github.io/2023/10/25/self-signed-locally-trusted-certificates-with-cert-manager/)
+* [open-source/cert-manager/](https://venafi.com/open-source/cert-manager/)
 
 ### Security
 * [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)
