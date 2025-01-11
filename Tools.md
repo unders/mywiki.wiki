@@ -59,7 +59,11 @@
 * [devcontainers/ci/blob/main/docs/github-action.md](https://github.com/devcontainers/ci/blob/main/docs/github-action.md)
 * [actions/setup-go](https://github.com/actions/setup-go)
 
+### K8s
+* [2023/10/25/self-signed-locally-trusted-certificates-with-cert-manager](https://skarlso.github.io/2023/10/25/self-signed-locally-trusted-certificates-with-cert-manager/)
+
 ### Security
+* [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)
 * [FiloSottile/age](https://github.com/FiloSottile/age)
 * [getsops/sops](https://github.com/getsops/sops)
 * [jwt-authentication-go](https://blog.logrocket.com/jwt-authentication-go/)
