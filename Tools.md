@@ -15,6 +15,11 @@
 ### JavaScript
 * [javascript.info](https://javascript.info/)
 
+### Lit HTML
+* [lit.dev/docs/libraries/standalone-templates/](https://lit.dev/docs/libraries/standalone-templates/)
+* [lit.dev/docs/templates/expressions/](https://lit.dev/docs/templates/expressions/)
+* [lit.dev/docs/v1/lit-html/writing-templates](https://lit.dev/docs/v1/lit-html/writing-templates/)
+
 ### HTML
 * [stackoverflow.design/product/develop/using-stacks/](https://stackoverflow.design/product/develop/using-stacks/)
 * [html-tips](https://markodenic.com/html-tips/)
