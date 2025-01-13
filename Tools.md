@@ -68,6 +68,11 @@
 * [2023/10/25/self-signed-locally-trusted-certificates-with-cert-manager](https://skarlso.github.io/2023/10/25/self-signed-locally-trusted-certificates-with-cert-manager/)
 * [open-source/cert-manager/](https://venafi.com/open-source/cert-manager/)
 
+
+### Tink
+* [GOLANG-HOWTO.md#storing-and-loading-existing-keysets](https://github.com/tink-crypto/tink/blob/master/docs/GOLANG-HOWTO.md#storing-and-loading-existing-keysets)
+* [developers.google.com/tink](https://developers.google.com/tink)
+
 ### Security
 * [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)
 * [FiloSottile/age](https://github.com/FiloSottile/age)
