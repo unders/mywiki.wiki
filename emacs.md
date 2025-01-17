@@ -1,3 +1,7 @@
+# NEW
+https://protesilaos.com/emacs/modus-themes-pictures
+
+*** 
 # Lisp
 * [emacs-from-scratch: Emacs-Lisp-01](https://github.com/daviwil/emacs-from-scratch/blob/master/show-notes/Emacs-Lisp-01.org)
 * [Introduction to Emacs Lisp - #1](https://youtu.be/RQK_DaaX34Q)
