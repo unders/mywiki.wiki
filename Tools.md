@@ -29,6 +29,10 @@
 * [Hugo device theme](https://austingebauer.dev)
 * [Hugo Re Terminal theme](https://re-terminal.nebrowser.com/showcase)
 
+### Web Design
+* [emacsconf.org/2023/](https://emacsconf.org/2023/volunteer/)
+
+
 ### CSS
 * [learn/css/](https://web.dev/learn/css/)
 * [w3css](https://www.w3schools.com/w3css/default.asp)
