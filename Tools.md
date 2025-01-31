@@ -7,6 +7,7 @@
 * [dist/css](https://unpkg.com/@stackoverflow/stacks)
 * [dist/js/stacks.min.js](https://unpkg.com/@stackoverflow/stacks/dist/js/stacks.min.js)
 * [stacks-icons/dist/browser.umd.js](https://unpkg.com/@stackoverflow/stacks-icons/dist/browser.umd.js)
+* [codepen.io/pen?template=wvmRgdp](https://codepen.io/pen?template=wvmRgdp)
 
 ### Services
 * [Resend is the email API for developers.](https://resend.com/home)
