@@ -4,6 +4,7 @@
 * [linter.aip.dev](https://linter.aip.dev/)
 
 ### Stacks design
+* [foundation/spots/#spot-illustrations](https://stackoverflow.design/product/foundation/spots/#spot-illustrations)
 * [foundation/icons/#icon-set](https://stackoverflow.design/product/foundation/icons/#icon-set)
 * [dist/css](https://unpkg.com/@stackoverflow/stacks)
 * [dist/js/stacks.min.js](https://unpkg.com/@stackoverflow/stacks/dist/js/stacks.min.js)
