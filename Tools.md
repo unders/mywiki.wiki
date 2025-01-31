@@ -4,7 +4,8 @@
 * [linter.aip.dev](https://linter.aip.dev/)
 
 ### Stacks design
-* [Example Stack Page](https://meta.stackexchange.com/questions/347615/notify-me-that-the-edit-queue-is-full-before-i-suggest-an-edit)
+* [Stack Example Page Design](https://meta.stackexchange.com/questions/347615/notify-me-that-the-edit-queue-is-full-before-i-suggest-an-edit)
+* [Stack Example Page Design](https://meta.stackoverflow.com/questions/413014/can-i-use-stack-overflows-css)
 * [foundation/spots/#spot-illustrations](https://stackoverflow.design/product/foundation/spots/#spot-illustrations)
 * [foundation/icons/#icon-set](https://stackoverflow.design/product/foundation/icons/#icon-set)
 * [dist/css](https://unpkg.com/@stackoverflow/stacks)
