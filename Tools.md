@@ -4,7 +4,8 @@
 * [linter.aip.dev](https://linter.aip.dev/)
 
 ### Stacks design
-* [lates stacks css](https://unpkg.com/@stackoverflow/stacks)
+* [dist/css](https://unpkg.com/@stackoverflow/stacks)
+* [dist/js/stacks.min.js](https://unpkg.com/@stackoverflow/stacks/dist/js/stacks.min.js)
 
 ### Services
 * [Resend is the email API for developers.](https://resend.com/home)
