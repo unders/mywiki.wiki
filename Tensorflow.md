@@ -1,6 +1,9 @@
 ## Tutorials
 * https://www.tensorflow.org/tutorials
 
+### NumPy
+* [NumPy](https://numpy.org/doc/stable/index.html)
+
 ## Video
 * [ML zero to hero Playlist](https://www.youtube.com/watch?v=KNAWp2S3w94&list=PLQY2H8rRoyvwWuPiWnuTDBHe7I0fMSsfO)
 
