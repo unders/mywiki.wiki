@@ -4,6 +4,9 @@
 ### NumPy
 * [NumPy](https://numpy.org/doc/stable/index.html)
 
+### Keras
+* [Kears.io](https://keras.io)
+
 ### Video
 * [ML zero to hero Playlist](https://www.youtube.com/watch?v=KNAWp2S3w94&list=PLQY2H8rRoyvwWuPiWnuTDBHe7I0fMSsfO)
 
