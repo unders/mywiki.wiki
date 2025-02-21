@@ -6,6 +6,7 @@
 
 ### Keras
 * [Kears.io](https://keras.io)
+* [image_classification_from_scratch](https://keras.io/examples/vision/image_classification_from_scratch/)
 
 ### Video
 * [ML zero to hero Playlist](https://www.youtube.com/watch?v=KNAWp2S3w94&list=PLQY2H8rRoyvwWuPiWnuTDBHe7I0fMSsfO)
