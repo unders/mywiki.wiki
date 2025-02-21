@@ -2,6 +2,9 @@
 * https://www.tensorflow.org/tutorials
 * [tutorials/tf2_object_detection](https://www.tensorflow.org/hub/tutorials/tf2_object_detection)
 
+### Kaggle
+* [www.kaggle.com](https://www.kaggle.com)
+
 ### NumPy
 * [NumPy](https://numpy.org/doc/stable/index.html)
 
