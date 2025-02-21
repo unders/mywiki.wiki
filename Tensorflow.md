@@ -1,6 +1,7 @@
 ### Tutorials
 * https://www.tensorflow.org/tutorials
 * [tutorials/tf2_object_detection](https://www.tensorflow.org/hub/tutorials/tf2_object_detection)
+* [tensorflow.org/install/docker](https://www.tensorflow.org/install/docker)
 
 ### Kaggle
 * [www.kaggle.com](https://www.kaggle.com)
