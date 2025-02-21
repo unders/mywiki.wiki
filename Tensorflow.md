@@ -1,5 +1,6 @@
 ### Tutorials
 * https://www.tensorflow.org/tutorials
+* [tutorials/tf2_object_detection](https://www.tensorflow.org/hub/tutorials/tf2_object_detection)
 
 ### NumPy
 * [NumPy](https://numpy.org/doc/stable/index.html)
