@@ -5,6 +5,7 @@
 ### Kaggle
 * [www.kaggle.com](https://www.kaggle.com)
 * [bitcoin-historical-data](https://www.kaggle.com/datasets/mczielinski/bitcoin-historical-data)
+* [www.kaggle.com/learn](https://www.kaggle.com/learn)
 
 ### NumPy
 * [NumPy](https://numpy.org/doc/stable/index.html)
