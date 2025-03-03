@@ -15,6 +15,16 @@ Grafana Alloy is an open source OpenTelemetry Collector distribution with built-
 * https://job-boards.greenhouse.io/grafanalabs/jobs/5455628004
 * https://github.com/grafana/alloy
 
+#### What will you be doing?
+* Working with the Alloy team to deliver new functionality.
+* Contributing to and reviewing design documents for upcoming features.
+* Being an active member of the OpenTelemetry collector community. Alloy shares a lot of components with the OpenTelemetry collector project.
+* Being familiar with the Prometheus ecosystem and making sure that Alloy integrates well with Prometheus components.
+* Supporting customers and prospects with setting up their observability pipelines.
+* Working with other teams within Grafana to make sure Alloy works well with the solutions they are building.
+* Participating in on-call rotations for our deployments.
+
+
 
 ## Geo
 * https://radiant.earth
