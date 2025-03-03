@@ -33,6 +33,10 @@ Grafana Alloy is an open source OpenTelemetry Collector distribution with built-
 * [Observability with Grafana: Monitor, control, and visualize your Kubernetes and cloud platforms using the LGTM stack](https://www.amazon.com/dp/1803248009)
 * [packtpub.com/en-us/product/becoming-a-rockstar-sre-9781803239224](https://www.packtpub.com/en-us/product/becoming-a-rockstar-sre-9781803239224)
 
+
+## Deno
+* [Deno 2.2 - Built-in OpenTelemetry integration](https://deno.com/blog/v2.2)
+
 ## Geo
 * https://radiant.earth
 * https://cloudnativegeo.org
