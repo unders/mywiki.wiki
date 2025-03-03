@@ -31,7 +31,7 @@ Grafana Alloy is an open source OpenTelemetry Collector distribution with built-
 * [github.com/PacktPublishing/Observability-with-Grafana](https://github.com/PacktPublishing/Observability-with-Grafana)
 * [packtpub.com/en-us/product/observability-with-grafana-9781803248004](https://www.packtpub.com/en-us/product/observability-with-grafana-9781803248004)
 * [Observability with Grafana: Monitor, control, and visualize your Kubernetes and cloud platforms using the LGTM stack](https://www.amazon.com/dp/1803248009)
-
+* [packtpub.com/en-us/product/becoming-a-rockstar-sre-9781803239224](https://www.packtpub.com/en-us/product/becoming-a-rockstar-sre-9781803239224)
 
 ## Geo
 * https://radiant.earth
