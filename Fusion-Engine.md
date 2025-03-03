@@ -23,6 +23,8 @@ Grafana Alloy is an open source OpenTelemetry Collector distribution with built-
 * Supporting customers and prospects with setting up their observability pipelines.
 * Working with other teams within Grafana to make sure Alloy works well with the solutions they are building.
 * Participating in on-call rotations for our deployments.
+* You have relevant open source experience, ideally in OpenTelemetry or Prometheus.
+* You are willing to become an active member of the OpenTelemetry community.
 
 
 
