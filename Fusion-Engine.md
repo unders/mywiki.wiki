@@ -26,6 +26,8 @@ Grafana Alloy is an open source OpenTelemetry Collector distribution with built-
 * You have relevant open source experience, ideally in OpenTelemetry or Prometheus.
 * You are willing to become an active member of the OpenTelemetry community.
 
+### Books
+* [leanpub.com/observabilitywithgrafana- Monitor, control, and visualize your Kubernetes and cloud platforms using the LGTM stack](https://leanpub.com/observabilitywithgrafana)
 
 
 ## Geo
