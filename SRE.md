@@ -3,6 +3,9 @@
 ## Grafana Alloy
 * [alloy-opentelemetry-collector](https://grafana.com/oss/alloy-opentelemetry-collector/)
 
+## Grafana Loki
+* [grafana-loki-101-how-to-ingest-logs-with-alloy-or-the-opentelemetry-collector/](https://grafana.com/blog/2025/02/24/grafana-loki-101-how-to-ingest-logs-with-alloy-or-the-opentelemetry-collector/)
+
 ## Go
 * [grafana/alloy/blob/main/docs/developer/contributing.md](https://github.com/grafana/alloy/blob/main/docs/developer/contributing.md)
 * [go.dev/wiki/CodeReviewComments](https://go.dev/wiki/CodeReviewComments)
