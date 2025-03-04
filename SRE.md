@@ -4,6 +4,7 @@
 * [alloy-opentelemetry-collector](https://grafana.com/oss/alloy-opentelemetry-collector/)
 
 ## Go
+* [grafana/alloy/blob/main/docs/developer/contributing.md](https://github.com/grafana/alloy/blob/main/docs/developer/contributing.md)
 * [go.dev/wiki/CodeReviewComments](https://go.dev/wiki/CodeReviewComments)
 * [go.dev/wiki/TestComments](https://go.dev/wiki/TestComments)
 * [go.dev/doc/effective_go](https://go.dev/doc/effective_go)
