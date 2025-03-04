@@ -6,6 +6,7 @@
 ## Go
 * [go.dev/wiki/CodeReviewComments](https://go.dev/wiki/CodeReviewComments)
 * [go.dev/wiki/TestComments](https://go.dev/wiki/TestComments)
+* [go.dev/doc/effective_go](https://go.dev/doc/effective_go)
 
 ***
 ## OLD Stuff
