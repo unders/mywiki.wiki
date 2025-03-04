@@ -4,8 +4,8 @@
 * [alloy-opentelemetry-collector](https://grafana.com/oss/alloy-opentelemetry-collector/)
 
 ***
-OLD
-***
+## OLD Stuff
+
 
 # Links
 * [GCP - Transparent SLI](https://cloud.google.com/transparent-sli/)
