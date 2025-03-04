@@ -8,6 +8,7 @@
 * [go.dev/wiki/TestComments](https://go.dev/wiki/TestComments)
 * [go.dev/doc/effective_go](https://go.dev/doc/effective_go)
 * [google.github.io/styleguide/go/decisions](https://google.github.io/styleguide/go/decisions)
+* [go.dev/blog/package-names](https://go.dev/blog/package-names)
 
 ***
 ## OLD Stuff
