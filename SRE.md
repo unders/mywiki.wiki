@@ -9,6 +9,7 @@
 * [go.dev/doc/effective_go](https://go.dev/doc/effective_go)
 * [google.github.io/styleguide/go/decisions](https://google.github.io/styleguide/go/decisions)
 * [go.dev/blog/package-names](https://go.dev/blog/package-names)
+* [go.dev/doc/code](https://go.dev/doc/code)
 
 ***
 ## OLD Stuff
