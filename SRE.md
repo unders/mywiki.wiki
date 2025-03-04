@@ -10,6 +10,7 @@
 * [google.github.io/styleguide/go/decisions](https://google.github.io/styleguide/go/decisions)
 * [go.dev/blog/package-names](https://go.dev/blog/package-names)
 * [go.dev/doc/code](https://go.dev/doc/code)
+* [go.dev/wiki/CommonMistakes](https://go.dev/wiki/CommonMistakes)
 * [Organizing Go code](https://go.dev/talks/2014/organizeio.slide)
 * [peter.bourgon.org/go-in-production/#formatting-and-style](https://peter.bourgon.org/go-in-production/#formatting-and-style)
 * [peter.bourgon.org/go-for-industrial-programming/](https://peter.bourgon.org/go-for-industrial-programming/)
