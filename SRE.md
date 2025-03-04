@@ -11,6 +11,7 @@
 * [go.dev/blog/package-names](https://go.dev/blog/package-names)
 * [go.dev/doc/code](https://go.dev/doc/code)
 * [Organizing Go code](https://go.dev/talks/2014/organizeio.slide)
+* [peter.bourgon.org/go-in-production/#formatting-and-style](https://peter.bourgon.org/go-in-production/#formatting-and-style)
 
 
 ***
