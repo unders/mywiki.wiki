@@ -1,6 +1,6 @@
 
 
-# Grafana Alloy
+## Grafana Alloy
 * [alloy-opentelemetry-collector](https://grafana.com/oss/alloy-opentelemetry-collector/)
 
 ***
