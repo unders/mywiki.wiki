@@ -1,3 +1,12 @@
+
+
+# Grafana Alloy
+* [alloy-opentelemetry-collector](https://grafana.com/oss/alloy-opentelemetry-collector/)
+
+***
+OLD
+***
+
 # Links
 * [GCP - Transparent SLI](https://cloud.google.com/transparent-sli/)
 * [GCP - monitoring](https://cloud.google.com/apis/docs/monitoring)
