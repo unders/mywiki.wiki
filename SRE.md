@@ -8,6 +8,7 @@
 * [go.dev/wiki/TestComments](https://go.dev/wiki/TestComments)
 * [go.dev/doc/effective_go](https://go.dev/doc/effective_go)
 * [google.github.io/styleguide/go/decisions](https://google.github.io/styleguide/go/decisions)
+* [uber-go/guide/blob/master/style.md](https://github.com/uber-go/guide/blob/master/style.md)
 * [go.dev/blog/package-names](https://go.dev/blog/package-names)
 * [go.dev/doc/code](https://go.dev/doc/code)
 * [go.dev/wiki/CommonMistakes](https://go.dev/wiki/CommonMistakes)
