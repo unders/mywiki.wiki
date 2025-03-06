@@ -1,6 +1,11 @@
 
 ## Geo
 * https://eoapi.dev/intro/
+* https://sites.google.com/utk.edu/geog-414/lectures?authuser=0
+
+## Openlayers
+* https://openlayers.org/doc/tutorials/concepts.html
+* https://openlayers.org/
 
 ## Observability
 * [/2024/03/13/an-opentelemetry-backend-in-a-docker-image-introducing-grafana/otel-lgtm](https://grafana.com/blog/2024/03/13/an-opentelemetry-backend-in-a-docker-image-introducing-grafana/otel-lgtm)
