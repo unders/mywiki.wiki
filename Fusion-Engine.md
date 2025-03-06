@@ -2,6 +2,7 @@
 ## Geo
 * https://eoapi.dev/intro/
 * https://sites.google.com/utk.edu/geog-414/lectures?authuser=0
+* https://geog-414.gishub.org/book/duckdb/01_duckdb_intro.html
 
 ## Openlayers
 * https://openlayers.org/doc/tutorials/concepts.html
