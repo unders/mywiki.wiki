@@ -16,6 +16,9 @@
 ## Tools
 * [bboxfinder.com](http://bboxfinder.com/#51.830755,4.742883,52.256198,5.552837)
 
+## Data
+* https://www.naturalearthdata.com/
+
 ## Observability
 * [/2024/03/13/an-opentelemetry-backend-in-a-docker-image-introducing-grafana/otel-lgtm](https://grafana.com/blog/2024/03/13/an-opentelemetry-backend-in-a-docker-image-introducing-grafana/otel-lgtm)
 * [products/cloud/application-observability](https://grafana.com/products/cloud/application-observability)
