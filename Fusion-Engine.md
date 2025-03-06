@@ -6,6 +6,7 @@
 ## Openlayers
 * https://openlayers.org/doc/tutorials/concepts.html
 * https://openlayers.org/
+* https://openlayers.org/workshop/en/
 
 ## Observability
 * [/2024/03/13/an-opentelemetry-backend-in-a-docker-image-introducing-grafana/otel-lgtm](https://grafana.com/blog/2024/03/13/an-opentelemetry-backend-in-a-docker-image-introducing-grafana/otel-lgtm)
