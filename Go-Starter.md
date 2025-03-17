@@ -175,6 +175,7 @@
 * [60+ Email Templates](https://codedmails.com)
 
 ### Go Articles
+* [destel.dev/blog/real-time-batching-in-go](https://destel.dev/blog/real-time-batching-in-go)
 * [thecopenhagenbook.com/cryptography](https://thecopenhagenbook.com/cryptography/ecdsa)
 * [blog/2024/09/09/how-go-tests-go-test](https://atlasgo.io/blog/2024/09/09/how-go-tests-go-test)
 * [bitfieldconsulting.com/posts/test-scripts](https://bitfieldconsulting.com/posts/test-scripts)
