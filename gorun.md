@@ -3,9 +3,21 @@ gitHub.com/funcbox/gorun
 
 sh
 stack
-baselayer
 platform
+    desktop
+    onprem
+    gcp
+    aws
+    azure
+k8s
+    k3s
+    ranger
+    gke
 system
+    full
+        sysfull_config.toml
+    small
+        syssmall_config.toml
 template
 cmd
 internal
