@@ -17,6 +17,7 @@ gitHub.com/funcbox/gorun
 
 sh
 stack
+    stackairgapdesktop
 platform
     desktop
     onprem
