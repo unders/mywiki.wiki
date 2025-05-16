@@ -1,0 +1,19 @@
+```
+gitHub.com/funcbox/gorun 
+
+sh
+stack
+baselayer
+platform
+system
+template
+cmd
+internal
+dagger
+Taskfile.yml
+task
+    RootTask.yml
+    cmdTask.yml
+go.mod
+work.go
+```
