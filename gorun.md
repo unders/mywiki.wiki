@@ -19,6 +19,14 @@ system
     small
         syssmall_config.toml
 template
+    gotmplgrpc
+        component
+    gotmplhttphtml
+    gotmplrpcgob
+    gotmplhttpjson
+    gotmplcmdline
+    helmtmplsvc
+    systemtmpl
 cmd
 internal
 dagger
