@@ -43,20 +43,20 @@ template
     helmtmplsvc
     systemtmpl
 cmd
-    cloudmanager
+    cloudmanager (singleton)
         component
             internal
             cloudmanager_component.go
             cloudmanager_component_config.go
         cloudmanager_main.go
-        SQLite (singleton), rpc/gob
-    informer
+        SQLite, rpc/gob
+    informer (singleton)
         informer_main.go
-        SQLite (singleton), rpc/gob
-    system
+        SQLite, rpc/gob
+    system (singleton)
         system_main.go
         GET, core.system:4000/config/<service-name>
-        SQLite (singleton), rpc/gob
+        SQLite, rpc/gob
     portal
        /grpc
        /httpjson
