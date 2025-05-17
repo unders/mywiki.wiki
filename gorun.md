@@ -63,6 +63,10 @@ cmd
        /{*} (http html)
        
 internal
+    rpc
+        gob/
+        json/
+        proto
 dagger
 Taskfile.yml
 task
