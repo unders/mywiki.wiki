@@ -43,11 +43,18 @@ template
     helmtmplsvc
     systemtmpl
 cmd
+    cloudmanager
+        SQLite (singleton), rpc/gob
+    informer/snitcher
+        SQLite (singleton), rpc/gob
+    system
+        GET, /config/<service-name>
+        SQLite (singleton), rpc/gob
 internal
 dagger
 Taskfile.yml
 task
-    RootTask.yml
+    rootTask.yml
     cmdTask.yml
 go.mod
 work.go
