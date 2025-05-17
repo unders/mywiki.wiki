@@ -42,18 +42,17 @@ template
     gotmplcmdline
     helmtmplsvc
     systemtmpl
-app
+cmd
     cloudmanager
-       app_cloudmanager_main.go
+       cloudmanager_main.go
         SQLite (singleton), rpc/gob
     informer/snitcher
-        app_informer_main.go
+        informer_main.go
         SQLite (singleton), rpc/gob
     system
-        app_system_main.go
+        system_main.go
         GET, core.system:4000/config/<service-name>
         SQLite (singleton), rpc/gob
-cmd
 internal
 dagger
 Taskfile.yml
