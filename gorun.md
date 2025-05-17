@@ -50,13 +50,18 @@ cmd
             cloudmanager_component_config.go
         cloudmanager_main.go
         SQLite (singleton), rpc/gob
-    informer/snitcher
+    informer
         informer_main.go
         SQLite (singleton), rpc/gob
     system
         system_main.go
         GET, core.system:4000/config/<service-name>
         SQLite (singleton), rpc/gob
+    portal
+       /grpc
+       /httpjson
+       /{*} (http html)
+       
 internal
 dagger
 Taskfile.yml
