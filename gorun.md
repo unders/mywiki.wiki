@@ -46,8 +46,8 @@ cmd
     cloudmanager
         component
             internal
-        cloudmanager_component.go
-        cloudmanager_component_config.go
+            cloudmanager_component.go
+            cloudmanager_component_config.go
         cloudmanager_main.go
         SQLite (singleton), rpc/gob
     informer/snitcher
