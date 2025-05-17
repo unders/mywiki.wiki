@@ -44,7 +44,11 @@ template
     systemtmpl
 cmd
     cloudmanager
-       cloudmanager_main.go
+        component
+            internal
+        cloudmanager_component.go
+        cloudmanager_component_config.go
+        cloudmanager_main.go
         SQLite (singleton), rpc/gob
     informer/snitcher
         informer_main.go
