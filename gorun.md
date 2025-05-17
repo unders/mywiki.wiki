@@ -43,12 +43,15 @@ template
     helmtmplsvc
     systemtmpl
 app
-    appcloudmanager
+    cloudmanager
+       app_cloudmanager_main.go
         SQLite (singleton), rpc/gob
-    appinformer/snitcher
+    informer/snitcher
+        app_informer_main.go
         SQLite (singleton), rpc/gob
-    appsystem
-        GET, /config/<service-name>
+    system
+        app_system_main.go
+        GET, core.system:4000/config/<service-name>
         SQLite (singleton), rpc/gob
 cmd
 internal
