@@ -82,3 +82,7 @@ work.go
 * [sqlitebrowser.org](https://sqlitebrowser.org)
 * [sqlitetutorial.net](https://www.sqlitetutorial.net)
 * [sqlitetutorial.net/sqlite-go/](https://www.sqlitetutorial.net/sqlite-go/)
+
+### go RPC
+* [Go RPC over TLS](https://gist.github.com/artyom/6897140)
+* [secure-grpc-over-mtls-using-go](https://liambeeton.com/programming/secure-grpc-over-mtls-using-go)
