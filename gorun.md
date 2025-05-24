@@ -80,6 +80,7 @@ work.go
 
 ### SQLite
 * [sqlitebrowser.org](https://sqlitebrowser.org)
+* [highperformancesqlite.com](https://highperformancesqlite.com)
 * [sqlitetutorial.net](https://www.sqlitetutorial.net)
 * [sqlitetutorial.net/sqlite-go/](https://www.sqlitetutorial.net/sqlite-go/)
 * [SQLite as a document database](https://dgl.cx/2020/06/sqlite-json-support)
