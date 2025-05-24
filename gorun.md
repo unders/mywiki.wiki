@@ -77,3 +77,8 @@ work.go
 ```
 
 ## Links
+
+### SQLite
+* [sqlitebrowser.org](https://sqlitebrowser.org)
+* [sqlitetutorial.net](https://www.sqlitetutorial.net)
+* [sqlitetutorial.net/sqlite-go/](https://www.sqlitetutorial.net/sqlite-go/)
