@@ -82,7 +82,10 @@ work.go
 * [sqlitebrowser.org](https://sqlitebrowser.org)
 * [sqlitetutorial.net](https://www.sqlitetutorial.net)
 * [sqlitetutorial.net/sqlite-go/](https://www.sqlitetutorial.net/sqlite-go/)
+* [SQLite as a document database](https://dgl.cx/2020/06/sqlite-json-support)
+* [simple-graph](https://github.com/dpapathanasiou/simple-graph)
 
 ### go RPC
 * [Go RPC over TLS](https://gist.github.com/artyom/6897140)
 * [secure-grpc-over-mtls-using-go](https://liambeeton.com/programming/secure-grpc-over-mtls-using-go)
+* 
