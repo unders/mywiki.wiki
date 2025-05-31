@@ -1,3 +1,7 @@
+### Tools
+* [mise CID](https://mise.jdx.dev/continuous-integration.html)
+* [mise secrets](https://mise.jdx.dev/environments/secrets.html)
+
 ```
 |---------------|
 |     STACK     |
