@@ -99,3 +99,4 @@ work.go
 
 ## Security
 * [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)
+* [mkcert example - TLS server connection example](https://gist.github.com/aricart/6b7d77cf7b494fd25b091f134f76513c)
