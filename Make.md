@@ -4,6 +4,7 @@
 * [Make Manual](http://www.gnu.org/software/make/manual/make.html)
 
 ### Tutorials
+* [makefile-style-guide](https://clarkgrubb.com/makefile-style-guide)
 * [building-javascript-projects-with-make](https://blog.jcoglan.com/2014/02/05/building-javascript-projects-with-make/)
 * [Automatic-Variables](http://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html)
 * [2015/10/building-web-applications-with-make](http://www.smashingmagazine.com/2015/10/building-web-applications-with-make/)
