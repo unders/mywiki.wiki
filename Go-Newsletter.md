@@ -1,5 +1,5 @@
 ### Personas
-* https://www.smartdraw.com/use-case-diagram/
+https://www.smartdraw.com/use-case-diagram/
 
 * Subscriber
 * Reader
