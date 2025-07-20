@@ -1,5 +1,3 @@
-# Go Newsletter
-
 ### Personas
 https://www.smartdraw.com/use-case-diagram/
 
