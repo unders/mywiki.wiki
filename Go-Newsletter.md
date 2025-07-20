@@ -83,12 +83,12 @@ cmd
        feeds/
        internal/
            eventlog/
-               eventlog_handler.go
+               newsletter_eventlog_handler.go
            resend/
-               newsletter_mailer.go
+               newsletter_resend_mailer.go
 internal/
     resend/
-        mailer.go
+        resend_mailer.go
 ```
 
 ### Tools
