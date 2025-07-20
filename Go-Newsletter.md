@@ -3,6 +3,7 @@
 * Reader
 * Feed reader
 * Feed subscriber
+* Donator
 * Author
 
 ### Use Cases (Diagram)
