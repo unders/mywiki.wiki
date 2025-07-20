@@ -1,6 +1,4 @@
 ### Personas
-https://www.smartdraw.com/use-case-diagram/
-
 * Subscriber
 * Reader
 * Author
@@ -82,3 +80,4 @@ internal/
 ### Tools
 * https://docs.turso.tech/cloud-providers
 * https://resend.com/docs/dashboard/webhooks/introduction
+* https://www.smartdraw.com/use-case-diagram/
