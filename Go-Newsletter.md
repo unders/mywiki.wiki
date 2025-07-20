@@ -1,5 +1,5 @@
 ### Personas
-https://www.smartdraw.com/use-case-diagram/
+* https://www.smartdraw.com/use-case-diagram/
 
 * Subscriber
 * Reader
@@ -18,10 +18,10 @@ Newsletter
 * Set subscriber as unsubscribed
 
 ### Page Titles
-Welcome to the Go Newsletter<br>
-Issue Archive<br>
-Issue Archive 2024<br>
-Issue 2024.1: The Go Wizard<br>
+* Welcome to the Go Newsletter<br>
+* Issue Archive<br>
+* Issue Archive 2024<br>
+* Issue 2024.1: The Go Wizard<br>
 
 ### Routes
 ```
