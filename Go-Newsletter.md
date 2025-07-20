@@ -69,9 +69,15 @@ cmd
     newsletter
        newsletter_main.go
        app/
+           newsletter_app_config.go
+           newsletter_app_eventlog.go
        browser/
        issue/
        subscription/
+           newsletter_subscription_config.go
+           newsletter_subscription_options.go
+           newsletter_subscription_handler.go
+           newsletter_subscription_handler_create.go
        editorissue/
        tips/
        feeds/
