@@ -71,6 +71,7 @@ cmd
        app/
            newsletter_app_config.go
            newsletter_app_eventlog.go
+           newsletter_app_mailer.go
        browser/
        issue/
        subscription/
@@ -82,8 +83,11 @@ cmd
        tips/
        feeds/
        internal/
+           resend/
+               newsletter_mailer.go
 internal/
-
+    resend/
+        mailer.go
 ```
 
 ### Tools
