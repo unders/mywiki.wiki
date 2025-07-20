@@ -70,7 +70,6 @@ cmd
        newsletter_main.go
        app/
            newsletter_app_config.go
-           newsletter_app_eventlog.go
            newsletter_app_mailer.go
        browser/
        issue/
@@ -83,6 +82,8 @@ cmd
        tips/
        feeds/
        internal/
+           eventlog/
+               eventlog_handler.go
            resend/
                newsletter_mailer.go
 internal/
