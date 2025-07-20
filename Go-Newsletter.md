@@ -7,7 +7,7 @@ https://www.smartdraw.com/use-case-diagram/
 * Reader
 * Author
 
-### Use Cases Diagram
+### Use Cases (Diagram)
 Newsletter
 * Subscribe
 * Unsubscribe
@@ -58,10 +58,29 @@ POST "/editor/issue;unpublish/{id}"                   # REDIRECT_TO  =>  GET  "/
 GET   "/editor/subscriber;list?status=subscriber&limit=3&next=ff8f8f8f8ff8eee1134&prev=ff8f8f8f8ff8eee1134"
 GET   "/editor/subscriber;list?status=unsubscribed&limit=3&next=ff8f8f8f8ff8eee1134&prev=ff8f8f8f8ff8eee1134"
 POST  "/editor/subscriber;unsubscribe/{email}"        # REDIRECTO_TO  =>    "/editor/subscriber;list?status=unsubscribed&order_by=ASC"
+
+GET "/feeds"
+GET "/feeds;rss.xml"
+GET "/feeds;atom.xml"
+```
+
+### CODE
+```
+cmd
+    newsletter
+       newsletter_main.go
+       app/
+       browser/
+       issue/
+       subscription/
+       editorissue/
+       tips/
+       feeds/
+       internal/
+internal/
+
 ```
 
 ### Tools
-* https://fly.io/
-* https://docs.turso.tech/cloud-providers#fly
-* https://docs.turso.tech/features/embedded-replicas/with-fly
+* https://docs.turso.tech/cloud-providers
 * https://resend.com/docs/dashboard/webhooks/introduction
