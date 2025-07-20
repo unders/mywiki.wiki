@@ -4,7 +4,7 @@
 * Author
 
 ### Use Cases (Diagram)
-Newsletter
+* Newsletter
 * Subscribe
 * Unsubscribe
 * Donate
