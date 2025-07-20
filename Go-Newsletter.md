@@ -1,6 +1,8 @@
 ### Personas
 * Subscriber
 * Reader
+* Feed reader
+* Feed subscriber
 * Author
 
 ### Use Cases (Diagram)
