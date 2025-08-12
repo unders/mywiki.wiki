@@ -16,6 +16,7 @@
 * [Lyn Alden](https://www.lynalden.com/about-lyn-alden/)
 * [Mininal company page](https://quigley.com)
 * [Intel - menu navigation ***](https://www.intel.com/content/www/us/en/homepage.html)
+* [ingridsnotes.wordpress.com - floating menu bottom left](https://ingridsnotes.wordpress.com/2014/02/04/the-color-thesaurus/)
 
 ## Templates
 * [color-scheme-demo](https://color-scheme-demo.glitch.me)
