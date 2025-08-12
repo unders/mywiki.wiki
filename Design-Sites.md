@@ -8,14 +8,14 @@
 * [Simple blog page](https://rednafi.com/go/configure_options/)
 * [One pager](https://html5up.net/highlights)
 * [microsoft.com satya-nadella](https://news.microsoft.com/exec/satya-nadella/)
-* [www.nytimes.com Filter](https://www.nytimes.com/search?dropmab=false&endDate=20230818&query=ukraine&sort=newest&startDate=20230818)
+* [www.nytimes.com Filter ****](https://www.nytimes.com/search?dropmab=false&endDate=20230818&query=ukraine&sort=newest&startDate=20230818)
 * [Apple newsroom - List Filter](https://www.apple.com/se/newsroom/archive/)
 * [Apple newsroom - blog page](https://www.apple.com/se/newsroom/2023/09/watchos-10-is-available-today/)
 * [minimal blog site](https://mideastshuffle.com)
 * [soundcloud copyright](https://soundcloud.com/pages/copyright)
 * [Lyn Alden](https://www.lynalden.com/about-lyn-alden/)
 * [Mininal company page](https://quigley.com)
-* [Intel - menu navigation](https://www.intel.com/content/www/us/en/homepage.html)
+* [Intel - menu navigation ***](https://www.intel.com/content/www/us/en/homepage.html)
 
 ## Templates
 * [color-scheme-demo](https://color-scheme-demo.glitch.me)
