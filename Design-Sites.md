@@ -1,6 +1,7 @@
 
 
 ## Top
+* [email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe](https://email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe-2026)
 * [classless.de](http://classless.de/)
 * [bettermotherfuckingwebsite](http://bettermotherfuckingwebsite.com)
 * [Simple blog index](https://rednafi.com)
