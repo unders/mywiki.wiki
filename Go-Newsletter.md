@@ -1,3 +1,6 @@
+## Design
+* [www.citationneeded.news](https://www.citationneeded.news/page/2/)
+
 ### Personas
 * Subscriber
 * Reader
