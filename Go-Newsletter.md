@@ -1,5 +1,6 @@
 ## Design
 * [www.citationneeded.news](https://www.citationneeded.news/page/2/)
+* [lwn.net](https://lwn.net/Articles/1001773/)
 
 ### Personas
 * Subscriber
