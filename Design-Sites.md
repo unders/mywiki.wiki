@@ -3,6 +3,7 @@
 * [bettermotherfuckingwebsite.com/](http://bettermotherfuckingwebsite.com/)
 * [picocss.com/](https://picocss.com/)
 * [missing.style](https://missing.style/)
+* [etihad.com](https://www.etihad.com/en-ae/)
 
 ## Top
 * [email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe](https://email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe-2026)
