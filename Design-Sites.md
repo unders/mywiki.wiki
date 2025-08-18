@@ -1,10 +1,15 @@
 ## Simple
+* [adirondack-demo](https://adirondack-demo.squarespace.com/)
+* [Prince wikipedia](https://en.wikipedia.org/wiki/Prince_(musician))
 * [dsfraley.com](https://dsfraley.com/)
+* [etihad.com](https://www.etihad.com/en-ae/)
+
+
+## CSS
 * [bettermotherfuckingwebsite.com/](http://bettermotherfuckingwebsite.com/)
 * [picocss.com/](https://picocss.com/)
 * [missing.style](https://missing.style/)
 * [https://classless.de/](https://classless.de/)
-* [etihad.com](https://www.etihad.com/en-ae/)
 
 ## Top
 * [email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe](https://email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe-2026)
