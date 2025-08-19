@@ -13,6 +13,7 @@
 
 ## Stackoverflow
 * [emacs.stackexchange.com](https://emacs.stackexchange.com/questions/84923/bind-to-ctrl-key-press-and-key-release)
+* [unix.stackexchange](https://unix.stackexchange.com/)
 
 ## Top
 * [email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe](https://email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe-2026)
