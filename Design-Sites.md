@@ -11,6 +11,9 @@
 * [missing.style](https://missing.style/)
 * [https://classless.de/](https://classless.de/)
 
+## Stackoverflow
+* [emacs.stackexchange.com](https://emacs.stackexchange.com/questions/84923/bind-to-ctrl-key-press-and-key-release)
+
 ## Top
 * [email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe](https://email.linuxfoundation.org/call-for-proposals-is-open-for-kubecon-cloudnativecon-europe-2026)
 * [classless.de](http://classless.de/)
