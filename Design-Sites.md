@@ -3,7 +3,7 @@
 * [Prince wikipedia](https://en.wikipedia.org/wiki/Prince_(musician))
 * [dsfraley.com](https://dsfraley.com/)
 * [etihad.com](https://www.etihad.com/en-ae/)
-
+* [www.gnu.org](https://www.gnu.org/software/emacs/manual/gnus.html)
 
 ## CSS
 * [stackoverflow.design](https://stackoverflow.design/)
