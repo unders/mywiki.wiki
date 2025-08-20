@@ -1,5 +1,6 @@
 # NEW
-https://protesilaos.com/emacs/modus-themes-pictures
+ *https://protesilaos.com/emacs/modus-themes-pictures
+* [Emacs for You (Emfy)](https://github.com/susam/emfy)
 
 *** 
 # Lisp
