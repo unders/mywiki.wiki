@@ -8,6 +8,7 @@
 * [guide-to-golang-in-network-pentesting](https://www.cybernewsblog.com/2024/01/31/guide-to-golang-in-network-pentesting/)
 * [go-webapp-scp.pdf](https://github.com/OWASP/Go-SCP/blob/master/dist/go-webapp-scp.pdf)
 * [mitchellh/advanced-testing-with-go](https://speakerdeck.com/mitchellh/advanced-testing-with-go)
+* [talks/2014/testing.slide](https://go.dev/talks/2014/testing.slide)
 
 ## Browser
 
