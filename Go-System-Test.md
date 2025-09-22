@@ -4,6 +4,7 @@
 * [bitfield/script](https://github.com/bitfield/script)
 * [bitfield/gotestdox](https://github.com/bitfield/gotestdox)
 * [google/go-cmp/cmp](https://pkg.go.dev/github.com/google/go-cmp/cmp)
+* [guide-to-golang-in-network-pentesting](https://www.cybernewsblog.com/2024/01/31/guide-to-golang-in-network-pentesting/)
 
 ## Browser
 
