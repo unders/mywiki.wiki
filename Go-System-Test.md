@@ -14,6 +14,7 @@
 * [k6.io](https://k6.io)
 * [integrating-deno-and-grafana-cloud-how-to-observe-your-javascript-project-with-zero-added-code/](https://grafana.com/blog/2025/08/15/integrating-deno-and-grafana-cloud-how-to-observe-your-javascript-project-with-zero-added-code/)
 * [k6/latest/set-up/set-up-distributed-k6/install-k6-operator/](https://grafana.com/docs/k6/latest/set-up/set-up-distributed-k6/install-k6-operator/)
+* [k6-studio/record-your-first-script/](https://grafana.com/docs/k6-studio/record-your-first-script/)
 
 ## Browser
 
