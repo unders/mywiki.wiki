@@ -10,6 +10,9 @@
 * [mitchellh/advanced-testing-with-go](https://speakerdeck.com/mitchellh/advanced-testing-with-go)
 * [talks/2014/testing.slide](https://go.dev/talks/2014/testing.slide)
 
+## Loadtesting
+* [k6.io](https://k6.io)
+
 ## Browser
 
 ### Go
