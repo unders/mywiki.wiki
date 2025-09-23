@@ -12,6 +12,7 @@
 
 ## Loadtesting
 * [k6.io](https://k6.io)
+* [integrating-deno-and-grafana-cloud-how-to-observe-your-javascript-project-with-zero-added-code/](https://grafana.com/blog/2025/08/15/integrating-deno-and-grafana-cloud-how-to-observe-your-javascript-project-with-zero-added-code/)
 
 ## Browser
 
