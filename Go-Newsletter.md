@@ -45,6 +45,8 @@ GET  "/subscription;welcome"
 POST "/subscription;unsubscribe/{id}"                 # REDIRECT_TO  =>  GET "/subscription;welcome-back"
 GET  "/subscription;welcome-back"
 
+GET "/api/webhooks;resend"
+
 GET  "/donation;new"
 POST "/donation"                                      # REDIRECT_TO  =>  GET "/donation;thank-you"
 GET  "/donation;thank-you"
