@@ -1,4 +1,5 @@
 
+
 ## Go pkg
 * [rogpeppe/go-internal](https://github.com/rogpeppe/go-internal)
 * [bitfield/script](https://github.com/bitfield/script)
@@ -17,6 +18,11 @@
 * [k6-studio/record-your-first-script/](https://grafana.com/docs/k6-studio/record-your-first-script/)
 
 ## Browser
+
+## Chrome
+* https://developer.chrome.com/blog/chrome-devtools-mcp
+
+
 
 ### Go
 * [chromedp/chromedp](https://github.com/chromedp/chromedp)
