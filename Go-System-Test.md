@@ -21,6 +21,7 @@
 
 ## Chrome
 * https://developer.chrome.com/blog/chrome-devtools-mcp
+* [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
 
 
