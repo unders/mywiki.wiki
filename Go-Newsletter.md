@@ -101,3 +101,6 @@ internal/
 * https://docs.turso.tech/cloud-providers
 * https://resend.com/docs/dashboard/webhooks/introduction
 * https://www.smartdraw.com/use-case-diagram/
+
+### Go pkg
+* https://github.com/cohesivestack/valgo
