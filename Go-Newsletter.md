@@ -102,5 +102,6 @@ internal/
 * https://resend.com/docs/dashboard/webhooks/introduction
 * https://www.smartdraw.com/use-case-diagram/
 
-### Go pkg
+### Go
 * https://github.com/cohesivestack/valgo
+* https://goperf.dev/02-networking/efficient-net-use/
