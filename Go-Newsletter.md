@@ -105,3 +105,4 @@ internal/
 ### Go
 * https://github.com/cohesivestack/valgo
 * https://goperf.dev/02-networking/efficient-net-use/
+* https://goperf.dev/01-common-patterns/zero-copy/#memory-mapping-mmap
