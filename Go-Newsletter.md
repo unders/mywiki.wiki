@@ -1,4 +1,5 @@
 ## Design
+* [ietf.org/doc/html/rfc7807](https://datatracker.ietf.org/doc/html/rfc7807)
 * [www.citationneeded.news](https://www.citationneeded.news/page/2/)
 * [lwn.net](https://lwn.net/)
 
