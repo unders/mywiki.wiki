@@ -1,5 +1,7 @@
 ## Design
-* [class-1-class-2-problems](https://kk.org/thetechnium/class-1-class-2-problems/)
+* [kk.org/kk/](https://kk.org/kk/)
+* [kk.org/class-1-class-2-problems](https://kk.org/thetechnium/class-1-class-2-problems/)
+* [kk.org/extrapolations/](https://kk.org/extrapolations/)
 * [ietf.org/doc/html/rfc7807](https://datatracker.ietf.org/doc/html/rfc7807)
 * [lwn.net](https://lwn.net/)
 
