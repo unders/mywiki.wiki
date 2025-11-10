@@ -1,6 +1,8 @@
 ### UI
 ```
-<header> swanlake <name> /console
+<header>
+Swanlake: top-secret /console
+</header>
 ```
 
 ### SERVICES
