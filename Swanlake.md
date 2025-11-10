@@ -1,6 +1,7 @@
 ### UI
 ```
 <header>
+Swanlake: <menu>
 Swanlake: top-secret /console
 </header>
 ```
