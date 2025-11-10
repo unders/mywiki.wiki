@@ -16,6 +16,8 @@ Swanlake: top-secret /console
 -> swl-portal
 ```
 #### swl-browser (1..n)
+* [Deck.gl](http://deck.gl/) -> GeoArrow -> GeoParquet
+* [Deno](http://deno.com)
 ```-> swl-portal```
 
 #### swl-ctrl
@@ -39,12 +41,12 @@ Swanlake: top-secret /console
  -> swl-access-control-list
 ```
 
-### owl-pipeline-manager
+### swl-pipeline-manager
 ```
  -> sqlite
  -> nats/micro/cloudevents
  -> duck lake
  -> endpoint-FOO
  -> swl-access-control-list
-
+ -> 
 ```
