@@ -15,3 +15,12 @@
 ```
 #### swl-browser (1..n)
 ```-> swl-portal```
+
+#### swl-ctrl
+```-> swl-portal```
+
+#### swl-file-uploader
+```-> swl-portal```
+
+#### swl-tcp-streamer
+```-> swl-portal```
