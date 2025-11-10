@@ -36,4 +36,15 @@ Swanlake: top-secret /console
  -> swl-pipeline-manager
  -> swl-nats-manager
  -> swl-app-FOO
+ -> swl-access-control-list
+```
+
+### owl-pipeline-manager
+```
+ -> sqlite
+ -> nats/micro/cloudevents
+ -> duck lake
+ -> endpoint-FOO
+ -> swl-access-control-list
+
 ```
