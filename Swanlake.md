@@ -18,7 +18,9 @@ Swanlake: top-secret /console
 #### swl-browser (1..n)
 * [Deck.gl](http://deck.gl/) -> GeoArrow -> GeoParquet
 * [Deno](http://deno.com)
-```-> swl-portal```
+```
+-> swl-portal
+```
 
 #### swl-ctrl
 ```-> swl-portal```
