@@ -1,5 +1,6 @@
 ### Tools
-1. [mise](https://mise.jdx.dev)
+1. [mise.jdx.dev](https://mise.jdx.dev)
+2. [sigstore/cosign](https://github.com/sigstore/cosign)
 
 ### UI
 ```
