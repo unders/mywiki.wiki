@@ -1,3 +1,6 @@
+### Tools
+1. [mise](https://mise.jdx.dev)
+
 ### UI
 ```
 <header>
