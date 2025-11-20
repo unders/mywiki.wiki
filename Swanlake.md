@@ -3,6 +3,7 @@
 2. [sigstore/cosign](https://github.com/sigstore/cosign)
 3. [kro.run](https://kro.run/docs/overview)
 4. [cloudflare/gokey](https://github.com/cloudflare/gokey)
+4. [daggerverse.dev](https://daggerverse.dev/)
 
 ### UI
 ```
@@ -13,6 +14,9 @@ Swanlake: top-secret /console
 ```
 
 ### SERVICES
+
+### swl-daggerverse
+
 #### swl-tester
 ```
 -> swl-browser
