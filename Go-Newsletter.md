@@ -18,6 +18,16 @@
 cmd
     go
         newsstand
+            main.go
+            mise.toml
+            internal
+                newstand
+            gprc
+                buf.yaml
+                proto
+                gen
+                    go
+                    ts
             www
                 src
                    routes/
