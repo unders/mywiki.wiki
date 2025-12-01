@@ -4,6 +4,7 @@
 ## Frontend
 
 ## gRPC
+* [buf.build/docs](https://buf.build/docs/)
 * [connect RPC](https://connectrpc.com)
 * [bufbuild/protovalidate](https://github.com/bufbuild/protovalidate)
 
