@@ -5,6 +5,7 @@
 
 ## gRPC
 * [connect RPC](https://connectrpc.com)
+* [bufbuild/protovalidate](https://github.com/bufbuild/protovalidate)
 
 ## Mono Repo
 ```
