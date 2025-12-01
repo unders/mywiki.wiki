@@ -22,7 +22,7 @@ cmd
             mise.toml
             internal
                 newstand
-            gprc
+            grpc
                 buf.yaml
                 proto
                 gen
