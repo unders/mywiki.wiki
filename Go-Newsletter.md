@@ -2,6 +2,10 @@
 * [mise](https://mise.jdx.dev)
 
 ## Frontend
+* [Caddy](https://caddyserver.com)
+* [Deno](https://deno.com)
+* [Svelte](https://svelte.dev)
+* [svelte.stackoverflow.design](https://svelte.stackoverflow.design/)
 
 ## gRPC
 * [buf.build/docs](https://buf.build/docs/)
