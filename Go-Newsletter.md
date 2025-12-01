@@ -17,6 +17,7 @@
 ```
 cmd
     go
+        internal
         newsstand
             main.go
             mise.toml
