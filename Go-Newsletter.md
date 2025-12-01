@@ -1,3 +1,18 @@
+## Tools
+* [mise](https://mise.jdx.dev)
+
+## Frontend
+
+## gRPC
+* [connect RPC](https://connectrpc.com)
+
+## Mono Repo
+```
+```
+
+
+
+
 ## Design
 * [kk.org/kk/](https://kk.org/kk/)
 * [kk.org/class-1-class-2-problems](https://kk.org/thetechnium/class-1-class-2-problems/)
