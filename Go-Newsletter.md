@@ -4,6 +4,7 @@
 ## Frontend
 * [Caddy](https://caddyserver.com)
 * [Deno](https://deno.com)
+* [Deno Svelte Tutorial](https://docs.deno.com/examples/svelte_tutorial/)
 * [Svelte](https://svelte.dev)
 * [svelte.stackoverflow.design](https://svelte.stackoverflow.design/)
 
