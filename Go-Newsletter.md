@@ -15,6 +15,18 @@
 
 ## Mono Repo
 ```
+cmd
+    go
+        newsstand
+            www
+                src
+                   routes/
+                   app.css
+                   app.html
+                   lib/
+                deno.json
+                svelte.config.js
+                vite.config.ts
 ```
 
 
