@@ -8,6 +8,8 @@
 * [Svelte](https://svelte.dev)
 * [svelte.stackoverflow.design](https://svelte.stackoverflow.design/)
 * [stackoverflow.design](https://stackoverflow.design/product/develop/using-stacks/)
+* [icons.stackoverflow.design](https://icons.stackoverflow.design)
+* [github.com/StackExchange/Stacks-Icons](https://github.com/StackExchange/Stacks-Icons)
 
 ## gRPC
 * [buf.build/docs](https://buf.build/docs/)
