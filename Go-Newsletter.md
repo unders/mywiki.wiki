@@ -9,7 +9,8 @@
             :server--install  --os fedora --systemd  --release demo-1.0
 release
     demo-1.0
-        demo-1.0__os.toml
+        demo-1.0__os_fedora.toml
+        demo-1.0__k8s_kind.toml
         demo-1.0__systemd.toml
         demo-1.0__release.toml
 ```
