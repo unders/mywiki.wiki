@@ -1,5 +1,18 @@
+# Monorepo
+* Obelix
+
 ## Tools
 * [mise](https://mise.jdx.dev)
+```
+.mise/tasks/:task_name
+            :desktop--install --os fedora --k8s kind --release demo-1.0
+            :server--install  --os fedora --systemd  --release demo-1.0
+release
+    demo-1.0
+        demo-1.0__os.toml
+        demo-1.0__systemd.toml
+        demo-1.0__release.toml
+```
 
 ## Frontend
 * [Caddy](https://caddyserver.com)
