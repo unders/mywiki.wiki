@@ -7,6 +7,7 @@
 * [Deno Svelte Tutorial](https://docs.deno.com/examples/svelte_tutorial/)
 * [Svelte](https://svelte.dev)
 * [svelte.stackoverflow.design](https://svelte.stackoverflow.design/)
+* [stackoverflow.design](https://stackoverflow.design/product/develop/using-stacks/)
 
 ## gRPC
 * [buf.build/docs](https://buf.build/docs/)
