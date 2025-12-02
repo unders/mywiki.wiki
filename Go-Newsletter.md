@@ -38,9 +38,24 @@
 cmd
     go
         internal
+            resend/
+                resend_mailer.go
         newsstand
             main.go
             mise.toml
+            newsstand_main.go
+            app/
+                newsstand_app_config.go
+                newsstand_app_mailer.go
+            issue/
+            subscription/
+                newsstand_subscription_config.go
+                newsstand_subscription_options.go
+                newsstand_subscription_handler.go
+                newsstand_subscription_handler_create.go
+            editorissue/
+            donations/
+            feeds/
             internal
                 newstand
             grpc
