@@ -1,1 +1,2 @@
 [... www.avanza.se/aktier](https://www.avanza.se/aktier/hitta.html?dy=true&s=numberOfOwners.desc&o=40&lid=rwqamezc7437&pd5y=50,&mp=se)
+[Liwa](https://issuu.com/visitabudhabi/docs/lif-digital-english_updated)
