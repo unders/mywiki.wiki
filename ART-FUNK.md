@@ -1,5 +1,5 @@
 
-## Kivik KV Database
+#### Kivik KV Database
 ```
 ~/p/src/kivik
     .mise
