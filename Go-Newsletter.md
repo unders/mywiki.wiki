@@ -6,9 +6,10 @@
   tasks
 cmd
   newstand
+    main.go
+    pkg1/
+    pkg2/
     html/
-      init.go
-      write.go
       page/
         component/
           button.html
@@ -27,7 +28,15 @@ cmd
           subscription.new.html
           subscription.confirm.html
           subscription.confirmed.html
-
+        static/
+          bundle.sha3.js
+          bundle.sha3.css
+          page/
+             component
+               button.js
+               button.css
+          image
+          font
 ```
 
 # Monorepo
