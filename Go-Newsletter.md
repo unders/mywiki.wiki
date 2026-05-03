@@ -1,23 +1,43 @@
 ## New
 ```
+GET  "/subscription;new"
+POST "/subscription;subscribe"                        # REDIRECT_TO  =>  GET "/subscription;waiting-for-email-confirmation"
+GET  "/subscription;waiting-for-email-confirmation"
+POST "/subscription;confirm/{id}"                     # REDIRECT_TO  =>  GET "/subscription;welcome"
+GET  "/subscription;welcome"
+POST "/subscription;unsubscribe/{id}"                 # REDIRECT_TO  =>  GET "/subscription;welcome-back"
+GET  "/subscription;welcome-back"
 
+newsstand 
+  -> |main   |
+     |handler|  -> |app| -> | issue        |
+                            | subscription |
 ~/p/src/newsstand
 .mise
   tasks
 cmd
   newsstand
     main.go
+    internal/
+    app/
+       app_config.go
     issue/
+      issue_get_archive.go
     subscription/
+      testdata/
       subscription_config.go
       subscription_options.go
-      subscription_handler.go
-      subscription_handler_create.go
+      subscription.go
+      subscription_get_new.go
+      subscription_post_subscribe.go
+      subscription_get_waiting_for_email_confirmation.go
+      subscription_post_confirm.go
+      subscription_get_welcome.go
+      subscription_post_unsubscribe.go
+      subscription_welcome_back.go
     editorissue/
     donations/
     feeds/
-    internal
-      newsstand
     html/
       page/
         component/
