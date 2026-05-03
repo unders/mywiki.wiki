@@ -7,8 +7,17 @@
 cmd
   newsstand
     main.go
-    pkg1/
-    pkg2/
+    issue/
+    subscription/
+      subscription_config.go
+      subscription_options.go
+      subscription_handler.go
+      subscription_handler_create.go
+      editorissue/
+      donations/
+      feeds/
+      internal
+        newsstand
     html/
       page/
         component/
