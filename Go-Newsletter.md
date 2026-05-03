@@ -1,6 +1,6 @@
 ## New
 ```
-GET  "/subscription;new"
+GET  "/subscription;subscribe-to-newsletter"
 POST "/subscription;subscribe"                        # REDIRECT_TO  =>  GET "/subscription;waiting-for-email-confirmation"
 GET  "/subscription;waiting-for-email-confirmation"
 POST "/subscription;confirm/{id}"                     # REDIRECT_TO  =>  GET "/subscription;welcome"
@@ -28,7 +28,7 @@ cmd
       subscription_config.go
       subscription_options.go
       subscription.go
-      subscription_get_new.go
+      subscription_get_subscribe_to_newsletter.go
       subscription_post_subscribe.go
       subscription_get_waiting_for_email_confirmation.go
       subscription_post_confirm.go
@@ -54,9 +54,10 @@ cmd
           editor.issue.show.html
           issue.show.html
           issue.archive.html
-          subscription.new.html
+          subscription.subscribe.to.newsletter.html
           subscription.confirm.html
           subscription.confirmed.html
+
         static/
           bundle.sha3.js
           bundle.sha3.css
