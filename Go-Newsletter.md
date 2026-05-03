@@ -5,7 +5,7 @@
 .mise
   tasks
 cmd
-  newstand
+  newsstand
     main.go
     pkg1/
     pkg2/
