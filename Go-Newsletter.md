@@ -1,7 +1,7 @@
 ## New
 ```
 
-~/p/src/newstand
+~/p/src/newsstand
 .mise
   tasks
 cmd
