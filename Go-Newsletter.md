@@ -1,3 +1,35 @@
+## New
+```
+
+~/p/src/newstand
+.mise
+  tasks
+cmd
+  newstand
+    html/
+      init.go
+      write.go
+      page/
+        component/
+          button.html
+          button.js
+          button.css
+        layout/
+          head.html
+          header.html
+        page/
+          error.internal.html
+          error.notfound.html
+          index.html
+          editor.issue.show.html
+          issue.show.html
+          issue.archive.html
+          subscription.new.html
+          subscription.confirm.html
+          subscription.confirmed.html
+
+```
+
 # Monorepo
 * Obelix
 
