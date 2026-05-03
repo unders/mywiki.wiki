@@ -13,11 +13,11 @@ cmd
       subscription_options.go
       subscription_handler.go
       subscription_handler_create.go
-      editorissue/
-      donations/
-      feeds/
-      internal
-        newsstand
+    editorissue/
+    donations/
+    feeds/
+    internal
+      newsstand
     html/
       page/
         component/
